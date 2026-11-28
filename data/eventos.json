@@ -391,9 +391,9 @@
   "local_id": 2,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-11-27T08:47:08.687309",
+  "visto_em": "2026-11-28T20:17:53.211111",
   "extra": {},
-  "atualizado_em": "2026-11-27T08:47:08.687541"
+  "atualizado_em": "2026-11-28T20:17:53.211316"
  },
  {
   "id": 12,
@@ -427,9 +427,9 @@
   "local_id": 8,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-11-27T08:47:37.521268",
+  "visto_em": "2026-11-28T20:18:35.342100",
   "extra": {},
-  "atualizado_em": "2026-11-27T08:47:37.521567"
+  "atualizado_em": "2026-11-28T20:18:35.342316"
  },
  {
   "id": 13,
@@ -463,9 +463,9 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-11-27T08:47:40.016118",
+  "visto_em": "2026-11-28T20:18:37.803611",
   "extra": {},
-  "atualizado_em": "2026-11-27T08:47:40.016332"
+  "atualizado_em": "2026-11-28T20:18:37.803818"
  },
  {
   "id": 14,
@@ -499,9 +499,9 @@
   "local_id": 8,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-11-27T08:47:42.319114",
+  "visto_em": "2026-11-28T20:18:40.112112",
   "extra": {},
-  "atualizado_em": "2026-11-27T08:47:42.319329"
+  "atualizado_em": "2026-11-28T20:18:40.112320"
  },
  {
   "id": 15,
@@ -535,9 +535,9 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-11-27T08:47:44.644568",
+  "visto_em": "2026-11-28T20:18:42.629702",
   "extra": {},
-  "atualizado_em": "2026-11-27T08:47:44.644793"
+  "atualizado_em": "2026-11-28T20:18:42.629920"
  },
  {
   "id": 16,
@@ -571,9 +571,9 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-11-27T08:47:46.972512",
+  "visto_em": "2026-11-28T20:18:44.923109",
   "extra": {},
-  "atualizado_em": "2026-11-27T08:47:46.972728"
+  "atualizado_em": "2026-11-28T20:18:44.923313"
  },
  {
   "id": 17,
@@ -679,9 +679,9 @@
   "local_id": 2,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-11-27T08:47:49.296749",
+  "visto_em": "2026-11-28T20:18:47.215337",
   "extra": {},
-  "atualizado_em": "2026-11-27T08:47:49.296989"
+  "atualizado_em": "2026-11-28T20:18:47.215566"
  },
  {
   "id": 20,
@@ -715,9 +715,9 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-11-27T08:47:51.608060",
+  "visto_em": "2026-11-28T20:18:49.671963",
   "extra": {},
-  "atualizado_em": "2026-11-27T08:47:51.608277"
+  "atualizado_em": "2026-11-28T20:18:49.672169"
  },
  {
   "id": 21,
@@ -751,9 +751,9 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-11-27T08:47:53.941478",
+  "visto_em": "2026-11-28T20:18:51.961326",
   "extra": {},
-  "atualizado_em": "2026-11-27T08:47:53.941703"
+  "atualizado_em": "2026-11-28T20:18:51.961554"
  },
  {
   "id": 22,
@@ -1183,11 +1183,11 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": "2026-11-14T00:27:02.000758",
-  "visto_em": "2026-11-27T08:47:06.397114",
+  "visto_em": "2026-11-28T20:17:50.621169",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-11-28T08:01:15.101828"
+  "atualizado_em": "2026-11-28T20:17:50.621803"
  },
  {
   "id": 34,
@@ -1373,11 +1373,11 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": "2026-11-15T06:46:33.187276",
-  "visto_em": "2026-11-27T08:47:13.302999",
+  "visto_em": "2026-11-28T20:17:58.284902",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-11-27T08:47:13.303242"
+  "atualizado_em": "2026-11-28T20:17:58.285112"
  },
  {
   "id": 39,
@@ -1411,11 +1411,11 @@
   "local_id": 14,
   "organizador_id": null,
   "coletado_em": "2026-11-15T06:47:33.586411",
-  "visto_em": "2026-11-27T08:47:10.950351",
+  "visto_em": "2026-11-28T20:17:55.553615",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-11-27T08:47:10.950563"
+  "atualizado_em": "2026-11-28T20:17:55.553837"
  },
  {
   "id": 40,
@@ -1449,11 +1449,11 @@
   "local_id": 7,
   "organizador_id": null,
   "coletado_em": "2026-11-15T06:47:36.065377",
-  "visto_em": "2026-11-27T08:47:56.206765",
+  "visto_em": "2026-11-28T20:18:00.820306",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-11-27T08:47:56.206997"
+  "atualizado_em": "2026-11-28T20:18:00.820540"
  },
  {
   "id": 41,
@@ -1639,11 +1639,11 @@
   "local_id": 6,
   "organizador_id": null,
   "coletado_em": "2026-11-16T22:18:00.241349",
-  "visto_em": "2026-11-27T08:47:59.199082",
+  "visto_em": "2026-11-28T20:18:03.226636",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-11-27T08:47:59.199301"
+  "atualizado_em": "2026-11-28T20:18:03.226844"
  },
  {
   "id": 46,
@@ -1677,11 +1677,11 @@
   "local_id": 9,
   "organizador_id": null,
   "coletado_em": "2026-11-16T22:18:02.513812",
-  "visto_em": "2026-11-27T08:48:01.514749",
+  "visto_em": "2026-11-28T20:18:05.540306",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-11-27T08:48:01.514962"
+  "atualizado_em": "2026-11-28T20:18:05.540537"
  },
  {
   "id": 47,
@@ -1715,11 +1715,11 @@
   "local_id": 2,
   "organizador_id": null,
   "coletado_em": "2026-11-16T22:18:04.787535",
-  "visto_em": "2026-11-27T08:48:03.854733",
+  "visto_em": "2026-11-28T20:18:09.554279",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-11-27T08:48:03.854978"
+  "atualizado_em": "2026-11-28T20:18:09.554503"
  },
  {
   "id": 48,
@@ -2095,11 +2095,11 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": "2026-11-19T20:46:44.783824",
-  "visto_em": "2026-11-27T08:47:28.195232",
+  "visto_em": "2026-11-28T20:18:23.814846",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-11-27T08:47:28.195488"
+  "atualizado_em": "2026-11-28T20:18:23.815063"
  },
  {
   "id": 58,
@@ -2285,11 +2285,11 @@
   "local_id": 7,
   "organizador_id": null,
   "coletado_em": "2026-11-21T07:24:04.946110",
-  "visto_em": "2026-11-27T08:48:06.129874",
+  "visto_em": "2026-11-28T20:18:54.296532",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-11-27T08:48:06.130108"
+  "atualizado_em": "2026-11-28T20:18:54.296739"
  },
  {
   "id": 63,
@@ -2323,11 +2323,11 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": "2026-11-21T07:24:07.158982",
-  "visto_em": "2026-11-27T08:47:30.526843",
+  "visto_em": "2026-11-28T20:18:27.714425",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-11-27T08:47:30.527071"
+  "atualizado_em": "2026-11-28T20:18:27.714653"
  },
  {
   "id": 64,
@@ -2361,11 +2361,11 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": "2026-11-21T07:24:09.415626",
-  "visto_em": "2026-11-27T08:47:17.870658",
+  "visto_em": "2026-11-28T20:18:56.619446",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-11-27T08:47:17.870873"
+  "atualizado_em": "2026-11-28T20:18:56.619670"
  },
  {
   "id": 65,
@@ -2399,11 +2399,11 @@
   "local_id": 6,
   "organizador_id": null,
   "coletado_em": "2026-11-21T07:24:11.651000",
-  "visto_em": "2026-11-27T08:48:08.453667",
+  "visto_em": "2026-11-28T20:18:58.931960",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-11-27T08:48:08.453895"
+  "atualizado_em": "2026-11-28T20:18:58.932165"
  },
  {
   "id": 66,
@@ -2437,11 +2437,11 @@
   "local_id": 7,
   "organizador_id": null,
   "coletado_em": "2026-11-21T07:24:13.833835",
-  "visto_em": "2026-11-27T08:48:10.741772",
+  "visto_em": "2026-11-28T20:19:01.314130",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-11-27T08:48:10.741988"
+  "atualizado_em": "2026-11-28T20:19:01.314339"
  },
  {
   "id": 67,
@@ -2475,11 +2475,11 @@
   "local_id": 5,
   "organizador_id": null,
   "coletado_em": "2026-11-21T07:24:16.016488",
-  "visto_em": "2026-11-27T08:47:35.152243",
+  "visto_em": "2026-11-28T20:18:32.899003",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-11-27T08:47:35.152456"
+  "atualizado_em": "2026-11-28T20:18:32.899212"
  },
  {
   "id": 68,
@@ -2665,18 +2665,18 @@
   "local_id": 7,
   "organizador_id": null,
   "coletado_em": "2026-11-22T19:50:57.230516",
-  "visto_em": "2026-11-27T08:48:13.030426",
+  "visto_em": "2026-11-28T20:19:03.878155",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-11-27T08:48:13.030640"
+  "atualizado_em": "2026-11-28T20:19:03.878362"
  },
  {
   "id": 73,
   "fonte": "ticket360",
   "fonte_id": "2876194f5b9ff571c52d",
   "titulo": "Última do ano com Xand Avião e Mari Fernandez",
-  "descricao": "Xand Avião, Mari Fernandez, CTN, São Paulo, Forró, Sertanejo & Country São Paulo Apresentação: 19/12/2026 (Sábado) Abertura da casa: 20h00 Local: CTN Endereço: Rua Jacofer, 615 - Bairro do Limão, São Paulo - SP, 02712-070 Classificação: 18 Anos Vendas: TICKET360 - Compre pelo site ou aplicativo! BILHETERIA VIRTUAL…",
+  "descricao": "Xand Avião, Mari Fernandez, CTN, São Paulo, Forró, Sertanejo & Country Promoção Black Friday Para garantir a oferta, basta selecionar a opção descrita como Unissex Black Friday O Setor compartilha o mesmo espaço que os demais. Não há divisões. São Paulo Apresentação: 19/12/2026 (Sábado) Abertura da casa: 20h00 Local:…",
   "inicio": "2026-12-19T00:00:00",
   "fim": "2026-12-19T00:00:00",
   "local_nome": "CTN",
@@ -2703,11 +2703,11 @@
   "local_id": 6,
   "organizador_id": null,
   "coletado_em": "2026-11-22T19:50:59.859246",
-  "visto_em": "2026-11-27T08:48:15.377168",
+  "visto_em": "2026-11-28T20:19:06.314121",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-11-27T08:48:15.377684"
+  "atualizado_em": "2026-11-28T20:19:06.315661"
  },
  {
   "id": 74,
@@ -2741,11 +2741,11 @@
   "local_id": 9,
   "organizador_id": null,
   "coletado_em": "2026-11-22T19:51:03.568204",
-  "visto_em": "2026-11-27T08:48:17.720038",
+  "visto_em": "2026-11-28T20:19:08.616803",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-11-27T08:48:17.720263"
+  "atualizado_em": "2026-11-28T20:19:08.617012"
  },
  {
   "id": 75,
@@ -3311,11 +3311,11 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": "2026-11-25T21:50:49.237860",
-  "visto_em": "2026-11-27T08:48:24.608910",
+  "visto_em": "2026-11-28T20:19:10.991978",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-11-27T08:48:24.609133"
+  "atualizado_em": "2026-11-28T20:19:10.992182"
  },
  {
   "id": 90,
@@ -3501,11 +3501,11 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": "2026-11-27T08:48:26.914372",
-  "visto_em": "2026-11-27T08:48:26.915999",
+  "visto_em": "2026-11-28T20:19:13.451964",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-11-27T08:48:26.921613"
+  "atualizado_em": "2026-11-28T20:19:13.452182"
  },
  {
   "id": 95,
@@ -3658,5 +3658,233 @@
    "prioridade": 40
   },
   "atualizado_em": "2026-11-28T08:01:15.101836"
+ },
+ {
+  "id": 99,
+  "fonte": "ticket360",
+  "fonte_id": "a694fc8ada22610df39c",
+  "titulo": "Victor & Leo Turnê Essência",
+  "descricao": "Victor & Leo escolheram São Paulo para encerrar a turnê iniciada em 2024. No dia 20 de dezembro, os irmãos sobem ao palco da Suhai Music Hall para a última apresentação do projeto, que percorreu diferentes cidades do Brasil e reuniu milhares de fãs. A venda de ingressos para o público geral começa nesta quinta-feira,…",
+  "inicio": "2026-12-20T23:00:00",
+  "fim": "2026-12-21T11:00:00",
+  "local_nome": "Suhai Music Hall",
+  "endereco": "Avenida das Nações Unidas, 22540, São Paulo",
+  "lat": -23.678247436314805,
+  "lon": -46.69892532208881,
+  "url": "https://www.ticket360.com.br/evento/34258/ingressos-para-victor-e-leo-turne-essencia",
+  "lugar_fonte": "",
+  "lugar_fonte_id": "",
+  "categoria": "shows",
+  "imagem_url": "https://images.ticket360.com.br/images.ticket360/eventos/principal/34258-20261029175932.webp",
+  "preco_min": 48.0,
+  "gratuito": false,
+  "ingresso_url": "https://www.ticket360.com.br/evento/34258/ingressos-para-victor-e-leo-turne-essencia",
+  "nome_norm": "victor leo turne essencia",
+  "status": "agendado",
+  "fuso": "",
+  "data_incerta": false,
+  "preco_max": null,
+  "moeda": "",
+  "classificacao_indicativa": "",
+  "acessibilidade": "",
+  "url_oficial": "https://www.ticket360.com.br/evento/34258/ingressos-para-victor-e-leo-turne-essencia",
+  "local_id": 37,
+  "organizador_id": null,
+  "coletado_em": "2026-11-28T20:19:15.743031",
+  "visto_em": "2026-11-28T20:19:15.744413",
+  "extra": {
+   "prioridade": 50
+  },
+  "atualizado_em": "2026-11-28T20:19:15.748851"
+ },
+ {
+  "id": 100,
+  "fonte": "ticket360",
+  "fonte_id": "677e3894068c52576b65",
+  "titulo": "Festa do Branco com Léo Foguete",
+  "descricao": "A Casa Mais Temática do Brasil Inspirada na cultura dos cowboys do western, o Villa Country possui 12 mil metros quadrados divididos em vários ambientes que remetem o visitante ao velho oeste americano. É muito mais do que uma casa de shows, pois concentra restaurante, pista de dança, camarotes e centro de convenções.…",
+  "inicio": "2026-12-21T01:00:00",
+  "fim": "2026-12-21T13:00:00",
+  "local_nome": "Villa Country",
+  "endereco": "Av. Francisco Matarazzo, 774, São Paulo",
+  "lat": -23.52717019356943,
+  "lon": -46.670425873930924,
+  "url": "https://www.ticket360.com.br/evento/34367/ingressos-para-festa-do-branco-com-leo-foguete",
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/5075597941",
+  "categoria": "shows",
+  "imagem_url": "https://images.ticket360.com.br/images.ticket360/eventos/principal/34367-20261104175701.webp",
+  "preco_min": 72.0,
+  "gratuito": false,
+  "ingresso_url": "https://www.ticket360.com.br/evento/34367/ingressos-para-festa-do-branco-com-leo-foguete",
+  "nome_norm": "festa do branco com leo foguete",
+  "status": "agendado",
+  "fuso": "",
+  "data_incerta": false,
+  "preco_max": null,
+  "moeda": "",
+  "classificacao_indicativa": "",
+  "acessibilidade": "",
+  "url_oficial": "https://www.ticket360.com.br/evento/34367/ingressos-para-festa-do-branco-com-leo-foguete",
+  "local_id": 5,
+  "organizador_id": null,
+  "coletado_em": "2026-11-28T20:19:18.130300",
+  "visto_em": "2026-11-28T20:19:18.130989",
+  "extra": {
+   "prioridade": 50
+  },
+  "atualizado_em": "2026-11-28T20:20:22.310735"
+ },
+ {
+  "id": 101,
+  "fonte": "ticket360",
+  "fonte_id": "ef2ba60ca0bacccfaebc",
+  "titulo": "Mundo Torajo Especial de Natal Data Extra",
+  "descricao": "Mundo Torajo apresenta \"Uma Viagem ao Mundo de Frutas\" DATA EXTRA no Juventus Live Hall Prepare-se para viver uma aventura inesquecível em uma edição ESPECIAL DE NATAL do novo show do Mundo Torajo! Dessa vez, Torajo embarca em uma viagem pelo planeta VERADE, o incrível mundo de frutas. Ao lado de toda a turma, ele vai…",
+  "inicio": "2026-12-21T22:30:00",
+  "fim": "2026-12-22T10:30:00",
+  "local_nome": "Juventus Live Hall",
+  "endereco": "Rua Juventus, 690, São Paulo",
+  "lat": -23.5721551484822,
+  "lon": -46.58899952548829,
+  "url": "https://www.ticket360.com.br/evento/34460/ingressos-para-mundo-torajo-especial-de-natal-data-extra",
+  "lugar_fonte": "",
+  "lugar_fonte_id": "",
+  "categoria": "shows",
+  "imagem_url": "https://images.ticket360.com.br/images.ticket360/eventos/principal/34460-20261107121223.webp",
+  "preco_min": 90.0,
+  "gratuito": false,
+  "ingresso_url": "https://www.ticket360.com.br/evento/34460/ingressos-para-mundo-torajo-especial-de-natal-data-extra",
+  "nome_norm": "mundo torajo especial de natal data extra",
+  "status": "agendado",
+  "fuso": "",
+  "data_incerta": false,
+  "preco_max": null,
+  "moeda": "",
+  "classificacao_indicativa": "",
+  "acessibilidade": "",
+  "url_oficial": "https://www.ticket360.com.br/evento/34460/ingressos-para-mundo-torajo-especial-de-natal-data-extra",
+  "local_id": 3,
+  "organizador_id": null,
+  "coletado_em": "2026-11-28T20:19:20.416781",
+  "visto_em": "2026-11-28T20:19:20.417440",
+  "extra": {
+   "prioridade": 50
+  },
+  "atualizado_em": "2026-11-28T20:19:20.420238"
+ },
+ {
+  "id": 102,
+  "fonte": "ticket360",
+  "fonte_id": "d605f3f93fe031df1125",
+  "titulo": "Sorriso Maroto",
+  "descricao": "Sorriso Maroto leva clima de pré-réveillon ao Juventus Live Hall em dezembro Marlon Thiago e Pedindo Bis completam a noite com repertórios que passeiam pelos grandes sucessos Entre o Natal e a virada do ano, o pagode tem endereço marcado. No sábado, 26 de dezembro, o Sorriso Maroto sobe ao palco do Juventus Live Hall,…",
+  "inicio": "2026-12-27T01:00:00",
+  "fim": "2026-12-27T13:00:00",
+  "local_nome": "Juventus Live Hall",
+  "endereco": "Rua Juventus, 690, São Paulo",
+  "lat": -23.5721551484822,
+  "lon": -46.58899952548829,
+  "url": "https://www.ticket360.com.br/evento/34572/ingressos-para-sorriso-maroto",
+  "lugar_fonte": "",
+  "lugar_fonte_id": "",
+  "categoria": "shows",
+  "imagem_url": "https://images.ticket360.com.br/images.ticket360/eventos/principal/34572-20261125140216.webp",
+  "preco_min": 54.0,
+  "gratuito": false,
+  "ingresso_url": "https://www.ticket360.com.br/evento/34572/ingressos-para-sorriso-maroto",
+  "nome_norm": "sorriso maroto",
+  "status": "agendado",
+  "fuso": "",
+  "data_incerta": false,
+  "preco_max": null,
+  "moeda": "",
+  "classificacao_indicativa": "",
+  "acessibilidade": "",
+  "url_oficial": "https://www.ticket360.com.br/evento/34572/ingressos-para-sorriso-maroto",
+  "local_id": 3,
+  "organizador_id": null,
+  "coletado_em": "2026-11-28T20:19:22.720017",
+  "visto_em": "2026-11-28T20:19:22.720694",
+  "extra": {
+   "prioridade": 50
+  },
+  "atualizado_em": "2026-11-28T20:19:22.723383"
+ },
+ {
+  "id": 103,
+  "fonte": "ticket360",
+  "fonte_id": "15f5926f49134f489f68",
+  "titulo": "Camarote Paulista Réveillon 2027",
+  "descricao": "CAMAROTE PAULISTA RÉVEILLON 2027 Viva a virada do ano no melhor lugar da Paulista! O Camarote Paulista é o endereço certo para quem deseja celebrar a chegada de 2027 com conforto, diversão, gastronomia e uma vista privilegiada do maior Réveillon de São Paulo. Localizado na Avenida Paulista, 2230, em frente ao Metrô…",
+  "inicio": "2026-12-31T00:00:00",
+  "fim": "2026-12-31T00:00:00",
+  "local_nome": "Camarote Paulista",
+  "endereco": "Av. Paulista, 2230, São Paulo",
+  "lat": -23.557440513253106,
+  "lon": -46.660693960882774,
+  "url": "https://www.ticket360.com.br/evento/32979/ingressos-para-camarote-paulista-reveillon-2027",
+  "lugar_fonte": "receita",
+  "lugar_fonte_id": "c7fad87e7e61631f",
+  "categoria": "",
+  "imagem_url": "https://images.ticket360.com.br/images.ticket360/eventos/principal/32979-20260416172559.webp",
+  "preco_min": 1426.7,
+  "gratuito": false,
+  "ingresso_url": "https://www.ticket360.com.br/evento/32979/ingressos-para-camarote-paulista-reveillon-2027",
+  "nome_norm": "camarote paulista reveillon 2027",
+  "status": "agendado",
+  "fuso": "",
+  "data_incerta": false,
+  "preco_max": null,
+  "moeda": "",
+  "classificacao_indicativa": "",
+  "acessibilidade": "",
+  "url_oficial": "https://www.ticket360.com.br/evento/32979/ingressos-para-camarote-paulista-reveillon-2027",
+  "local_id": 38,
+  "organizador_id": null,
+  "coletado_em": "2026-11-28T20:19:24.988867",
+  "visto_em": "2026-11-28T20:19:24.989416",
+  "extra": {
+   "prioridade": 50
+  },
+  "atualizado_em": "2026-11-28T20:20:22.310739"
+ },
+ {
+  "id": 104,
+  "fonte": "ticket360",
+  "fonte_id": "7a0ff3197493a43d58d3",
+  "titulo": "Réveillon Hotel Sheraton SP",
+  "descricao": "REVEILLON HOTEL SHERATON SP 2027 Vamos viver mais uma noite inesquecível! São 10 edições SOLD OUT! Este ano, com capacidade limitada para um público exclusivo e seleto e uma área exclusiva para mesas, o Réveillon SP em 2027 será ainda mais especial! O ingresso comercializado pela Ticket360 dá acesso exclusivamente à…",
+  "inicio": "2026-12-31T00:00:00",
+  "fim": "2026-12-31T00:00:00",
+  "local_nome": "Sheraton WTC",
+  "endereco": "Av. das Nações Unidas, 12.559, São Paulo",
+  "lat": -23.60906708817788,
+  "lon": -46.696240460410365,
+  "url": "https://www.ticket360.com.br/evento/33265/ingressos-para-reveillon-hotel-sheraton-sp",
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/9709143834",
+  "categoria": "",
+  "imagem_url": "https://images.ticket360.com.br/images.ticket360/eventos/principal/33265-20260525141819.webp",
+  "preco_min": 856.8,
+  "gratuito": false,
+  "ingresso_url": "https://www.ticket360.com.br/evento/33265/ingressos-para-reveillon-hotel-sheraton-sp",
+  "nome_norm": "reveillon hotel sheraton sp",
+  "status": "agendado",
+  "fuso": "",
+  "data_incerta": false,
+  "preco_max": null,
+  "moeda": "",
+  "classificacao_indicativa": "",
+  "acessibilidade": "",
+  "url_oficial": "https://www.ticket360.com.br/evento/33265/ingressos-para-reveillon-hotel-sheraton-sp",
+  "local_id": 39,
+  "organizador_id": null,
+  "coletado_em": "2026-11-28T20:19:27.284563",
+  "visto_em": "2026-11-28T20:19:27.285117",
+  "extra": {
+   "prioridade": 50
+  },
+  "atualizado_em": "2026-11-28T20:20:22.310740"
  }
 ]
