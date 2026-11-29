@@ -380,7 +380,7 @@
   "gratuito": false,
   "ingresso_url": "https://www.ticket360.com.br/evento/34147/ingressos-para-amor-musica-e-axe-apresenta-saulo-fernandes",
   "nome_norm": "amor musica e axe apresenta saulo fernandes",
-  "status": "agendado",
+  "status": "encerrado",
   "fuso": "",
   "data_incerta": false,
   "preco_max": null,
@@ -393,7 +393,7 @@
   "coletado_em": null,
   "visto_em": "2026-11-28T20:17:53.211111",
   "extra": {},
-  "atualizado_em": "2026-11-28T20:17:53.211316"
+  "atualizado_em": "2026-11-29T07:40:25.284874"
  },
  {
   "id": 12,
@@ -1400,7 +1400,7 @@
   "gratuito": false,
   "ingresso_url": "https://www.ticket360.com.br/evento/34214/ingressos-para-arrocha-zona-sul-com-netto-brito-pablo-silfarley-e-simone-morena",
   "nome_norm": "arrocha zona sul com netto brito pablo silfarley e simone morena",
-  "status": "agendado",
+  "status": "encerrado",
   "fuso": "",
   "data_incerta": false,
   "preco_max": null,
@@ -1415,7 +1415,7 @@
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-11-28T20:17:55.553837"
+  "atualizado_em": "2026-11-29T07:40:25.284877"
  },
  {
   "id": 40,
