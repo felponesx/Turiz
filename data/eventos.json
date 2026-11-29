@@ -427,9 +427,9 @@
   "local_id": 8,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-11-28T20:18:35.342100",
+  "visto_em": "2026-11-29T20:41:10.347414",
   "extra": {},
-  "atualizado_em": "2026-11-28T20:18:35.342316"
+  "atualizado_em": "2026-11-29T20:41:10.347605"
  },
  {
   "id": 13,
@@ -463,9 +463,9 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-11-28T20:18:37.803611",
+  "visto_em": "2026-11-29T20:41:12.516176",
   "extra": {},
-  "atualizado_em": "2026-11-28T20:18:37.803818"
+  "atualizado_em": "2026-11-29T20:41:12.516387"
  },
  {
   "id": 14,
@@ -499,9 +499,9 @@
   "local_id": 8,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-11-28T20:18:40.112112",
+  "visto_em": "2026-11-29T20:41:15.057007",
   "extra": {},
-  "atualizado_em": "2026-11-28T20:18:40.112320"
+  "atualizado_em": "2026-11-29T20:41:15.057195"
  },
  {
   "id": 15,
@@ -535,9 +535,9 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-11-28T20:18:42.629702",
+  "visto_em": "2026-11-29T20:41:17.324231",
   "extra": {},
-  "atualizado_em": "2026-11-28T20:18:42.629920"
+  "atualizado_em": "2026-11-29T20:41:17.324415"
  },
  {
   "id": 16,
@@ -571,9 +571,9 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-11-28T20:18:44.923109",
+  "visto_em": "2026-11-29T20:41:19.511585",
   "extra": {},
-  "atualizado_em": "2026-11-28T20:18:44.923313"
+  "atualizado_em": "2026-11-29T20:41:19.511791"
  },
  {
   "id": 17,
@@ -679,9 +679,9 @@
   "local_id": 2,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-11-28T20:18:47.215337",
+  "visto_em": "2026-11-29T20:41:21.680671",
   "extra": {},
-  "atualizado_em": "2026-11-28T20:18:47.215566"
+  "atualizado_em": "2026-11-29T20:41:21.680869"
  },
  {
   "id": 20,
@@ -715,9 +715,9 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-11-28T20:18:49.671963",
+  "visto_em": "2026-11-29T20:41:08.077775",
   "extra": {},
-  "atualizado_em": "2026-11-28T20:18:49.672169"
+  "atualizado_em": "2026-11-29T20:41:08.077972"
  },
  {
   "id": 21,
@@ -751,9 +751,9 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-11-28T20:18:51.961326",
+  "visto_em": "2026-11-29T20:41:23.864600",
   "extra": {},
-  "atualizado_em": "2026-11-28T20:18:51.961554"
+  "atualizado_em": "2026-11-29T20:41:23.864804"
  },
  {
   "id": 22,
@@ -1449,11 +1449,11 @@
   "local_id": 7,
   "organizador_id": null,
   "coletado_em": "2026-11-15T06:47:36.065377",
-  "visto_em": "2026-11-28T20:18:00.820306",
+  "visto_em": "2026-11-29T20:40:30.367183",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-11-28T20:18:00.820540"
+  "atualizado_em": "2026-11-29T20:40:30.367819"
  },
  {
   "id": 41,
@@ -1639,11 +1639,11 @@
   "local_id": 6,
   "organizador_id": null,
   "coletado_em": "2026-11-16T22:18:00.241349",
-  "visto_em": "2026-11-28T20:18:03.226636",
+  "visto_em": "2026-11-29T20:40:32.597384",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-11-28T20:18:03.226844"
+  "atualizado_em": "2026-11-29T20:40:32.597595"
  },
  {
   "id": 46,
@@ -1677,11 +1677,11 @@
   "local_id": 9,
   "organizador_id": null,
   "coletado_em": "2026-11-16T22:18:02.513812",
-  "visto_em": "2026-11-28T20:18:05.540306",
+  "visto_em": "2026-11-29T20:40:34.769391",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-11-28T20:18:05.540537"
+  "atualizado_em": "2026-11-29T20:40:34.769603"
  },
  {
   "id": 47,
@@ -1715,11 +1715,11 @@
   "local_id": 2,
   "organizador_id": null,
   "coletado_em": "2026-11-16T22:18:04.787535",
-  "visto_em": "2026-11-28T20:18:09.554279",
+  "visto_em": "2026-11-29T20:40:37.011788",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-11-28T20:18:09.554503"
+  "atualizado_em": "2026-11-29T20:40:37.011997"
  },
  {
   "id": 48,
@@ -2095,11 +2095,11 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": "2026-11-19T20:46:44.783824",
-  "visto_em": "2026-11-28T20:18:23.814846",
+  "visto_em": "2026-11-29T20:40:59.224892",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-11-28T20:18:23.815063"
+  "atualizado_em": "2026-11-29T20:40:59.225086"
  },
  {
   "id": 58,
@@ -2285,11 +2285,11 @@
   "local_id": 7,
   "organizador_id": null,
   "coletado_em": "2026-11-21T07:24:04.946110",
-  "visto_em": "2026-11-28T20:18:54.296532",
+  "visto_em": "2026-11-29T20:40:41.402377",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-11-28T20:18:54.296739"
+  "atualizado_em": "2026-11-29T20:40:41.402576"
  },
  {
   "id": 63,
@@ -2323,11 +2323,11 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": "2026-11-21T07:24:07.158982",
-  "visto_em": "2026-11-28T20:18:27.714425",
+  "visto_em": "2026-11-29T20:40:43.574374",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-11-28T20:18:27.714653"
+  "atualizado_em": "2026-11-29T20:40:43.574562"
  },
  {
   "id": 64,
@@ -2361,11 +2361,11 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": "2026-11-21T07:24:09.415626",
-  "visto_em": "2026-11-28T20:18:56.619446",
+  "visto_em": "2026-11-29T20:40:45.773225",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-11-28T20:18:56.619670"
+  "atualizado_em": "2026-11-29T20:40:45.773414"
  },
  {
   "id": 65,
@@ -2399,11 +2399,11 @@
   "local_id": 6,
   "organizador_id": null,
   "coletado_em": "2026-11-21T07:24:11.651000",
-  "visto_em": "2026-11-28T20:18:58.931960",
+  "visto_em": "2026-11-29T20:40:48.009793",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-11-28T20:18:58.932165"
+  "atualizado_em": "2026-11-29T20:40:48.009989"
  },
  {
   "id": 66,
@@ -2437,11 +2437,11 @@
   "local_id": 7,
   "organizador_id": null,
   "coletado_em": "2026-11-21T07:24:13.833835",
-  "visto_em": "2026-11-28T20:19:01.314130",
+  "visto_em": "2026-11-29T20:41:26.032088",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-11-28T20:19:01.314339"
+  "atualizado_em": "2026-11-29T20:41:26.032292"
  },
  {
   "id": 67,
@@ -2475,11 +2475,11 @@
   "local_id": 5,
   "organizador_id": null,
   "coletado_em": "2026-11-21T07:24:16.016488",
-  "visto_em": "2026-11-28T20:18:32.899003",
+  "visto_em": "2026-11-29T20:41:05.887209",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-11-28T20:18:32.899212"
+  "atualizado_em": "2026-11-29T20:41:05.887399"
  },
  {
   "id": 68,
@@ -2665,11 +2665,11 @@
   "local_id": 7,
   "organizador_id": null,
   "coletado_em": "2026-11-22T19:50:57.230516",
-  "visto_em": "2026-11-28T20:19:03.878155",
+  "visto_em": "2026-11-29T20:41:28.232656",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-11-28T20:19:03.878362"
+  "atualizado_em": "2026-11-29T20:41:28.232848"
  },
  {
   "id": 73,
@@ -2703,11 +2703,11 @@
   "local_id": 6,
   "organizador_id": null,
   "coletado_em": "2026-11-22T19:50:59.859246",
-  "visto_em": "2026-11-28T20:19:06.314121",
+  "visto_em": "2026-11-29T20:41:30.403886",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-11-28T20:19:06.315661"
+  "atualizado_em": "2026-11-29T20:41:30.404081"
  },
  {
   "id": 74,
@@ -2741,11 +2741,11 @@
   "local_id": 9,
   "organizador_id": null,
   "coletado_em": "2026-11-22T19:51:03.568204",
-  "visto_em": "2026-11-28T20:19:08.616803",
+  "visto_em": "2026-11-29T20:41:32.584238",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-11-28T20:19:08.617012"
+  "atualizado_em": "2026-11-29T20:41:32.584470"
  },
  {
   "id": 75,
@@ -3311,11 +3311,11 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": "2026-11-25T21:50:49.237860",
-  "visto_em": "2026-11-28T20:19:10.991978",
+  "visto_em": "2026-11-29T20:41:03.718192",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-11-28T20:19:10.992182"
+  "atualizado_em": "2026-11-29T20:41:03.718386"
  },
  {
   "id": 90,
@@ -3501,11 +3501,11 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": "2026-11-27T08:48:26.914372",
-  "visto_em": "2026-11-28T20:19:13.451964",
+  "visto_em": "2026-11-29T20:41:34.749388",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-11-28T20:19:13.452182"
+  "atualizado_em": "2026-11-29T20:41:34.749574"
  },
  {
   "id": 95,
@@ -3691,11 +3691,11 @@
   "local_id": 37,
   "organizador_id": null,
   "coletado_em": "2026-11-28T20:19:15.743031",
-  "visto_em": "2026-11-28T20:19:15.744413",
+  "visto_em": "2026-11-29T20:41:36.971266",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-11-28T20:19:15.748851"
+  "atualizado_em": "2026-11-29T20:41:36.971460"
  },
  {
   "id": 100,
@@ -3729,11 +3729,11 @@
   "local_id": 5,
   "organizador_id": null,
   "coletado_em": "2026-11-28T20:19:18.130300",
-  "visto_em": "2026-11-28T20:19:18.130989",
+  "visto_em": "2026-11-29T20:41:39.142397",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-11-28T20:20:22.310735"
+  "atualizado_em": "2026-11-29T20:41:39.142610"
  },
  {
   "id": 101,
@@ -3767,11 +3767,11 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": "2026-11-28T20:19:20.416781",
-  "visto_em": "2026-11-28T20:19:20.417440",
+  "visto_em": "2026-11-29T20:41:41.310767",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-11-28T20:19:20.420238"
+  "atualizado_em": "2026-11-29T20:41:41.310960"
  },
  {
   "id": 102,
@@ -3805,11 +3805,11 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": "2026-11-28T20:19:22.720017",
-  "visto_em": "2026-11-28T20:19:22.720694",
+  "visto_em": "2026-11-29T20:41:43.494806",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-11-28T20:19:22.723383"
+  "atualizado_em": "2026-11-29T20:41:43.495007"
  },
  {
   "id": 103,
@@ -3843,11 +3843,11 @@
   "local_id": 38,
   "organizador_id": null,
   "coletado_em": "2026-11-28T20:19:24.988867",
-  "visto_em": "2026-11-28T20:19:24.989416",
+  "visto_em": "2026-11-29T20:41:45.636430",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-11-28T20:20:22.310739"
+  "atualizado_em": "2026-11-29T20:41:45.636617"
  },
  {
   "id": 104,
@@ -3881,10 +3881,276 @@
   "local_id": 39,
   "organizador_id": null,
   "coletado_em": "2026-11-28T20:19:27.284563",
-  "visto_em": "2026-11-28T20:19:27.285117",
+  "visto_em": "2026-11-29T20:41:47.795137",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-11-28T20:20:22.310740"
+  "atualizado_em": "2026-11-29T20:41:47.795326"
+ },
+ {
+  "id": 105,
+  "fonte": "ticket360",
+  "fonte_id": "b8f948c102ad4fc3ed30",
+  "titulo": "Réveillon Sampa Festival 2027",
+  "descricao": "Réveillon Sampa Festival 2027 - São Paulo SP Foi pensando em você que o Réveillon Sampa Festival - São Paulo SP foi criado há 8 anos. Você que gosta e sabe aproveitar um bom evento, que mora ou frequenta São Paulo e antes não tinha um Réveillon privativo e premium de verdade, open bar e open food, com show da virada…",
+  "inicio": "2026-12-31T00:00:00",
+  "fim": "2026-12-31T00:00:00",
+  "local_nome": "Sonora Garden (Canindé)",
+  "endereco": "Rua Comendador Nestor Pereira, 33, São Paulo",
+  "lat": -23.52007,
+  "lon": -46.61912,
+  "url": "https://www.ticket360.com.br/evento/32943/ingressos-para-reveillon-sampa-festival-2027",
+  "lugar_fonte": "",
+  "lugar_fonte_id": "",
+  "categoria": "festivais",
+  "imagem_url": "https://images.ticket360.com.br/images.ticket360/eventos/principal/32943-20260626130749.webp",
+  "preco_min": 649.0,
+  "gratuito": false,
+  "ingresso_url": "https://www.ticket360.com.br/evento/32943/ingressos-para-reveillon-sampa-festival-2027",
+  "nome_norm": "reveillon sampa festival 2027",
+  "status": "agendado",
+  "fuso": "",
+  "data_incerta": false,
+  "preco_max": null,
+  "moeda": "",
+  "classificacao_indicativa": "",
+  "acessibilidade": "",
+  "url_oficial": "https://www.ticket360.com.br/evento/32943/ingressos-para-reveillon-sampa-festival-2027",
+  "local_id": 40,
+  "organizador_id": null,
+  "coletado_em": "2026-11-29T20:41:50.089137",
+  "visto_em": "2026-11-29T20:41:50.090423",
+  "extra": {
+   "prioridade": 50
+  },
+  "atualizado_em": "2026-11-29T20:41:50.095382"
+ },
+ {
+  "id": 106,
+  "fonte": "ticket360",
+  "fonte_id": "5e11f176ae495e5b3cee",
+  "titulo": "João Gustavo & Murilo",
+  "descricao": "São Paulo, Sertanejo & Country, João Gustavo & Murilo, Villa Country São Paulo Apresentação: 14/01/2027 (Quinta) Abertura dos portões: 20h00 Horário do show: 23h00 Local: Villa Country Endereço: Av. Francisco Matarazzo, 774 - Água Branca, São Paulo - SP, 05001-000 Classificação: 18 Anos Vendas: TICKET360 - Compre pelo…",
+  "inicio": "2027-01-15T02:00:00",
+  "fim": "2027-01-15T14:00:00",
+  "local_nome": "Villa Country",
+  "endereco": "Av. Francisco Matarazzo, 774, São Paulo",
+  "lat": -23.52717019356943,
+  "lon": -46.670425873930924,
+  "url": "https://www.ticket360.com.br/evento/34505/ingressos-para-joao-gustavo-e-murilo",
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/5075597941",
+  "categoria": "shows",
+  "imagem_url": "https://images.ticket360.com.br/images.ticket360/eventos/principal/34505-20261116174017.webp",
+  "preco_min": 48.0,
+  "gratuito": false,
+  "ingresso_url": "https://www.ticket360.com.br/evento/34505/ingressos-para-joao-gustavo-e-murilo",
+  "nome_norm": "joao gustavo murilo",
+  "status": "agendado",
+  "fuso": "",
+  "data_incerta": false,
+  "preco_max": null,
+  "moeda": "",
+  "classificacao_indicativa": "",
+  "acessibilidade": "",
+  "url_oficial": "https://www.ticket360.com.br/evento/34505/ingressos-para-joao-gustavo-e-murilo",
+  "local_id": 5,
+  "organizador_id": null,
+  "coletado_em": "2026-11-29T20:41:52.349660",
+  "visto_em": "2026-11-29T20:41:52.350309",
+  "extra": {
+   "prioridade": 50
+  },
+  "atualizado_em": "2026-11-29T20:43:32.773934"
+ },
+ {
+  "id": 107,
+  "fonte": "ticket360",
+  "fonte_id": "57b273587715f9955063",
+  "titulo": "Bloco do Silva",
+  "descricao": "Ingresso Solidário Este show conta com a modalidade de Ingresso Solidário , o público pode adquirir esse ingresso com desconto mediante a entrega de 1 kg de alimento não perecível na entrada do evento, exceto sal e farinha. São Paulo, Espaço Unimed, Silva, MPB, Solidário São Paulo Apresentação: 17/01/2027 (Domingo)…",
+  "inicio": "2027-01-17T22:00:00",
+  "fim": "2027-01-18T10:00:00",
+  "local_nome": "Espaço Unimed",
+  "endereco": "Rua Tagipuru, 795, São Paulo",
+  "lat": -23.527600841437025,
+  "lon": -46.667878583035034,
+  "url": "https://www.ticket360.com.br/evento/34564/ingressos-para-bloco-do-silva",
+  "lugar_fonte": "",
+  "lugar_fonte_id": "",
+  "categoria": "shows",
+  "imagem_url": "https://images.ticket360.com.br/images.ticket360/eventos/principal/34564-20261126154540.webp",
+  "preco_min": 108.0,
+  "gratuito": false,
+  "ingresso_url": "https://www.ticket360.com.br/evento/34564/ingressos-para-bloco-do-silva",
+  "nome_norm": "bloco do silva",
+  "status": "agendado",
+  "fuso": "",
+  "data_incerta": false,
+  "preco_max": null,
+  "moeda": "",
+  "classificacao_indicativa": "",
+  "acessibilidade": "",
+  "url_oficial": "https://www.ticket360.com.br/evento/34564/ingressos-para-bloco-do-silva",
+  "local_id": 1,
+  "organizador_id": null,
+  "coletado_em": "2026-11-29T20:41:54.528125",
+  "visto_em": "2026-11-29T20:41:54.528769",
+  "extra": {
+   "prioridade": 50
+  },
+  "atualizado_em": "2026-11-29T20:41:54.531295"
+ },
+ {
+  "id": 108,
+  "fonte": "ticket360",
+  "fonte_id": "a9e16b716bb217b586ee",
+  "titulo": "Gravação do DVD Gino & Geno",
+  "descricao": "Prezados Clientes, este show será gravado, ao permanecerem nas áreas de gravação, você declara estar ciente de que sua imagem e som poderá ser captada pelos organizadores, sendo que sua presença implicará na autorização gratuita, definitiva e ilimitada para exibição de sua imagem e som gravados, a critério dos…",
+  "inicio": "2027-01-21T01:00:00",
+  "fim": "2027-01-21T13:00:00",
+  "local_nome": "Villa Country",
+  "endereco": "Av. Francisco Matarazzo, 774, São Paulo",
+  "lat": -23.52717019356943,
+  "lon": -46.670425873930924,
+  "url": "https://www.ticket360.com.br/evento/34408/ingressos-para-gravacao-do-dvd-gino-e-geno",
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/5075597941",
+  "categoria": "shows",
+  "imagem_url": "https://images.ticket360.com.br/images.ticket360/eventos/principal/34408-20261101135737.webp",
+  "preco_min": 120.0,
+  "gratuito": false,
+  "ingresso_url": "https://www.ticket360.com.br/evento/34408/ingressos-para-gravacao-do-dvd-gino-e-geno",
+  "nome_norm": "gravacao do dvd gino geno",
+  "status": "agendado",
+  "fuso": "",
+  "data_incerta": false,
+  "preco_max": null,
+  "moeda": "",
+  "classificacao_indicativa": "",
+  "acessibilidade": "",
+  "url_oficial": "https://www.ticket360.com.br/evento/34408/ingressos-para-gravacao-do-dvd-gino-e-geno",
+  "local_id": 5,
+  "organizador_id": null,
+  "coletado_em": "2026-11-29T20:41:56.679287",
+  "visto_em": "2026-11-29T20:41:56.679958",
+  "extra": {
+   "prioridade": 50
+  },
+  "atualizado_em": "2026-11-29T20:43:32.773940"
+ },
+ {
+  "id": 109,
+  "fonte": "visitesaopaulo",
+  "fonte_id": "8a15f562daff2246b62a",
+  "titulo": "Juca Novaes",
+  "descricao": "Compositor, cantor, instrumentista, produtor, escritor, Juca Novaes volta ao Bona com um show muito especial. “Quando não morre de amor” é o show de lançamento do disco de mesmo nome, quando Juca se apresentará com a banda dirigida por Swami Júnior. No repertório, canções inéditas como “Notas de um bolero” (parceria com Roberto Menescal), “Sonho veloz” (com Murilo Antunes), “Quando o amor falou” (com Vicente Barreto), “João” (com Eduardo Santhana), dentre outras. No repertório, também figurarão canções importantes da trajetória de Juca, como “Meio Almodóvar”, gravada por Lenine, e “Canta”, que no disco tem a participação especial de Mônica Salmaso.",
+  "inicio": "2026-11-29T00:00:00",
+  "fim": "2026-11-29T00:00:00",
+  "local_nome": "Bona Casa de Música",
+  "endereco": "Rua Álvaro Anes, 43 – Pinheiros – São Paulo – SP – CEP 05418-010, São Paulo",
+  "lat": null,
+  "lon": null,
+  "url": "https://visitesaopaulo.com/evento/juca-novaes-2026/",
+  "lugar_fonte": "receita",
+  "lugar_fonte_id": "66a37299e4f31ca9",
+  "categoria": "shows",
+  "imagem_url": "",
+  "preco_min": null,
+  "gratuito": false,
+  "ingresso_url": "",
+  "nome_norm": "juca novaes",
+  "status": "encerrado",
+  "fuso": "",
+  "data_incerta": false,
+  "preco_max": null,
+  "moeda": "",
+  "classificacao_indicativa": "",
+  "acessibilidade": "",
+  "url_oficial": "https://visitesaopaulo.com/evento/juca-novaes-2026/",
+  "local_id": 21,
+  "organizador_id": null,
+  "coletado_em": "2026-11-29T20:42:09.768845",
+  "visto_em": "2026-11-29T20:42:09.769506",
+  "extra": {
+   "prioridade": 40
+  },
+  "atualizado_em": "2026-11-29T20:43:32.773940"
+ },
+ {
+  "id": 110,
+  "fonte": "visitesaopaulo",
+  "fonte_id": "5ded1107f90e774d1adc",
+  "titulo": "KARD World Tour [Now Here]",
+  "descricao": "KARD é um grupo misto sul-coreano composto por J. Seph, BM, Somin e Jiwoo. O quarteto estreou oficialmente em julho de 2017 e ficou conhecido pelo seu ritmo latino e por músicas de grande sucesso como Oh Nana e Don’t Recall. O grupo retorna ao Brasil mais uma vez como parte da turnê mundial [NOW HERE] para uma apresentação única em São Paulo.",
+  "inicio": "2026-11-29T00:00:00",
+  "fim": "2026-11-29T00:00:00",
+  "local_nome": "Audio",
+  "endereco": "Av. Francisco Matarazzo, 694, São Paulo",
+  "lat": -23.52827570365205,
+  "lon": -46.66968615636964,
+  "url": "https://visitesaopaulo.com/evento/kard-world-tour-now-here-2026/",
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/2981644654",
+  "categoria": "shows",
+  "imagem_url": "",
+  "preco_min": null,
+  "gratuito": false,
+  "ingresso_url": "",
+  "nome_norm": "kard world tour now here",
+  "status": "encerrado",
+  "fuso": "",
+  "data_incerta": false,
+  "preco_max": null,
+  "moeda": "",
+  "classificacao_indicativa": "",
+  "acessibilidade": "",
+  "url_oficial": "https://visitesaopaulo.com/evento/kard-world-tour-now-here-2026/",
+  "local_id": 7,
+  "organizador_id": null,
+  "coletado_em": "2026-11-29T20:42:20.132454",
+  "visto_em": "2026-11-29T20:42:20.133136",
+  "extra": {
+   "prioridade": 40
+  },
+  "atualizado_em": "2026-11-29T20:43:32.773941"
+ },
+ {
+  "id": 111,
+  "fonte": "visitesaopaulo",
+  "fonte_id": "a3290d495503b5fcbad5",
+  "titulo": "David Wise + Gameboys",
+  "descricao": "Depois de duas apresentações aclamadas no evento gamescom latam 2026, o lendário compositor das trilhas da franquia Donkey Kong Country e a tradicional banda paulistana de game music se reencontram na Casa Rockambole (SP), para uma noite inteiramente dedicada aos grandes ícones dos jogos eletrônicos — em especial, a Nintendo.\n\nSerá a primeira vez em que Wise e os Gameboys se apresentarão juntos em um show próprio, fora da programação de um evento de games. O público terá a oportunidade de conferir de perto um repertório impecável que une os adorados temas criados pelo britânico aos criativos arranjos do quarteto brasileiro, com guitarra, baixo, teclados e bateria.\n\nAlém de faixas inesquecíveis das trilhas sonoras de Donkey Kong Country e Donkey Kong Country 2, os músicos prometem uma verdadeira viagem nostálgica pelas músicas que marcaram a\nhistória dos games, com destaque para Super Mario 64, The Legend of Zelda, Pokémon, Sonic, Chrono Trigger, entre outros clássicos.\n\nAlém disso, a ocasião marca também o lançamento do aguardado álbum dos Gameboys gravado em parceria com Wise (e mais convidados especiais!), o qual estará disponível no dia do show, no formato CD.\n\nUm espetáculo imperdível perfeito para matar a saudade, redescobrir clássicos e ressignificar as melodias que nunca saíram de nossas cabeças…",
+  "inicio": "2026-11-29T00:00:00",
+  "fim": "2026-11-29T00:00:00",
+  "local_nome": "Casa Rockambole",
+  "endereco": "R. Belmiro Braga, 119 - Pinheiros, São Paulo - SP, 05432-020, Brazil, São Paulo",
+  "lat": null,
+  "lon": null,
+  "url": "https://visitesaopaulo.com/evento/david-wise-gameboys-2026/",
+  "lugar_fonte": "",
+  "lugar_fonte_id": "",
+  "categoria": "shows",
+  "imagem_url": "",
+  "preco_min": null,
+  "gratuito": false,
+  "ingresso_url": "",
+  "nome_norm": "david wise gameboys",
+  "status": "encerrado",
+  "fuso": "",
+  "data_incerta": false,
+  "preco_max": null,
+  "moeda": "",
+  "classificacao_indicativa": "",
+  "acessibilidade": "",
+  "url_oficial": "https://visitesaopaulo.com/evento/david-wise-gameboys-2026/",
+  "local_id": 13,
+  "organizador_id": null,
+  "coletado_em": "2026-11-29T20:42:40.753312",
+  "visto_em": "2026-11-29T20:42:40.753966",
+  "extra": {
+   "prioridade": 40
+  },
+  "atualizado_em": "2026-11-29T20:42:44.784612"
  }
 ]
