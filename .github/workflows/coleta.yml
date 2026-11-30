@@ -4,17 +4,24 @@ on:
     - cron: "0 6 * * 1"   # segundas, 06:00 UTC
   workflow_dispatch:
     inputs:
+      encadear:
+        description: "Disparar o próximo bot da cadeia ao terminar (o Core passa false)"
+        default: "true"
       fontes:
         description: "Fontes (osm google eventbrite sites ticketmaster)"
         default: "osm sites ticketmaster"
 permissions:
   contents: write
+  actions: write      # para disparar o próximo bot da cadeia
 concurrency:
   group: dados
   cancel-in-progress: false
 jobs:
   coletar:
     runs-on: ubuntu-latest
+    env:
+      TURIZ_STATUS_PUBLICAR: "1"            # painel de bots: publica o progresso no branch bot-status
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
     timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
@@ -31,8 +38,9 @@ jobs:
         run: python coletar.py ${{ inputs.fontes || 'osm sites ticketmaster' }}
       - name: Commitar dados
         run: |
-          git config user.name "coleta-bot"
-          git config user.email "coleta-bot@users.noreply.github.com"
-          git add data/
-          git diff --cached --quiet || git commit -m "dados: coleta $(date -u +%F)"
-          git push
+          scripts/commitar_dados.sh "dados: coleta $(date -u +%F)" data/
+      - name: Disparar o próximo bot da cadeia (enderecos)
+        if: always() && !cancelled() && inputs.encadear != 'false'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run enderecos.yml --ref main || echo "não consegui disparar o próximo bot"

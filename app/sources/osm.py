@@ -16,7 +16,8 @@ SHOPS = tuple(SHOP_TIPO)
 
 
 # Tags do OSM guardadas em `extra` (o que o app pode usar: contato, acessibilidade, pagamento, cardápio...).
-TAGS_EXTRA = ("contact:instagram", "contact:facebook", "contact:whatsapp", "contact:email", "email", "delivery", "takeaway",
+# NUNCA coletar e-mail (`email`, `contact:email`): regra de privacidade do projeto (veja scripts/verificar_privacidade.py).
+TAGS_EXTRA = ("contact:instagram", "contact:facebook", "contact:whatsapp", "delivery", "takeaway",
               "drive_through", "diet:vegan", "diet:vegetarian", "diet:halal", "diet:kosher", "diet:gluten_free",
               "image", "wikimedia_commons", "wikidata", "outdoor_seating", "wheelchair", "reservation", "internet_access",
               "smoking", "payment:credit_cards", "payment:debit_cards", "payment:pix", "brand", "operator", "description",
@@ -70,24 +71,60 @@ def normalizar(el: dict) -> dict | None:
     }
 
 
-def coletar(amenities=("restaurant", "fast_food", "cafe", "bar", "pub", "nightclub"), linhas=4, colunas=4, post=None, shops=SHOPS):
-    """Retorna lista de lugares normalizados (sem duplicados): restaurantes, bares, cafeterias, padarias e docerias."""
+def coletar(amenities=("restaurant", "fast_food", "cafe", "bar", "pub", "nightclub"), linhas=4, colunas=4, post=None, progresso=None, falhas=None, shops=SHOPS):
+    """Retorna lista de lugares normalizados (sem duplicados): restaurantes, bares, cafeterias, padarias e docerias.
+    `progresso(feitos, total, atual, itens, **contagem)` é opcional.
+    Uma região sem resposta do Overpass NÃO derruba a coleta: ela é tentada de novo no fim e, se continuar falhando,
+    o número da região vai para a lista `falhas` (se fornecida) e o resto é devolvido."""
     post = post or _post
     vistos = {}
-    for cel in grade(linhas=linhas, colunas=colunas):
+    celulas = list(grade(linhas=linhas, colunas=colunas))
+    pendentes = list(enumerate(celulas, 1))
+
+    def uma(i, cel):
+        novos = []
         for el in post(query(cel, amenities, shops)).get("elements", []):
             r = normalizar(el)
             if r:
+                if r["fonte_id"] not in vistos:
+                    novos.append(r["nome"])
                 vistos[r["fonte_id"]] = r
+        return novos
+
+    ruins = []
+    for i, cel in pendentes:
+        if progresso:
+            progresso(i - 1, len(celulas), f"Região {i} de {len(celulas)}")
+        try:
+            novos = uma(i, cel)
+        except RuntimeError:
+            ruins.append((i, cel))
+            time.sleep(2)
+            continue
+        if progresso:
+            progresso(i, len(celulas), f"Região {i} de {len(celulas)}", itens=novos[:4], captados=len(novos))
         time.sleep(2)
+    for i, cel in ruins:                       # segunda chance, com o servidor já "descansado"
+        if progresso:
+            progresso(len(celulas) - len(ruins), len(celulas), f"Região {i} de {len(celulas)} (nova tentativa)")
+        try:
+            novos = uma(i, cel)
+            if progresso:
+                progresso(len(celulas) - len(ruins) + 1, len(celulas), f"Região {i} de {len(celulas)}", itens=novos[:4], captados=len(novos))
+        except RuntimeError:
+            if falhas is not None:
+                falhas.append(i)
+            if progresso:
+                progresso(len(celulas) - len(ruins), len(celulas), f"Região {i} sem resposta do Overpass", falhas=1)
+        time.sleep(5)
     return list(vistos.values())
 
 
-def _post(q, tentativas=6):
+def _post(q, tentativas=6, timeout=300):
     erro = None
     for i in range(tentativas):
         try:
-            r = httpx.post(MIRRORS[i % len(MIRRORS)], data={"data": q}, timeout=300,
+            r = httpx.post(MIRRORS[i % len(MIRRORS)], data={"data": q}, timeout=timeout,
                            headers={"User-Agent": "guia-sp-api/1.0"})
             r.raise_for_status()
             return r.json()

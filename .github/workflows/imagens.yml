@@ -1,10 +1,10 @@
 name: Bot de imagens
 on:
-  workflow_run:
-    workflows: ["Bot de enderecos"]
-    types: [completed]
   workflow_dispatch:
     inputs:
+      encadear:
+        description: "Disparar o próximo bot da cadeia ao terminar (o Core passa false)"
+        default: "true"
       fontes:
         description: "Fontes (commons site)"
         default: "commons site"
@@ -13,13 +13,16 @@ on:
         default: ""
 permissions:
   contents: write
+  actions: write      # para disparar o próximo bot da cadeia
 concurrency:
   group: dados
   cancel-in-progress: false
 jobs:
   imagens:
-    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
+    env:
+      TURIZ_STATUS_PUBLICAR: "1"            # painel de bots: publica o progresso no branch bot-status
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
     timeout-minutes: 180
     steps:
       - uses: actions/checkout@v4
@@ -30,11 +33,11 @@ jobs:
         run: |
           python coletar_imagens.py ${{ inputs.fontes || 'commons site' }} ${{ inputs.limite_sites && format('--limite-sites {0}', inputs.limite_sites) || '' }}
       - name: Commitar dados
+        if: always()
         run: |
-          git config user.name "imagens-bot"
-          git config user.email "imagens-bot@users.noreply.github.com"
-          git add data/imagens.json
-          git diff --cached --quiet && { echo "sem mudanças"; exit 0; }
-          git commit -m "dados: imagens $(date -u +%F)"
-          git pull --rebase origin main
-          git push
+          scripts/commitar_dados.sh "dados: imagens $(date -u +%F)" data/imagens.json
+      - name: Disparar o próximo bot da cadeia (instagram)
+        if: always() && !cancelled() && inputs.encadear != 'false'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run instagram.yml --ref main || echo "não consegui disparar o próximo bot"
