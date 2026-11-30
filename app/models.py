@@ -16,7 +16,7 @@ class Lugar(Base):
     id: Mapped[int] = mapped_column(primary_key=True)
     fonte: Mapped[str] = mapped_column(String(30), index=True)
     fonte_id: Mapped[str] = mapped_column(String(200))
-    tipo: Mapped[str] = mapped_column(String(20), index=True)  # restaurante | bar
+    tipo: Mapped[str] = mapped_column(String(20), index=True)  # restaurante | bar | padaria | doceria | cafeteria
     nome: Mapped[str] = mapped_column(String(300), index=True, default="")
     culinaria: Mapped[str] = mapped_column(String(200), default="")
     lat: Mapped[float | None] = mapped_column(Float, nullable=True)

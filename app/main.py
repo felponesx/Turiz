@@ -85,7 +85,7 @@ def _ids_por_abertura(db, aberto: bool) -> list[int]:
 
 
 @app.get("/lugares")
-def lugares(tipo: str | None = Query(None, pattern="^(restaurante|bar)$"), q: str | None = None,
+def lugares(tipo: str | None = Query(None, pattern="^(restaurante|bar|padaria|doceria|cafeteria)$"), q: str | None = None,
             bairro: str | None = None, culinaria: str | None = None, fonte: str | None = None,
             aberto_agora: bool | None = Query(None, description="só quem tem horário interpretável: true=aberto, false=fechado"),
             limit: int = Query(50, ge=1, le=500), offset: int = Query(0, ge=0, le=100_000), db: Session = Depends(get_db)):
@@ -107,7 +107,7 @@ _GEO_LOCK = threading.Lock()
 
 
 @app.get("/lugares/geo")
-def lugares_geo(response: Response, tipo: str | None = Query(None, pattern="^(restaurante|bar)$"), db: Session = Depends(get_db)):
+def lugares_geo(response: Response, tipo: str | None = Query(None, pattern="^(restaurante|bar|padaria|doceria|cafeteria)$"), db: Session = Depends(get_db)):
     """Lista compacta [id, nome, tipo, lat, lon] para desenhar o mapa. Rota cara: cache de 5 min no servidor e no navegador/CDN."""
     agora = time.monotonic()
     with _GEO_LOCK:

@@ -4,6 +4,7 @@ import json
 import os
 from datetime import datetime
 from .db import Base, SessionLocal, engine
+from .classificacao import aplicar
 from .ingest import upsert
 from .models import Cardapio, Evento, Imagem, Lugar, RedeSocial
 
@@ -23,6 +24,8 @@ def restaurar(pasta="data"):
             if not os.path.exists(p) or (nome == "eventos" and tem_v2):   # com snapshot v2, o legado de eventos é redundante
                 continue
             regs = json.load(open(p, encoding="utf-8"))
+            if modelo is Lugar:
+                regs = [aplicar(r) for r in regs]   # padaria, doceria, cafeteria e temático pela mesma regra da coleta
             for r in regs:
                 for k in ("inicio", "fim"):
                     if r.get(k):
@@ -33,7 +36,7 @@ def restaurar(pasta="data"):
         p = os.path.join(pasta, "lugares_receita.json.gz")
         if os.path.exists(p):
             with gzip.open(p, "rt", encoding="utf-8") as f:
-                regs = json.load(f)
+                regs = [aplicar(r) for r in json.load(f)]
             if db.query(Lugar).filter(Lugar.fonte == "receita").count() == 0:   # banco novo: carga em bloco (rápida)
                 db.bulk_insert_mappings(Lugar, regs)
                 db.commit()

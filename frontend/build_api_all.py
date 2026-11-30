@@ -3,9 +3,14 @@
 Uso: python3 build_api_all.py <data_dir> <turiz.html>"""
 import gzip, json, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))  # raiz do repo, para app.classificacao
+from app.classificacao import classificar
 import build_api_data as B
 import build_api_eventos as EV
 from embutir import data_uri
+
+# código do tipo na linha do protótipo (0 e 1 são os de antes; os outros são novos)
+TIPO_CODIGO = {"restaurante": 0, "bar": 1, "padaria": 2, "doceria": 3, "cafeteria": 4}
 
 def bloco(html, nome, ident, payload):
     blob = json.dumps(payload, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
@@ -27,9 +32,11 @@ def main(pasta, dst):
         vistos.add(k)
         rid = ("r" + r["fonte_id"]) if r["fonte"] == "receita" else r["id"]
         rec_ = r["fonte"] == "receita"
-        rows.append([rid, 1 if r["tipo"] == "bar" else 0, nome, (r.get("culinaria") or "") if rec_ else B.cuisine(r.get("culinaria")), round(r["lat"], 5), round(r["lon"], 5),
+        tipo, tem = classificar(nome, r.get("culinaria"), r.get("tipo") or "restaurante", (r.get("extra") or {}).get("description"))
+        rows.append([rid, 1 if tipo == "bar" else 0, nome, (r.get("culinaria") or "") if rec_ else B.cuisine(r.get("culinaria")), round(r["lat"], 5), round(r["lon"], 5),
                      (r.get("endereco") or "").strip(), (r.get("bairro") or "").strip(), "" if rec_ else B.hours(r.get("horario")), "" if rec_ else B.tel(r.get("telefone")),
-                     "" if rec_ else B.site(r.get("site")), 1 if rec_ else 0, 1 if (rec_ and (r.get("extra") or {}).get("coordenada_aproximada")) else 0])
+                     "" if rec_ else B.site(r.get("site")), 1 if rec_ else 0, 1 if (rec_ and (r.get("extra") or {}).get("coordenada_aproximada")) else 0,
+                     TIPO_CODIGO[tipo], 1 if tem else 0])
         chave[k] = rid
     for r in osm: add(r, 0)         # lugares.json já traz OSM + Receita (sem CNPJ)
     for r in rec: add(r, 1)         # arquivo gz: só o que ainda não estiver no JSON

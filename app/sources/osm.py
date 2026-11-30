@@ -1,13 +1,18 @@
-"""OpenStreetMap (Overpass): restaurantes e bares do município de São Paulo."""
+"""OpenStreetMap (Overpass): restaurantes, bares, cafeterias, padarias e docerias do município de São Paulo."""
 import time
 import httpx
+
+from ..classificacao import classificar
 
 MIRRORS = ["https://overpass-api.de/api/interpreter",
            "https://overpass.kumi.systems/api/interpreter",
            "https://overpass.private.coffee/api/interpreter"]
 BBOX_SP = (-24.01, -46.83, -23.35, -46.36)  # sul, oeste, norte, leste
-TIPO = {"restaurant": "restaurante", "fast_food": "restaurante", "cafe": "restaurante",
+TIPO = {"restaurant": "restaurante", "fast_food": "restaurante", "cafe": "cafeteria",
         "food_court": "restaurante", "bar": "bar", "pub": "bar", "biergarten": "bar", "nightclub": "bar"}
+# lojas do OSM que são padaria e doceria (ex.: shop=bakery é padaria; shop=pastry e confectionery são doceria/confeitaria)
+SHOP_TIPO = {"bakery": "padaria", "pastry": "doceria", "confectionery": "doceria"}
+SHOPS = tuple(SHOP_TIPO)
 
 
 # Tags do OSM guardadas em `extra` (o que o app pode usar: contato, acessibilidade, pagamento, cardápio...).
@@ -18,11 +23,17 @@ TAGS_EXTRA = ("contact:instagram", "contact:facebook", "contact:whatsapp", "cont
               "description:pt", "website:menu", "menu:url", "opening_hours:kitchen", "happy_hours", "capacity", "start_date")
 
 
-def query(bbox, amenities):
+def query(bbox, amenities, shops=()):
     s, w, n, e = bbox
+    filtros = []
+    if amenities:
+        filtros.append(f'nwr["amenity"~"^({"|".join(amenities)})$"](area.sp)({s},{w},{n},{e});')
+    if shops:
+        filtros.append(f'nwr["shop"~"^({"|".join(shops)})$"](area.sp)({s},{w},{n},{e});')
+    corpo = filtros[0] if len(filtros) == 1 else "(\n" + "\n".join(filtros) + "\n);"
     return f"""[out:json][timeout:180];
 area["name"="São Paulo"]["boundary"="administrative"]["admin_level"="8"]->.sp;
-nwr["amenity"~"^({'|'.join(amenities)})$"](area.sp)({s},{w},{n},{e});
+{corpo}
 out center tags;"""
 
 
@@ -40,9 +51,14 @@ def normalizar(el: dict) -> dict | None:
         return None
     c = el if el["type"] == "node" else el.get("center", {})
     rua = " ".join(x for x in (t.get("addr:street"), t.get("addr:housenumber")) if x)
+    base = SHOP_TIPO.get(t.get("shop")) or TIPO.get(t.get("amenity"), "restaurante")
+    tipo, tematico = classificar(t["name"], t.get("cuisine", ""), base, t.get("description"))
+    extra = {k: t[k] for k in TAGS_EXTRA if k in t}
+    if tematico:
+        extra["tematico"] = True
     return {
         "fonte": "osm", "fonte_id": f'{el["type"]}/{el["id"]}',
-        "tipo": TIPO.get(t.get("amenity"), "restaurante"),
+        "tipo": tipo,
         "nome": t["name"], "culinaria": t.get("cuisine", ""),
         "lat": c.get("lat"), "lon": c.get("lon"), "endereco": rua,
         "bairro": t.get("addr:suburb") or t.get("addr:neighbourhood", ""),
@@ -50,16 +66,16 @@ def normalizar(el: dict) -> dict | None:
         "telefone": t.get("phone") or t.get("contact:phone", ""),
         "site": t.get("website") or t.get("contact:website", ""),
         "horario": t.get("opening_hours", ""),
-        "extra": {k: t[k] for k in TAGS_EXTRA if k in t},
+        "extra": extra,
     }
 
 
-def coletar(amenities=("restaurant", "fast_food", "cafe", "bar", "pub", "nightclub"), linhas=4, colunas=4, post=None):
-    """Retorna lista de lugares normalizados (sem duplicados)."""
+def coletar(amenities=("restaurant", "fast_food", "cafe", "bar", "pub", "nightclub"), linhas=4, colunas=4, post=None, shops=SHOPS):
+    """Retorna lista de lugares normalizados (sem duplicados): restaurantes, bares, cafeterias, padarias e docerias."""
     post = post or _post
     vistos = {}
     for cel in grade(linhas=linhas, colunas=colunas):
-        for el in post(query(cel, amenities)).get("elements", []):
+        for el in post(query(cel, amenities, shops)).get("elements", []):
             r = normalizar(el)
             if r:
                 vistos[r["fonte_id"]] = r
