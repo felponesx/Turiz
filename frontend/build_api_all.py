@@ -20,13 +20,15 @@ def bloco(html, nome, ident, payload):
     assert html.count("<!--/API-DATA-->") == 1
     return html.replace("<!--/API-DATA-->", "<!--/API-DATA-->\n" + novo), len(blob)
 
-def main(pasta, dst):
+def main(pasta, dst, so_com_endereco=False):
     osm = json.load(open(f"{pasta}/lugares.json", encoding="utf-8"))
     rec = json.load(gzip.open(f"{pasta}/lugares_receita.json.gz", "rt", encoding="utf-8")) if os.path.exists(f"{pasta}/lugares_receita.json.gz") else []
     rows, chave, vistos = [], {}, set()
     def add(r, src):
         nome = (r.get("nome") or "").strip()
         if not nome or "@" in nome or r.get("lat") is None: return
+        # regra de publicação: lugar sem endereço fica fora do protótipo publicado (os dados continuam no repo)
+        if so_com_endereco and not (r.get("endereco") or "").strip(): return
         k = (r["fonte"], r["fonte_id"])
         if k in vistos: return
         vistos.add(k)
@@ -85,4 +87,5 @@ def main(pasta, dst):
     EV.main(pasta, dst)
 
 if __name__ == "__main__":
-    main(sys.argv[1], sys.argv[2])
+    # uso: build_api_all.py <data_dir> <turiz.html> [--so-com-endereco]
+    main(sys.argv[1], sys.argv[2], so_com_endereco="--so-com-endereco" in sys.argv[3:])
