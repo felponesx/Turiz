@@ -39,3 +39,15 @@ def test_atualiza_so_os_blocos_de_dados(tmp_path):
 def test_recusa_pagina_sem_blocos(tmp_path):
     r, _ = rodar(tmp_path, "<html><body>outra coisa</body></html>")
     assert r.returncode == 2 and "blocos de dados" in r.stdout
+
+
+def test_hora_de_geracao_dos_eventos_nao_conta_como_mudanca(tmp_path):
+    r, b = rodar(tmp_path, PAGINA)
+    assert r.returncode == 0
+    txt = b.read_text(encoding="utf-8")
+    import re as _re
+    alterado = _re.sub(r'"gerado":"[^"]*"', '"gerado":"2000-01-01T00:00"', txt)
+    assert alterado != txt or '"gerado"' not in txt
+    a2 = tmp_path / "a2.html"; a2.write_text(alterado, encoding="utf-8")
+    r2 = subprocess.run([sys.executable, SCRIPT, str(a2), str(tmp_path / "n3.html"), "--dados", DADOS], capture_output=True, text=True)
+    assert r2.returncode == 3 and "sem_mudancas=1" in r2.stdout          # só a hora diferia: nada a publicar

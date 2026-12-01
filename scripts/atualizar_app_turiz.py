@@ -88,7 +88,9 @@ def main(argv=None):
             print(f"ERRO: {k} caiu de {antes_t[k]} para {v}; não publicar")
             return 2
     print(f"tamanho_mb={len(depois.encode('utf-8'))/1048576:.1f}")
-    if depois == antes:
+    # o bloco de eventos carrega a hora de geração ("gerado"); ela muda a cada execução e não é dado novo
+    sem_hora = lambda t: re.sub(r'"gerado":"[^"]*"', '"gerado":""', t)
+    if sem_hora(depois) == sem_hora(antes):
         print("sem_mudancas=1")
         return 3
     return 0
