@@ -51,6 +51,7 @@ def main(saida):
                     '  if (base) { const r0 = await fetch(base + caminho.split("/").pop().replace(/\\.gz$/, ""), init); if (r0.status === 404) return null; if (!r0.ok) throw new Error("HTTP " + r0.status); return r0.json(); }\n  if (cfg.token) { url = `https://api.github.com/repos/${cfg.repo}/contents/${caminho}?ref=${cfg.dados}`; init.headers = { Authorization: `Bearer ${cfg.token}`, Accept: "application/vnd.github.raw+json" }; }\n  else url = `https://raw.githubusercontent.com/${cfg.repo}/${cfg.dados}/${caminho}?t=${Date.now()}`;\n  const r = await fetch(url, init);\n  if (r.status === 404) return null;\n  if (!r.ok) throw new Error("HTTP " + r.status);\n  if (typeof DecompressionStream', 1)
     js = re.sub(r'if \("serviceWorker" in navigator[^\n]*\n', '', js)
     js = js.replace("</script", "<\\/script")
+    catalogo = open("painel/catalogo.js", encoding="utf-8").read()
     bots = "window.BOTS_REGISTRY = " + json.dumps(reg, ensure_ascii=False) + ";"
     css = open("painel/estilo.css", encoding="utf-8").read()
     idx = open("painel/index.html", encoding="utf-8").read()
@@ -58,18 +59,22 @@ def main(saida):
     corpo = re.sub(r'<script src="[^"]+"></script>', "", corpo)
     corpo = corpo.replace('href="#/"', 'href="#/"')
     snap = json.load(open(f"{saida}/d/geo_scanner.json")) if os.path.exists(f"{saida}/d/geo_scanner.json") else {}
-    pagina = f'''<title>Turiz Bot Control</title>
+    pagina = f'''<title>Turiz Inteligência</title>
 <meta name="description" content="Painel dos bots do TURIZ (retrato dos dados reais)">
 <meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
 <style>
-html,body{{background:#121212;color:#ecebe8;margin:0}}
 {css}
-.faixa-retrato{{background:#2b2412;color:#e5b35c;font-size:.78rem;padding:6px 16px;text-align:center}}
+html,body{{background:var(--bg);color:var(--ink);margin:0}}
+body{{font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-variant-numeric:tabular-nums}}
+.faixa-retrato{{background:var(--warn-bg);color:var(--warn);font-size:.76rem;font-weight:600;padding:6px 16px;text-align:center;border-bottom:1px solid var(--line)}}
 </style>
 <div class="faixa-retrato">Retrato dos dados em <span id="retrato-quando"></span> · só visualização</div>
 {corpo}
+<script>window.TEMA_PADRAO = "claro";</script>
 <script>{bots}</script>
-<script>document.getElementById("retrato-quando").textContent = new Date().toLocaleString("pt-BR", {{timeZone: "America/Sao_Paulo"}}).slice(0, 16);</script>
+<script>{catalogo}</script>
+<script>document.getElementById("retrato-quando").textContent = new Date().toLocaleString("pt-BR", {{timeZone: "America/Sao_Paulo", day: "2-digit", month: "2-digit", year: "numeric", hour: "2-digit", minute: "2-digit"}});</script>
 <script>
 {js}
 </script>

@@ -25,11 +25,11 @@ def achado(**kw):
 
 
 # ---------- catálogo ----------
-def test_catalogo_tem_32_bots_6_camadas_e_5_motores():
+def test_catalogo_tem_37_bots_6_camadas_e_5_motores():
     cat = catalogo.carregar()
     r = catalogo.resumo(cat)
-    assert r["bots"] == 32 and len(cat["camadas"]) == 6 and r["motores"] == 5
-    assert len({b["id"] for b in cat["bots"]}) == 32
+    assert r["bots"] == 37 and len(cat["camadas"]) == 6 and r["motores"] == 5 and r["camadas"] == {"captacao": 10, "inteligencia": 6, "qualidade": 6, "enriquecimento": 6, "territorial": 5, "distribuicao": 4}
+    assert len({b["id"] for b in cat["bots"]}) == 37
     assert all(b["camada"] in cat["camadas"] for b in cat["bots"])
 
 
@@ -129,3 +129,10 @@ def test_lacunas_reais_geram_tarefas_validas():
     prios = json.load(gzip.open(p, "rt", encoding="utf-8"))["prioridades"]
     ts = lacunas_para_tarefas(prios, catalogo.carregar(), limite=15)
     assert ts and len({t.tarefa_id for t in ts}) == len(ts)
+
+
+def test_catalogo_do_painel_esta_em_dia():
+    import os
+    base = os.path.join(os.path.dirname(__file__), "..", "..", "painel")
+    assert json.load(open(os.path.join(base, "catalogo.json"), encoding="utf-8")) == json.loads(catalogo.como_json()), "rode: python -m bots.catalogo > painel/catalogo.json"
+    assert open(os.path.join(base, "catalogo.js"), encoding="utf-8").read() == catalogo.como_js(), "rode: python -m bots.catalogo --js > painel/catalogo.js"

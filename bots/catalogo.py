@@ -17,3 +17,17 @@ def resumo(cat=None) -> dict:
     por_estado = Counter(b["estado"] for b in cat["bots"])
     por_camada = {k: sum(1 for b in cat["bots"] if b["camada"] == k) for k in cat["camadas"]}
     return {"bots": len(cat["bots"]), "estados": dict(por_estado), "camadas": por_camada, "motores": len(cat["motores"])}
+
+
+def como_json() -> str:
+    import json
+    return json.dumps(carregar(), ensure_ascii=False, indent=1)
+
+
+def como_js() -> str:
+    return "window.CATALOGO_BOTS = " + como_json() + ";\n"
+
+
+if __name__ == "__main__":
+    import sys
+    sys.stdout.write(como_js() if "--js" in sys.argv else como_json())

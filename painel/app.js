@@ -67,6 +67,13 @@ const seguro = (u) => (typeof u === "string" && /^https:\/\/[^\s"'<>]+$/.test(u)
 let avisoTimer;
 function aviso(txt) { const a = document.getElementById("aviso"); a.textContent = txt; a.classList.add("on"); clearTimeout(avisoTimer); avisoTimer = setTimeout(() => a.classList.remove("on"), 5200); }
 
+/* ---------- tema (claro ou escuro), lembrado neste aparelho ---------- */
+const TEMA_PADRAO = typeof window !== "undefined" && window.TEMA_PADRAO || "escuro";
+function aplicarTema(t) { document.documentElement.setAttribute("data-tema", t); const m = document.querySelector('meta[name="theme-color"]'); if (m) m.content = t === "claro" ? "#ffffff" : "#121212"; }
+let TEMA = TEMA_PADRAO; try { TEMA = localStorage.getItem("turiz-tema") || TEMA_PADRAO; } catch { /* sem armazenamento */ }
+aplicarTema(TEMA);
+function alternarTema() { TEMA = TEMA === "claro" ? "escuro" : "claro"; aplicarTema(TEMA); try { localStorage.setItem("turiz-tema", TEMA); } catch { /* sem armazenamento */ } }
+
 /* ---------- dados ---------- */
 const ROTULO = { pausado: "Pausado", externo: "Automático", rodando: "Rodando", concluido: "Concluído", avisos: "Concluído com avisos", erro: "Erro", aguardando_credencial: "Aguardando chave", aguardando_config: "Aguardando ajuste", semsinal: "Sem sinal", nunca: "Ainda não rodou", ocioso: "Parado" };
 const ST = {};                                        // id -> status do bot (ou null)
@@ -396,7 +403,7 @@ function telaMais() {
     item("#/dados", "Banco de dados", "O que cada bot já guardou no sistema Turiz"), item("#/eventos", "Eventos", "Eventos captados, fontes e situação"),
     item("#/historico", "Histórico", "Execuções passadas de todos os bots"), item("#/logs", "Logs", "Registro de cada bot"), item("#/fontes", "Fontes", "Fontes de eventos e adicionar sites"),
     item("#/custos", "Custos e consumo", "Tempo de execução e limites medidos"), item("#/ajustes", "Configurações", "Conexão, token e regras gerais do Core"),
-    item("#/descobertas", "Descobertas", "Lugares novos achados pelo Geo Scanner"), item("#/atualizacao", "Atualização do sistema", ATU.lista[0] ? `App v${ATU.lista[0].versao} · ${dh(ATU.lista[0].quando)}` : "O que já foi enviado ao app Turiz"), item("#/cobertura", "Cobertura geográfica", COB.resumo ? `${COB.resumo.distritos_mapeados} distritos · score médio ${String(COB.resumo.score_medio).replace(".", ",")}` : "Mapa, lacunas e prioridades de coleta"), item("#/revisao", "Revisão", REV ? `${num(REV.aguardando_revisao)} lugares para revisar · score médio ${String(REV.medias.confiabilidade).replace(".", ",")}` : "Score, duplicados e localização"));
+    item("#/descobertas", "Descobertas", "Lugares novos achados pelo Geo Scanner"), item("#/arquitetura", "Arquitetura", `${CAT.bots.length} bots em ${Object.keys(CAT.camadas).length} camadas`), item("#/atualizacao", "Atualização do sistema", ATU.lista[0] ? `App v${ATU.lista[0].versao} · ${dh(ATU.lista[0].quando)}` : "O que já foi enviado ao app Turiz"), item("#/cobertura", "Cobertura geográfica", COB.resumo ? `${COB.resumo.distritos_mapeados} distritos · score médio ${String(COB.resumo.score_medio).replace(".", ",")}` : "Mapa, lacunas e prioridades de coleta"), item("#/revisao", "Revisão", REV ? `${num(REV.aguardando_revisao)} lugares para revisar · score médio ${String(REV.medias.confiabilidade).replace(".", ",")}` : "Score, duplicados e localização"));
 }
 const FAIXA_ROT = { alta: "Alta (90–100)", confiavel: "Confiável (75–89)", necessita_revisao: "Necessita revisão (50–74)", baixa_confianca: "Baixa confiança (25–49)", nao_confirmado: "Não confirmado (0–24)" };
 const FLAG_ROT = { coordenadas_invalidas: "Coordenadas inválidas", fora_da_area: "Fora da área de São Paulo", coordenada_aproximada: "Coordenada aproximada", endereco_incompleto: "Sem rua", sem_numero: "Sem número", sem_bairro: "Sem bairro", sem_cep: "Sem CEP", cep_invalido: "CEP inválido", cep_fora_de_sp: "CEP fora de SP capital" };
@@ -679,6 +686,37 @@ function telaAtualizacao() {
   raiz.append(h("p", { class: "dica", text: "A tarefa diária atualiza o app às 11:07 (Brasília), sem aprovação, trocando só os dados e nunca o visual. O app Turiz abre a versão mais recente pelo mesmo link." }));
   return raiz;
 }
+
+/* ---------- Arquitetura: as 6 camadas, os 37 bots e os 5 motores, com o estado real de cada um ---------- */
+const CAT = (typeof window !== "undefined" && window.CATALOGO_BOTS) || { camadas: {}, bots: [], motores: [] };
+const EST_ROT = { existente: "Existe", parcial: "Em parte", planejado: "Planejado", bloqueado: "Bloqueado" };
+function telaArquitetura() {
+  const raiz = h("div", { class: "arq" }, h("a", { class: "voltar", href: "#/mais" }, icone("back"), "Mais"));
+  const cont = { existente: 0, parcial: 0, planejado: 0, bloqueado: 0 }; CAT.bots.forEach((b) => cont[b.estado]++);
+  raiz.append(h("div", { class: "arq-topo" }, h("h2", { text: "Arquitetura de inteligência" }), h("p", { class: "dica", text: "Descobrir. Validar. Recomendar." })));
+  raiz.append(h("div", { class: "kpis g4" }, kpi("Bots na arquitetura", CAT.bots.length), kpi("Existem", cont.existente, "rodam hoje"), kpi("Em parte", cont.parcial, "parte já existe"), kpi("Planejados", cont.planejado), kpi("Bloqueados", cont.bloqueado, "privacidade"), kpi("Motores", CAT.motores.length, "compartilhados")));
+  const fluxo = (t, sub) => h("div", { class: "arq-no" }, h("i", { class: "ponto" }), h("div", {}, h("b", { text: t }), h("small", { text: sub })));
+  raiz.append(secao("Como a informação anda", h("div", { class: "arq-fluxo" }, fluxo("Fontes", "OpenStreetMap · Receita (dados abertos) · sites · eventos · Google (com chave)"), h("div", { class: "seta", "aria-hidden": "true", text: "↓" }),
+    fluxo("Orquestrador (Core)", "agenda, fila com prioridade, retry, dead-letter, pausa"), h("div", { class: "seta", "aria-hidden": "true", text: "↓" }),
+    fluxo("6 camadas de bots", "captação → inteligência e qualidade → enriquecimento → território"), h("div", { class: "seta", "aria-hidden": "true", text: "↓" }),
+    fluxo("Banco e app", "arquivos versionados no GitHub → app Turiz (atualização diária, sem aprovação)"))));
+  const botVivo = (id) => { const e = efetivo(ST[id]); return e === "rodando" ? `rodando ${ST[id].percentual || 0}%` : e === "erro" ? "com erro" : null; };
+  for (const [k, nome] of Object.entries(CAT.camadas)) {
+    const bs = CAT.bots.filter((b) => b.camada === k);
+    raiz.append(h("section", { class: "arq-camada" }, h("div", { class: "arq-cab" }, h("i", { class: "ponto" }), h("div", {}, h("b", { text: nome }), h("small", { text: `${bs.length} bots · ${bs.filter((b) => b.estado === "existente" || b.estado === "parcial").length} já têm base` }))),
+      h("div", { class: "arq-bots" }, bs.map((b) => {
+        const vivos = (b.bot_atual || []).map(botVivo).filter(Boolean);
+        return h("div", { class: `arq-bot est-${b.estado}` }, h("div", { class: "l1" }, h("b", { text: b.nome }), h("span", { class: `chip ${b.estado === "existente" ? "ok" : b.estado === "parcial" ? "warn" : b.estado === "bloqueado" ? "err" : ""}`, text: EST_ROT[b.estado] })),
+          h("small", { text: b.funcao }),
+          b.bot_atual.length ? h("div", { class: "arq-links" }, b.bot_atual.map((id) => h("a", { href: "#/chat/" + id, text: meta(id).nome }))) : null,
+          vivos.length ? h("div", { class: "chip run", text: vivos[0] }) : null,
+          b.restricao ? h("small", { class: "arq-restr", text: b.restricao }) : null);
+      }))));
+  }
+  raiz.append(secao("Motores compartilhados", h("div", { class: "arq-bots" }, CAT.motores.map((m) => h("div", { class: `arq-bot est-${m.estado}` }, h("div", { class: "l1" }, h("b", { text: m.nome }), h("span", { class: `chip ${m.estado === "existente" ? "ok" : m.estado === "parcial" ? "warn" : ""}`, text: EST_ROT[m.estado] })), h("small", { text: m.funcao }), h("small", { class: "arq-restr", text: "Base: " + m.base_atual }))))));
+  raiz.append(secao("Contrato entre bots", h("p", { class: "dica", text: "Cada bot recebe uma tarefa (alvo, o que procurar, fontes autorizadas, resultado esperado) e devolve achados com fonte original, data, evidência e confiança. CNPJ, CPF e e-mail nunca trafegam. Trocar o método de um bot não muda o resto do sistema." })));
+  return raiz;
+}
 function telaEmBreve(nome) {
   const t = { descobertas: ["Descobertas", "Aqui aparecerão os estabelecimentos e perfis novos achados pelos scanners (Instagram, Geo, Web e Social), com a origem e a cobertura por região e categoria."],
   }[nome] || ["Em breve", ""];
@@ -803,15 +841,15 @@ function telaAjustes() {
 
 /* ---------- rotas ---------- */
 const rota = () => { const p = location.hash.replace(/^#\/?/, "").split("/"); return { tela: p[0] || "geral", id: p[1] }; };
-const TITULOS = { geral: "Visão geral", bots: "Bots", agenda: "Agendamentos", fila: "Fila de tarefas", mais: "Mais", dados: "Banco de dados", eventos: "Eventos", historico: "Histórico", logs: "Logs", fontes: "Fontes", custos: "Custos e consumo", ajustes: "Configurações", revisao: "Revisão", atualizacao: "Atualização do sistema", chat: "Conversas", cobertura: "Cobertura geográfica", descobertas: "Descobertas", "em-breve": "Em breve" };
+const TITULOS = { geral: "Visão geral", bots: "Bots", agenda: "Agendamentos", fila: "Fila de tarefas", mais: "Mais", dados: "Banco de dados", eventos: "Eventos", historico: "Histórico", logs: "Logs", fontes: "Fontes", custos: "Custos e consumo", ajustes: "Configurações", revisao: "Revisão", arquitetura: "Arquitetura", atualizacao: "Atualização do sistema", chat: "Conversas", cobertura: "Cobertura geográfica", descobertas: "Descobertas", "em-breve": "Em breve" };
 const ChatEstado = { id: null, colado: true };
 function desenhar() {
   const r = rota();
   ChatEstado.colado = window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 140;
-  const aba = { bot: "bots", dados: "mais", eventos: "mais", historico: "mais", logs: "mais", fontes: "mais", custos: "mais", ajustes: "mais", "em-breve": "mais", revisao: "mais", cobertura: "mais", descobertas: "mais", atualizacao: "mais" }[r.tela] || r.tela;
+  const aba = { bot: "bots", dados: "mais", eventos: "mais", historico: "mais", logs: "mais", fontes: "mais", custos: "mais", ajustes: "mais", "em-breve": "mais", revisao: "mais", cobertura: "mais", descobertas: "mais", atualizacao: "mais", arquitetura: "mais" }[r.tela] || r.tela;
   document.querySelectorAll(".abas a").forEach((a) => a.setAttribute("aria-current", a.dataset.tela === aba ? "page" : "false"));
   const caixa = document.getElementById("log-caixa"), colado = caixa && caixa.scrollTop + caixa.clientHeight >= caixa.scrollHeight - 8, y = window.scrollY;
-  const telas = { atualizacao: telaAtualizacao, chat: telaChat, descobertas: telaDescobertas, cobertura: telaCobertura, revisao: telaRevisao, geral: telaGeral, bots: telaBots, agenda: telaAgenda, fila: telaFila, mais: telaMais, dados: telaDados, eventos: telaEventos, historico: telaHistorico, fontes: telaFontes, custos: telaCustos, ajustes: telaAjustes };
+  const telas = { arquitetura: telaArquitetura, atualizacao: telaAtualizacao, chat: telaChat, descobertas: telaDescobertas, cobertura: telaCobertura, revisao: telaRevisao, geral: telaGeral, bots: telaBots, agenda: telaAgenda, fila: telaFila, mais: telaMais, dados: telaDados, eventos: telaEventos, historico: telaHistorico, fontes: telaFontes, custos: telaCustos, ajustes: telaAjustes };
   const tela = r.tela === "bot" ? detalheBot(r.id) : r.tela === "logs" ? telaLogs(r.id) : r.tela === "em-breve" ? telaEmBreve(r.id) : r.tela === "cobertura" && r.id ? detalheCobertura(r.id) : r.tela === "chat" && r.id ? telaChatBot(r.id) : (telas[r.tela] || telaGeral)();
   $main.replaceChildren(tela);
   const nova = document.getElementById("log-caixa"); if (nova && colado !== false) nova.scrollTop = nova.scrollHeight;
@@ -823,6 +861,7 @@ function desenhar() {
 }
 window.addEventListener("hashchange", () => { window.scrollTo(0, 0); desenhar(); if (!["ajustes"].includes(rota().tela)) atualizar(); });
 document.getElementById("btn-atualizar").addEventListener("click", () => atualizar(true));
+const btnTema = document.getElementById("btn-tema"); if (btnTema) btnTema.addEventListener("click", alternarTema);
 document.addEventListener("visibilitychange", () => { if (!document.hidden) atualizar(); });
 setInterval(() => { if (!document.hidden && Date.now() - ultimaBusca >= (algumRodando() || ["bot", "fila", "chat"].includes(rota().tela) ? 6000 : 45000)) atualizar(); }, 4000);
 

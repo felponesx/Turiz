@@ -1,14 +1,14 @@
 # TURIZ AI — Especificação técnica de implementação
 
-Base: a arquitetura proposta (6 camadas, bots especializados, 5 motores, captação por lacunas, ML). Esta especificação a liga ao que **já roda** no TURIZ.
+Base: a arquitetura proposta (6 camadas, 37 bots especializados, 5 motores, captação por lacunas, ML). Esta especificação a liga ao que **já roda** no TURIZ.
 Tudo o que está marcado "existe" ou "parcial" aponta para um bot real de `bots/registry.py`; o catálogo completo está em `bots/catalogo.yml` e é conferido por testes.
 
 ## 1. Decisões que precisam de você antes de construir
 
-1. **Os números não fecham.** As tabelas da proposta somam **37 linhas**, não 32 ("Imagens" aparece em Captação e em Qualidade). Para chegar a 32 sem perder função, o catálogo funde: Prospecção + Descoberta · Auditor + Verificador · Oportunidades + Cobertura · Mapa (vira o *motor* de geolocalização) · Organizador + Atualizador. Se preferir manter as 37, é só separar de volta.
+1. **Foram mantidos os 37 bots das tabelas** (a proposta chamava de 32, mas as tabelas somam 37). "Imagens" aparece em Captação (buscar fotos) e em Qualidade (conferir a correspondência); no catálogo o segundo se chama "Verificação de imagens". Nenhuma fusão foi feita.
 2. **CNPJ e MEI batem na regra de privacidade do projeto.** Hoje o bot da Receita usa os dados abertos só para achar estabelecimentos e **nunca grava o CNPJ**; MEI foi excluído de propósito (a razão social costuma ser o nome e o CPF da pessoa). Por isso o bot "CNPJ" é `parcial` (descobre sem guardar o número) e o bot "MEI" está `bloqueado`. Liberar isso exige decisão sua e base legal (LGPD). O contrato de comunicação já **recusa** CNPJ, CPF e e-mail em qualquer campo.
 3. **PostgreSQL + PostGIS** muda a infraestrutura. Hoje o "banco" são arquivos `data/*.json` no git, reconstruídos em SQLite a cada execução, sem servidor e sem custo. Postgres exige um servidor hospedado (custo ou plano gratuito limitado) e uma API que o app consuma. Recomendação em etapas na seção 7; **não vou contratar nada sem sua autorização.**
-4. **Falta "Redes sociais" nas 6 camadas.** O bot atual (`instagram`) liga cada lugar ao perfil que o próprio lugar publica. No catálogo ele está dentro de "Contatos". Se quiser um bot próprio, passam a ser 33.
+4. **Falta "Redes sociais" nas 6 camadas.** O bot atual (`instagram`) liga cada lugar ao perfil que o próprio lugar publica. No catálogo ele está dentro de "Contatos". Se quiser um bot próprio, passam a ser 38.
 5. **Dados do Google não treinam modelos.** Os termos do Google Places restringem armazenamento e uso dos dados. O aprendizado (seção 8) usa só fontes abertas e os dados do próprio TURIZ.
 
 ## 2. Contrato único de comunicação (já implementado em `contratos/`)
@@ -25,17 +25,18 @@ Por que isso ajuda o ML: o campo `modelo` registra qual método produziu cada ac
 
 Prova de encaixe: `contratos/adaptadores.py` converte a saída real do Geo Scanner para o contrato (testado), e `contratos/lacunas.py` transforma a fila de prioridades da cobertura em `TarefaBot` (testado com a fila real).
 
-## 3. Os 32 bots
+## 3. Os 37 bots
 
 ### Captação
 
 | Bot | O que faz | Estado | Hoje é | Tarefa (tipo) | Depende de | Devolve |
 |---|---|---|---|---|---|---|
-| Prospecção e descoberta | Acha estabelecimentos ainda não cadastrados em várias fontes | parcial | geo_scanner, sites, google | `descobrir_estabelecimento` | cobertura_oportunidades | `descoberta` |
+| Prospecção | Busca estabelecimentos em várias fontes | parcial | sites, google | `descobrir_estabelecimento` | oportunidades | `descoberta` |
 | CNPJ | Identifica empresas ativas (CNAE 5611) por dados abertos | parcial | receita | `identificar_empresa` | — | `descoberta` |
 | MEI | Identificar microempreendedores | bloqueado | — | `identificar_empresa` | — | `descoberta` |
-| Geolocalização | Busca por coordenadas, áreas e regiões (OpenStreetMap) | existe | osm, geo_scanner | `buscar_por_area` | cobertura_oportunidades | `descoberta` |
-| Busca territorial | Varre distritos, bairros e ruas | parcial | geo_scanner | `buscar_por_area` | cobertura_oportunidades | `descoberta` |
+| Geolocalização | Busca por coordenadas, áreas e regiões (OpenStreetMap) | existe | osm, geo_scanner | `buscar_por_area` | oportunidades | `descoberta` |
+| Busca territorial | Varre distritos, bairros e ruas | parcial | geo_scanner | `buscar_por_area` | oportunidades | `descoberta` |
+| Descoberta | Encontra locais ainda não cadastrados | parcial | geo_scanner | `descobrir_estabelecimento` | oportunidades | `descoberta` |
 | Eventos | Capta eventos e festivais | existe | eventos | `buscar_eventos` | — | `evento` |
 | Imagens | Encontra fotografias com origem e licença | existe | imagens, fotos, fotos_exemplo | `buscar_imagens` | — | `imagem` |
 | Cardápios | Identifica menus e pratos | parcial | cardapios | `buscar_cardapio` | sites | `cardapio` |
@@ -48,6 +49,7 @@ Prova de encaixe: `contratos/adaptadores.py` converte a saída real do Geo Scann
 | Classificador | Identifica categorias | parcial | cobertura | `classificar` | — | `classificacao` |
 | Gastronomia | Reconhece especialidades culinárias | planejado | — | `classificar` | classificador, cardapios | `classificacao` |
 | Experiências | Identifica experiências diferenciadas | planejado | — | `classificar` | classificador | `classificacao` |
+| Oportunidades | Identifica regiões pouco exploradas | existe | cobertura | `medir_cobertura` | confiabilidade | `pontuacao` |
 | Tendências | Detecta novidades e tendências | planejado | — | `detectar_tendencia` | historico | `sinal` |
 | Relevância | Calcula a importância para o TURIZ | planejado | — | `pontuar_relevancia` | confiabilidade, classificador | `pontuacao` |
 
@@ -56,7 +58,8 @@ Prova de encaixe: `contratos/adaptadores.py` converte a saída real do Geo Scann
 | Bot | O que faz | Estado | Hoje é | Tarefa (tipo) | Depende de | Devolve |
 |---|---|---|---|---|---|---|
 | Deduplicador | Evita estabelecimentos repetidos | existe | deduplicador | `identificar_duplicidade` | — | `relacao` |
-| Auditor e verificador | Confere informações e fontes e confirma dados | parcial | revisor, location_check | `validar_registro` | — | `verificacao` |
+| Auditor | Confere informações e fontes | parcial | revisor | `validar_registro` | — | `verificacao` |
+| Verificador | Confirma dados (endereço, coordenadas, existência) | parcial | location_check | `validar_registro` | — | `verificacao` |
 | Verificação de imagens | Confere se a foto corresponde ao lugar | planejado | — | `validar_imagem` | imagens | `verificacao` |
 | Monitor | Detecta alterações em registros já conhecidos | planejado | — | `monitorar_mudancas` | historico | `sinal` |
 | Confiabilidade | Calcula a confiança dos registros (0–100) | existe | revisor | `pontuar_confiabilidade` | deduplicador | `pontuacao` |
@@ -76,7 +79,8 @@ Prova de encaixe: `contratos/adaptadores.py` converte a saída real do Geo Scann
 
 | Bot | O que faz | Estado | Hoje é | Tarefa (tipo) | Depende de | Devolve |
 |---|---|---|---|---|---|---|
-| Cobertura e oportunidades | Mede regiões descobertas e aponta as pouco exploradas | existe | cobertura | `medir_cobertura` | confiabilidade | `pontuacao` |
+| Mapa | Organiza estabelecimentos no território (distrito, coordenadas) | parcial | cobertura | `padronizar` | — | `campo` |
+| Cobertura | Mede regiões descobertas | existe | cobertura | `medir_cobertura` | confiabilidade | `pontuacao` |
 | Roteiros | Agrupa experiências próximas | planejado | — | `agrupar` | relevancia | `agrupamento` |
 | Ranking | Classifica relevância | planejado | — | `pontuar_relevancia` | relevancia | `pontuacao` |
 | Recomendação | Alimenta as sugestões do aplicativo | planejado | — | `recomendar` | ranking, roteiros | `recomendacao` |
@@ -85,11 +89,12 @@ Prova de encaixe: `contratos/adaptadores.py` converte a saída real do Geo Scann
 
 | Bot | O que faz | Estado | Hoje é | Tarefa (tipo) | Depende de | Devolve |
 |---|---|---|---|---|---|---|
-| Organizador e atualizador | Padroniza registros e mantém o banco atualizado | parcial | enderecos, osm | `padronizar` | — | `campo` |
+| Organizador | Padroniza registros | parcial | enderecos | `padronizar` | — | `campo` |
+| Atualizador | Atualiza informações | parcial | osm, receita | `padronizar` | organizador | `campo` |
 | Histórico | Registra as mudanças (campo, valor antigo e novo, fonte) | planejado | — | `registrar_mudanca` | — | `mudanca` |
 | Publicador | Integra os dados ao aplicativo | parcial | turiz_app | `publicar` | confiabilidade | `publicacao` |
 
-Resumo: 6 existem, 12 parciais, 13 planejados, 1 bloqueado (MEI).
+Resumo: 7 existem, 16 existem em parte, 13 são planejados e 1 está bloqueado (MEI).
 
 ## 4. Os cinco motores compartilhados
 
@@ -148,4 +153,4 @@ Regras do aprendizado: treino só com fontes abertas e dados do TURIZ; conjunto 
 
 ## 10. O que foi implementado nesta etapa
 
-`bots/catalogo.yml` e `bots/catalogo.py` (32 bots, 6 camadas, 5 motores, estados reais) · `contratos/` (modelos, adaptador do Geo Scanner, geração de tarefas por lacuna) · `tests/contratos/` (10 testes: catálogo consistente com o registro, sem ciclos, privacidade do contrato, encaixe com dados reais). Nada existente foi alterado e nenhum bot novo foi ativado.
+`bots/catalogo.yml` e `bots/catalogo.py` (37 bots, 6 camadas, 5 motores, estados reais) · `contratos/` (modelos, adaptador do Geo Scanner, geração de tarefas por lacuna) · `tests/contratos/` (10 testes: catálogo consistente com o registro, sem ciclos, privacidade do contrato, encaixe com dados reais). Nada existente foi alterado e nenhum bot novo foi ativado.
