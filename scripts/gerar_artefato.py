@@ -34,7 +34,7 @@ def main(saida):
         raw = baixar("bot-control", f"control/{nome}.json")
         if raw:
             open(f"{saida}/c/{nome}.json", "wb").write(raw)
-    for nome in ("coverage_summary.json", "revisao_resumo.json", "app_atualizacoes.json"):
+    for nome in ("coverage_summary.json", "revisao_resumo.json", "app_atualizacoes.json", "mapeamento.json"):
         open(f"{saida}/d/{nome}", "wb").write(open(f"data/{nome}", "rb").read())
     open(f"{saida}/d/eventos_lista.json", "wb").write(open("data/eventos.json", "rb").read())
     for nome in ("coverage_neighborhoods", "coverage_metrics", "coverage_categories", "coverage_priorities", "coverage_history", "descobertas"):
@@ -68,7 +68,7 @@ def main(saida):
 {css}
 html,body{{background:var(--bg);color:var(--ink);margin:0}}
 body{{font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-variant-numeric:tabular-nums}}
-.faixa-retrato{{background:var(--warn-bg);color:var(--warn);font-size:.76rem;font-weight:600;padding:6px 16px;text-align:center;border-bottom:1px solid var(--line)}}
+.faixa-retrato{{color:var(--mut);font-size:.72rem;padding:5px 20px;text-align:center;border-bottom:1px solid var(--line);background:var(--card2)}}
 </style>
 <div class="faixa-retrato">Retrato dos dados em <span id="retrato-quando"></span> · só visualização</div>
 {corpo}

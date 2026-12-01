@@ -252,6 +252,20 @@ window.BOTS_REGISTRY = {
    ]
   },
   {
+   "id": "mapeamento",
+   "nome": "Mapeamento de itens",
+   "fonte": "Base do Turiz",
+   "grupo": "Inteligência",
+   "icone": "check",
+   "descricao": "Conta, para cada bot, quanto de cada item já está mapeado na base (ex.: Instagram em 1% dos lugares) e quanto falta por zona. Só lê os dados; não coleta nada novo.",
+   "workflow": "mapeamento.yml",
+   "agenda": "diário, depois da cobertura",
+   "requer": [],
+   "saidas": [
+    "data/mapeamento.json"
+   ]
+  },
+  {
    "id": "eventos",
    "entradas": {
     "forcar": "true"

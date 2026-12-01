@@ -1,0 +1,32 @@
+name: Mapeamento de itens
+on:
+  workflow_dispatch:
+    inputs:
+      encadear:
+        description: "Sem efeito (o mapeamento não dispara outros bots)"
+        default: "false"
+  schedule:
+    - cron: "30 10 * * *"     # diário, 07:30 em Brasília, depois da cobertura (07:10)
+permissions:
+  contents: write
+concurrency:
+  group: dados
+  cancel-in-progress: false
+jobs:
+  mapeamento:
+    runs-on: ubuntu-latest
+    env:
+      TURIZ_STATUS_PUBLICAR: "1"
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -r requirements.txt
+      - name: Contar os itens mapeados (só lê dados)
+        run: python coletar_mapeamento.py
+      - name: Commitar resultado
+        if: always()
+        run: |
+          scripts/commitar_dados.sh "dados: mapeamento de itens $(date -u +%F)" data/mapeamento.json

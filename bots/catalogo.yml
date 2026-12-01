@@ -48,7 +48,7 @@ bots:
   - {id: ranking, nome: "Ranking", camada: territorial, funcao: "Classifica relevância", estado: planejado, bot_atual: [], tarefa: pontuar_relevancia, depende: [relevancia], saida: pontuacao}
   - {id: recomendacao, nome: "Recomendação", camada: territorial, funcao: "Alimenta as sugestões do aplicativo", estado: planejado, bot_atual: [], tarefa: recomendar, depende: [ranking, roteiros], saida: recomendacao, treino: "só com dados de qualidade acumulados pelo TURIZ"}
   # ---- 6. Banco e distribuição
-  - {id: organizador, nome: "Organizador", camada: distribuicao, funcao: "Padroniza registros", estado: parcial, bot_atual: [enderecos], tarefa: padronizar, depende: [], saida: campo}
+  - {id: organizador, nome: "Organizador", camada: distribuicao, funcao: "Padroniza registros", estado: parcial, bot_atual: [enderecos, mapeamento], tarefa: padronizar, depende: [], saida: campo}
   - {id: atualizador, nome: "Atualizador", camada: distribuicao, funcao: "Atualiza informações", estado: parcial, bot_atual: [osm, receita], tarefa: padronizar, depende: [organizador], saida: campo}
   - {id: historico, nome: "Histórico", camada: distribuicao, funcao: "Registra as mudanças (campo, valor antigo e novo, fonte)", estado: planejado, bot_atual: [], tarefa: registrar_mudanca, depende: [], saida: mudanca}
   - {id: publicador, nome: "Publicador", camada: distribuicao, funcao: "Integra os dados ao aplicativo", estado: parcial, bot_atual: [turiz_app], tarefa: publicar, depende: [confiabilidade], saida: publicacao, restricao: "Ainda não filtra pela nota da Revisão (Fase 9)"}

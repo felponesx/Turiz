@@ -68,7 +68,7 @@ let avisoTimer;
 function aviso(txt) { const a = document.getElementById("aviso"); a.textContent = txt; a.classList.add("on"); clearTimeout(avisoTimer); avisoTimer = setTimeout(() => a.classList.remove("on"), 5200); }
 
 /* ---------- tema (claro ou escuro), lembrado neste aparelho ---------- */
-const TEMA_PADRAO = typeof window !== "undefined" && window.TEMA_PADRAO || "escuro";
+const TEMA_PADRAO = typeof window !== "undefined" && window.TEMA_PADRAO || "claro";
 function aplicarTema(t) { document.documentElement.setAttribute("data-tema", t); const m = document.querySelector('meta[name="theme-color"]'); if (m) m.content = t === "claro" ? "#ffffff" : "#121212"; }
 let TEMA = TEMA_PADRAO; try { TEMA = localStorage.getItem("turiz-tema") || TEMA_PADRAO; } catch { /* sem armazenamento */ }
 aplicarTema(TEMA);
@@ -114,6 +114,8 @@ async function atualizar(manual) {
     } catch { falhas++; }
   }));
   try { REV = await lerJson(cfg.dados, "data/revisao_resumo.json", PARAMS.get("base")); } catch { /* ainda não gerado */ }
+  try { MAPE.dados = await lerJson(cfg.dados, "data/mapeamento.json", PARAMS.get("base")); } catch { /* ainda não gerado */ }
+  try { const l = await lerJson(cfg.dados, "data/app_atualizacoes.json", PARAMS.get("base")); if (l) ATU.lista = l; } catch { /* sem registro */ }
   const ctlBase = PARAMS.get("ctl");
   try {
     const [bots, fila, resumo, config] = await Promise.all(["bots", "fila", "resumo", "config"].map((n) => lerJson(cfg.ctl, `control/${n}.json`, ctlBase)));
@@ -218,58 +220,6 @@ function historicoGeral() {
   for (const b of REG.bots) for (const x of ((ST[b.id] || {}).historico || [])) itens.push({ bot: b.id, fim: x.fim, inicio: x.inicio, estado: x.estado, msg: x.mensagem, cont: x.contagem || {}, run_url: x.run_url });
   return itens.filter((x) => x.fim).sort((a, b) => (b.fim > a.fim ? 1 : -1));
 }
-function telaGeral() {
-  const ids = REG.bots.map((b) => b.id), efs = ids.map((i) => efetivo(ST[i]));
-  const g = global(), hoje = chaveDia(new Date());
-  const cont = (f) => efs.filter(f).length;
-  const desligados = ids.filter((i) => conf(i).ativo === false).length;
-  const hist = historicoGeral();
-  const deHoje = hist.filter((x) => chaveDia(new Date(x.fim)) === hoje);
-  const soma = (k) => deHoje.reduce((a, x) => a + (x.cont[k] || 0), 0);
-  const ultimo = hist[0] && hist[0].fim;
-  const proximas = ((CTL.bots && CTL.bots.bots) || []).map((b) => b.proxima_execucao).filter(Boolean).sort();
-  const totEv = (ST.eventos && ST.eventos.totais && ST.eventos.totais.eventos);
-  const raiz = h("div", {});
-  if (redeErro) raiz.append(h("div", { class: "alerta" }, h("b", { text: "Sem conexão" }), "Não consegui falar com o GitHub agora; o que aparece pode estar desatualizado."));
-  if (g.pausado) raiz.append(h("div", { class: "alerta" }, h("b", { text: "Automação pausada" }), "Nenhum bot inicia enquanto a pausa geral estiver ligada. Toque em “Retomar automações” abaixo."));
-  if (!ctlOk) raiz.append(h("div", { class: "aviso-caixa", text: "O Core ainda não publicou o estado (agenda e fila). Ele roda a cada 10 minutos; os status dos bots abaixo já são reais." }));
-  raiz.append(h("div", { class: "kpis g4" }, kpi("Bots cadastrados", ids.length), kpi("Ativos", ids.length - desligados), kpi("Pausados / desligados", g.pausado ? "todos" : desligados),
-    kpi("Executando", cont((e) => e === "rodando")), kpi("Com falha", cont((e) => e === "erro" || e === "semsinal")), kpi("Aguardando", cont((e) => e.startsWith("aguardando"))),
-    kpi("Tarefas na fila", (CTL.resumo && CTL.resumo.fila && CTL.resumo.fila.na_fila) ?? 0), kpi("Dead-letter", (CTL.resumo && CTL.resumo.fila && CTL.resumo.fila.dead_letter) ?? 0)));
-  raiz.append(secao("Captação de hoje (horário de Brasília)", h("div", { class: "kpis g4" },
-    kpi("Captados", soma("captados")), kpi("Registros novos", soma("novos")), kpi("Atualizados", soma("atualizados")), kpi("Duplicados", soma("duplicados"), "eventos"),
-    kpi("Aguardando revisão", REV ? REV.aguardando_revisao : "—", REV ? "score abaixo de 75" : "o Revisor ainda não rodou"), kpi("Eventos no sistema", totEv ?? "—"), kpi("Última execução", ultimo ? dh(ultimo) : "—"), kpi("Próxima (Core)", proximas[0] ? dh(proximas[0]) : "—", proximas[0] ? quando(proximas[0]) : "só horários fixos"))));
-  const duracaoHoje = deHoje.reduce((a, x) => a + Math.max(0, (new Date(x.fim) - new Date(x.inicio)) / 1000), 0);
-  raiz.append(secao("Controles rápidos", h("div", { class: "acoes", style: "margin-top:0" },
-    h("button", { class: "btn prim", onclick: () => comando({ acao: "executar_todos" }, { confirmar: "Executar todos os bots ativos, em sequência? Isso leva horas." }) }, icone("play"), "Executar todos"),
-    g.pausado ? h("button", { class: "btn", onclick: () => comando({ acao: "retomar_tudo" }) }, icone("play"), "Retomar automações")
-      : h("button", { class: "btn", onclick: () => comando({ acao: "pausar_tudo" }, { confirmar: "Pausar TODOS os bots? Os que estão rodando terminam; nenhum novo inicia." }) }, icone("pause"), "Pausar tudo"),
-    h("button", { class: "btn", onclick: () => comando({ acao: "cancelar_fila" }, { confirmar: "Cancelar todas as tarefas em espera? As já iniciadas continuam." }) }, icone("stop"), "Cancelar fila"),
-    h("button", { class: "btn", onclick: () => comando({ acao: "limpar" }, { confirmar: "Remover tarefas antigas (expiradas, canceladas e concluídas há mais de 14 dias)? Tarefas ativas e dead-letter não são tocadas." }) }, "Limpar antigas"),
-    h("button", { class: "btn", onclick: () => atualizar(true) }, icone("refresh"), "Atualizar")),
-    h("p", { class: "dica", text: `Tempo de execução hoje: ${duracao(Math.round(duracaoHoje))}. Atualizado ${quando(new Date(ultimaBusca).toISOString())}.` })));
-  // evolução: execuções reais dos últimos dias (somatório do que cada bot registrou)
-  const dias = {};
-  for (const x of hist) { const d = chaveDia(new Date(x.fim)); dias[d] = (dias[d] || 0) + (x.cont.novos || 0); }
-  const ordenados = Object.entries(dias).sort().slice(-7), max = Math.max(1, ...ordenados.map(([, v]) => v));
-  raiz.append(secao("Evolução (registros novos por dia)", ordenados.length
-    ? h("div", { class: "barras-dia" }, ordenados.map(([d, v]) => h("div", {}, h("span", { text: FMT_DIA.format(new Date(d + "T12:00:00")) }), h("i", { style: `width:${Math.max(2, (v / max) * 100)}%` }), h("b", { style: "color:var(--ink)", text: num(v) }))))
-    : h("div", { class: "lista" }, h("div", { class: "vazio", text: "Ainda sem execuções registradas." })),
-    h("p", { class: "dica", text: "Mostra o que os bots registraram nas últimas execuções (até 12 por bot). A série semanal e mensal completa se forma conforme o Core acumula histórico." })));
-  raiz.append(secao("Atividade recente", h("div", { class: "lista" }, hist.slice(0, 8).length ? hist.slice(0, 8).map((x) =>
-    h("div", {}, h("span", {}, h("b", { text: meta(x.bot).nome }), h("div", { class: "dica", text: `${ROTULO[x.estado] || x.estado}${x.msg ? " — " + x.msg : ""}` })), h("small", { text: dh(x.fim) }))) : h("div", { class: "vazio", text: "Sem atividade registrada ainda." }))));
-  return raiz;
-}
-function telaBots() {
-  const raiz = h("div", {});
-  const precisa = REG.bots.filter((b) => ["erro", "aguardando_credencial", "aguardando_config", "semsinal"].includes(efetivo(ST[b.id])));
-  if (precisa.length) raiz.append(secao("Precisa de você", precisa.map((b) => { const s = ST[b.id], e = efetivo(s);
-    return h("a", { class: "alerta", href: `#/bot/${b.id}`, style: "display:block;text-decoration:none;color:inherit" }, h("b", { text: `${b.nome} — ${ROTULO[e]}` }), (s && s.mensagem) || (e === "semsinal" ? "Parou de dar sinal; talvez tenha sido interrompido." : "")); })));
-  for (const gr of REG.grupos) { const bs = REG.bots.filter((b) => b.grupo === gr); if (bs.length) raiz.append(secao(gr, bs.map(cartao))); }
-  return raiz;
-}
-
-const abertos = new Set();
 function detalhes(chave, titulo, conteudo) {
   const d = h("details", {}, h("summary", { text: titulo }), conteudo);
   if (abertos.has(chave)) d.open = true;
@@ -459,19 +409,11 @@ function telaFila() {
   raiz.append(h("p", { class: "dica", text: "A fila é compartilhada: uma tarefa por bot por vez, prioridade crítica > alta > normal > baixa. Falhas são tentadas de novo com espera crescente (backoff com variação) e, esgotadas as tentativas, vão para a dead-letter, de onde você pode reprocessar." }));
   return raiz;
 }
-function telaMais() {
-  const item = (href, titulo, sub, extra) => h("a", { href, class: extra || "" }, h("span", {}, titulo, h("br"), h("small", { text: sub })), icone("next"));
-  return h("div", { class: "menu-mais" },
-    item("#/dados", "Banco de dados", "O que cada bot já guardou no sistema Turiz"), item("#/eventos", "Eventos", "Eventos captados, fontes e situação"),
-    item("#/historico", "Histórico", "Execuções passadas de todos os bots"), item("#/logs", "Logs", "Registro de cada bot"), item("#/fontes", "Fontes", "Fontes de eventos e adicionar sites"),
-    item("#/custos", "Custos e consumo", "Tempo de execução e limites medidos"), item("#/ajustes", "Configurações", "Conexão, token e regras gerais do Core"),
-    item("#/descobertas", "Descobertas", "Lugares novos achados pelo Geo Scanner"), item("#/agenda-bots", "Agendamento dos bots", "Horários e dependências de cada bot"), item("#/arquitetura", "Arquitetura", `${CAT.bots.length} bots em ${Object.keys(CAT.camadas).length} camadas`), item("#/atualizacao", "Atualização do sistema", ATU.lista[0] ? `App v${ATU.lista[0].versao} · ${dh(ATU.lista[0].quando)}` : "O que já foi enviado ao app Turiz"), item("#/cobertura", "Cobertura geográfica", COB.resumo ? `${COB.resumo.distritos_mapeados} distritos · score médio ${String(COB.resumo.score_medio).replace(".", ",")}` : "Mapa, lacunas e prioridades de coleta"), item("#/revisao", "Revisão", REV ? `${num(REV.aguardando_revisao)} lugares para revisar · score médio ${String(REV.medias.confiabilidade).replace(".", ",")}` : "Score, duplicados e localização"));
-}
 const FAIXA_ROT = { alta: "Alta (90–100)", confiavel: "Confiável (75–89)", necessita_revisao: "Necessita revisão (50–74)", baixa_confianca: "Baixa confiança (25–49)", nao_confirmado: "Não confirmado (0–24)" };
 const FLAG_ROT = { coordenadas_invalidas: "Coordenadas inválidas", fora_da_area: "Fora da área de São Paulo", coordenada_aproximada: "Coordenada aproximada", endereco_incompleto: "Sem rua", sem_numero: "Sem número", sem_bairro: "Sem bairro", sem_cep: "Sem CEP", cep_invalido: "CEP inválido", cep_fora_de_sp: "CEP fora de SP capital" };
 const DUP_ROT = { duplicado_confirmado: "Duplicados confirmados", possivel_duplicado: "Possíveis duplicados", unidade_diferente: "Unidades diferentes (não unidas)" };
 function telaRevisao() {
-  const raiz = h("div", {}, h("a", { class: "voltar", href: "#/mais" }, icone("back"), "Mais"), h("h2", { style: "margin:8px 0", text: "Revisão" }));
+  const raiz = h("div", {});
   if (!REV) return raiz.append(h("div", { class: "aviso-caixa", text: "O Revisor ainda não rodou. Abra Bots → Revisor → Executar agora. Nenhum número aparece antes de haver dados reais." })) || raiz;
   raiz.append(h("div", { class: "kpis g4" }, kpi("Lugares analisados", REV.total), kpi("Publicáveis", REV.publicaveis, "score ≥ " + REV.config.minimo_para_publicar), kpi("Para revisar", REV.aguardando_revisao),
     kpi("Confiabilidade média", String(REV.medias.confiabilidade).replace(".", ","), "de 100"), kpi("Completude média", String(REV.medias.completude).replace(".", ","), "de 100"), kpi("Duplicados ligados", REV.duplicados_relacionados)));
@@ -536,7 +478,7 @@ function mapaSvg(onClick) {
   return svg;
 }
 function telaCobertura() {
-  const raiz = h("div", {}, h("a", { class: "voltar", href: "#/mais" }, icone("back"), "Mais"), h("h2", { style: "margin:8px 0", text: "Cobertura geográfica" }));
+  const raiz = h("div", {});
   if (!COB.carregado) { carregarCobertura(); return raiz.append(h("div", { class: "aviso-caixa", text: COB.erro === "nao-gerado" ? "A análise de cobertura ainda não foi gerada. Abra Bots → Cobertura geográfica → Executar agora." : COB.erro ? "Não consegui carregar a cobertura: " + COB.erro : "Carregando o mapa e os indicadores…" })) || raiz; }
   const r = COB.resumo, ms = COB.metricas.metricas;
   raiz.append(h("p", { class: "dica", style: "margin-top:0", text: r.situacao }));
@@ -598,7 +540,7 @@ async function carregarDescobertas() {
   DESC.carregando = false; desenhar();
 }
 function telaDescobertas() {
-  const raiz = h("div", {}, h("a", { class: "voltar", href: "#/mais" }, icone("back"), "Mais"), h("h2", { style: "margin:8px 0", text: "Descobertas" }));
+  const raiz = h("div", {});
   if (!DESC.carregado) { carregarDescobertas(); return raiz.append(h("div", { class: "aviso-caixa", text: DESC.erro === "nao-gerado" ? "Nenhuma descoberta ainda. Abra Bots → Geo Scanner → Executar agora." : DESC.erro ? "Não consegui carregar: " + DESC.erro : "Carregando…" })) || raiz; }
   const l = DESC.lista, r = COB.resumo;
   const filtradas = l.filter((x) => (!FILTRO_DESC.status || x.status === FILTRO_DESC.status) && (!FILTRO_DESC.zona || x.zona === FILTRO_DESC.zona)).sort((a, b) => b.descoberto_em.localeCompare(a.descoberto_em));
@@ -661,35 +603,94 @@ function atualizarPontinho() {
   const nao = REG.bots.some((b) => mensagensBot(b.id).some((x) => x.t > Math.max(VISTO[b.id] || "", INICIO_CHAT) && x.tipo !== "core" && x.tipo !== "info"));
   pt.hidden = !nao || rota().tela === "chat";
 }
-function telaChat() {
-  const raiz = h("div", { class: "chat-lista" });
-  const bots = REG.bots.map((b) => ({ b, e: efetivo(ST[b.id]), msgs: mensagensBot(b.id) }));
-  const rodando = bots.filter((x) => x.e === "rodando");
-  raiz.append(h("div", { class: "agora" }, h("small", { text: rodando.length ? `Rodando agora (${rodando.length})` : "Nenhum bot rodando agora" }),
-    rodando.length ? h("div", { class: "stories" }, rodando.map(({ b }) => h("a", { href: "#/chat/" + b.id, class: "story" }, h("div", { class: "anel", style: `--p:${ST[b.id].percentual || 0}` }, avatar(b, "rodando")), h("span", { text: b.nome.split(" ")[0] }), h("b", { text: (ST[b.id].percentual || 0) + "%" })))) : null));
-  const todas = bots.flatMap((x) => x.msgs);
-  const ultG = todas.filter((x) => x.tipo !== "info").sort((a, b) => new Date(b.t) - new Date(a.t))[0];
-  const naoLidasG = todas.filter((x) => x.t > Math.max(VISTO.todos || "", INICIO_CHAT) && x.tipo !== "core").length;
-  const linha = (href, av, nome, prev, t, nao, extra) => h("a", { class: "conversa", href }, av, h("div", { class: "corpo" }, h("div", { class: "l1" }, h("b", { text: nome }), h("time", { text: t ? (diaRot(t) === "Hoje" ? hm(t) : diaRot(t)) : "" })), h("div", { class: "l2" }, h("span", { class: "prev " + (extra || ""), text: prev }), nao ? h("i", { class: "nao", text: nao > 99 ? "99+" : String(nao) }) : null)));
-  raiz.append(linha("#/chat/todos", h("div", { class: "avatar av-todos" }, icone("share")), "Todos os bots", ultG ? `${meta(ultG.bot).nome}: ${ultG.txt.split("\n")[0]}` : "Sem atividade registrada ainda", ultG && ultG.t, naoLidasG));
-  const ordem = [...bots].sort((a, b) => (b.e === "rodando") - (a.e === "rodando") || (new Date((b.msgs.at(-1) || {}).t || 0) - new Date((a.msgs.at(-1) || {}).t || 0)));
-  for (const { b, e, msgs } of ordem) {
-    const ult = msgs.filter((x) => x.tipo !== "core").at(-1) || msgs.at(-1), vistoDesde = Math.max(VISTO[b.id] || "", INICIO_CHAT) || "";
-    const nao = msgs.filter((x) => x.t > vistoDesde && x.tipo !== "core" && x.tipo !== "info").length;
-    raiz.append(linha("#/chat/" + b.id, avatar(b, e), b.nome, e === "rodando" ? `✎ ${statusLinha(b)}` : ult ? ult.txt.split("\n")[0] : statusLinha(b), ult && ult.t, nao, e === "rodando" ? "digitando" : e === "erro" ? "erro" : ""));
+/* ---------- Mapeamento de itens (data/mapeamento.json): quanto de cada item já está na base do Turiz ---------- */
+const MAPE = { dados: null };
+const botMape = (id) => (MAPE.dados && MAPE.dados.bots && MAPE.dados.bots[id]) || null;
+const ITEM_ABERTO = new Set();
+const pctTxt = (v) => `${String(v).replace(".", ",")}%`;
+function itemMapeado(chaveBot, it) {
+  const chave = chaveBot + ":" + it.id + (it.chave || ""), nao = it.coletado === false, tem = it.pct != null;
+  const largura = nao ? 0 : tem ? Math.max(it.pct > 0 ? 1.5 : 0, Math.min(100, it.pct)) : 0;
+  return h("details", { class: `item${nao ? " nao-coletado" : ""}`, ...(ITEM_ABERTO.has(chave) ? { open: true } : {}), ontoggle: (e) => { if (e.target.open) ITEM_ABERTO.add(chave); else ITEM_ABERTO.delete(chave); } },
+    h("summary", {}, h("div", { class: "topo-i" }, h("span", { class: "nome", text: it.nome }), h("span", { class: `pct${nao ? " nada" : ""}`, text: nao ? "ainda não coletado" : tem ? pctTxt(it.pct) : num(it.n) })),
+      h("div", { class: "barra", role: "progressbar", "aria-valuemin": 0, "aria-valuemax": 100, "aria-valuenow": tem ? it.pct : 0, "aria-label": it.nome }, h("i", { style: `width:${largura}%` })),
+      h("div", { class: "contagem" }, h("span", { text: nao ? "o bot ainda não busca este item" : it.total != null ? `${num(it.n)} de ${num(it.total)}` : num(it.n) }), h("span", { text: it.zonas ? "por zona ▾" : "" }))),
+    h("div", { class: "miolo" }, it.zonas ? Object.entries(it.zonas).map(([z, v]) => h("div", { class: "zona" }, h("span", { text: z }), h("i", { style: `width:${Math.max(v.pct > 0 ? 1.5 : 0, v.pct)}%` }), h("b", { text: pctTxt(v.pct) }))) : null,
+      it.nota ? h("p", { class: "nota", text: it.nota }) : null, !it.zonas && !it.nota ? h("p", { class: "nota", text: "Sem detalhe por zona para este item." }) : null));
+}
+const NOME_CHAVE_BOT = (id) => meta(id).nome;
+
+/* ---------- Início ---------- */
+function telaGeral() {
+  const ids = REG.bots.map((b) => b.id), g = global(), raiz = h("div", {}), hist = historicoGeral();
+  const rodando = REG.bots.filter((b) => efetivo(ST[b.id]) === "rodando");
+  const problemas = REG.bots.filter((b) => ["erro", "semsinal"].includes(efetivo(ST[b.id])));
+  const espera = REG.bots.filter((b) => efetivo(ST[b.id]).startsWith("aguardando"));
+  const base = MAPE.dados && MAPE.dados.base;
+  if (redeErro) raiz.append(h("div", { class: "alerta" }, h("b", { text: "Sem conexão" }), "Não consegui falar com o GitHub agora; o que aparece pode estar desatualizado."));
+  if (g.pausado) raiz.append(h("div", { class: "alerta" }, h("b", { text: "Automação pausada" }), "Nenhum bot inicia enquanto a pausa geral estiver ligada. Retome em Sistema."));
+  raiz.append(h("div", { class: "destaque" },
+    h("div", {}, h("b", {}, base ? String(base.pct_medio).replace(".", ",") : "—", h("em", { text: "%" })), h("span", { text: "da base mapeada" })),
+    h("div", {}, h("b", { text: MAPE.dados ? num(MAPE.dados.total_lugares) : "—" }), h("span", { text: "lugares" })),
+    h("div", {}, h("b", { text: MAPE.dados ? num(MAPE.dados.total_eventos) : (ST.eventos && ST.eventos.totais && ST.eventos.totais.eventos) || "—" }), h("span", { text: "eventos" }))));
+  if (base) raiz.append(h("p", { class: "dica", text: `Média de ${base.itens.length} itens-chave de cada lugar (endereço, telefone, site, horário, imagem, cardápio, Instagram, culinária e coordenada precisa).` }));
+  raiz.append(secao("Agora", rodando.length ? h("div", {}, rodando.map((b) => { const s = ST[b.id]; return h("a", { class: "agora-linha est-rodando", href: "#/chat/" + b.id },
+      h("div", { class: "l1" }, h("b", { text: b.nome }), h("span", { class: "chip run", text: `${s.percentual || 0}%` })), barra(s.percentual || 0), h("div", { class: "q", text: s.atual || s.etapa || "Trabalhando…" })); }))
+    : h("div", { class: "vazio", text: ((CTL.bots && CTL.bots.bots) || []).map((x) => x.proxima_execucao).filter(Boolean).sort()[0] ? `Nenhum bot rodando. Próxima execução do Core: ${dh(((CTL.bots && CTL.bots.bots) || []).map((x) => x.proxima_execucao).filter(Boolean).sort()[0])}.` : "Nenhum bot rodando agora." })));
+  const atencao = [...problemas.map((b) => [b, "terminou com erro ou ficou sem sinal", "err"]), ...espera.map((b) => [b, (ST[b.id] && ST[b.id].mensagem) || "aguardando uma chave ou ajuste", "warn"])];
+  raiz.append(secao("Atenção", atencao.length ? h("div", { class: "lista" }, atencao.map(([b, msg, tom]) => h("a", { href: "#/chat/" + b.id }, h("span", {}, h("b", { text: b.nome }), h("small", { style: "display:block", text: msg })), chip(tom === "err" ? "Erro" : "Aguardando", tom))))
+    : h("div", { class: "vazio", text: "Tudo certo: nenhum bot com erro ou esperando algo seu." })));
+  if (base) {
+    const falta = [...base.itens].filter((i) => i.pct != null).sort((a, b) => a.pct - b.pct).slice(0, 5);
+    raiz.append(secao("O que mais falta mapear", h("div", {}, falta.map((i) => h("a", { class: "falta-linha", href: "#/chat/" + i.bot }, h("div", { class: "topo-i", style: "display:flex;justify-content:space-between;gap:10px" }, h("b", { text: i.nome }), h("b", { text: pctTxt(i.pct) })), h("div", { class: "barra", style: "height:5px" }, h("i", { style: `width:${Math.max(1.5, i.pct)}%;background:var(--acc)` })), h("small", { text: `${num(i.n)} de ${num(i.total)} · bot ${meta(i.bot).nome}` })))), h("p", { class: "dica", text: "Os itens com menor cobertura entre os que os bots já coletam." })));
   }
-  raiz.append(h("p", { class: "dica", style: "padding:10px 16px", text: "Cada bot tem uma conversa com o que ele registrou. As mensagens vêm dos status e do Core; nada é inventado. Atualiza sozinho a cada poucos segundos." }));
+  raiz.append(secao("Últimas atividades", h("div", { class: "lista" }, hist.slice(0, 6).length ? hist.slice(0, 6).map((x) => h("a", { href: "#/chat/" + x.bot }, h("span", {}, h("b", { text: meta(x.bot).nome }), h("small", { style: "display:block", text: `${ROTULO[x.estado] || x.estado}${x.msg ? " — " + x.msg : ""}` })), h("small", { text: dh(x.fim) }))) : [h("div", { class: "vazio", text: "Ainda sem execuções registradas." })])));
+  const u = ATU.lista && ATU.lista[0];
+  raiz.append(secao("App Turiz", u ? h("a", { class: "agora-linha", href: "#/atualizacao" }, h("div", { class: "l1" }, h("b", { text: `Versão ${u.versao} publicada` }), h("small", { text: dh(u.quando) })), h("div", { class: "q", text: `${num(u.totais.lugares)} lugares · ${num(u.totais.eventos)} eventos · atualização diária sem aprovação` })) : h("div", { class: "vazio", text: "Sem envios registrados ainda." })));
+  return raiz;
+}
+
+/* ---------- Bots: uma conversa por bot ---------- */
+function resumoItens(b) {
+  const m = botMape(b.id); if (!m) return null;
+  const col = m.itens.filter((i) => i.coletado && i.pct != null).slice(0, 2), nao = m.itens.filter((i) => i.coletado === false).length;
+  const partes = col.map((i) => `${i.nome} ${pctTxt(i.pct)}`);
+  if (nao) partes.push(`${nao} ainda não ${nao === 1 ? "coletado" : "coletados"}`);
+  return partes.join(" · ") || null;
+}
+function telaBots() {
+  const raiz = h("div", {}), vistoDe = (id) => Math.max(VISTO[id] || "", INICIO_CHAT) || "";
+  const todos = REG.bots.flatMap((b) => mensagensBot(b.id));
+  const ultG = todos.filter((x) => x.tipo !== "info" && x.tipo !== "core").sort((a, c) => new Date(c.t) - new Date(a.t))[0];
+  raiz.append(h("div", { class: "lista" }, h("a", { href: "#/chat/todos" }, h("span", {}, h("b", { text: "Atividade de todos os bots" }), h("small", { style: "display:block", text: ultG ? `${meta(ultG.bot).nome}: ${ultG.txt.split("\n")[0]}` : "Sem atividade registrada ainda" })), h("small", { text: ultG ? hm(ultG.t) : "" }))));
+  for (const grupo of REG.grupos) {
+    const bs = REG.bots.filter((b) => b.grupo === grupo); if (!bs.length) continue;
+    raiz.append(h("div", { class: "grupo-t", text: grupo }));
+    for (const b of bs.sort((a, c) => (efetivo(ST[c.id]) === "rodando") - (efetivo(ST[a.id]) === "rodando"))) {
+      const e = efetivo(ST[b.id]), msgs = mensagensBot(b.id), nao = msgs.filter((x) => x.t > vistoDe(b.id) && !["core", "info"].includes(x.tipo)).length, m = botMape(b.id), ult = msgs.filter((x) => x.tipo !== "core").at(-1);
+      raiz.append(h("a", { class: "bot-linha", href: "#/chat/" + b.id }, h("span", { class: `sdot ${e}`, title: ROTULO[e] || e }),
+        h("div", { class: "corpo" }, h("div", { class: "l1" }, h("b", { text: b.nome }), h("span", { class: "t", text: e === "rodando" ? `rodando ${ST[b.id].percentual || 0}%` : ult ? hm(ult.t) && (diaRot(ult.t) === "Hoje" ? hm(ult.t) : diaRot(ult.t)) : (ROTULO[e] || "").toLowerCase() })),
+          h("div", { class: `prev${e === "rodando" ? " vivo" : ""}`, text: e === "rodando" ? (ST[b.id].atual || ST[b.id].etapa || "Trabalhando…") : resumoItens(b) || statusLinha(b) }),
+          m && m.pct_medio != null ? h("div", { class: "mini-barra", "aria-hidden": "true" }, h("i", { style: `width:${Math.max(1.5, m.pct_medio)}%` })) : null),
+        nao ? h("i", { class: "nao", text: nao > 99 ? "99+" : String(nao) }) : null));
+    }
+  }
+  raiz.append(h("p", { class: "dica", text: "A barra de cada bot mostra a média dos itens que ele já mapeou na base. Toque para ver cada item, o que ele está fazendo e o histórico." }));
   return raiz;
 }
 function telaChatBot(id) {
-  const todos = id === "todos", b = todos ? { id, nome: "Todos os bots", icone: "share" } : REG.bots.find((x) => x.id === id);
+  const todos = id === "todos", b = todos ? { id, nome: "Todos os bots", icone: "share", descricao: "Tudo o que os bots registraram, em ordem de horário." } : REG.bots.find((x) => x.id === id);
   if (!b) return h("div", { class: "vazio", text: "Conversa não encontrada." });
-  const s = ST[id], e = todos ? (REG.bots.some((x) => efetivo(ST[x.id]) === "rodando") ? "rodando" : "ocioso") : efetivo(s);
-  const msgs = todos ? REG.bots.flatMap((x) => mensagensBot(x.id)).filter((x) => x.tipo !== "core" && x.tipo !== "info").sort((a, c) => new Date(a.t) - new Date(c.t)).slice(-150) : mensagensBot(id);
-  const sub = todos ? `${REG.bots.filter((x) => efetivo(ST[x.id]) === "rodando").length} rodando agora` : statusLinha(b);
+  const s = ST[id], e = todos ? (REG.bots.some((x) => efetivo(ST[x.id]) === "rodando") ? "rodando" : "ocioso") : efetivo(s), m = todos ? null : botMape(id);
+  const msgs = todos ? REG.bots.flatMap((x) => mensagensBot(x.id)).filter((x) => x.tipo !== "core" && x.tipo !== "info").sort((a, c) => new Date(a.t) - new Date(c.t)).slice(-150) : mensagensBot(id).slice(-40);
   const raiz = h("div", { class: "chat" });
-  raiz.append(h("div", { class: "chat-cab" }, h("a", { class: "volta", href: "#/chat", "aria-label": "Voltar às conversas" }, icone("back")), todos ? h("div", { class: "avatar av-todos pq" }, icone("share")) : h("div", { class: `avatar pq av-${e}` }, icone(b.icone)),
-    h("div", { class: "quem" }, h("b", { text: b.nome }), h("small", { class: e === "rodando" ? "digitando" : "", text: sub })), todos ? null : h("a", { class: "icone-btn", href: "#/bot/" + id, "aria-label": "Detalhes e configuração" }, icone("next"))));
+  raiz.append(h("div", { class: "chat-cab" }, h("a", { class: "volta", href: "#/bots", "aria-label": "Voltar aos bots" }, icone("back")),
+    h("div", { class: "quem" }, h("h1", { text: b.nome }), h("small", { class: e === "rodando" ? "digitando" : "" }, h("span", { class: `sdot ${e}` }), todos ? `${REG.bots.filter((x) => efetivo(ST[x.id]) === "rodando").length} rodando agora` : statusLinha(b))),
+    todos ? null : h("a", { class: "icone-btn", href: "#/bot/" + id, "aria-label": "Configurar este bot" }, icone("next"))));
+  raiz.append(h("p", { class: "desc-bot", text: b.descricao }));
+  if (m) raiz.append(secao("Itens mapeados", h("div", { class: "resumo-itens" }, h("b", { text: m.pct_medio != null ? pctTxt(m.pct_medio) : "—" }), h("span", { text: `média dos itens que este bot coleta · ${m.itens.length} itens` })), h("div", {}, m.itens.map((it) => itemMapeado(id, it))),
+    h("p", { class: "dica", text: "Cada item mostra quantos dos lugares do Turiz já têm aquela informação. Toque para ver por zona da cidade. Atualizado " + (MAPE.dados ? dh(MAPE.dados.gerado_em) : "—") + "." })));
+  else if (!todos) raiz.append(secao("Itens mapeados", h("div", { class: "vazio", text: MAPE.dados ? "Este bot ainda não tem itens medidos." : "O mapeamento ainda não foi gerado. Rode o bot Mapeamento de itens." })));
   const fio = h("div", { class: "fio" });
   let dia = "", ultimoBot = "";
   if (!msgs.length) fio.append(h("div", { class: "sistema", text: "Nenhuma mensagem ainda. Quando este bot rodar, tudo aparece aqui." }));
@@ -697,18 +698,14 @@ function telaChatBot(id) {
     const d = diaRot(x.t);
     if (d !== dia) { fio.append(h("div", { class: "dia" }, h("span", { text: d }))); dia = d; ultimoBot = ""; }
     if (x.tipo === "core") { fio.append(h("div", { class: "sistema" }, h("span", { text: `${hm(x.t)} · ${x.txt}` }))); continue; }
-    const cab = todos && x.bot !== ultimoBot ? h("div", { class: "de", text: meta(x.bot).nome }) : null;
-    ultimoBot = x.bot;
+    const cab = todos && x.bot !== ultimoBot ? h("div", { class: "de", text: meta(x.bot).nome }) : null; ultimoBot = x.bot;
     fio.append(h("div", { class: `bolha ${x.tipo}` }, cab, h("div", { class: "txt", text: x.txt }), x.link ? h("a", { href: x.link, target: "_blank", rel: "noopener", class: "lk", text: "abrir execução no GitHub" }) : null, h("time", { text: hm(x.t) })));
   }
-  if (!todos && s && e === "rodando") {
-    fio.append(h("div", { class: "bolha cartao est-rodando" }, h("div", { class: "de", text: "Ao vivo" }), h("div", { class: "txt", text: s.atual || s.etapa || "Trabalhando…" }), barra(s.percentual || 0),
-      h("div", { class: "pct" }, h("b", { text: `${s.percentual || 0}%` }), s.total ? h("span", { text: ` · ${num(s.feitos)} de ${num(s.total)}` }) : null), minis(s.contagem), h("div", { class: "digitando-ponto", "aria-hidden": "true" }, h("i"), h("i"), h("i"))));
-  } else if (!todos && e === "erro" && s) {
-    fio.append(h("div", { class: "bolha erro" }, h("div", { class: "txt", text: s.mensagem || "O bot terminou com erro." }), h("time", { text: hm(s.finalizado_em || s.atualizado_em) })));
-  }
+  if (!todos && s && e === "rodando") fio.append(h("div", { class: "bolha cartao est-rodando" }, h("div", { class: "de", text: "Ao vivo" }), h("div", { class: "txt", text: s.atual || s.etapa || "Trabalhando…" }), barra(s.percentual || 0),
+    h("div", { class: "pct" }, h("b", { text: `${s.percentual || 0}%` }), s.total ? h("span", { text: ` · ${num(s.feitos)} de ${num(s.total)}` }) : null), minis(s.contagem), h("div", { class: "digitando-ponto", "aria-hidden": "true" }, h("i"), h("i"), h("i"))));
+  else if (!todos && e === "erro" && s) fio.append(h("div", { class: "bolha erro" }, h("div", { class: "txt", text: s.mensagem || "O bot terminou com erro." }), h("time", { text: hm(s.finalizado_em || s.atualizado_em) })));
   fio.append(h("div", { id: "chat-fim" }));
-  raiz.append(fio);
+  raiz.append(secao(todos ? "Atividade" : "Atividade", fio));
   if (!todos) {
     const c = conf(id), g = global();
     raiz.append(h("div", { class: "chat-acoes" },
@@ -718,6 +715,37 @@ function telaChatBot(id) {
   }
   marcarVisto(id);
   return raiz;
+}
+
+/* ---------- Base: o que o Turiz já sabe ---------- */
+const SUB_BASE = [["base", "Mapeamento"], ["cobertura", "Cobertura"], ["descobertas", "Descobertas"], ["revisao", "Revisão"]];
+const subnavBase = (ativa) => h("nav", { class: "subnav", "aria-label": "Base do Turiz" }, SUB_BASE.map(([k, t]) => h("a", { href: k === "base" ? "#/base" : "#/" + k, "aria-current": k === ativa ? "page" : "false", text: t })));
+function telaBase() {
+  const raiz = h("div", {}), d = MAPE.dados;
+  if (!d) return raiz.append(h("div", { class: "aviso-caixa", text: "O mapeamento ainda não foi gerado. Abra Bots → Mapeamento de itens → Executar." })) || raiz;
+  raiz.append(h("div", { class: "resumo-itens" }, h("b", { text: pctTxt(d.base.pct_medio) }), h("span", { text: `mapeado · ${num(d.total_lugares)} lugares · ${d.itens_coletados} de ${d.itens_total} itens já são coletados` })));
+  raiz.append(secao("Itens-chave de cada lugar", h("div", {}, d.base.itens.map((i) => itemMapeado("base", { ...i, id: i.chave, coletado: true }))), h("p", { class: "dica", text: "É o que o app mostra de cada lugar. Toque em um item para ver a cobertura por zona da cidade." })));
+  for (const grupo of REG.grupos) {
+    const bs = REG.bots.filter((b) => b.grupo === grupo && botMape(b.id)); if (!bs.length) continue;
+    raiz.append(secao(grupo, h("div", { class: "lista" }, bs.map((b) => { const m = botMape(b.id), col = m.itens.filter((i) => i.coletado).length;
+      return h("a", { href: "#/chat/" + b.id }, h("span", {}, h("b", { text: b.nome }), h("small", { style: "display:block", text: `${m.itens.length} itens${col < m.itens.length ? ` · ${m.itens.length - col} ainda não coletados` : ""}` })), h("b", { text: m.pct_medio != null ? pctTxt(m.pct_medio) : "—" })); }))));
+  }
+  return raiz;
+}
+
+/* ---------- Sistema ---------- */
+function telaMais() {
+  const g = global(), item = (href, t, sub) => h("a", { href }, h("span", {}, t, sub ? h("small", { text: sub }) : null), icone("next"));
+  const acao = (t, sub, fn) => h("button", { onclick: fn }, h("span", {}, t, h("small", { text: sub })), icone("next"));
+  return h("div", { class: "menu-mais" },
+    h("div", { class: "grupo", text: "Operação" }), item("#/fila", "Fila de tarefas", "Tarefas em espera, em andamento e dead-letter"), item("#/agenda-bots", "Agendamento dos bots", "Horários e dependências de cada bot"), item("#/historico", "Histórico", "Execuções recentes de todos os bots"), item("#/logs", "Logs", "Registro detalhado por bot"),
+    h("div", { class: "grupo", text: "Sistema" }), item("#/arquitetura", "Arquitetura", `${CAT.bots.length} bots em ${Object.keys(CAT.camadas).length} camadas e ${CAT.motores.length} motores`), item("#/atualizacao", "Atualização do app", ATU.lista[0] ? `Versão ${ATU.lista[0].versao} · ${dh(ATU.lista[0].quando)}` : "O que já foi enviado ao app Turiz"), item("#/fontes", "Fontes", "Sites de eventos e fontes de dados"), item("#/custos", "Custos e consumo", "Tempo de execução e limites medidos"), item("#/dados", "Banco de dados", "Arquivos de dados do sistema"),
+    h("div", { class: "grupo", text: "Controles" }),
+    g.pausado ? acao("Retomar automações", "A pausa geral está ligada", () => comando({ acao: "retomar_tudo" })) : acao("Pausar tudo", "Nenhum bot novo inicia até retomar", () => comando({ acao: "pausar_tudo" }, { confirmar: "Pausar TODOS os bots? Os que estão rodando terminam; nenhum novo inicia." })),
+    acao("Executar todos os bots", "Em sequência; leva horas", () => comando({ acao: "executar_todos" }, { confirmar: "Executar todos os bots ativos, em sequência? Isso leva horas." })),
+    acao("Cancelar a fila", "Tarefas em espera; as iniciadas continuam", () => comando({ acao: "cancelar_fila" }, { confirmar: "Cancelar todas as tarefas em espera? As já iniciadas continuam." })),
+    acao("Limpar tarefas antigas", "Expiradas, canceladas e concluídas há mais de 14 dias", () => comando({ acao: "limpar" }, { confirmar: "Remover tarefas antigas? Tarefas ativas e dead-letter não são removidas." })),
+    h("div", { class: "grupo", text: "Preferências" }), acao("Tema", TEMA === "claro" ? "Claro (toque para o escuro)" : "Escuro (toque para o claro)", alternarTema), item("#/ajustes", "Configurações", "Conexão com o GitHub, token e regras gerais"));
 }
 
 /* ---------- Atualização do sistema: o que já foi enviado ao app Turiz e o que ainda não entra ---------- */
@@ -730,7 +758,7 @@ async function carregarAtualizacao() {
 }
 const ROT_TOT = { lugares: "Lugares", eventos: "Eventos", lugares_com_imagem: "Com imagem", lugares_com_rede: "Com rede social", lugares_com_cardapio: "Com cardápio" };
 function telaAtualizacao() {
-  const raiz = h("div", {}, h("a", { class: "voltar", href: "#/mais" }, icone("back"), "Mais"), h("h2", { style: "margin:8px 0", text: "Atualização do sistema" }));
+  const raiz = h("div", {});
   if (!ATU.carregado) { carregarAtualizacao(); return raiz.append(h("div", { class: "aviso-caixa", text: ATU.erro ? "Não consegui carregar: " + ATU.erro : "Carregando…" })) || raiz; }
   const l = ATU.lista, u = l[0];
   if (!u) return raiz.append(h("div", { class: "vazio", text: "Nenhuma atualização do app registrada ainda." })) || raiz;
@@ -753,9 +781,9 @@ function telaAtualizacao() {
 const CAT = (typeof window !== "undefined" && window.CATALOGO_BOTS) || { camadas: {}, bots: [], motores: [] };
 const EST_ROT = { existente: "Existe", parcial: "Em parte", planejado: "Planejado", bloqueado: "Bloqueado" };
 function telaArquitetura() {
-  const raiz = h("div", { class: "arq" }, h("a", { class: "voltar", href: "#/mais" }, icone("back"), "Mais"));
+  const raiz = h("div", { class: "arq" }, h("a", { class: "voltar", href: "#/mais" }, icone("back"), "Sistema"));
   const cont = { existente: 0, parcial: 0, planejado: 0, bloqueado: 0 }; CAT.bots.forEach((b) => cont[b.estado]++);
-  raiz.append(h("div", { class: "arq-topo" }, h("h2", { text: "Arquitetura de inteligência" }), h("p", { class: "dica", text: "Descobrir. Validar. Recomendar." })));
+  
   raiz.append(h("div", { class: "kpis g4" }, kpi("Bots na arquitetura", CAT.bots.length), kpi("Existem", cont.existente, "rodam hoje"), kpi("Em parte", cont.parcial, "parte já existe"), kpi("Planejados", cont.planejado), kpi("Bloqueados", cont.bloqueado, "privacidade"), kpi("Motores", CAT.motores.length, "compartilhados")));
   const fluxo = (t, sub) => h("div", { class: "arq-no" }, h("i", { class: "ponto" }), h("div", {}, h("b", { text: t }), h("small", { text: sub })));
   raiz.append(secao("Como a informação anda", h("div", { class: "arq-fluxo" }, fluxo("Fontes", "OpenStreetMap · Receita (dados abertos) · sites · eventos · Google (com chave)"), h("div", { class: "seta", "aria-hidden": "true", text: "↓" }),
@@ -782,7 +810,7 @@ function telaArquitetura() {
 function telaEmBreve(nome) {
   const t = { descobertas: ["Descobertas", "Aqui aparecerão os estabelecimentos e perfis novos achados pelos scanners (Instagram, Geo, Web e Social), com a origem e a cobertura por região e categoria."],
   }[nome] || ["Em breve", ""];
-  return h("div", {}, h("a", { class: "voltar", href: "#/mais" }, icone("back"), "Mais"), h("h2", { style: "margin:8px 0", text: t[0] }), h("div", { class: "aviso-caixa", text: t[1] + " Esta etapa ainda não foi construída; nenhum número é mostrado até haver dados reais." }));
+  return h("div", {}, h("div", { class: "aviso-caixa", text: t[1] + " Esta etapa ainda não foi construída; nenhum número é mostrado até haver dados reais." }));
 }
 function telaDados() {
   const raiz = h("div", {}, secao("O que cada bot já guardou no sistema", null));
@@ -801,7 +829,7 @@ function telaDados() {
 }
 function telaEventos() {
   const s = ST.eventos;
-  const raiz = h("div", {}, h("a", { class: "voltar", href: "#/mais" }, icone("back"), "Mais"));
+  const raiz = h("div", {}, h("a", { class: "voltar", href: "#/mais" }, icone("back"), "Sistema"));
   if (!s) return raiz.appendChild(h("div", { class: "aviso-caixa", text: "O bot de eventos ainda não rodou." })) && raiz;
   raiz.append(h("div", { class: "kpis g4" }, kpi("Eventos no sistema", (s.totais || {}).eventos), kpi("Fontes", (s.totais || {}).fontes), kpi("Captados (última)", (s.contagem || {}).captados), kpi("Novos", (s.contagem || {}).novos)));
   raiz.append(secao("Fontes e situação", h("div", { class: "lista" }, (s.fontes || []).map((f) => h("div", {}, h("span", {}, h("b", { text: f.nome }), f.mensagem ? h("div", { class: "dica", text: f.mensagem }) : null, f.novos != null ? h("div", { class: "dica", text: `${num(f.coletados)} coletados · ${num(f.novos)} novos` }) : null), h("small", { text: f.estado }))))));
@@ -812,7 +840,7 @@ function telaEventos() {
 function telaHistorico() {
   const hist = historicoGeral().slice(0, 60);
   const fin = tarefas().filter((t) => ["concluida", "concluida_parcial", "falhou", "cancelada", "expirada"].includes(t.estado)).sort((a, b) => ((b.finalizada_em || "") > (a.finalizada_em || "") ? 1 : -1)).slice(0, 20);
-  return h("div", {}, h("a", { class: "voltar", href: "#/mais" }, icone("back"), "Mais"),
+  return h("div", {}, h("a", { class: "voltar", href: "#/mais" }, icone("back"), "Sistema"),
     fin.length ? secao("Tarefas do Core", fin.map((t) => linhaTarefa(t, false))) : null,
     secao("Execuções dos bots", h("div", { class: "lista" }, hist.length ? hist.map((x) => { const l = seguro(x.run_url);
       return h("div", {}, h("span", {}, h("b", { text: meta(x.bot).nome }), h("div", { class: "dica", text: `${ROTULO[x.estado] || x.estado} · ${duracao(Math.max(0, Math.round((new Date(x.fim) - new Date(x.inicio)) / 1000)))}${x.cont.novos ? ` · ${x.cont.novos} novos` : ""}${x.msg ? " — " + x.msg : ""}` })), l ? h("a", { href: l, target: "_blank", rel: "noopener", text: dh(x.fim) }) : h("small", { text: dh(x.fim) })); })
@@ -822,13 +850,13 @@ function telaLogs(id) {
   const sel = h("select", { onchange: (e) => { location.hash = `#/logs/${e.target.value}`; } }, ...REG.bots.map((b) => h("option", { value: b.id, text: b.nome, ...(b.id === (id || "osm") ? { selected: true } : {}) })));
   const alvo = id || "osm", s = ST[alvo];
   const t = tarefas().filter((x) => x.bot === alvo).slice(-5).flatMap((x) => (x.logs || []).map((l) => `[tarefa ${x.id}] ${l}`));
-  return h("div", {}, h("a", { class: "voltar", href: "#/mais" }, icone("back"), "Mais"), h("label", { text: "Bot" }), sel,
+  return h("div", {}, h("a", { class: "voltar", href: "#/mais" }, icone("back"), "Sistema"), h("label", { text: "Bot" }), sel,
     secao("Registro da última execução", h("div", { class: "log", text: s && s.log && s.log.length ? s.log.map((l) => `${hora(l.t)}  ${l.txt}`).join("\n") : "Sem registro ainda." })),
     t.length ? secao("Registro das tarefas do Core", h("div", { class: "log", text: t.join("\n") })) : null);
 }
 function telaFontes() {
   const s = ST.eventos;
-  return h("div", {}, h("a", { class: "voltar", href: "#/mais" }, icone("back"), "Mais"),
+  return h("div", {}, h("a", { class: "voltar", href: "#/mais" }, icone("back"), "Sistema"),
     secao("Fontes de eventos", h("div", { class: "lista" }, s && s.fontes && s.fontes.length ? s.fontes.map((f) => h("div", {}, h("span", {}, h("b", { text: f.nome }), f.mensagem ? h("div", { class: "dica", text: f.mensagem }) : null), h("small", { text: f.estado }))) : h("div", { class: "vazio", text: "Sem fontes registradas ainda." }))),
     h("h2", { style: "margin:24px 0 4px", text: "Adicionar site de eventos" }), formFonte());
 }
@@ -837,7 +865,7 @@ function telaCustos() {
   for (const x of hist) { const d = Math.max(0, (new Date(x.fim) - new Date(x.inicio)) / 1000); por[x.bot] = por[x.bot] || { n: 0, s: 0 }; por[x.bot].n++; por[x.bot].s += d; }
   const linhas = Object.entries(por).sort((a, b) => b[1].s - a[1].s);
   const total = linhas.reduce((a, [, v]) => a + v.s, 0);
-  return h("div", {}, h("a", { class: "voltar", href: "#/mais" }, icone("back"), "Mais"),
+  return h("div", {}, h("a", { class: "voltar", href: "#/mais" }, icone("back"), "Sistema"),
     h("div", { class: "kpis g4" }, kpi("Tempo nas últimas execuções", duracao(Math.round(total))), kpi("Execuções registradas", hist.length), kpi("Custo em dinheiro", "R$ 0", "GitHub Actions é grátis em repositório público"), kpi("Chaves pagas", "0", "Google/Ticketmaster aguardando chave")),
     secao("Tempo de execução por bot", h("div", { class: "lista" }, linhas.length ? linhas.map(([id, v]) => h("div", {}, h("span", {}, h("b", { text: meta(id).nome }), h("div", { class: "dica", text: `${v.n} execuções · média ${duracao(Math.round(v.s / v.n))}` })), h("small", { text: duracao(Math.round(v.s)) }))) : h("div", { class: "vazio", text: "Sem execuções registradas." }))),
     h("p", { class: "dica", text: "Mostra o que foi medido de verdade. Consumo de cotas de APIs pagas será medido quando as chaves existirem." }));
@@ -887,7 +915,7 @@ function telaAjustes() {
   const tok = h("input", { id: "f-tok", type: "password", value: cfg.token, placeholder: "github_pat_…", autocomplete: "off", spellcheck: "false" });
   const g = global();
   const conc = h("input", { type: "number", min: 1, max: 4, value: g.max_concorrencia || 1 }), ttl = h("input", { type: "number", min: 1, max: 168, value: g.ttl_espera_horas || 24 }), ret = h("input", { type: "number", min: 1, max: 90, value: g.retencao_dias || 14 });
-  return h("div", {}, h("a", { class: "voltar", href: "#/mais" }, icone("back"), "Mais"), h("h2", { style: "margin-bottom:4px", text: "Conexão com o GitHub" }),
+  return h("div", {}, h("a", { class: "voltar", href: "#/mais" }, icone("back"), "Sistema"), h("h2", { style: "margin-bottom:4px", text: "Conexão com o GitHub" }),
     h("label", { for: "f-repo", text: "Repositório" }), repo, h("label", { for: "f-tok", text: "Token do GitHub (opcional)" }), tok,
     h("p", { class: "dica", text: "Sem token você só acompanha. Com token também comanda os bots (executar, pausar, agendar, cancelar). Crie em GitHub → Settings → Developer settings → Fine-grained tokens, só para este repositório, com Actions: leitura e escrita (e Contents: leitura e escrita só se for adicionar sites de eventos). Fica guardado só neste aparelho." }),
     h("div", { class: "acoes" },
@@ -902,24 +930,36 @@ function telaAjustes() {
 }
 
 /* ---------- rotas ---------- */
-const rota = () => { const p = location.hash.replace(/^#\/?/, "").split("/"); return { tela: p[0] || "geral", id: p[1] }; };
-const TITULOS = { geral: "Visão geral", bots: "Bots", agenda: "Agenda", "agenda-bots": "Agendamento dos bots", fila: "Fila de tarefas", mais: "Mais", dados: "Banco de dados", eventos: "Eventos", historico: "Histórico", logs: "Logs", fontes: "Fontes", custos: "Custos e consumo", ajustes: "Configurações", revisao: "Revisão", arquitetura: "Arquitetura", atualizacao: "Atualização do sistema", chat: "Conversas", cobertura: "Cobertura geográfica", descobertas: "Descobertas", "em-breve": "Em breve" };
 const ChatEstado = { id: null, colado: true };
+const rota = () => { const p = location.hash.replace(/^#\/?/, "").split("/"); return { tela: p[0] || "geral", id: p[1] }; };
+const PAGINAS = {
+  geral: ["Início", "Central de inteligência gastronômica de São Paulo"], bots: ["Bots", "Cada bot é uma conversa. Toque para ver o que ele mapeou e o que está fazendo."], chat: ["Bots", "Cada bot é uma conversa. Toque para ver o que ele mapeou e o que está fazendo."],
+  agenda: ["Calendário", "Eventos, feriados e movimento esperado"], base: ["Base", "O que o Turiz já sabe sobre os lugares"], cobertura: ["Base", "O que o Turiz já sabe sobre os lugares"], descobertas: ["Base", "O que o Turiz já sabe sobre os lugares"], revisao: ["Base", "O que o Turiz já sabe sobre os lugares"],
+  mais: ["Sistema", "Operação, controles e preferências"], fila: ["Fila de tarefas", "Tarefas em espera, em andamento e dead-letter"], "agenda-bots": ["Agendamento dos bots", "Horários em Brasília e dependências"], historico: ["Histórico", "Execuções recentes"], logs: ["Logs", "Registro detalhado por bot"],
+  fontes: ["Fontes", "Sites de eventos e fontes de dados"], custos: ["Custos e consumo", "O que foi medido de verdade"], dados: ["Banco de dados", "Arquivos de dados do sistema"], eventos: ["Eventos", "Fontes e eventos captados"], ajustes: ["Configurações", "Conexão e regras gerais"],
+  atualizacao: ["Atualização do app", "O que já foi enviado ao app Turiz"], arquitetura: ["Arquitetura", "Descobrir. Validar. Recomendar."] };
+const ABA = { geral: "geral", bots: "bots", chat: "bots", bot: "bots", logs: "bots", agenda: "agenda", base: "base", cobertura: "base", descobertas: "base", revisao: "base" };
+const SEM_CABECALHO = (r) => (r.tela === "chat" && r.id) || r.tela === "bot" || (r.tela === "cobertura" && r.id) || r.tela === "em-breve";
 function desenhar() {
   const r = rota();
-  ChatEstado.colado = window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 140;
-  const aba = { bot: "bots", dados: "mais", eventos: "mais", historico: "mais", logs: "mais", fontes: "mais", custos: "mais", ajustes: "mais", "em-breve": "mais", revisao: "mais", cobertura: "mais", descobertas: "mais", atualizacao: "mais", arquitetura: "mais", "agenda-bots": "mais" }[r.tela] || r.tela;
-  document.querySelectorAll(".abas a").forEach((a) => a.setAttribute("aria-current", a.dataset.tela === aba ? "page" : "false"));
+  document.querySelectorAll(".abas a").forEach((a) => a.setAttribute("aria-current", a.dataset.tela === (ABA[r.tela] || "mais") ? "page" : "false"));
   const caixa = document.getElementById("log-caixa"), colado = caixa && caixa.scrollTop + caixa.clientHeight >= caixa.scrollHeight - 8, y = window.scrollY;
-  const telas = { "agenda-bots": telaAgendaBots, arquitetura: telaArquitetura, atualizacao: telaAtualizacao, chat: telaChat, descobertas: telaDescobertas, cobertura: telaCobertura, revisao: telaRevisao, geral: telaGeral, bots: telaBots, agenda: telaAgenda, fila: telaFila, mais: telaMais, dados: telaDados, eventos: telaEventos, historico: telaHistorico, fontes: telaFontes, custos: telaCustos, ajustes: telaAjustes };
+  ChatEstado.colado = window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 140;
+  const telas = { base: telaBase, chat: telaBots, "agenda-bots": telaAgendaBots, arquitetura: telaArquitetura, atualizacao: telaAtualizacao, descobertas: telaDescobertas, cobertura: telaCobertura, revisao: telaRevisao, geral: telaGeral, bots: telaBots, agenda: telaAgenda, fila: telaFila, mais: telaMais, dados: telaDados, eventos: telaEventos, historico: telaHistorico, fontes: telaFontes, custos: telaCustos, ajustes: telaAjustes };
   const tela = r.tela === "bot" ? detalheBot(r.id) : r.tela === "logs" ? telaLogs(r.id) : r.tela === "em-breve" ? telaEmBreve(r.id) : r.tela === "cobertura" && r.id ? detalheCobertura(r.id) : r.tela === "chat" && r.id ? telaChatBot(r.id) : (telas[r.tela] || telaGeral)();
-  $main.replaceChildren(tela);
+  const topo = [];
+  if (!SEM_CABECALHO(r)) {
+    const [t, sub] = PAGINAS[r.tela] || ["", ""];
+    if (t) topo.push(h("div", { class: "pg" }, h("h1", { text: t }), sub ? h("p", { text: sub }) : null));
+    if (["base", "cobertura", "descobertas", "revisao"].includes(r.tela)) topo.push(subnavBase(r.tela));
+  }
+  $main.replaceChildren(...topo, tela);
   const nova = document.getElementById("log-caixa"); if (nova && colado !== false) nova.scrollTop = nova.scrollHeight;
   const fim = document.getElementById("chat-fim");
   if (fim) { if (ChatEstado.id !== r.id || ChatEstado.colado) fim.scrollIntoView({ block: "end" }); else window.scrollTo(0, y); ChatEstado.id = r.id; }
   else { window.scrollTo(0, y); ChatEstado.id = null; }
   atualizarPontinho();
-  document.getElementById("titulo").textContent = r.tela === "bot" ? meta(r.id).nome : (TITULOS[r.tela] || "Bot Control");
+  document.getElementById("titulo").textContent = (PAGINAS[r.tela] || ["Turiz"])[0];
 }
 window.addEventListener("hashchange", () => { window.scrollTo(0, 0); desenhar(); if (!["ajustes"].includes(rota().tela)) atualizar(); });
 document.getElementById("btn-atualizar").addEventListener("click", () => atualizar(true));

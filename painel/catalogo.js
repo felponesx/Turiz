@@ -478,7 +478,8 @@ window.CATALOGO_BOTS = {
    "funcao": "Padroniza registros",
    "estado": "parcial",
    "bot_atual": [
-    "enderecos"
+    "enderecos",
+    "mapeamento"
    ],
    "tarefa": "padronizar",
    "depende": [],
