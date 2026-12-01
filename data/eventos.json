@@ -427,9 +427,9 @@
   "local_id": 8,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-11-29T20:41:10.347414",
+  "visto_em": "2026-12-01T02:32:23.287085",
   "extra": {},
-  "atualizado_em": "2026-11-29T20:41:10.347605"
+  "atualizado_em": "2026-12-01T02:32:23.287262"
  },
  {
   "id": 13,
@@ -463,9 +463,9 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-11-29T20:41:12.516176",
+  "visto_em": "2026-12-01T02:32:25.498091",
   "extra": {},
-  "atualizado_em": "2026-11-29T20:41:12.516387"
+  "atualizado_em": "2026-12-01T02:32:25.498244"
  },
  {
   "id": 14,
@@ -499,9 +499,9 @@
   "local_id": 8,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-11-29T20:41:15.057007",
+  "visto_em": "2026-12-01T02:32:27.826598",
   "extra": {},
-  "atualizado_em": "2026-11-29T20:41:15.057195"
+  "atualizado_em": "2026-12-01T02:32:27.826761"
  },
  {
   "id": 15,
@@ -535,9 +535,9 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-11-29T20:41:17.324231",
+  "visto_em": "2026-12-01T02:32:30.038881",
   "extra": {},
-  "atualizado_em": "2026-11-29T20:41:17.324415"
+  "atualizado_em": "2026-12-01T02:32:30.039068"
  },
  {
   "id": 16,
@@ -571,9 +571,9 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-11-29T20:41:19.511585",
+  "visto_em": "2026-12-01T02:32:32.209971",
   "extra": {},
-  "atualizado_em": "2026-11-29T20:41:19.511791"
+  "atualizado_em": "2026-12-01T02:32:32.210144"
  },
  {
   "id": 17,
@@ -679,9 +679,9 @@
   "local_id": 2,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-11-29T20:41:21.680671",
+  "visto_em": "2026-12-01T02:32:34.653373",
   "extra": {},
-  "atualizado_em": "2026-11-29T20:41:21.680869"
+  "atualizado_em": "2026-12-01T02:32:34.653542"
  },
  {
   "id": 20,
@@ -715,9 +715,9 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-11-29T20:41:08.077775",
+  "visto_em": "2026-12-01T02:32:20.795007",
   "extra": {},
-  "atualizado_em": "2026-11-29T20:41:08.077972"
+  "atualizado_em": "2026-12-01T02:32:20.795180"
  },
  {
   "id": 21,
@@ -751,9 +751,9 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-11-29T20:41:23.864600",
+  "visto_em": "2026-12-01T02:32:36.834228",
   "extra": {},
-  "atualizado_em": "2026-11-29T20:41:23.864804"
+  "atualizado_em": "2026-12-01T02:32:36.834405"
  },
  {
   "id": 22,
@@ -1438,7 +1438,7 @@
   "gratuito": false,
   "ingresso_url": "https://www.ticket360.com.br/evento/34049/ingressos-para-madame-underground-club-apresenta-marc-almond-soft-cell-na-audio",
   "nome_norm": "madame underground club apresenta marc almond soft cell na audio",
-  "status": "agendado",
+  "status": "encerrado",
   "fuso": "",
   "data_incerta": false,
   "preco_max": null,
@@ -1449,11 +1449,11 @@
   "local_id": 7,
   "organizador_id": null,
   "coletado_em": "2026-11-15T06:47:36.065377",
-  "visto_em": "2026-11-29T20:40:30.367183",
+  "visto_em": "2026-12-01T02:33:37.786771",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-11-29T20:40:30.367819"
+  "atualizado_em": "2026-12-01T02:33:51.061320"
  },
  {
   "id": 41,
@@ -1624,7 +1624,7 @@
   "lugar_fonte_id": "",
   "categoria": "shows",
   "imagem_url": "https://images.ticket360.com.br/images.ticket360/eventos/principal/34256-20261001165808.webp",
-  "preco_min": 60.0,
+  "preco_min": 72.0,
   "gratuito": false,
   "ingresso_url": "https://www.ticket360.com.br/evento/34256/ingressos-para-classicos-do-forro-limao-com-mel-magnificos-e-mastruz-com-leite",
   "nome_norm": "classicos do forro limao com mel magnificos e mastruz com leite",
@@ -1639,11 +1639,11 @@
   "local_id": 6,
   "organizador_id": null,
   "coletado_em": "2026-11-16T22:18:00.241349",
-  "visto_em": "2026-11-29T20:40:32.597384",
+  "visto_em": "2026-12-01T02:31:45.013231",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-11-29T20:40:32.597595"
+  "atualizado_em": "2026-12-01T02:31:45.014348"
  },
  {
   "id": 46,
@@ -1677,11 +1677,11 @@
   "local_id": 9,
   "organizador_id": null,
   "coletado_em": "2026-11-16T22:18:02.513812",
-  "visto_em": "2026-11-29T20:40:34.769391",
+  "visto_em": "2026-12-01T02:31:47.183096",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-11-29T20:40:34.769603"
+  "atualizado_em": "2026-12-01T02:31:47.183282"
  },
  {
   "id": 47,
@@ -1715,11 +1715,11 @@
   "local_id": 2,
   "organizador_id": null,
   "coletado_em": "2026-11-16T22:18:04.787535",
-  "visto_em": "2026-11-29T20:40:37.011788",
+  "visto_em": "2026-12-01T02:31:49.366680",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-11-29T20:40:37.011997"
+  "atualizado_em": "2026-12-01T02:31:49.366847"
  },
  {
   "id": 48,
@@ -2095,11 +2095,11 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": "2026-11-19T20:46:44.783824",
-  "visto_em": "2026-11-29T20:40:59.224892",
+  "visto_em": "2026-12-01T02:32:11.979934",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-11-29T20:40:59.225086"
+  "atualizado_em": "2026-12-01T02:32:11.980140"
  },
  {
   "id": 58,
@@ -2285,11 +2285,11 @@
   "local_id": 7,
   "organizador_id": null,
   "coletado_em": "2026-11-21T07:24:04.946110",
-  "visto_em": "2026-11-29T20:40:41.402377",
+  "visto_em": "2026-12-01T02:31:53.699390",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-11-29T20:40:41.402576"
+  "atualizado_em": "2026-12-01T02:31:53.699563"
  },
  {
   "id": 63,
@@ -2323,11 +2323,11 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": "2026-11-21T07:24:07.158982",
-  "visto_em": "2026-11-29T20:40:43.574374",
+  "visto_em": "2026-12-01T02:31:55.956251",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-11-29T20:40:43.574562"
+  "atualizado_em": "2026-12-01T02:31:55.956426"
  },
  {
   "id": 64,
@@ -2361,11 +2361,11 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": "2026-11-21T07:24:09.415626",
-  "visto_em": "2026-11-29T20:40:45.773225",
+  "visto_em": "2026-12-01T02:31:58.234636",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-11-29T20:40:45.773414"
+  "atualizado_em": "2026-12-01T02:31:58.234806"
  },
  {
   "id": 65,
@@ -2384,7 +2384,7 @@
   "lugar_fonte_id": "",
   "categoria": "shows",
   "imagem_url": "https://images.ticket360.com.br/images.ticket360/eventos/principal/34209-20261123150313.webp",
-  "preco_min": 72.0,
+  "preco_min": 96.0,
   "gratuito": false,
   "ingresso_url": "https://www.ticket360.com.br/evento/34209/ingressos-para-festa-do-branco-com-joelma",
   "nome_norm": "festa do branco com joelma",
@@ -2399,11 +2399,11 @@
   "local_id": 6,
   "organizador_id": null,
   "coletado_em": "2026-11-21T07:24:11.651000",
-  "visto_em": "2026-11-29T20:40:48.009793",
+  "visto_em": "2026-12-01T02:32:00.469644",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-11-29T20:40:48.009989"
+  "atualizado_em": "2026-12-01T02:32:00.470075"
  },
  {
   "id": 66,
@@ -2437,11 +2437,11 @@
   "local_id": 7,
   "organizador_id": null,
   "coletado_em": "2026-11-21T07:24:13.833835",
-  "visto_em": "2026-11-29T20:41:26.032088",
+  "visto_em": "2026-12-01T02:32:39.005118",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-11-29T20:41:26.032292"
+  "atualizado_em": "2026-12-01T02:32:39.005287"
  },
  {
   "id": 67,
@@ -2460,7 +2460,7 @@
   "lugar_fonte_id": "node/5075597941",
   "categoria": "shows",
   "imagem_url": "https://images.ticket360.com.br/images.ticket360/eventos/principal/34186-20260927102522.webp",
-  "preco_min": 72.0,
+  "preco_min": 84.0,
   "gratuito": false,
   "ingresso_url": "https://www.ticket360.com.br/evento/34186/ingressos-para-matheus-e-kauan",
   "nome_norm": "matheus kauan",
@@ -2475,11 +2475,11 @@
   "local_id": 5,
   "organizador_id": null,
   "coletado_em": "2026-11-21T07:24:16.016488",
-  "visto_em": "2026-11-29T20:41:05.887209",
+  "visto_em": "2026-12-01T02:32:18.621270",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-11-29T20:41:05.887399"
+  "atualizado_em": "2026-12-01T02:32:18.621686"
  },
  {
   "id": 68,
@@ -2665,11 +2665,11 @@
   "local_id": 7,
   "organizador_id": null,
   "coletado_em": "2026-11-22T19:50:57.230516",
-  "visto_em": "2026-11-29T20:41:28.232656",
+  "visto_em": "2026-12-01T02:32:41.192470",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-11-29T20:41:28.232848"
+  "atualizado_em": "2026-12-01T02:32:41.192643"
  },
  {
   "id": 73,
@@ -2703,11 +2703,11 @@
   "local_id": 6,
   "organizador_id": null,
   "coletado_em": "2026-11-22T19:50:59.859246",
-  "visto_em": "2026-11-29T20:41:30.403886",
+  "visto_em": "2026-12-01T02:32:43.369175",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-11-29T20:41:30.404081"
+  "atualizado_em": "2026-12-01T02:32:43.369348"
  },
  {
   "id": 74,
@@ -2741,11 +2741,11 @@
   "local_id": 9,
   "organizador_id": null,
   "coletado_em": "2026-11-22T19:51:03.568204",
-  "visto_em": "2026-11-29T20:41:32.584238",
+  "visto_em": "2026-12-01T02:32:45.546044",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-11-29T20:41:32.584470"
+  "atualizado_em": "2026-12-01T02:32:45.546222"
  },
  {
   "id": 75,
@@ -3311,11 +3311,11 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": "2026-11-25T21:50:49.237860",
-  "visto_em": "2026-11-29T20:41:03.718192",
+  "visto_em": "2026-12-01T02:32:16.357203",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-11-29T20:41:03.718386"
+  "atualizado_em": "2026-12-01T02:32:16.357378"
  },
  {
   "id": 90,
@@ -3501,11 +3501,11 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": "2026-11-27T08:48:26.914372",
-  "visto_em": "2026-11-29T20:41:34.749388",
+  "visto_em": "2026-12-01T02:32:47.716183",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-11-29T20:41:34.749574"
+  "atualizado_em": "2026-12-01T02:32:47.716359"
  },
  {
   "id": 95,
@@ -3691,11 +3691,11 @@
   "local_id": 37,
   "organizador_id": null,
   "coletado_em": "2026-11-28T20:19:15.743031",
-  "visto_em": "2026-11-29T20:41:36.971266",
+  "visto_em": "2026-12-01T02:32:49.983513",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-11-29T20:41:36.971460"
+  "atualizado_em": "2026-12-01T02:32:49.983683"
  },
  {
   "id": 100,
@@ -3729,11 +3729,11 @@
   "local_id": 5,
   "organizador_id": null,
   "coletado_em": "2026-11-28T20:19:18.130300",
-  "visto_em": "2026-11-29T20:41:39.142397",
+  "visto_em": "2026-12-01T02:32:52.190993",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-11-29T20:41:39.142610"
+  "atualizado_em": "2026-12-01T02:32:52.191167"
  },
  {
   "id": 101,
@@ -3767,11 +3767,11 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": "2026-11-28T20:19:20.416781",
-  "visto_em": "2026-11-29T20:41:41.310767",
+  "visto_em": "2026-12-01T02:32:54.349290",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-11-29T20:41:41.310960"
+  "atualizado_em": "2026-12-01T02:32:54.349462"
  },
  {
   "id": 102,
@@ -3805,11 +3805,11 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": "2026-11-28T20:19:22.720017",
-  "visto_em": "2026-11-29T20:41:43.494806",
+  "visto_em": "2026-12-01T02:32:56.562359",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-11-29T20:41:43.495007"
+  "atualizado_em": "2026-12-01T02:32:56.562529"
  },
  {
   "id": 103,
@@ -3843,11 +3843,11 @@
   "local_id": 38,
   "organizador_id": null,
   "coletado_em": "2026-11-28T20:19:24.988867",
-  "visto_em": "2026-11-29T20:41:45.636430",
+  "visto_em": "2026-12-01T02:32:58.748343",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-11-29T20:41:45.636617"
+  "atualizado_em": "2026-12-01T02:32:58.748517"
  },
  {
   "id": 104,
@@ -3866,7 +3866,7 @@
   "lugar_fonte_id": "node/9709143834",
   "categoria": "",
   "imagem_url": "https://images.ticket360.com.br/images.ticket360/eventos/principal/33265-20260525141819.webp",
-  "preco_min": 856.8,
+  "preco_min": 952.0,
   "gratuito": false,
   "ingresso_url": "https://www.ticket360.com.br/evento/33265/ingressos-para-reveillon-hotel-sheraton-sp",
   "nome_norm": "reveillon hotel sheraton sp",
@@ -3881,11 +3881,11 @@
   "local_id": 39,
   "organizador_id": null,
   "coletado_em": "2026-11-28T20:19:27.284563",
-  "visto_em": "2026-11-29T20:41:47.795137",
+  "visto_em": "2026-12-01T02:33:00.888059",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-11-29T20:41:47.795326"
+  "atualizado_em": "2026-12-01T02:33:00.888498"
  },
  {
   "id": 105,
@@ -3919,11 +3919,11 @@
   "local_id": 40,
   "organizador_id": null,
   "coletado_em": "2026-11-29T20:41:50.089137",
-  "visto_em": "2026-11-29T20:41:50.090423",
+  "visto_em": "2026-12-01T02:33:03.120699",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-11-29T20:41:50.095382"
+  "atualizado_em": "2026-12-01T02:33:03.120873"
  },
  {
   "id": 106,
@@ -3957,11 +3957,11 @@
   "local_id": 5,
   "organizador_id": null,
   "coletado_em": "2026-11-29T20:41:52.349660",
-  "visto_em": "2026-11-29T20:41:52.350309",
+  "visto_em": "2026-12-01T02:33:05.273969",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-11-29T20:43:32.773934"
+  "atualizado_em": "2026-12-01T02:33:05.274143"
  },
  {
   "id": 107,
@@ -3995,11 +3995,11 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": "2026-11-29T20:41:54.528125",
-  "visto_em": "2026-11-29T20:41:54.528769",
+  "visto_em": "2026-12-01T02:33:07.537578",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-11-29T20:41:54.531295"
+  "atualizado_em": "2026-12-01T02:33:07.537728"
  },
  {
   "id": 108,
@@ -4033,11 +4033,11 @@
   "local_id": 5,
   "organizador_id": null,
   "coletado_em": "2026-11-29T20:41:56.679287",
-  "visto_em": "2026-11-29T20:41:56.679958",
+  "visto_em": "2026-12-01T02:33:09.753139",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-11-29T20:43:32.773940"
+  "atualizado_em": "2026-12-01T02:33:09.753311"
  },
  {
   "id": 109,
@@ -4152,5 +4152,119 @@
    "prioridade": 40
   },
   "atualizado_em": "2026-11-29T20:42:44.784612"
+ },
+ {
+  "id": 112,
+  "fonte": "visitesaopaulo",
+  "fonte_id": "125b11cc4a6d91fcb591",
+  "titulo": "Private Equity Latin America Forum",
+  "descricao": "",
+  "inicio": "2026-12-01T00:00:00",
+  "fim": "2026-12-02T00:00:00",
+  "local_nome": "Rosewood São Paulo",
+  "endereco": "Rua Itapeva, 435\nBela Vista\nSão Paulo, SP\nBrazil, 01332-000, São Paulo",
+  "lat": null,
+  "lon": null,
+  "url": "https://visitesaopaulo.com/evento/private-equity-latin-america-forum-2026/",
+  "lugar_fonte": "",
+  "lugar_fonte_id": "",
+  "categoria": "",
+  "imagem_url": "",
+  "preco_min": null,
+  "gratuito": false,
+  "ingresso_url": "",
+  "nome_norm": "private equity latin america forum",
+  "status": "agendado",
+  "fuso": "",
+  "data_incerta": false,
+  "preco_max": null,
+  "moeda": "",
+  "classificacao_indicativa": "",
+  "acessibilidade": "",
+  "url_oficial": "https://visitesaopaulo.com/evento/private-equity-latin-america-forum-2026/",
+  "local_id": 41,
+  "organizador_id": null,
+  "coletado_em": "2026-12-01T02:33:19.776879",
+  "visto_em": "2026-12-01T02:33:19.778035",
+  "extra": {
+   "prioridade": 40
+  },
+  "atualizado_em": "2026-12-01T02:33:19.778626"
+ },
+ {
+  "id": 113,
+  "fonte": "visitesaopaulo",
+  "fonte_id": "a115d1ae85f3b48811be",
+  "titulo": "Congresso de Data Centers e Energia Crítica",
+  "descricao": "A revolução digital vive um novo capítulo: a acelerada ascensão da inteligência artificial, presente não apenas no mundo dos negócios, mas também na vida cotidiana das pessoas. A IA veio para ficar e está impactando todos, transformando o modo como muitos produtos e serviços são desenvolvidos e gerando milhares de novas aplicações. O treinamento e a implementação da IA, no entanto, exigem grandes quantidades de estrutura computacional e de armazenamento de dados, recursos que podem ser oferecidos pelos tradicionais e futuros data centers, estes ainda mais tecnológicos capazes de oferecerem um serviço mais eficiente e seguro.\n\nDa mesma maneira, os próprios data centers são grandes consumidores de energia e precisam de segurança e estabilidade energética para operarem satisfatoriamente. Não é à toa que segurança energética é um dos fatores essenciais para investidores dessa tecnologia. Um estudo da Agência Internacional de Energia de abril de 2025 projeta que a demanda por eletricidade de data centers em todo o mundo deverá mais que dobrar até 2030, atingindo cerca de 945 TWh, um pouco mais do que todo o consumo de eletricidade do Japão atualmente.\n\nTendência de Mercado\nTWh\n945\nProjeção para 2030\nHoje\n\nMais que dobra até 2030\n\nFonte: Agência Internacional de Energia (abr/2025). Projeção: ~945 TWh.",
+  "inicio": "2026-12-01T00:00:00",
+  "fim": "2026-12-02T00:00:00",
+  "local_nome": "Novotel São Paulo Center Norte",
+  "endereco": "Av. Zaki Narchi, 500 - Vila Guilherme, São Paulo - SP, 02029-000, São Paulo",
+  "lat": null,
+  "lon": null,
+  "url": "https://visitesaopaulo.com/evento/congresso-de-data-centers-e-energia-critica-2026/",
+  "lugar_fonte": "",
+  "lugar_fonte_id": "",
+  "categoria": "",
+  "imagem_url": "",
+  "preco_min": null,
+  "gratuito": false,
+  "ingresso_url": "",
+  "nome_norm": "congresso de data centers e energia critica",
+  "status": "agendado",
+  "fuso": "",
+  "data_incerta": false,
+  "preco_max": null,
+  "moeda": "",
+  "classificacao_indicativa": "",
+  "acessibilidade": "",
+  "url_oficial": "https://visitesaopaulo.com/evento/congresso-de-data-centers-e-energia-critica-2026/",
+  "local_id": 42,
+  "organizador_id": null,
+  "coletado_em": "2026-12-01T02:33:28.044502",
+  "visto_em": "2026-12-01T02:33:28.044936",
+  "extra": {
+   "prioridade": 40
+  },
+  "atualizado_em": "2026-12-01T02:33:28.045663"
+ },
+ {
+  "id": 114,
+  "fonte": "visitesaopaulo",
+  "fonte_id": "4a0f17475feec02ccd20",
+  "titulo": "Daniel Caesar Traz A Turnê “Son Of Spergy”",
+  "descricao": "No dia 2 de dezembro, a Suhai Music Hall recebe Daniel Caesar, um dos maiores nomes do R&B contemporâneo, para a apresentação da turnê mundial Son of Spergy. O show marca o retorno do artista ao Brasil e faz parte de sua maior turnê internacional até hoje, que passa por países da América do Norte, Europa, Austrália e América Latina.\n\nVencedor do Grammy e dono de uma carreira marcada por sucessos que conquistaram milhões de ouvintes ao redor do mundo, Daniel Caesar consolidou seu nome com canções como “Get You”, “Best Part”, “Japanese Denim”, “Always” e “Streetcar”. Na nova turnê, o artista apresenta também as músicas de Son of Spergy, seu quarto álbum de estúdio, que estreou no Top 10 da Billboard 200 e alcançou o primeiro lugar na parada de álbuns de R&B da Billboard.\n\nReconhecido por performances intensas e pela combinação de R&B, soul, gospel e pop, Daniel Caesar transforma cada apresentação em uma experiência intimista e emocionante. O repertório reúne os grandes sucessos da carreira e as novas faixas do álbum, refletindo sua evolução artística e consolidando sua posição como um dos principais artistas da música contemporânea.\n\nA apresentação na Suhai Music Hall promete uma noite inesquecível, marcada por interpretações emocionantes, uma produção sofisticada e a atmosfera única que tornou Daniel Caesar um dos artistas mais aclamados de sua geração. Uma oportunidade especial para acompanhar ao vivo um dos grandes nomes do R&B mundial.",
+  "inicio": "2026-12-02T00:00:00",
+  "fim": "2026-12-02T00:00:00",
+  "local_nome": "Suhai Music Hall",
+  "endereco": "Avenida das Nações Unidas, 22540, São Paulo",
+  "lat": -23.678247436314805,
+  "lon": -46.69892532208881,
+  "url": "https://visitesaopaulo.com/evento/daniel-caesar-traz-a-turne-son-of-spergy-2026/",
+  "lugar_fonte": "",
+  "lugar_fonte_id": "",
+  "categoria": "shows",
+  "imagem_url": "",
+  "preco_min": null,
+  "gratuito": false,
+  "ingresso_url": "",
+  "nome_norm": "daniel caesar traz a turne son of spergy",
+  "status": "agendado",
+  "fuso": "",
+  "data_incerta": false,
+  "preco_max": null,
+  "moeda": "",
+  "classificacao_indicativa": "",
+  "acessibilidade": "",
+  "url_oficial": "https://visitesaopaulo.com/evento/daniel-caesar-traz-a-turne-son-of-spergy-2026/",
+  "local_id": 37,
+  "organizador_id": null,
+  "coletado_em": "2026-12-01T02:33:47.049556",
+  "visto_em": "2026-12-01T02:33:47.050136",
+  "extra": {
+   "prioridade": 40
+  },
+  "atualizado_em": "2026-12-01T02:33:47.052977"
  }
 ]
