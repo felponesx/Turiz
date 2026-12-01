@@ -81,9 +81,9 @@ let REV = null;                                       // resumo do Review (data/
 const CTL = { bots: null, fila: null, resumo: null, config: null };
 let redeErro = false, ultimaBusca = 0, buscando = false, ctlOk = false;
 
-async function lerJson(branch, caminho, base) {
+async function lerJson(branch, caminho, base, alias) {
   let url, init = { cache: "no-store" };
-  if (base) url = base + caminho.split("/").pop();
+  if (base) url = base + (alias || caminho.split("/").pop());
   else if (cfg.token) { url = `https://api.github.com/repos/${cfg.repo}/contents/${caminho}?ref=${branch}`; init.headers = { Authorization: `Bearer ${cfg.token}`, Accept: "application/vnd.github.raw+json" }; }
   else url = `https://raw.githubusercontent.com/${cfg.repo}/${branch}/${caminho}?t=${Date.now()}`;
   const r = await fetch(url, init);
@@ -363,7 +363,69 @@ function formConfig(id) {
 }
 
 /* ---------- agenda / fila / mais ---------- */
+
+/* ---------- Agenda: calendário de eventos, feriados e movimento esperado ---------- */
+const MESES = ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto", "setembro", "outubro", "novembro", "dezembro"];
+const DIAS_SEM = ["domingo", "segunda-feira", "terça-feira", "quarta-feira", "quinta-feira", "sexta-feira", "sábado"];
+const hojeChave = () => new Intl.DateTimeFormat("sv-SE", { timeZone: TZ }).format(new Date());
+const CALST = { ano: +hojeChave().slice(0, 4), mes: +hojeChave().slice(5, 7), sel: hojeChave(), eventos: null, carregando: false, erro: null, camada: { eventos: true, feriados: true, movimento: true } };
+async function carregarEventosCal() {
+  if (CALST.carregando || CALST.eventos) return; CALST.carregando = true;
+  try { const l = await lerJson(cfg.dados, "data/eventos.json", PARAMS.get("base"), "eventos_lista.json"); CALST.eventos = Array.isArray(l) ? l : []; }
+  catch (e) { CALST.erro = String(e.message || e); CALST.eventos = []; }
+  CALST.carregando = false; desenhar();
+}
+function mudarMes(delta) { let m = CALST.mes + delta, a = CALST.ano; if (m < 1) { m = 12; a--; } if (m > 12) { m = 1; a++; } CALST.mes = m; CALST.ano = a; CALST.sel = `${a}-${String(m).padStart(2, "0")}-01`; desenhar(); }
+function irHoje() { const k = hojeChave(); CALST.ano = +k.slice(0, 4); CALST.mes = +k.slice(5, 7); CALST.sel = k; desenhar(); }
+const fmtDataLonga = (k) => { const d = new Date(k + "T12:00:00Z"); return `${DIAS_SEM[d.getUTCDay()]}, ${d.getUTCDate()} de ${MESES[d.getUTCMonth()]} de ${d.getUTCFullYear()}`; };
+const horaEvento = (e) => { const t = (e.inicio || "").slice(11, 16); return t && t !== "00:00" ? t : null; };
 function telaAgenda() {
+  const raiz = h("div", { class: "cal" });
+  if (!CALST.eventos) { carregarEventosCal(); raiz.append(h("div", { class: "aviso-caixa", text: "Carregando o calendário…" })); return raiz; }
+  const porDia = CAL.agruparEventos(CALST.eventos), ate = CALST.eventos.reduce((a, e) => (e.inicio && e.inicio > a ? e.inicio : a), ""), desde = CALST.eventos.reduce((a, e) => (e.inicio && (!a || e.inicio < a) ? e.inicio : a), "");
+  const dias = CAL.diasDoMes(CALST.ano, CALST.mes), hoje = hojeChave();
+  const nEv = (k) => (porDia[k] || []).length;
+  const mesChave = `${CALST.ano}-${String(CALST.mes).padStart(2, "0")}`;
+  raiz.append(h("div", { class: "cal-cab" }, h("button", { class: "icone-btn", onclick: () => mudarMes(-1), "aria-label": "Mês anterior" }, icone("back")), h("div", { class: "cal-mes" }, h("b", { text: `${MESES[CALST.mes - 1]} ${CALST.ano}` }), h("small", { text: "horário de Brasília" })),
+    h("button", { class: "icone-btn", onclick: () => mudarMes(1), "aria-label": "Próximo mês" }, icone("next")), h("button", { class: "btn", onclick: irHoje }, "Hoje")));
+  const camadas = h("div", { class: "filtros", role: "group", "aria-label": "O que mostrar" }, [["eventos", "Eventos"], ["feriados", "Feriados"], ["movimento", "Movimento esperado"]].map(([k, t]) =>
+    h("button", { "aria-pressed": CALST.camada[k], onclick: () => { CALST.camada[k] = !CALST.camada[k]; desenhar(); } }, t)));
+  raiz.append(camadas);
+  const grade = h("div", { class: "cal-grade", role: "grid", "aria-label": `Calendário de ${MESES[CALST.mes - 1]} de ${CALST.ano}` }, ["D", "S", "T", "Q", "Q", "S", "S"].map((d, i) => h("div", { class: "cal-sem", role: "columnheader", "aria-label": DIAS_SEM[i], text: d })));
+  for (const d of dias) {
+    const n = nEv(d.chave), info = CAL.infoDia(d.chave), mv = CAL.movimento(d.chave, n);
+    const rot = `${fmtDataLonga(d.chave)}: ${n} eventos${info ? ", " + info.nome : ""}, movimento esperado ${mv.rotulo.toLowerCase()}`;
+    grade.append(h("button", { class: `cal-dia${d.doMes ? "" : " fora"}${d.chave === hoje ? " hoje" : ""}${d.chave === CALST.sel ? " sel" : ""}${CAL.ehFeriado(info) ? " feriado" : ""}`, role: "gridcell", "aria-label": rot, "aria-selected": d.chave === CALST.sel, onclick: () => { CALST.sel = d.chave; if (!d.doMes) { CALST.ano = +d.chave.slice(0, 4); CALST.mes = +d.chave.slice(5, 7); } desenhar(); } },
+      h("span", { class: "n", text: d.dia }),
+      CALST.camada.eventos && n ? h("span", { class: "ev", text: n }) : null,
+      CALST.camada.feriados && info ? h("i", { class: `fer fer-${info.tipo}`, title: info.nome }) : null,
+      CALST.camada.movimento ? h("span", { class: `mov mov-${mv.nivel}`, "aria-hidden": "true" }, ...Array.from({ length: 4 }, (_, i) => h("i", { class: i < CAL.barras(mv.nivel) ? "on" : "" }))) : null));
+  }
+  raiz.append(grade);
+  raiz.append(h("div", { class: "cal-legenda" }, h("span", {}, h("b", { class: "ev-ex", text: "3" }), " eventos no dia"), h("span", {}, h("i", { class: "fer fer-feriado_nacional" }), " feriado"), h("span", {}, h("i", { class: "fer fer-data_especial" }), " data de grande consumo"), h("span", {}, h("span", { class: "mov mov-alto" }, ...[1, 1, 1, 0].map((o) => h("i", { class: o ? "on" : "" }))), " movimento esperado (1 a 4 barras)")));
+  // dia selecionado
+  const k = CALST.sel, evs = (porDia[k] || []).slice().sort((a, b) => (a.inicio > b.inicio ? 1 : -1)), info = CAL.infoDia(k), mv = CAL.movimento(k, evs.length);
+  const cobertura = k > ate.slice(0, 10) || k < desde.slice(0, 10);
+  raiz.append(h("section", { class: "cal-detalhe" }, h("h3", { text: fmtDataLonga(k) }),
+    h("div", { class: "linha-chips" }, info ? chip(`${info.nome} · ${CAL.ROTULO_TIPO[info.tipo]}`, CAL.ehFeriado(info) ? "ouro" : "") : null, h("span", { class: `chip mv-${mv.nivel}`, text: `Movimento esperado: ${mv.rotulo}` })),
+    h("div", { class: "razoes" }, mv.razoes.map((r) => h("div", {}, h("span", { text: r.txt }), h("b", { text: r.pts ? `+${r.pts}` : "0" }))), h("div", { class: "total" }, h("span", { text: "Total de pontos" }), h("b", { text: mv.pts }))),
+    h("h4", { text: `Eventos (${evs.length})` }),
+    evs.length ? h("div", { class: "lista" }, evs.slice(0, 40).map((e) => h("div", { style: "display:block" }, h("b", { text: e.titulo }), h("small", { style: "display:block", text: [horaEvento(e), e.local_nome, e.status === "encerrado" ? "encerrado" : null].filter(Boolean).join(" · ") || "horário e local não informados" }),
+      h("div", { class: "linha-chips" }, e.categoria ? chip(e.categoria) : null, e.gratuito ? chip("Grátis", "ok") : e.preco_min ? chip("a partir de R$ " + String(e.preco_min).replace(".", ",")) : null, e.data_incerta ? chip("data a confirmar", "warn") : null, seguro(e.url) ? h("a", { class: "chip ouro", href: seguro(e.url), target: "_blank", rel: "noopener", text: "ver evento" }) : null))))
+      : h("div", { class: "vazio", text: cobertura ? `Sem dados de eventos neste dia: a coleta atual cobre de ${dh(desde).slice(0, 5)} a ${dh(ate).slice(0, 5)}.` : "Nenhum evento captado para este dia." })));
+  // feriados e picos do mês
+  const doMes = dias.filter((d) => d.doMes);
+  const fer = doMes.filter((d) => CAL.infoDia(d.chave)).map((d) => ({ ...d, info: CAL.infoDia(d.chave) }));
+  raiz.append(secao("Feriados e datas do mês", fer.length ? h("div", { class: "lista" }, fer.map((f) => h("button", { class: "linha-cv", style: "width:100%;text-align:left;background:none;border:0;font:inherit;color:inherit", onclick: () => { CALST.sel = f.chave; desenhar(); } }, h("span", {}, h("b", { text: `${String(f.dia).padStart(2, "0")}/${String(CALST.mes).padStart(2, "0")} · ${f.info.nome}` }), h("small", { style: "display:block", text: `${DIAS_SEM[CAL.diaSemana(f.chave)]} · ${CAL.ROTULO_TIPO[f.info.tipo]}` }))))) : h("div", { class: "vazio", text: "Nenhum feriado ou data especial neste mês." })));
+  const picos = doMes.map((d) => ({ ...d, mv: CAL.movimento(d.chave, nEv(d.chave)), n: nEv(d.chave) })).sort((a, b) => b.mv.pts - a.mv.pts || b.n - a.n || (a.chave > b.chave ? 1 : -1)).slice(0, 5);
+  raiz.append(secao("Dias de maior movimento esperado", h("div", { class: "lista" }, picos.map((p) => h("button", { class: "linha-cv", style: "width:100%;text-align:left;background:none;border:0;font:inherit;color:inherit", onclick: () => { CALST.sel = p.chave; desenhar(); } }, h("span", {}, h("b", { text: `${String(p.dia).padStart(2, "0")}/${String(CALST.mes).padStart(2, "0")} · ${DIAS_SEM[CAL.diaSemana(p.chave)]}` }), h("small", { style: "display:block", text: `${p.n} eventos · ${p.mv.razoes.filter((r) => r.pts).map((r) => r.txt).slice(0, 2).join(", ")}` })), h("span", { class: `chip mv-${p.mv.nivel}`, text: p.mv.rotulo }))))));
+  raiz.append(h("div", { class: "aviso-caixa" }, h("b", { text: "Como o movimento é estimado" }), h("p", { text: "É uma estimativa por regras: dia da semana (quinta 1, sexta e sábado 2, domingo 1), eventos captados (1–2: 1 ponto, 3–5: 2, 6 ou mais: 3), feriado, véspera ou emenda (1) e datas de grande consumo, como Dia dos Namorados e Réveillon (1). Soma 0–1 baixo, 2–3 moderado, 4–5 alto, 6 ou mais muito alto." }),
+    h("p", { text: "O movimento real dos bares no Google Maps (horários de pico) ainda não está conectado: a API oficial do Google não fornece esse dado, e coletá-lo de outra forma violaria os termos. Para usar dado real é preciso uma fonte autorizada, que posso integrar quando você escolher uma." }),
+    h("p", { text: `Eventos: ${num(CALST.eventos.length)} captados, de ${dh(desde).slice(0, 5)} a ${dh(ate).slice(0, 5)}. Dias fora desse período aparecem sem eventos por falta de coleta, não por não haver eventos.` })));
+  return raiz;
+}
+
+function telaAgendaBots() {
   const agora = Date.now(), linhas = REG.bots.map((b) => ({ b, c: conf(b.id), cb: ctlBot(b.id) }));
   const raiz = h("div", {}, h("p", { class: "sub", text: "Horários em Brasília (America/Sao_Paulo). Bots “Core” seguem a agenda editável; os demais seguem o horário fixo dos workflows." }));
   const prox = linhas.filter((l) => l.c.gerenciado && l.cb && l.cb.proxima_execucao).sort((a, b) => (a.cb.proxima_execucao > b.cb.proxima_execucao ? 1 : -1));
@@ -403,7 +465,7 @@ function telaMais() {
     item("#/dados", "Banco de dados", "O que cada bot já guardou no sistema Turiz"), item("#/eventos", "Eventos", "Eventos captados, fontes e situação"),
     item("#/historico", "Histórico", "Execuções passadas de todos os bots"), item("#/logs", "Logs", "Registro de cada bot"), item("#/fontes", "Fontes", "Fontes de eventos e adicionar sites"),
     item("#/custos", "Custos e consumo", "Tempo de execução e limites medidos"), item("#/ajustes", "Configurações", "Conexão, token e regras gerais do Core"),
-    item("#/descobertas", "Descobertas", "Lugares novos achados pelo Geo Scanner"), item("#/arquitetura", "Arquitetura", `${CAT.bots.length} bots em ${Object.keys(CAT.camadas).length} camadas`), item("#/atualizacao", "Atualização do sistema", ATU.lista[0] ? `App v${ATU.lista[0].versao} · ${dh(ATU.lista[0].quando)}` : "O que já foi enviado ao app Turiz"), item("#/cobertura", "Cobertura geográfica", COB.resumo ? `${COB.resumo.distritos_mapeados} distritos · score médio ${String(COB.resumo.score_medio).replace(".", ",")}` : "Mapa, lacunas e prioridades de coleta"), item("#/revisao", "Revisão", REV ? `${num(REV.aguardando_revisao)} lugares para revisar · score médio ${String(REV.medias.confiabilidade).replace(".", ",")}` : "Score, duplicados e localização"));
+    item("#/descobertas", "Descobertas", "Lugares novos achados pelo Geo Scanner"), item("#/agenda-bots", "Agendamento dos bots", "Horários e dependências de cada bot"), item("#/arquitetura", "Arquitetura", `${CAT.bots.length} bots em ${Object.keys(CAT.camadas).length} camadas`), item("#/atualizacao", "Atualização do sistema", ATU.lista[0] ? `App v${ATU.lista[0].versao} · ${dh(ATU.lista[0].quando)}` : "O que já foi enviado ao app Turiz"), item("#/cobertura", "Cobertura geográfica", COB.resumo ? `${COB.resumo.distritos_mapeados} distritos · score médio ${String(COB.resumo.score_medio).replace(".", ",")}` : "Mapa, lacunas e prioridades de coleta"), item("#/revisao", "Revisão", REV ? `${num(REV.aguardando_revisao)} lugares para revisar · score médio ${String(REV.medias.confiabilidade).replace(".", ",")}` : "Score, duplicados e localização"));
 }
 const FAIXA_ROT = { alta: "Alta (90–100)", confiavel: "Confiável (75–89)", necessita_revisao: "Necessita revisão (50–74)", baixa_confianca: "Baixa confiança (25–49)", nao_confirmado: "Não confirmado (0–24)" };
 const FLAG_ROT = { coordenadas_invalidas: "Coordenadas inválidas", fora_da_area: "Fora da área de São Paulo", coordenada_aproximada: "Coordenada aproximada", endereco_incompleto: "Sem rua", sem_numero: "Sem número", sem_bairro: "Sem bairro", sem_cep: "Sem CEP", cep_invalido: "CEP inválido", cep_fora_de_sp: "CEP fora de SP capital" };
@@ -841,15 +903,15 @@ function telaAjustes() {
 
 /* ---------- rotas ---------- */
 const rota = () => { const p = location.hash.replace(/^#\/?/, "").split("/"); return { tela: p[0] || "geral", id: p[1] }; };
-const TITULOS = { geral: "Visão geral", bots: "Bots", agenda: "Agendamentos", fila: "Fila de tarefas", mais: "Mais", dados: "Banco de dados", eventos: "Eventos", historico: "Histórico", logs: "Logs", fontes: "Fontes", custos: "Custos e consumo", ajustes: "Configurações", revisao: "Revisão", arquitetura: "Arquitetura", atualizacao: "Atualização do sistema", chat: "Conversas", cobertura: "Cobertura geográfica", descobertas: "Descobertas", "em-breve": "Em breve" };
+const TITULOS = { geral: "Visão geral", bots: "Bots", agenda: "Agenda", "agenda-bots": "Agendamento dos bots", fila: "Fila de tarefas", mais: "Mais", dados: "Banco de dados", eventos: "Eventos", historico: "Histórico", logs: "Logs", fontes: "Fontes", custos: "Custos e consumo", ajustes: "Configurações", revisao: "Revisão", arquitetura: "Arquitetura", atualizacao: "Atualização do sistema", chat: "Conversas", cobertura: "Cobertura geográfica", descobertas: "Descobertas", "em-breve": "Em breve" };
 const ChatEstado = { id: null, colado: true };
 function desenhar() {
   const r = rota();
   ChatEstado.colado = window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 140;
-  const aba = { bot: "bots", dados: "mais", eventos: "mais", historico: "mais", logs: "mais", fontes: "mais", custos: "mais", ajustes: "mais", "em-breve": "mais", revisao: "mais", cobertura: "mais", descobertas: "mais", atualizacao: "mais", arquitetura: "mais" }[r.tela] || r.tela;
+  const aba = { bot: "bots", dados: "mais", eventos: "mais", historico: "mais", logs: "mais", fontes: "mais", custos: "mais", ajustes: "mais", "em-breve": "mais", revisao: "mais", cobertura: "mais", descobertas: "mais", atualizacao: "mais", arquitetura: "mais", "agenda-bots": "mais" }[r.tela] || r.tela;
   document.querySelectorAll(".abas a").forEach((a) => a.setAttribute("aria-current", a.dataset.tela === aba ? "page" : "false"));
   const caixa = document.getElementById("log-caixa"), colado = caixa && caixa.scrollTop + caixa.clientHeight >= caixa.scrollHeight - 8, y = window.scrollY;
-  const telas = { arquitetura: telaArquitetura, atualizacao: telaAtualizacao, chat: telaChat, descobertas: telaDescobertas, cobertura: telaCobertura, revisao: telaRevisao, geral: telaGeral, bots: telaBots, agenda: telaAgenda, fila: telaFila, mais: telaMais, dados: telaDados, eventos: telaEventos, historico: telaHistorico, fontes: telaFontes, custos: telaCustos, ajustes: telaAjustes };
+  const telas = { "agenda-bots": telaAgendaBots, arquitetura: telaArquitetura, atualizacao: telaAtualizacao, chat: telaChat, descobertas: telaDescobertas, cobertura: telaCobertura, revisao: telaRevisao, geral: telaGeral, bots: telaBots, agenda: telaAgenda, fila: telaFila, mais: telaMais, dados: telaDados, eventos: telaEventos, historico: telaHistorico, fontes: telaFontes, custos: telaCustos, ajustes: telaAjustes };
   const tela = r.tela === "bot" ? detalheBot(r.id) : r.tela === "logs" ? telaLogs(r.id) : r.tela === "em-breve" ? telaEmBreve(r.id) : r.tela === "cobertura" && r.id ? detalheCobertura(r.id) : r.tela === "chat" && r.id ? telaChatBot(r.id) : (telas[r.tela] || telaGeral)();
   $main.replaceChildren(tela);
   const nova = document.getElementById("log-caixa"); if (nova && colado !== false) nova.scrollTop = nova.scrollHeight;

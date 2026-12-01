@@ -36,6 +36,7 @@ def main(saida):
             open(f"{saida}/c/{nome}.json", "wb").write(raw)
     for nome in ("coverage_summary.json", "revisao_resumo.json", "app_atualizacoes.json"):
         open(f"{saida}/d/{nome}", "wb").write(open(f"data/{nome}", "rb").read())
+    open(f"{saida}/d/eventos_lista.json", "wb").write(open("data/eventos.json", "rb").read())
     for nome in ("coverage_neighborhoods", "coverage_metrics", "coverage_categories", "coverage_priorities", "coverage_history", "descobertas"):
         p = f"data/{nome}.json.gz"
         if os.path.exists(p):
@@ -51,7 +52,7 @@ def main(saida):
                     '  if (base) { const r0 = await fetch(base + caminho.split("/").pop().replace(/\\.gz$/, ""), init); if (r0.status === 404) return null; if (!r0.ok) throw new Error("HTTP " + r0.status); return r0.json(); }\n  if (cfg.token) { url = `https://api.github.com/repos/${cfg.repo}/contents/${caminho}?ref=${cfg.dados}`; init.headers = { Authorization: `Bearer ${cfg.token}`, Accept: "application/vnd.github.raw+json" }; }\n  else url = `https://raw.githubusercontent.com/${cfg.repo}/${cfg.dados}/${caminho}?t=${Date.now()}`;\n  const r = await fetch(url, init);\n  if (r.status === 404) return null;\n  if (!r.ok) throw new Error("HTTP " + r.status);\n  if (typeof DecompressionStream', 1)
     js = re.sub(r'if \("serviceWorker" in navigator[^\n]*\n', '', js)
     js = js.replace("</script", "<\\/script")
-    catalogo = open("painel/catalogo.js", encoding="utf-8").read()
+    catalogo = open("painel/catalogo.js", encoding="utf-8").read() + "\n" + open("painel/calendario.js", encoding="utf-8").read()
     bots = "window.BOTS_REGISTRY = " + json.dumps(reg, ensure_ascii=False) + ";"
     css = open("painel/estilo.css", encoding="utf-8").read()
     idx = open("painel/index.html", encoding="utf-8").read()
