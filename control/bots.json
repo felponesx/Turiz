@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-01T02:34:44+00:00",
+ "gerado_em": "2026-12-01T19:04:52+00:00",
  "timezone": "America/Sao_Paulo",
  "bots": [
   {
@@ -702,6 +702,53 @@
    "descricao": "Pesquisa no OpenStreetMap os distritos e categorias mais prioritários da cobertura e guarda o que achou como descoberta (aguardando validação). Nunca altera os lugares existentes.",
    "workflow": "geo-scanner.yml",
    "agenda": "diário 02:00 (Brasília)",
+   "requer": [],
+   "config": {
+    "ativo": true,
+    "gerenciado": false,
+    "prioridade": "normal",
+    "agenda": {
+     "tipo": "manual"
+    },
+    "depende_de": [],
+    "max_tentativas": 3,
+    "limites": {
+     "max_minutos": 180,
+     "lote": null
+    },
+    "parametros": {},
+    "regiao": null,
+    "categorias": [],
+    "reprocessar": "ignorar_existentes",
+    "regras_revisao": {}
+   },
+   "agenda_texto": "Só manual",
+   "proxima_execucao": null,
+   "ativas": 0,
+   "estatisticas": {
+    "execucoes": 0,
+    "sucessos": 0,
+    "falhas": 0,
+    "duracao_media_s": null,
+    "contagens": {
+     "captados": 0,
+     "novos": 0,
+     "atualizados": 0,
+     "duplicados": 0,
+     "rejeitados": 0
+    },
+    "ultima": null
+   }
+  },
+  {
+   "id": "mapeamento",
+   "nome": "Mapeamento de itens",
+   "fonte": "Base do Turiz",
+   "grupo": "Inteligência",
+   "icone": "check",
+   "descricao": "Conta, para cada bot, quanto de cada item já está mapeado na base (ex.: Instagram em 1% dos lugares) e quanto falta por zona. Só lê os dados; não coleta nada novo.",
+   "workflow": "mapeamento.yml",
+   "agenda": "diário, depois da cobertura",
    "requer": [],
    "config": {
     "ativo": true,
