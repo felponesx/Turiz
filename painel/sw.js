@@ -1,6 +1,6 @@
 /* Guarda só o próprio app (casca) para abrir rápido e offline; os status vêm sempre da rede. */
-const V = "turiz-bots-v9";
-const CASCA = ["./", "index.html", "estilo.css", "app.js", "bots.js", "catalogo.js", "calendario.js", "manifest.webmanifest", "icone.svg", "icone-192.png"];
+const V = "turiz-bots-v10";
+const CASCA = ["./", "index.html", "estilo.css", "logo.css", "app.js", "bots.js", "catalogo.js", "calendario.js", "manifest.webmanifest", "icone-192.png"];
 self.addEventListener("install", (e) => { e.waitUntil(caches.open(V).then((c) => c.addAll(CASCA)).then(() => self.skipWaiting())); });
 self.addEventListener("activate", (e) => { e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => k !== V).map((k) => caches.delete(k)))).then(() => self.clients.claim())); });
 self.addEventListener("fetch", (e) => {

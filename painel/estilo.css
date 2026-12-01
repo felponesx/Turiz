@@ -27,7 +27,7 @@ small{color:var(--mut)}
 /* topo: só a marca e duas ações */
 .topo{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);padding:calc(10px + env(safe-area-inset-top,0px)) 20px 10px;display:flex;align-items:center;gap:10px;border-bottom:1px solid var(--line)}
 .topo .marca{display:flex;align-items:center;gap:8px;flex:1;font-weight:700;letter-spacing:-.01em;font-size:1.05rem}
-.topo .marca::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--acc)}
+.topo .marca .logo-mark{height:28px;--logo-cor:#1E5A5C}:root[data-tema="escuro"] .topo .marca .logo-mark{--logo-cor:#7fbdb4}
 .topo h1{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 .topo svg.marca-svg{display:none}
 .icone-btn{width:38px;height:38px;border-radius:10px;border:0;background:transparent;display:grid;place-items:center;flex:none;color:var(--ink2)}
@@ -244,3 +244,12 @@ details{border-bottom:1px solid var(--line);padding:0}summary{cursor:pointer;pad
 @media (min-width:720px){.chat-acoes{left:50%;right:auto;transform:translateX(-50%);width:720px}}
 
 .lista>a>small:last-child,.lista>div>small:last-child,.lista>button>small:last-child{white-space:nowrap;flex:none}
+
+/* ícone de cada bot: bloco arredondado com o desenho e o ponto de estado */
+.bicon{position:relative;width:40px;height:40px;border-radius:12px;display:grid;place-items:center;flex:none;background:var(--card2);color:var(--ink2)}
+.bicon svg.i{width:22px;height:22px;stroke-width:1.5}
+.bicon .sdot{position:absolute;right:-3px;bottom:-3px;width:11px;height:11px;border:2px solid var(--bg)}
+.bicon.viva{background:var(--run-bg);color:var(--run)}
+.com-icone{display:flex;align-items:center;gap:12px;min-width:0}
+.chat-cab .bicon{width:46px;height:46px}.chat-cab .bicon svg.i{width:25px;height:25px}
+.agora-linha .l1{align-items:center}

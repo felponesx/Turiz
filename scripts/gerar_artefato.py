@@ -54,7 +54,7 @@ def main(saida):
     js = js.replace("</script", "<\\/script")
     catalogo = open("painel/catalogo.js", encoding="utf-8").read() + "\n" + open("painel/calendario.js", encoding="utf-8").read()
     bots = "window.BOTS_REGISTRY = " + json.dumps(reg, ensure_ascii=False) + ";"
-    css = open("painel/estilo.css", encoding="utf-8").read()
+    css = open("painel/estilo.css", encoding="utf-8").read() + "\n" + open("painel/logo.css", encoding="utf-8").read()
     idx = open("painel/index.html", encoding="utf-8").read()
     corpo = re.search(r"<body>(.*)</body>", idx, re.S).group(1)
     corpo = re.sub(r'<script src="[^"]+"></script>', "", corpo)
