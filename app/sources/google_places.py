@@ -26,6 +26,15 @@ def normalizar(p: dict, tipo: str) -> dict:
     }
 
 
+def _motivo(r, chave):
+    """Mensagem de erro do Google, sem nunca ecoar a chave."""
+    try:
+        msg = (r.json().get("error") or {}).get("message", "")
+    except ValueError:
+        msg = r.text[:200]
+    return (msg or "sem detalhe").replace(chave or "\0", "***")[:300]
+
+
 def coletar(centros, raio_m=1500, consultas=(("restaurante em São Paulo", "restaurante"), ("bar em São Paulo", "bar")),
             chave=None, client=None, progresso=None):
     chave = chave or os.getenv("GOOGLE_PLACES_API_KEY")
@@ -46,7 +55,8 @@ def coletar(centros, raio_m=1500, consultas=(("restaurante em São Paulo", "rest
                 if token:
                     corpo["pageToken"] = token
                 r = client.post(URL, json=corpo, headers={"X-Goog-Api-Key": chave, "X-Goog-FieldMask": CAMPOS})
-                r.raise_for_status()
+                if r.status_code >= 400:
+                    raise RuntimeError(f"Google Places HTTP {r.status_code}: {_motivo(r, chave)}")
                 d = r.json()
                 for p in d.get("places", []):
                     vistos[p["id"]] = normalizar(p, tipo)

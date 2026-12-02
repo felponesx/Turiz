@@ -15,7 +15,9 @@ RAW = f"https://raw.githubusercontent.com/{REPO}"
 
 def baixar(branch, caminho):
     try:
-        with urllib.request.urlopen(urllib.request.Request(f"{RAW}/{branch}/{caminho}", headers={"User-Agent": "turiz-artefato"}), timeout=60) as r:
+        url = f"{RAW}/{branch}/{caminho}"
+        assert url.startswith("https://raw.githubusercontent.com/")  # esquema e host fixos (B310)
+        with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "turiz-artefato"}), timeout=60) as r:  # nosec B310 - https fixo, caminho controlado pelo próprio script
             return r.read()
     except Exception:  # noqa: BLE001
         return None

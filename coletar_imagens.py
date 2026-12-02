@@ -11,13 +11,20 @@ from app.models import Imagem, Lugar
 from app.restaurar import restaurar
 from app.sources import imagens
 from bots.status import bot
+from bots.urlseguras import limpar_url
+
+
+def limpar_registro(r):
+    if isinstance(r.get("url"), str):
+        r["url"] = limpar_url(r["url"])
+    return r
 
 
 def exportar(db):
     def d(o):
         return {c.name: (v.isoformat() if isinstance(v := getattr(o, c.name), datetime) else v) for c in o.__table__.columns}
     with open("data/imagens.json", "w", encoding="utf-8") as f:
-        json.dump([d(o) for o in db.scalars(select(Imagem).order_by(Imagem.lugar_fonte_id, Imagem.url))], f, ensure_ascii=False, indent=1)
+        json.dump([limpar_registro(d(o)) for o in db.scalars(select(Imagem).order_by(Imagem.lugar_fonte_id, Imagem.url))], f, ensure_ascii=False, indent=1)
 
 
 def main():

@@ -14,6 +14,7 @@ from urllib.parse import urlparse
 import httpx
 from PIL import Image, ImageOps
 from bots.status import bot
+from bots.urlseguras import limpar_url
 
 PASTA = "data/fotos"
 UA = "Mozilla/5.0 (compatible; TurizFotosBot/1.0; +https://github.com/felponesx/Turiz)"
@@ -73,7 +74,7 @@ def _executar(a, rep):
             rep.progresso(feitas, alvo_total, atual=f"Foto de lugar {i['id']}")
             arq = f"{i['id']}.jpg"
             url = re.sub(r"^http://", "https://", (i["url"] or "").strip()).replace(" ", "%20")
-            if indice.get(str(i["id"]), {}).get("url") == url and os.path.exists(os.path.join(PASTA, arq)):
+            if indice.get(str(i["id"]), {}).get("url") == limpar_url(url) and os.path.exists(os.path.join(PASTA, arq)):
                 pulados += 1
                 rep.contar(ja_existiam=1)
                 continue
@@ -88,7 +89,7 @@ def _executar(a, rep):
                 rep.contar(falhas=1)
                 continue
             open(os.path.join(PASTA, arq), "wb").write(dados)
-            indice[str(i["id"])] = {"arquivo": arq, "url": url, "bytes": len(dados)}
+            indice[str(i["id"])] = {"arquivo": arq, "url": limpar_url(url), "bytes": len(dados)}
             ok += 1
             rep.contar(baixadas=1)
             rep.item(f"miniatura {arq} ({len(dados)//1024} KB)")
@@ -101,7 +102,7 @@ def _executar(a, rep):
             if not url.startswith("https://"):
                 continue
             chave, arq = f"ev-{e['id']}", f"ev-{e['id']}.jpg"
-            if indice.get(chave, {}).get("url") == url and os.path.exists(os.path.join(PASTA, arq)):
+            if indice.get(chave, {}).get("url") == limpar_url(url) and os.path.exists(os.path.join(PASTA, arq)):
                 pulados += 1
                 rep.contar(ja_existiam=1)
                 continue
@@ -116,7 +117,7 @@ def _executar(a, rep):
                 rep.contar(falhas=1)
                 continue
             open(os.path.join(PASTA, arq), "wb").write(dados)
-            indice[chave] = {"arquivo": arq, "url": url, "bytes": len(dados)}
+            indice[chave] = {"arquivo": arq, "url": limpar_url(url), "bytes": len(dados)}
             ok += 1
             rep.contar(baixadas=1)
             rep.item(f"miniatura {arq} ({len(dados)//1024} KB)")
