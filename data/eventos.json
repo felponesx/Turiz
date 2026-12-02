@@ -427,9 +427,9 @@
   "local_id": 8,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-12-01T02:32:23.287085",
+  "visto_em": "2026-12-02T02:58:56.386926",
   "extra": {},
-  "atualizado_em": "2026-12-01T02:32:23.287262"
+  "atualizado_em": "2026-12-02T02:58:56.387079"
  },
  {
   "id": 13,
@@ -463,9 +463,9 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-12-01T02:32:25.498091",
+  "visto_em": "2026-12-02T02:58:58.890521",
   "extra": {},
-  "atualizado_em": "2026-12-01T02:32:25.498244"
+  "atualizado_em": "2026-12-02T02:58:58.890661"
  },
  {
   "id": 14,
@@ -499,9 +499,9 @@
   "local_id": 8,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-12-01T02:32:27.826598",
+  "visto_em": "2026-12-02T02:59:01.352718",
   "extra": {},
-  "atualizado_em": "2026-12-01T02:32:27.826761"
+  "atualizado_em": "2026-12-02T02:59:01.352881"
  },
  {
   "id": 15,
@@ -535,9 +535,9 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-12-01T02:32:30.038881",
+  "visto_em": "2026-12-02T02:59:03.811008",
   "extra": {},
-  "atualizado_em": "2026-12-01T02:32:30.039068"
+  "atualizado_em": "2026-12-02T02:59:03.811155"
  },
  {
   "id": 16,
@@ -571,9 +571,9 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-12-01T02:32:32.209971",
+  "visto_em": "2026-12-02T02:59:06.079843",
   "extra": {},
-  "atualizado_em": "2026-12-01T02:32:32.210144"
+  "atualizado_em": "2026-12-02T02:59:06.080006"
  },
  {
   "id": 17,
@@ -679,9 +679,9 @@
   "local_id": 2,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-12-01T02:32:34.653373",
+  "visto_em": "2026-12-02T02:58:32.503564",
   "extra": {},
-  "atualizado_em": "2026-12-01T02:32:34.653542"
+  "atualizado_em": "2026-12-02T02:58:32.503710"
  },
  {
   "id": 20,
@@ -715,9 +715,9 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-12-01T02:32:20.795007",
+  "visto_em": "2026-12-02T02:58:51.762644",
   "extra": {},
-  "atualizado_em": "2026-12-01T02:32:20.795180"
+  "atualizado_em": "2026-12-02T02:58:51.762812"
  },
  {
   "id": 21,
@@ -751,9 +751,9 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-12-01T02:32:36.834228",
+  "visto_em": "2026-12-02T02:59:08.409863",
   "extra": {},
-  "atualizado_em": "2026-12-01T02:32:36.834405"
+  "atualizado_em": "2026-12-02T02:59:08.410017"
  },
  {
   "id": 22,
@@ -1639,11 +1639,11 @@
   "local_id": 6,
   "organizador_id": null,
   "coletado_em": "2026-11-16T22:18:00.241349",
-  "visto_em": "2026-12-01T02:31:45.013231",
+  "visto_em": "2026-12-02T02:58:15.839739",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-01T02:31:45.014348"
+  "atualizado_em": "2026-12-02T02:58:15.840209"
  },
  {
   "id": 46,
@@ -1715,11 +1715,11 @@
   "local_id": 2,
   "organizador_id": null,
   "coletado_em": "2026-11-16T22:18:04.787535",
-  "visto_em": "2026-12-01T02:31:49.366680",
+  "visto_em": "2026-12-02T02:58:18.170366",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-01T02:31:49.366847"
+  "atualizado_em": "2026-12-02T02:58:18.170510"
  },
  {
   "id": 48,
@@ -2095,11 +2095,11 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": "2026-11-19T20:46:44.783824",
-  "visto_em": "2026-12-01T02:32:11.979934",
+  "visto_em": "2026-12-02T02:58:44.225651",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-01T02:32:11.980140"
+  "atualizado_em": "2026-12-02T02:58:44.225816"
  },
  {
   "id": 58,
@@ -2285,11 +2285,11 @@
   "local_id": 7,
   "organizador_id": null,
   "coletado_em": "2026-11-21T07:24:04.946110",
-  "visto_em": "2026-12-01T02:31:53.699390",
+  "visto_em": "2026-12-02T02:58:20.509174",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-01T02:31:53.699563"
+  "atualizado_em": "2026-12-02T02:58:20.509321"
  },
  {
   "id": 63,
@@ -2323,11 +2323,11 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": "2026-11-21T07:24:07.158982",
-  "visto_em": "2026-12-01T02:31:55.956251",
+  "visto_em": "2026-12-02T02:58:22.819142",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-01T02:31:55.956426"
+  "atualizado_em": "2026-12-02T02:58:22.819290"
  },
  {
   "id": 64,
@@ -2361,11 +2361,11 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": "2026-11-21T07:24:09.415626",
-  "visto_em": "2026-12-01T02:31:58.234636",
+  "visto_em": "2026-12-02T02:58:25.068077",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-01T02:31:58.234806"
+  "atualizado_em": "2026-12-02T02:58:25.068237"
  },
  {
   "id": 65,
@@ -2399,11 +2399,11 @@
   "local_id": 6,
   "organizador_id": null,
   "coletado_em": "2026-11-21T07:24:11.651000",
-  "visto_em": "2026-12-01T02:32:00.469644",
+  "visto_em": "2026-12-02T02:58:27.320016",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-01T02:32:00.470075"
+  "atualizado_em": "2026-12-02T02:58:27.320163"
  },
  {
   "id": 66,
@@ -2437,11 +2437,11 @@
   "local_id": 7,
   "organizador_id": null,
   "coletado_em": "2026-11-21T07:24:13.833835",
-  "visto_em": "2026-12-01T02:32:39.005118",
+  "visto_em": "2026-12-02T02:59:13.178174",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-01T02:32:39.005287"
+  "atualizado_em": "2026-12-02T02:59:13.178322"
  },
  {
   "id": 67,
@@ -2475,11 +2475,11 @@
   "local_id": 5,
   "organizador_id": null,
   "coletado_em": "2026-11-21T07:24:16.016488",
-  "visto_em": "2026-12-01T02:32:18.621270",
+  "visto_em": "2026-12-02T02:58:49.003714",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-01T02:32:18.621686"
+  "atualizado_em": "2026-12-02T02:58:49.003876"
  },
  {
   "id": 68,
@@ -2665,11 +2665,11 @@
   "local_id": 7,
   "organizador_id": null,
   "coletado_em": "2026-11-22T19:50:57.230516",
-  "visto_em": "2026-12-01T02:32:41.192470",
+  "visto_em": "2026-12-02T02:59:15.431282",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-01T02:32:41.192643"
+  "atualizado_em": "2026-12-02T02:59:15.431430"
  },
  {
   "id": 73,
@@ -2703,11 +2703,11 @@
   "local_id": 6,
   "organizador_id": null,
   "coletado_em": "2026-11-22T19:50:59.859246",
-  "visto_em": "2026-12-01T02:32:43.369175",
+  "visto_em": "2026-12-02T02:59:17.736303",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-01T02:32:43.369348"
+  "atualizado_em": "2026-12-02T02:59:17.736453"
  },
  {
   "id": 74,
@@ -2741,11 +2741,11 @@
   "local_id": 9,
   "organizador_id": null,
   "coletado_em": "2026-11-22T19:51:03.568204",
-  "visto_em": "2026-12-01T02:32:45.546044",
+  "visto_em": "2026-12-02T02:59:20.003126",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-01T02:32:45.546222"
+  "atualizado_em": "2026-12-02T02:59:20.003273"
  },
  {
   "id": 75,
@@ -3311,11 +3311,11 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": "2026-11-25T21:50:49.237860",
-  "visto_em": "2026-12-01T02:32:16.357203",
+  "visto_em": "2026-12-02T02:59:22.534477",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-01T02:32:16.357378"
+  "atualizado_em": "2026-12-02T02:59:22.534622"
  },
  {
   "id": 90,
@@ -3501,11 +3501,11 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": "2026-11-27T08:48:26.914372",
-  "visto_em": "2026-12-01T02:32:47.716183",
+  "visto_em": "2026-12-02T02:59:24.824896",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-01T02:32:47.716359"
+  "atualizado_em": "2026-12-02T02:59:24.825048"
  },
  {
   "id": 95,
@@ -3691,11 +3691,11 @@
   "local_id": 37,
   "organizador_id": null,
   "coletado_em": "2026-11-28T20:19:15.743031",
-  "visto_em": "2026-12-01T02:32:49.983513",
+  "visto_em": "2026-12-02T02:59:27.576717",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-01T02:32:49.983683"
+  "atualizado_em": "2026-12-02T02:59:27.576877"
  },
  {
   "id": 100,
@@ -3729,11 +3729,11 @@
   "local_id": 5,
   "organizador_id": null,
   "coletado_em": "2026-11-28T20:19:18.130300",
-  "visto_em": "2026-12-01T02:32:52.190993",
+  "visto_em": "2026-12-02T02:59:29.885131",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-01T02:32:52.191167"
+  "atualizado_em": "2026-12-02T02:59:29.885278"
  },
  {
   "id": 101,
@@ -3767,11 +3767,11 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": "2026-11-28T20:19:20.416781",
-  "visto_em": "2026-12-01T02:32:54.349290",
+  "visto_em": "2026-12-02T02:59:32.127070",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-01T02:32:54.349462"
+  "atualizado_em": "2026-12-02T02:59:32.127220"
  },
  {
   "id": 102,
@@ -3805,11 +3805,11 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": "2026-11-28T20:19:22.720017",
-  "visto_em": "2026-12-01T02:32:56.562359",
+  "visto_em": "2026-12-02T02:59:34.460995",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-01T02:32:56.562529"
+  "atualizado_em": "2026-12-02T02:59:34.461141"
  },
  {
   "id": 103,
@@ -3843,11 +3843,11 @@
   "local_id": 38,
   "organizador_id": null,
   "coletado_em": "2026-11-28T20:19:24.988867",
-  "visto_em": "2026-12-01T02:32:58.748343",
+  "visto_em": "2026-12-02T02:59:36.721351",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-01T02:32:58.748517"
+  "atualizado_em": "2026-12-02T02:59:36.721500"
  },
  {
   "id": 104,
@@ -3881,11 +3881,11 @@
   "local_id": 39,
   "organizador_id": null,
   "coletado_em": "2026-11-28T20:19:27.284563",
-  "visto_em": "2026-12-01T02:33:00.888059",
+  "visto_em": "2026-12-02T02:59:38.958703",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-01T02:33:00.888498"
+  "atualizado_em": "2026-12-02T02:59:38.958864"
  },
  {
   "id": 105,
@@ -3919,11 +3919,11 @@
   "local_id": 40,
   "organizador_id": null,
   "coletado_em": "2026-11-29T20:41:50.089137",
-  "visto_em": "2026-12-01T02:33:03.120699",
+  "visto_em": "2026-12-02T02:59:41.484264",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-01T02:33:03.120873"
+  "atualizado_em": "2026-12-02T02:59:41.484422"
  },
  {
   "id": 106,
@@ -3957,11 +3957,11 @@
   "local_id": 5,
   "organizador_id": null,
   "coletado_em": "2026-11-29T20:41:52.349660",
-  "visto_em": "2026-12-01T02:33:05.273969",
+  "visto_em": "2026-12-02T02:59:43.775786",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-01T02:33:05.274143"
+  "atualizado_em": "2026-12-02T02:59:43.775927"
  },
  {
   "id": 107,
@@ -3995,11 +3995,11 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": "2026-11-29T20:41:54.528125",
-  "visto_em": "2026-12-01T02:33:07.537578",
+  "visto_em": "2026-12-02T02:58:54.053398",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-01T02:33:07.537728"
+  "atualizado_em": "2026-12-02T02:58:54.053583"
  },
  {
   "id": 108,
@@ -4033,11 +4033,11 @@
   "local_id": 5,
   "organizador_id": null,
   "coletado_em": "2026-11-29T20:41:56.679287",
-  "visto_em": "2026-12-01T02:33:09.753139",
+  "visto_em": "2026-12-02T02:59:46.008260",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-01T02:33:09.753311"
+  "atualizado_em": "2026-12-02T02:59:46.008403"
  },
  {
   "id": 109,
@@ -4174,7 +4174,7 @@
   "gratuito": false,
   "ingresso_url": "",
   "nome_norm": "private equity latin america forum",
-  "status": "agendado",
+  "status": "encerrado",
   "fuso": "",
   "data_incerta": false,
   "preco_max": null,
@@ -4189,7 +4189,7 @@
   "extra": {
    "prioridade": 40
   },
-  "atualizado_em": "2026-12-01T02:33:19.778626"
+  "atualizado_em": "2026-12-02T03:00:45.410370"
  },
  {
   "id": 113,
@@ -4212,7 +4212,7 @@
   "gratuito": false,
   "ingresso_url": "",
   "nome_norm": "congresso de data centers e energia critica",
-  "status": "agendado",
+  "status": "encerrado",
   "fuso": "",
   "data_incerta": false,
   "preco_max": null,
@@ -4227,7 +4227,7 @@
   "extra": {
    "prioridade": 40
   },
-  "atualizado_em": "2026-12-01T02:33:28.045663"
+  "atualizado_em": "2026-12-02T03:00:45.410371"
  },
  {
   "id": 114,
@@ -4250,7 +4250,7 @@
   "gratuito": false,
   "ingresso_url": "",
   "nome_norm": "daniel caesar traz a turne son of spergy",
-  "status": "agendado",
+  "status": "encerrado",
   "fuso": "",
   "data_incerta": false,
   "preco_max": null,
@@ -4261,10 +4261,200 @@
   "local_id": 37,
   "organizador_id": null,
   "coletado_em": "2026-12-01T02:33:47.049556",
-  "visto_em": "2026-12-01T02:33:47.050136",
+  "visto_em": "2026-12-02T03:00:13.592279",
   "extra": {
    "prioridade": 40
   },
-  "atualizado_em": "2026-12-01T02:33:47.052977"
+  "atualizado_em": "2026-12-02T03:00:45.410372"
+ },
+ {
+  "id": 115,
+  "fonte": "ticket360",
+  "fonte_id": "02961d7b443591232b25",
+  "titulo": "Luísa Sonza Brutal Paraíso Tour",
+  "descricao": "Ingresso Solidário Este show conta com a modalidade de Ingresso Solidário , o público pode adquirir esse ingresso com desconto mediante a entrega de 1 kg de alimento não perecível na entrada do evento, exceto sal e farinha. Luísa Sonza, São Paulo, Pop, Espaço Unimed São Paulo Apresentação: 10/04/2027 (Sábado) Abertura…",
+  "inicio": "2027-04-11T01:00:00",
+  "fim": "2027-04-11T13:00:00",
+  "local_nome": "Espaço Unimed",
+  "endereco": "Rua Tagipuru, 795, São Paulo",
+  "lat": -23.527600841437025,
+  "lon": -46.667878583035034,
+  "url": "https://www.ticket360.com.br/evento/34590/ingressos-para-luisa-sonza-brutal-paraiso-tour",
+  "lugar_fonte": "",
+  "lugar_fonte_id": "",
+  "categoria": "shows",
+  "imagem_url": "https://images.ticket360.com.br/images.ticket360/eventos/principal/34590-20261127113619.webp",
+  "preco_min": 108.0,
+  "gratuito": false,
+  "ingresso_url": "https://www.ticket360.com.br/evento/34590/ingressos-para-luisa-sonza-brutal-paraiso-tour",
+  "nome_norm": "luisa sonza brutal paraiso tour",
+  "status": "agendado",
+  "fuso": "",
+  "data_incerta": false,
+  "preco_max": null,
+  "moeda": "",
+  "classificacao_indicativa": "",
+  "acessibilidade": "",
+  "url_oficial": "https://www.ticket360.com.br/evento/34590/ingressos-para-luisa-sonza-brutal-paraiso-tour",
+  "local_id": 1,
+  "organizador_id": null,
+  "coletado_em": "2026-12-02T02:59:10.735344",
+  "visto_em": "2026-12-02T02:59:10.736526",
+  "extra": {
+   "prioridade": 50
+  },
+  "atualizado_em": "2026-12-02T02:59:10.739594"
+ },
+ {
+  "id": 116,
+  "fonte": "ticket360",
+  "fonte_id": "52811e6f9f5cccd70820",
+  "titulo": "Humberto Gessinger Turnê 3x4 Um Retrato",
+  "descricao": "Humberto Gessinger traz a turnê \"3x4 – Um Retrato\" ao Juventus Live Hall No dia 23 de janeiro de 2027, o Juventus Live Hall recebe o show \"3x4 – Um Retrato\", em que Humberto Gessinger volta ao formato elétrico. A nova turnê chega depois do sucesso da versão acústica dos Engenheiros do Hawaii, que reuniu mais de 200…",
+  "inicio": "2027-01-24T01:00:00",
+  "fim": "2027-01-24T13:00:00",
+  "local_nome": "Juventus Live Hall",
+  "endereco": "Rua Juventus, 690, São Paulo",
+  "lat": -23.5721551484822,
+  "lon": -46.58899952548829,
+  "url": "https://www.ticket360.com.br/evento/34236/ingressos-para-humberto-gessinger-turne-3x4-um-retrato",
+  "lugar_fonte": "",
+  "lugar_fonte_id": "",
+  "categoria": "shows",
+  "imagem_url": "https://images.ticket360.com.br/images.ticket360/eventos/principal/34236-20260925181951.webp",
+  "preco_min": 66.0,
+  "gratuito": false,
+  "ingresso_url": "https://www.ticket360.com.br/evento/34236/ingressos-para-humberto-gessinger-turne-3x4-um-retrato",
+  "nome_norm": "humberto gessinger turne 3x4 um retrato",
+  "status": "agendado",
+  "fuso": "",
+  "data_incerta": false,
+  "preco_max": null,
+  "moeda": "",
+  "classificacao_indicativa": "",
+  "acessibilidade": "",
+  "url_oficial": "https://www.ticket360.com.br/evento/34236/ingressos-para-humberto-gessinger-turne-3x4-um-retrato",
+  "local_id": 3,
+  "organizador_id": null,
+  "coletado_em": "2026-12-02T02:59:48.782962",
+  "visto_em": "2026-12-02T02:59:48.783549",
+  "extra": {
+   "prioridade": 50
+  },
+  "atualizado_em": "2026-12-02T02:59:48.785105"
+ },
+ {
+  "id": 117,
+  "fonte": "visitesaopaulo",
+  "fonte_id": "ba75468d9fcef7e8b0d0",
+  "titulo": "Biofuels Academy Brasil 2026 – BFA",
+  "descricao": "",
+  "inicio": "2026-12-02T00:00:00",
+  "fim": "2026-12-03T00:00:00",
+  "local_nome": "Grand Mercure São Paulo Vila Olimpia",
+  "endereco": "R. Olimpiadas, 205 - Vila Olímpia\nSão Paulo-SP\n04551-000, São Paulo",
+  "lat": null,
+  "lon": null,
+  "url": "https://visitesaopaulo.com/evento/biofuels-academy-brasil-2026-bfa-2026/",
+  "lugar_fonte": "",
+  "lugar_fonte_id": "",
+  "categoria": "",
+  "imagem_url": "",
+  "preco_min": null,
+  "gratuito": false,
+  "ingresso_url": "",
+  "nome_norm": "biofuels academy brasil 2026 bfa",
+  "status": "agendado",
+  "fuso": "",
+  "data_incerta": false,
+  "preco_max": null,
+  "moeda": "",
+  "classificacao_indicativa": "",
+  "acessibilidade": "",
+  "url_oficial": "https://visitesaopaulo.com/evento/biofuels-academy-brasil-2026-bfa-2026/",
+  "local_id": 43,
+  "organizador_id": null,
+  "coletado_em": "2026-12-02T03:00:22.363167",
+  "visto_em": "2026-12-02T03:00:22.363608",
+  "extra": {
+   "prioridade": 40
+  },
+  "atualizado_em": "2026-12-02T03:00:22.364157"
+ },
+ {
+  "id": 118,
+  "fonte": "visitesaopaulo",
+  "fonte_id": "fefcf69dcd027b10207c",
+  "titulo": "Latin America Practice and Process Gathering",
+  "descricao": "The 2nd Latin American Practice & Process Gathering (LAPPG 2026) will take place at Mackenzie Presbyterian University, in São Paulo, Brazil, from December 2 to 4, 2026. Building on the success of its inaugural edition held in Medellín, Colombia, in 2024, LAPPG has become the leading Latin American forum dedicated to advancing Practice and Process Studies in organizational, strategic, and management research.\n\nLAPPG 2026 aims to consolidate and expand a vibrant research community by bringing together senior scholars, early-career researchers, and doctoral students from across Latin America and beyond. With activities conducted in English, Spanish, and Portuguese, the gathering provides an immersive environment for intellectual exchange, mentorship, and collaborative development. The program features international keynote lectures, trilingual research clinics, methodological workshops, and integrative panels, fostering high-quality academic interactions.\nFonte: LAPPG 2024, Medellín, Colômbia.\n\nThe event will bring together globally renowned scholars interacting with academics from Latin America. Their participation strengthens the international visibility of Latin American research and supports the advancement of theoretical and methodological debates in practice and process studies.\n\nLAPPG 2026 is positioned as a high-impact meeting for networking, collaborative research, and doctoral development. By fostering interregional dialogue, interinstitutional partnerships, and joint publication opportunities, the gathering contributes to the internationalization of management research and graduate education in Brazil and across Latin America.\n\nWe welcome graduate students, faculty members, and researchers interested in organizational practices, strategy as practice, process theories, and methodological innovation.\nJoin us in São Paulo for three days of learning, collaboration, and community building.",
+  "inicio": "2026-12-02T00:00:00",
+  "fim": "2026-12-04T00:00:00",
+  "local_nome": "Universidade Presbiteriana Mackenzie",
+  "endereco": "R. da Consolação, 930 - Consolação, São Paulo - SP, 01302-907, São Paulo",
+  "lat": null,
+  "lon": null,
+  "url": "https://visitesaopaulo.com/evento/latin-america-practice-and-process-gathering-2026/",
+  "lugar_fonte": "",
+  "lugar_fonte_id": "",
+  "categoria": "",
+  "imagem_url": "",
+  "preco_min": null,
+  "gratuito": false,
+  "ingresso_url": "",
+  "nome_norm": "latin america practice and process gathering",
+  "status": "agendado",
+  "fuso": "",
+  "data_incerta": false,
+  "preco_max": null,
+  "moeda": "",
+  "classificacao_indicativa": "",
+  "acessibilidade": "",
+  "url_oficial": "https://visitesaopaulo.com/evento/latin-america-practice-and-process-gathering-2026/",
+  "local_id": 44,
+  "organizador_id": null,
+  "coletado_em": "2026-12-02T03:00:32.624059",
+  "visto_em": "2026-12-02T03:00:32.624469",
+  "extra": {
+   "prioridade": 40
+  },
+  "atualizado_em": "2026-12-02T03:00:32.625043"
+ },
+ {
+  "id": 119,
+  "fonte": "visitesaopaulo",
+  "fonte_id": "c563a6c02f82859e84dd",
+  "titulo": "Congresso Brasileiro do Sono",
+  "descricao": "",
+  "inicio": "2026-12-02T00:00:00",
+  "fim": "2026-12-05T00:00:00",
+  "local_nome": "Centro de Convenções Frei Caneca",
+  "endereco": "Rua Frei Caneca, 569, 4º Andar, Consolação, São Paulo",
+  "lat": null,
+  "lon": null,
+  "url": "https://visitesaopaulo.com/evento/congresso-brasileiro-do-sono-2026/",
+  "lugar_fonte": "",
+  "lugar_fonte_id": "",
+  "categoria": "",
+  "imagem_url": "",
+  "preco_min": null,
+  "gratuito": false,
+  "ingresso_url": "",
+  "nome_norm": "congresso brasileiro do sono",
+  "status": "agendado",
+  "fuso": "",
+  "data_incerta": false,
+  "preco_max": null,
+  "moeda": "",
+  "classificacao_indicativa": "",
+  "acessibilidade": "",
+  "url_oficial": "https://visitesaopaulo.com/evento/congresso-brasileiro-do-sono-2026/",
+  "local_id": 31,
+  "organizador_id": null,
+  "coletado_em": "2026-12-02T03:00:40.241842",
+  "visto_em": "2026-12-02T03:00:40.242382",
+  "extra": {
+   "prioridade": 40
+  },
+  "atualizado_em": "2026-12-02T03:00:40.242663"
  }
 ]
