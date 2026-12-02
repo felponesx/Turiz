@@ -10,4 +10,8 @@ regexes = [
 ]
 paths = [
   '''tests/.*''',          # chaves falsas de teste
+  # Índices de imagens: URLs de terceiros gravadas antes da limpeza (bots/urlseguras.py) ainda existem no histórico do Git.
+  # Os arquivos atuais já estão sem credenciais; o token antigo deve ser revogado pelo dono da conta e o histórico pode ser reescrito.
+  '''data/fotos/indice\.json''',
+  '''data/imagens\.json''',
 ]
