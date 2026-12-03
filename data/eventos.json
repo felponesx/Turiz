@@ -427,9 +427,9 @@
   "local_id": 8,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-12-02T02:58:56.386926",
+  "visto_em": "2026-12-03T07:46:56.322900",
   "extra": {},
-  "atualizado_em": "2026-12-02T02:58:56.387079"
+  "atualizado_em": "2026-12-03T07:46:56.323168"
  },
  {
   "id": 13,
@@ -463,9 +463,9 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-12-02T02:58:58.890521",
+  "visto_em": "2026-12-03T07:46:58.688508",
   "extra": {},
-  "atualizado_em": "2026-12-02T02:58:58.890661"
+  "atualizado_em": "2026-12-03T07:46:58.688716"
  },
  {
   "id": 14,
@@ -499,9 +499,9 @@
   "local_id": 8,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-12-02T02:59:01.352718",
+  "visto_em": "2026-12-03T07:47:00.997195",
   "extra": {},
-  "atualizado_em": "2026-12-02T02:59:01.352881"
+  "atualizado_em": "2026-12-03T07:47:00.997406"
  },
  {
   "id": 15,
@@ -535,9 +535,9 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-12-02T02:59:03.811008",
+  "visto_em": "2026-12-03T07:47:03.298796",
   "extra": {},
-  "atualizado_em": "2026-12-02T02:59:03.811155"
+  "atualizado_em": "2026-12-03T07:47:03.299002"
  },
  {
   "id": 16,
@@ -571,9 +571,9 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-12-02T02:59:06.079843",
+  "visto_em": "2026-12-03T07:47:05.596103",
   "extra": {},
-  "atualizado_em": "2026-12-02T02:59:06.080006"
+  "atualizado_em": "2026-12-03T07:47:05.596312"
  },
  {
   "id": 17,
@@ -679,9 +679,9 @@
   "local_id": 2,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-12-02T02:58:32.503564",
+  "visto_em": "2026-12-03T07:46:32.881899",
   "extra": {},
-  "atualizado_em": "2026-12-02T02:58:32.503710"
+  "atualizado_em": "2026-12-03T07:46:32.882127"
  },
  {
   "id": 20,
@@ -715,9 +715,9 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-12-02T02:58:51.762644",
+  "visto_em": "2026-12-03T07:46:51.624131",
   "extra": {},
-  "atualizado_em": "2026-12-02T02:58:51.762812"
+  "atualizado_em": "2026-12-03T07:46:51.624342"
  },
  {
   "id": 21,
@@ -751,9 +751,9 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-12-02T02:59:08.409863",
+  "visto_em": "2026-12-03T07:47:08.252346",
   "extra": {},
-  "atualizado_em": "2026-12-02T02:59:08.410017"
+  "atualizado_em": "2026-12-03T07:47:08.252571"
  },
  {
   "id": 22,
@@ -1639,11 +1639,11 @@
   "local_id": 6,
   "organizador_id": null,
   "coletado_em": "2026-11-16T22:18:00.241349",
-  "visto_em": "2026-12-02T02:58:15.839739",
+  "visto_em": "2026-12-03T07:46:16.481820",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-02T02:58:15.840209"
+  "atualizado_em": "2026-12-03T07:46:16.482489"
  },
  {
   "id": 46,
@@ -1715,11 +1715,11 @@
   "local_id": 2,
   "organizador_id": null,
   "coletado_em": "2026-11-16T22:18:04.787535",
-  "visto_em": "2026-12-02T02:58:18.170366",
+  "visto_em": "2026-12-03T07:46:18.826580",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-02T02:58:18.170510"
+  "atualizado_em": "2026-12-03T07:46:18.826796"
  },
  {
   "id": 48,
@@ -2095,11 +2095,11 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": "2026-11-19T20:46:44.783824",
-  "visto_em": "2026-12-02T02:58:44.225651",
+  "visto_em": "2026-12-03T07:46:44.503606",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-02T02:58:44.225816"
+  "atualizado_em": "2026-12-03T07:46:44.503816"
  },
  {
   "id": 58,
@@ -2285,11 +2285,11 @@
   "local_id": 7,
   "organizador_id": null,
   "coletado_em": "2026-11-21T07:24:04.946110",
-  "visto_em": "2026-12-02T02:58:20.509174",
+  "visto_em": "2026-12-03T07:46:21.166373",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-02T02:58:20.509321"
+  "atualizado_em": "2026-12-03T07:46:21.166593"
  },
  {
   "id": 63,
@@ -2323,11 +2323,11 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": "2026-11-21T07:24:07.158982",
-  "visto_em": "2026-12-02T02:58:22.819142",
+  "visto_em": "2026-12-03T07:46:23.483578",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-02T02:58:22.819290"
+  "atualizado_em": "2026-12-03T07:46:23.483784"
  },
  {
   "id": 64,
@@ -2361,11 +2361,11 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": "2026-11-21T07:24:09.415626",
-  "visto_em": "2026-12-02T02:58:25.068077",
+  "visto_em": "2026-12-03T07:46:25.829605",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-02T02:58:25.068237"
+  "atualizado_em": "2026-12-03T07:46:25.829818"
  },
  {
   "id": 65,
@@ -2399,11 +2399,11 @@
   "local_id": 6,
   "organizador_id": null,
   "coletado_em": "2026-11-21T07:24:11.651000",
-  "visto_em": "2026-12-02T02:58:27.320016",
+  "visto_em": "2026-12-03T07:46:28.245425",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-02T02:58:27.320163"
+  "atualizado_em": "2026-12-03T07:46:28.245633"
  },
  {
   "id": 66,
@@ -2437,11 +2437,11 @@
   "local_id": 7,
   "organizador_id": null,
   "coletado_em": "2026-11-21T07:24:13.833835",
-  "visto_em": "2026-12-02T02:59:13.178174",
+  "visto_em": "2026-12-03T07:47:12.918333",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-02T02:59:13.178322"
+  "atualizado_em": "2026-12-03T07:47:12.918547"
  },
  {
   "id": 67,
@@ -2475,11 +2475,11 @@
   "local_id": 5,
   "organizador_id": null,
   "coletado_em": "2026-11-21T07:24:16.016488",
-  "visto_em": "2026-12-02T02:58:49.003714",
+  "visto_em": "2026-12-03T07:46:49.130741",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-02T02:58:49.003876"
+  "atualizado_em": "2026-12-03T07:46:49.130945"
  },
  {
   "id": 68,
@@ -2665,11 +2665,11 @@
   "local_id": 7,
   "organizador_id": null,
   "coletado_em": "2026-11-22T19:50:57.230516",
-  "visto_em": "2026-12-02T02:59:15.431282",
+  "visto_em": "2026-12-03T07:47:15.254254",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-02T02:59:15.431430"
+  "atualizado_em": "2026-12-03T07:47:15.254461"
  },
  {
   "id": 73,
@@ -2703,11 +2703,11 @@
   "local_id": 6,
   "organizador_id": null,
   "coletado_em": "2026-11-22T19:50:59.859246",
-  "visto_em": "2026-12-02T02:59:17.736303",
+  "visto_em": "2026-12-03T07:47:17.565730",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-02T02:59:17.736453"
+  "atualizado_em": "2026-12-03T07:47:17.565943"
  },
  {
   "id": 74,
@@ -2741,11 +2741,11 @@
   "local_id": 9,
   "organizador_id": null,
   "coletado_em": "2026-11-22T19:51:03.568204",
-  "visto_em": "2026-12-02T02:59:20.003126",
+  "visto_em": "2026-12-03T07:47:19.957048",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-02T02:59:20.003273"
+  "atualizado_em": "2026-12-03T07:47:19.957273"
  },
  {
   "id": 75,
@@ -3311,11 +3311,11 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": "2026-11-25T21:50:49.237860",
-  "visto_em": "2026-12-02T02:59:22.534477",
+  "visto_em": "2026-12-03T07:47:22.394101",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-02T02:59:22.534622"
+  "atualizado_em": "2026-12-03T07:47:22.394310"
  },
  {
   "id": 90,
@@ -3501,11 +3501,11 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": "2026-11-27T08:48:26.914372",
-  "visto_em": "2026-12-02T02:59:24.824896",
+  "visto_em": "2026-12-03T07:47:24.667761",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-02T02:59:24.825048"
+  "atualizado_em": "2026-12-03T07:47:24.667966"
  },
  {
   "id": 95,
@@ -3691,11 +3691,11 @@
   "local_id": 37,
   "organizador_id": null,
   "coletado_em": "2026-11-28T20:19:15.743031",
-  "visto_em": "2026-12-02T02:59:27.576717",
+  "visto_em": "2026-12-03T07:47:26.987920",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-02T02:59:27.576877"
+  "atualizado_em": "2026-12-03T07:47:26.988151"
  },
  {
   "id": 100,
@@ -3729,11 +3729,11 @@
   "local_id": 5,
   "organizador_id": null,
   "coletado_em": "2026-11-28T20:19:18.130300",
-  "visto_em": "2026-12-02T02:59:29.885131",
+  "visto_em": "2026-12-03T07:47:29.330600",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-02T02:59:29.885278"
+  "atualizado_em": "2026-12-03T07:47:29.330810"
  },
  {
   "id": 101,
@@ -3767,11 +3767,11 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": "2026-11-28T20:19:20.416781",
-  "visto_em": "2026-12-02T02:59:32.127070",
+  "visto_em": "2026-12-03T07:47:31.630160",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-02T02:59:32.127220"
+  "atualizado_em": "2026-12-03T07:47:31.630365"
  },
  {
   "id": 102,
@@ -3805,11 +3805,11 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": "2026-11-28T20:19:22.720017",
-  "visto_em": "2026-12-02T02:59:34.460995",
+  "visto_em": "2026-12-03T07:47:34.931127",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-02T02:59:34.461141"
+  "atualizado_em": "2026-12-03T07:47:34.931340"
  },
  {
   "id": 103,
@@ -3843,11 +3843,11 @@
   "local_id": 38,
   "organizador_id": null,
   "coletado_em": "2026-11-28T20:19:24.988867",
-  "visto_em": "2026-12-02T02:59:36.721351",
+  "visto_em": "2026-12-03T07:47:37.195145",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-02T02:59:36.721500"
+  "atualizado_em": "2026-12-03T07:47:37.195360"
  },
  {
   "id": 104,
@@ -3881,11 +3881,11 @@
   "local_id": 39,
   "organizador_id": null,
   "coletado_em": "2026-11-28T20:19:27.284563",
-  "visto_em": "2026-12-02T02:59:38.958703",
+  "visto_em": "2026-12-03T07:47:39.466558",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-02T02:59:38.958864"
+  "atualizado_em": "2026-12-03T07:47:39.466772"
  },
  {
   "id": 105,
@@ -3904,7 +3904,7 @@
   "lugar_fonte_id": "",
   "categoria": "festivais",
   "imagem_url": "https://images.ticket360.com.br/images.ticket360/eventos/principal/32943-20260626130749.webp",
-  "preco_min": 649.0,
+  "preco_min": 671.0,
   "gratuito": false,
   "ingresso_url": "https://www.ticket360.com.br/evento/32943/ingressos-para-reveillon-sampa-festival-2027",
   "nome_norm": "reveillon sampa festival 2027",
@@ -3919,11 +3919,11 @@
   "local_id": 40,
   "organizador_id": null,
   "coletado_em": "2026-11-29T20:41:50.089137",
-  "visto_em": "2026-12-02T02:59:41.484264",
+  "visto_em": "2026-12-03T07:47:41.838083",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-02T02:59:41.484422"
+  "atualizado_em": "2026-12-03T07:47:41.839702"
  },
  {
   "id": 106,
@@ -3957,11 +3957,11 @@
   "local_id": 5,
   "organizador_id": null,
   "coletado_em": "2026-11-29T20:41:52.349660",
-  "visto_em": "2026-12-02T02:59:43.775786",
+  "visto_em": "2026-12-03T07:47:44.173506",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-02T02:59:43.775927"
+  "atualizado_em": "2026-12-03T07:47:44.173721"
  },
  {
   "id": 107,
@@ -3995,11 +3995,11 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": "2026-11-29T20:41:54.528125",
-  "visto_em": "2026-12-02T02:58:54.053398",
+  "visto_em": "2026-12-03T07:46:53.964028",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-02T02:58:54.053583"
+  "atualizado_em": "2026-12-03T07:46:53.964267"
  },
  {
   "id": 108,
@@ -4033,11 +4033,11 @@
   "local_id": 5,
   "organizador_id": null,
   "coletado_em": "2026-11-29T20:41:56.679287",
-  "visto_em": "2026-12-02T02:59:46.008260",
+  "visto_em": "2026-12-03T07:47:46.437231",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-02T02:59:46.008403"
+  "atualizado_em": "2026-12-03T07:47:46.437441"
  },
  {
   "id": 109,
@@ -4299,11 +4299,11 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": "2026-12-02T02:59:10.735344",
-  "visto_em": "2026-12-02T02:59:10.736526",
+  "visto_em": "2026-12-03T07:47:10.597557",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-02T02:59:10.739594"
+  "atualizado_em": "2026-12-03T07:47:10.597769"
  },
  {
   "id": 116,
@@ -4337,11 +4337,11 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": "2026-12-02T02:59:48.782962",
-  "visto_em": "2026-12-02T02:59:48.783549",
+  "visto_em": "2026-12-03T07:47:48.778859",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-02T02:59:48.785105"
+  "atualizado_em": "2026-12-03T07:47:48.779083"
  },
  {
   "id": 117,
@@ -4364,7 +4364,7 @@
   "gratuito": false,
   "ingresso_url": "",
   "nome_norm": "biofuels academy brasil 2026 bfa",
-  "status": "agendado",
+  "status": "encerrado",
   "fuso": "",
   "data_incerta": false,
   "preco_max": null,
@@ -4379,7 +4379,7 @@
   "extra": {
    "prioridade": 40
   },
-  "atualizado_em": "2026-12-02T03:00:22.364157"
+  "atualizado_em": "2026-12-03T07:48:26.456950"
  },
  {
   "id": 118,
@@ -4456,5 +4456,157 @@
    "prioridade": 40
   },
   "atualizado_em": "2026-12-02T03:00:40.242663"
+ },
+ {
+  "id": 120,
+  "fonte": "visitesaopaulo",
+  "fonte_id": "6e65b80d03b677ca0797",
+  "titulo": "Expo África Brasil: Da Conexão ao Impacto",
+  "descricao": "",
+  "inicio": "2026-12-03T00:00:00",
+  "fim": "2026-12-04T00:00:00",
+  "local_nome": "Espaço Center 3",
+  "endereco": "Av. Paulista - 2064, São Paulo",
+  "lat": null,
+  "lon": null,
+  "url": "https://visitesaopaulo.com/evento/expo-africa-brasil-da-conexao-ao-impacto-2026/",
+  "lugar_fonte": "",
+  "lugar_fonte_id": "",
+  "categoria": "",
+  "imagem_url": "",
+  "preco_min": null,
+  "gratuito": false,
+  "ingresso_url": "",
+  "nome_norm": "expo africa brasil da conexao ao impacto",
+  "status": "agendado",
+  "fuso": "",
+  "data_incerta": false,
+  "preco_max": null,
+  "moeda": "",
+  "classificacao_indicativa": "",
+  "acessibilidade": "",
+  "url_oficial": "https://visitesaopaulo.com/evento/expo-africa-brasil-da-conexao-ao-impacto-2026/",
+  "local_id": 45,
+  "organizador_id": null,
+  "coletado_em": "2026-12-03T07:47:59.426017",
+  "visto_em": "2026-12-03T07:47:59.427525",
+  "extra": {
+   "prioridade": 40
+  },
+  "atualizado_em": "2026-12-03T07:47:59.428316"
+ },
+ {
+  "id": 121,
+  "fonte": "visitesaopaulo",
+  "fonte_id": "6a207e7978b57de8288b",
+  "titulo": "NXT Media Days Brasil",
+  "descricao": "O que você vai levar deste evento\n\nNo NXT Media Days, conecte-se com os principais players do mercado, explore as mais recentes tendências em conteúdo e publicidade e obtenha insights valiosos em um ambiente dinâmico e voltado para o futuro.",
+  "inicio": "2026-12-03T00:00:00",
+  "fim": "2026-12-03T00:00:00",
+  "local_nome": "Novotel São Paulo Morumbi",
+  "endereco": "Rua Ministro Nelson Hungria, 577, Vila Tramontano, São Paulo, SP, São Paulo",
+  "lat": null,
+  "lon": null,
+  "url": "https://visitesaopaulo.com/evento/nxt-media-days-brasil-2026/",
+  "lugar_fonte": "",
+  "lugar_fonte_id": "",
+  "categoria": "",
+  "imagem_url": "",
+  "preco_min": null,
+  "gratuito": false,
+  "ingresso_url": "",
+  "nome_norm": "nxt media days brasil",
+  "status": "encerrado",
+  "fuso": "",
+  "data_incerta": false,
+  "preco_max": null,
+  "moeda": "",
+  "classificacao_indicativa": "",
+  "acessibilidade": "",
+  "url_oficial": "https://visitesaopaulo.com/evento/nxt-media-days-brasil-2026/",
+  "local_id": 46,
+  "organizador_id": null,
+  "coletado_em": "2026-12-03T07:48:05.754677",
+  "visto_em": "2026-12-03T07:48:05.755358",
+  "extra": {
+   "prioridade": 40
+  },
+  "atualizado_em": "2026-12-03T07:48:26.456952"
+ },
+ {
+  "id": 122,
+  "fonte": "visitesaopaulo",
+  "fonte_id": "b91dd03e4d9989961b55",
+  "titulo": "Congresso de Combate à Pirataria e Biopirataria",
+  "descricao": "",
+  "inicio": "2026-12-03T00:00:00",
+  "fim": "2026-12-03T00:00:00",
+  "local_nome": "Ordem dos Advogados do Brasil",
+  "endereco": "Rua Maria Paula, nº 35 – Centro – São Paulo – SP, São Paulo",
+  "lat": null,
+  "lon": null,
+  "url": "https://visitesaopaulo.com/evento/congresso-de-combate-a-pirataria-e-biopirataria-2026/",
+  "lugar_fonte": "",
+  "lugar_fonte_id": "",
+  "categoria": "",
+  "imagem_url": "",
+  "preco_min": null,
+  "gratuito": false,
+  "ingresso_url": "",
+  "nome_norm": "congresso de combate a pirataria e biopirataria",
+  "status": "encerrado",
+  "fuso": "",
+  "data_incerta": false,
+  "preco_max": null,
+  "moeda": "",
+  "classificacao_indicativa": "",
+  "acessibilidade": "",
+  "url_oficial": "https://visitesaopaulo.com/evento/congresso-de-combate-a-pirataria-e-biopirataria-2026/",
+  "local_id": 47,
+  "organizador_id": null,
+  "coletado_em": "2026-12-03T07:48:12.257181",
+  "visto_em": "2026-12-03T07:48:12.257764",
+  "extra": {
+   "prioridade": 40
+  },
+  "atualizado_em": "2026-12-03T07:48:26.456953"
+ },
+ {
+  "id": 123,
+  "fonte": "visitesaopaulo",
+  "fonte_id": "05584cad5f4c3e1a98eb",
+  "titulo": "CCXP26",
+  "descricao": "",
+  "inicio": "2026-12-03T00:00:00",
+  "fim": "2026-12-06T00:00:00",
+  "local_nome": "São Paulo Expo Exhibition & Convention Center",
+  "endereco": "Rodovia dos Imigrantes Km 1,5 - bairro Água Funda, São Paulo/SP, CEP 04.329-900, São Paulo",
+  "lat": null,
+  "lon": null,
+  "url": "https://visitesaopaulo.com/evento/ccxp26-2026/",
+  "lugar_fonte": "",
+  "lugar_fonte_id": "",
+  "categoria": "",
+  "imagem_url": "",
+  "preco_min": null,
+  "gratuito": false,
+  "ingresso_url": "",
+  "nome_norm": "ccxp26",
+  "status": "agendado",
+  "fuso": "",
+  "data_incerta": false,
+  "preco_max": null,
+  "moeda": "",
+  "classificacao_indicativa": "",
+  "acessibilidade": "",
+  "url_oficial": "https://visitesaopaulo.com/evento/ccxp26-2026/",
+  "local_id": 29,
+  "organizador_id": null,
+  "coletado_em": "2026-12-03T07:48:22.440944",
+  "visto_em": "2026-12-03T07:48:22.441685",
+  "extra": {
+   "prioridade": 40
+  },
+  "atualizado_em": "2026-12-03T07:48:22.442136"
  }
 ]
