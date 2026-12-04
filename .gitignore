@@ -4,3 +4,6 @@
 .pytest_cache/
 __pycache__/
 status/
+
+# uploads do painel empresarial e documentos de verificação (nunca versionar)
+uploads/

@@ -268,5 +268,8 @@ app.include_router(criar_router(exigir_chave))
 from .cobertura_api import router as cobertura_router
 app.include_router(conta_router)
 app.include_router(cobertura_router)
+from .empreendedor import routers as _routers_empreendedor  # noqa: E402
+for _r in _routers_empreendedor():
+    app.include_router(_r)
 
 app.mount("/", StaticFiles(directory=os.path.join(os.path.dirname(__file__), "static"), html=True), name="static")

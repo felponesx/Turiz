@@ -35,7 +35,7 @@ class SegurancaMiddleware:
         qs = scope.get("query_string", b"").decode("latin-1")
         tem_busca = any(k in qs for k in ("q=", "aberto_agora=", "bairro=", "culinaria=")) or "busca" in caminho
         ip = cliente_ip_scope(scope)
-        eh_pagina = not caminho.startswith(("/lugares", "/eventos", "/avaliacoes", "/ingest", "/imagens", "/admin", "/conta", "/health", "/docs", "/openapi"))
+        eh_pagina = not caminho.startswith(("/lugares", "/eventos", "/avaliacoes", "/ingest", "/imagens", "/admin", "/conta", "/health", "/docs", "/openapi", "/empreendedor", "/analitico"))
 
         async def responder(status, cab, corpo=b""):
             await send({"type": "http.response.start", "status": status, "headers": self._cab_seg(cab, eh_pagina, rid, caminho)})
@@ -48,7 +48,12 @@ class SegurancaMiddleware:
             return await responder(*_json(429, {"detail": "Muitas requisições; tente novamente em instantes", "request_id": rid},
                                           [(b"retry-after", str(max(1, espera)).encode())]))
         # 2) limite de corpo (Content-Length e fluxo)
-        limite = config.max_corpo_ingest_bytes() if caminho.startswith("/ingest") else config.max_corpo_bytes()
+        if caminho.startswith("/ingest"):
+            limite = config.max_corpo_ingest_bytes()
+        elif caminho.startswith("/empreendedor/") and metodo in ("PUT", "POST") and (caminho.endswith("/midias") or caminho.endswith("/documentos")):
+            limite = config.max_corpo_upload_bytes()          # só uploads de imagem/documento do painel empresarial (o app valida o tipo pelos bytes)
+        else:
+            limite = config.max_corpo_bytes()
         cl = dict(scope["headers"]).get(b"content-length")
         if cl and cl.isdigit() and int(cl) > limite:
             return await responder(*_json(413, {"detail": "Corpo da requisição grande demais", "request_id": rid}))
@@ -107,7 +112,7 @@ class SegurancaMiddleware:
         }
         if config.https_obrigatorio():
             extra[b"strict-transport-security"] = b"max-age=31536000; includeSubDomains"
-        if caminho.startswith(("/admin", "/conta")):
+        if caminho.startswith(("/admin", "/conta", "/analitico")) or (caminho.startswith("/empreendedor") and not caminho.startswith(("/empreendedor/midia/", "/empreendedor/publico/"))):
             extra[b"cache-control"] = b"no-store"                 # nada de dados administrativos/pessoais em cache
         return [(k, v) for k, v in cab if k.lower() not in extra] + list(extra.items())
 

@@ -78,7 +78,11 @@ LOGIN_CONTA = Limitador(_env_int("TURIZ_LIM_LOGIN_CONTA", 6), 600, 60, 1800)  # 
 CADASTRO = Limitador(_env_int("TURIZ_LIM_CADASTRO", 5), 3600, 120, 3600)
 RECUPERACAO = Limitador(_env_int("TURIZ_LIM_RECUPERACAO", 5), 3600, 120, 3600)
 UPLOAD = Limitador(_env_int("TURIZ_LIM_UPLOAD", 20), 3600, 60, 3600)
-TODOS = (LEITURA, CARA, ESCRITA, AUTH_FALHA, LOGIN_CONTA, CADASTRO, RECUPERACAO, UPLOAD)
+MIDIA = Limitador(_env_int("TURIZ_LIM_MIDIA", 80), 3600, 60, 3600)           # imagens do painel empresarial (por usuário)
+DOCUMENTO = Limitador(_env_int("TURIZ_LIM_DOCUMENTO", 12), 3600, 120, 3600)  # documentos de verificação (por usuário)
+ANALITICO = Limitador(_env_int("TURIZ_LIM_ANALITICO", 180), 60)              # eventos anônimos do app (por IP)
+RESGATE = Limitador(_env_int("TURIZ_LIM_RESGATE", 20), 3600, 60, 3600)       # resgate de cupom (por usuário)
+TODOS = (LEITURA, CARA, ESCRITA, AUTH_FALHA, LOGIN_CONTA, CADASTRO, RECUPERACAO, UPLOAD, MIDIA, DOCUMENTO, ANALITICO, RESGATE)
 
 
 def reiniciar_todos():
@@ -91,6 +95,8 @@ ROTAS_CARAS = ("/lugares/geo", "/eventos/busca")
 
 
 def classe_da_rota(metodo: str, caminho: str, tem_busca: bool) -> Limitador:
+    if caminho == "/analitico/evento":
+        return ANALITICO
     if metodo in ("POST", "PUT", "PATCH", "DELETE"):
         return ESCRITA
     if caminho in ROTAS_CARAS or tem_busca:
