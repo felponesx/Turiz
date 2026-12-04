@@ -427,9 +427,9 @@
   "local_id": 8,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-12-03T07:46:56.322900",
+  "visto_em": "2026-12-04T08:02:53.457773",
   "extra": {},
-  "atualizado_em": "2026-12-03T07:46:56.323168"
+  "atualizado_em": "2026-12-04T08:02:53.457919"
  },
  {
   "id": 13,
@@ -463,9 +463,9 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-12-03T07:46:58.688508",
+  "visto_em": "2026-12-04T08:02:55.782234",
   "extra": {},
-  "atualizado_em": "2026-12-03T07:46:58.688716"
+  "atualizado_em": "2026-12-04T08:02:55.782396"
  },
  {
   "id": 14,
@@ -535,9 +535,9 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-12-03T07:47:03.298796",
+  "visto_em": "2026-12-04T08:03:00.534878",
   "extra": {},
-  "atualizado_em": "2026-12-03T07:47:03.299002"
+  "atualizado_em": "2026-12-04T08:03:00.535047"
  },
  {
   "id": 16,
@@ -571,9 +571,9 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-12-03T07:47:05.596103",
+  "visto_em": "2026-12-04T08:03:02.847745",
   "extra": {},
-  "atualizado_em": "2026-12-03T07:47:05.596312"
+  "atualizado_em": "2026-12-04T08:03:02.847909"
  },
  {
   "id": 17,
@@ -664,7 +664,7 @@
   "lugar_fonte_id": "",
   "categoria": "musica",
   "imagem_url": "https://images.ticket360.com.br/images.ticket360/eventos/principal/34436-20261104162810.webp",
-  "preco_min": 149.5,
+  "preco_min": 172.5,
   "gratuito": false,
   "ingresso_url": "https://www.ticket360.com.br/evento/34436/ingressos-para-reimaginario-com-claudia-leitte",
   "nome_norm": "reimaginario com claudia leitte",
@@ -679,9 +679,9 @@
   "local_id": 2,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-12-03T07:46:32.881899",
+  "visto_em": "2026-12-04T08:02:29.367104",
   "extra": {},
-  "atualizado_em": "2026-12-03T07:46:32.882127"
+  "atualizado_em": "2026-12-04T08:02:29.367530"
  },
  {
   "id": 20,
@@ -715,9 +715,9 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-12-03T07:46:51.624131",
+  "visto_em": "2026-12-04T08:02:48.728617",
   "extra": {},
-  "atualizado_em": "2026-12-03T07:46:51.624342"
+  "atualizado_em": "2026-12-04T08:02:48.728785"
  },
  {
   "id": 21,
@@ -751,9 +751,9 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-12-03T07:47:08.252346",
+  "visto_em": "2026-12-04T08:03:05.163874",
   "extra": {},
-  "atualizado_em": "2026-12-03T07:47:08.252571"
+  "atualizado_em": "2026-12-04T08:03:05.164038"
  },
  {
   "id": 22,
@@ -1628,7 +1628,7 @@
   "gratuito": false,
   "ingresso_url": "https://www.ticket360.com.br/evento/34256/ingressos-para-classicos-do-forro-limao-com-mel-magnificos-e-mastruz-com-leite",
   "nome_norm": "classicos do forro limao com mel magnificos e mastruz com leite",
-  "status": "agendado",
+  "status": "encerrado",
   "fuso": "",
   "data_incerta": false,
   "preco_max": null,
@@ -1639,11 +1639,11 @@
   "local_id": 6,
   "organizador_id": null,
   "coletado_em": "2026-11-16T22:18:00.241349",
-  "visto_em": "2026-12-03T07:46:16.481820",
+  "visto_em": "2026-12-04T08:02:12.736423",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-03T07:46:16.482489"
+  "atualizado_em": "2026-12-04T08:04:40.155137"
  },
  {
   "id": 46,
@@ -1666,7 +1666,7 @@
   "gratuito": false,
   "ingresso_url": "https://www.ticket360.com.br/evento/34475/ingressos-para-encontro-nordestino-com-limao-com-mel-e-magnificos",
   "nome_norm": "encontro nordestino com limao com mel e magnificos",
-  "status": "agendado",
+  "status": "encerrado",
   "fuso": "",
   "data_incerta": false,
   "preco_max": null,
@@ -1681,7 +1681,7 @@
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-01T02:31:47.183282"
+  "atualizado_em": "2026-12-04T08:04:40.155139"
  },
  {
   "id": 47,
@@ -1700,7 +1700,7 @@
   "lugar_fonte_id": "",
   "categoria": "shows",
   "imagem_url": "https://images.ticket360.com.br/images.ticket360/eventos/principal/34447-20261104120501.webp",
-  "preco_min": 69.0,
+  "preco_min": 80.5,
   "gratuito": false,
   "ingresso_url": "https://www.ticket360.com.br/evento/34447/ingressos-para-samba-90-com-netinho-de-paula-chrigor-e-marcio-art",
   "nome_norm": "samba 90 com netinho de paula chrigor e marcio art",
@@ -1715,11 +1715,11 @@
   "local_id": 2,
   "organizador_id": null,
   "coletado_em": "2026-11-16T22:18:04.787535",
-  "visto_em": "2026-12-03T07:46:18.826580",
+  "visto_em": "2026-12-04T08:02:15.080604",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-03T07:46:18.826796"
+  "atualizado_em": "2026-12-04T08:02:15.081928"
  },
  {
   "id": 48,
@@ -2095,11 +2095,11 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": "2026-11-19T20:46:44.783824",
-  "visto_em": "2026-12-03T07:46:44.503606",
+  "visto_em": "2026-12-04T08:02:40.917593",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-03T07:46:44.503816"
+  "atualizado_em": "2026-12-04T08:02:40.917772"
  },
  {
   "id": 58,
@@ -2285,11 +2285,11 @@
   "local_id": 7,
   "organizador_id": null,
   "coletado_em": "2026-11-21T07:24:04.946110",
-  "visto_em": "2026-12-03T07:46:21.166373",
+  "visto_em": "2026-12-04T08:02:17.457655",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-03T07:46:21.166593"
+  "atualizado_em": "2026-12-04T08:02:17.457824"
  },
  {
   "id": 63,
@@ -2323,11 +2323,11 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": "2026-11-21T07:24:07.158982",
-  "visto_em": "2026-12-03T07:46:23.483578",
+  "visto_em": "2026-12-04T08:02:19.824248",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-03T07:46:23.483784"
+  "atualizado_em": "2026-12-04T08:02:19.824413"
  },
  {
   "id": 64,
@@ -2361,11 +2361,11 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": "2026-11-21T07:24:09.415626",
-  "visto_em": "2026-12-03T07:46:25.829605",
+  "visto_em": "2026-12-04T08:02:22.168471",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-03T07:46:25.829818"
+  "atualizado_em": "2026-12-04T08:02:22.168659"
  },
  {
   "id": 65,
@@ -2399,11 +2399,11 @@
   "local_id": 6,
   "organizador_id": null,
   "coletado_em": "2026-11-21T07:24:11.651000",
-  "visto_em": "2026-12-03T07:46:28.245425",
+  "visto_em": "2026-12-04T08:02:24.689275",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-03T07:46:28.245633"
+  "atualizado_em": "2026-12-04T08:02:24.689438"
  },
  {
   "id": 66,
@@ -2437,11 +2437,11 @@
   "local_id": 7,
   "organizador_id": null,
   "coletado_em": "2026-11-21T07:24:13.833835",
-  "visto_em": "2026-12-03T07:47:12.918333",
+  "visto_em": "2026-12-04T08:03:09.784883",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-03T07:47:12.918547"
+  "atualizado_em": "2026-12-04T08:03:09.785045"
  },
  {
   "id": 67,
@@ -2475,11 +2475,11 @@
   "local_id": 5,
   "organizador_id": null,
   "coletado_em": "2026-11-21T07:24:16.016488",
-  "visto_em": "2026-12-03T07:46:49.130741",
+  "visto_em": "2026-12-04T08:02:46.425982",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-03T07:46:49.130945"
+  "atualizado_em": "2026-12-04T08:02:46.426141"
  },
  {
   "id": 68,
@@ -2665,11 +2665,11 @@
   "local_id": 7,
   "organizador_id": null,
   "coletado_em": "2026-11-22T19:50:57.230516",
-  "visto_em": "2026-12-03T07:47:15.254254",
+  "visto_em": "2026-12-04T08:03:12.082403",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-03T07:47:15.254461"
+  "atualizado_em": "2026-12-04T08:03:12.082595"
  },
  {
   "id": 73,
@@ -2703,11 +2703,11 @@
   "local_id": 6,
   "organizador_id": null,
   "coletado_em": "2026-11-22T19:50:59.859246",
-  "visto_em": "2026-12-03T07:47:17.565730",
+  "visto_em": "2026-12-04T08:03:14.385540",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-03T07:47:17.565943"
+  "atualizado_em": "2026-12-04T08:03:14.385709"
  },
  {
   "id": 74,
@@ -2741,11 +2741,11 @@
   "local_id": 9,
   "organizador_id": null,
   "coletado_em": "2026-11-22T19:51:03.568204",
-  "visto_em": "2026-12-03T07:47:19.957048",
+  "visto_em": "2026-12-04T08:03:16.704252",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-03T07:47:19.957273"
+  "atualizado_em": "2026-12-04T08:03:16.704413"
  },
  {
   "id": 75,
@@ -3311,11 +3311,11 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": "2026-11-25T21:50:49.237860",
-  "visto_em": "2026-12-03T07:47:22.394101",
+  "visto_em": "2026-12-04T08:03:19.094565",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-03T07:47:22.394310"
+  "atualizado_em": "2026-12-04T08:03:19.094740"
  },
  {
   "id": 90,
@@ -3501,11 +3501,11 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": "2026-11-27T08:48:26.914372",
-  "visto_em": "2026-12-03T07:47:24.667761",
+  "visto_em": "2026-12-04T08:03:21.399465",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-03T07:47:24.667966"
+  "atualizado_em": "2026-12-04T08:03:21.399645"
  },
  {
   "id": 95,
@@ -3691,11 +3691,11 @@
   "local_id": 37,
   "organizador_id": null,
   "coletado_em": "2026-11-28T20:19:15.743031",
-  "visto_em": "2026-12-03T07:47:26.987920",
+  "visto_em": "2026-12-04T08:03:23.741925",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-03T07:47:26.988151"
+  "atualizado_em": "2026-12-04T08:03:23.742092"
  },
  {
   "id": 100,
@@ -3729,11 +3729,11 @@
   "local_id": 5,
   "organizador_id": null,
   "coletado_em": "2026-11-28T20:19:18.130300",
-  "visto_em": "2026-12-03T07:47:29.330600",
+  "visto_em": "2026-12-04T08:03:26.041157",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-03T07:47:29.330810"
+  "atualizado_em": "2026-12-04T08:03:26.041318"
  },
  {
   "id": 101,
@@ -3767,11 +3767,11 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": "2026-11-28T20:19:20.416781",
-  "visto_em": "2026-12-03T07:47:31.630160",
+  "visto_em": "2026-12-04T08:03:28.850170",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-03T07:47:31.630365"
+  "atualizado_em": "2026-12-04T08:03:28.850329"
  },
  {
   "id": 102,
@@ -3805,11 +3805,11 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": "2026-11-28T20:19:22.720017",
-  "visto_em": "2026-12-03T07:47:34.931127",
+  "visto_em": "2026-12-04T08:03:31.544693",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-03T07:47:34.931340"
+  "atualizado_em": "2026-12-04T08:03:31.544857"
  },
  {
   "id": 103,
@@ -3843,11 +3843,11 @@
   "local_id": 38,
   "organizador_id": null,
   "coletado_em": "2026-11-28T20:19:24.988867",
-  "visto_em": "2026-12-03T07:47:37.195145",
+  "visto_em": "2026-12-04T08:03:33.815667",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-03T07:47:37.195360"
+  "atualizado_em": "2026-12-04T08:03:33.815835"
  },
  {
   "id": 104,
@@ -3866,7 +3866,7 @@
   "lugar_fonte_id": "node/9709143834",
   "categoria": "",
   "imagem_url": "https://images.ticket360.com.br/images.ticket360/eventos/principal/33265-20260525141819.webp",
-  "preco_min": 952.0,
+  "preco_min": 1019.2,
   "gratuito": false,
   "ingresso_url": "https://www.ticket360.com.br/evento/33265/ingressos-para-reveillon-hotel-sheraton-sp",
   "nome_norm": "reveillon hotel sheraton sp",
@@ -3881,11 +3881,11 @@
   "local_id": 39,
   "organizador_id": null,
   "coletado_em": "2026-11-28T20:19:27.284563",
-  "visto_em": "2026-12-03T07:47:39.466558",
+  "visto_em": "2026-12-04T08:03:36.107342",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-03T07:47:39.466772"
+  "atualizado_em": "2026-12-04T08:03:36.107800"
  },
  {
   "id": 105,
@@ -3919,11 +3919,11 @@
   "local_id": 40,
   "organizador_id": null,
   "coletado_em": "2026-11-29T20:41:50.089137",
-  "visto_em": "2026-12-03T07:47:41.838083",
+  "visto_em": "2026-12-04T08:03:38.496671",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-03T07:47:41.839702"
+  "atualizado_em": "2026-12-04T08:03:38.496817"
  },
  {
   "id": 106,
@@ -3957,11 +3957,11 @@
   "local_id": 5,
   "organizador_id": null,
   "coletado_em": "2026-11-29T20:41:52.349660",
-  "visto_em": "2026-12-03T07:47:44.173506",
+  "visto_em": "2026-12-04T08:03:40.840856",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-03T07:47:44.173721"
+  "atualizado_em": "2026-12-04T08:03:40.841018"
  },
  {
   "id": 107,
@@ -3995,11 +3995,11 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": "2026-11-29T20:41:54.528125",
-  "visto_em": "2026-12-03T07:46:53.964028",
+  "visto_em": "2026-12-04T08:02:51.063266",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-03T07:46:53.964267"
+  "atualizado_em": "2026-12-04T08:02:51.063426"
  },
  {
   "id": 108,
@@ -4033,11 +4033,11 @@
   "local_id": 5,
   "organizador_id": null,
   "coletado_em": "2026-11-29T20:41:56.679287",
-  "visto_em": "2026-12-03T07:47:46.437231",
+  "visto_em": "2026-12-04T08:03:43.126683",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-03T07:47:46.437441"
+  "atualizado_em": "2026-12-04T08:03:43.126851"
  },
  {
   "id": 109,
@@ -4299,11 +4299,11 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": "2026-12-02T02:59:10.735344",
-  "visto_em": "2026-12-03T07:47:10.597557",
+  "visto_em": "2026-12-04T08:03:07.463853",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-03T07:47:10.597769"
+  "atualizado_em": "2026-12-04T08:03:07.464016"
  },
  {
   "id": 116,
@@ -4337,11 +4337,11 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": "2026-12-02T02:59:48.782962",
-  "visto_em": "2026-12-03T07:47:48.778859",
+  "visto_em": "2026-12-04T08:03:45.428714",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-03T07:47:48.779083"
+  "atualizado_em": "2026-12-04T08:03:45.428882"
  },
  {
   "id": 117,
@@ -4402,7 +4402,7 @@
   "gratuito": false,
   "ingresso_url": "",
   "nome_norm": "latin america practice and process gathering",
-  "status": "agendado",
+  "status": "encerrado",
   "fuso": "",
   "data_incerta": false,
   "preco_max": null,
@@ -4417,7 +4417,7 @@
   "extra": {
    "prioridade": 40
   },
-  "atualizado_em": "2026-12-02T03:00:32.625043"
+  "atualizado_em": "2026-12-04T08:04:40.155140"
  },
  {
   "id": 119,
@@ -4478,7 +4478,7 @@
   "gratuito": false,
   "ingresso_url": "",
   "nome_norm": "expo africa brasil da conexao ao impacto",
-  "status": "agendado",
+  "status": "encerrado",
   "fuso": "",
   "data_incerta": false,
   "preco_max": null,
@@ -4493,7 +4493,7 @@
   "extra": {
    "prioridade": 40
   },
-  "atualizado_em": "2026-12-03T07:47:59.428316"
+  "atualizado_em": "2026-12-04T08:04:40.155140"
  },
  {
   "id": 121,
@@ -4608,5 +4608,195 @@
    "prioridade": 40
   },
   "atualizado_em": "2026-12-03T07:48:22.442136"
+ },
+ {
+  "id": 124,
+  "fonte": "ticket360",
+  "fonte_id": "e001410b1c4134e03c1a",
+  "titulo": "Samba Sampa 2027 com Ferrugem, Sorriso Maroto e Belo",
+  "descricao": "SAMBA SAMPA SP – 15 ANOS O ritmo que move São Paulo! O Samba Sampa SP celebra 15 anos de história reafirmando sua paixão pelo samba e pelo pagode e sua conexão com o público paulistano. Uma trajetória construída com música, encontros, emoção e muitos momentos inesquecíveis. Ao longo dos anos, o festival se consolidou…",
+  "inicio": "2027-05-08T00:00:00",
+  "fim": "2027-05-08T00:00:00",
+  "local_nome": "Sambódromo do Anhembi",
+  "endereco": "Av. Olavo Fontoura, 1209, São Paulo",
+  "lat": -23.516032212148808,
+  "lon": -46.6432362288358,
+  "url": "https://www.ticket360.com.br/evento/33896/ingressos-para-samba-sampa-2027-com-ferrugem-e-sorriso-maroto-e-belo",
+  "lugar_fonte": "",
+  "lugar_fonte_id": "",
+  "categoria": "shows",
+  "imagem_url": "https://images.ticket360.com.br/images.ticket360/eventos/principal/33896-20260908235829.webp",
+  "preco_min": 108.0,
+  "gratuito": false,
+  "ingresso_url": "https://www.ticket360.com.br/evento/33896/ingressos-para-samba-sampa-2027-com-ferrugem-e-sorriso-maroto-e-belo",
+  "nome_norm": "samba sampa 2027 com ferrugem sorriso maroto e belo",
+  "status": "agendado",
+  "fuso": "",
+  "data_incerta": false,
+  "preco_max": null,
+  "moeda": "",
+  "classificacao_indicativa": "",
+  "acessibilidade": "",
+  "url_oficial": "https://www.ticket360.com.br/evento/33896/ingressos-para-samba-sampa-2027-com-ferrugem-e-sorriso-maroto-e-belo",
+  "local_id": 8,
+  "organizador_id": null,
+  "coletado_em": "2026-12-04T08:02:58.161811",
+  "visto_em": "2026-12-04T08:02:58.162976",
+  "extra": {
+   "prioridade": 50
+  },
+  "atualizado_em": "2026-12-04T08:02:58.166549"
+ },
+ {
+  "id": 125,
+  "fonte": "visitesaopaulo",
+  "fonte_id": "14ca9a754d71c579d84a",
+  "titulo": "MOSHPIT FEST – A Última Theoria + Becold + Mentaltrigger",
+  "descricao": "",
+  "inicio": "2026-12-04T00:00:00",
+  "fim": "2026-12-04T00:00:00",
+  "local_nome": "Hangar 110",
+  "endereco": "Rua Rodolfo Miranda, 110, 01121-010, Bom Retiro, São Paulo, SP, São Paulo",
+  "lat": null,
+  "lon": null,
+  "url": "https://visitesaopaulo.com/evento/moshpit-fest-a-ultima-theoria-becold-mentaltrigger-2026/",
+  "lugar_fonte": "",
+  "lugar_fonte_id": "",
+  "categoria": "",
+  "imagem_url": "",
+  "preco_min": null,
+  "gratuito": false,
+  "ingresso_url": "",
+  "nome_norm": "moshpit fest a ultima theoria becold mentaltrigger",
+  "status": "encerrado",
+  "fuso": "",
+  "data_incerta": false,
+  "preco_max": null,
+  "moeda": "",
+  "classificacao_indicativa": "",
+  "acessibilidade": "",
+  "url_oficial": "https://visitesaopaulo.com/evento/moshpit-fest-a-ultima-theoria-becold-mentaltrigger-2026/",
+  "local_id": 48,
+  "organizador_id": null,
+  "coletado_em": "2026-12-04T08:04:05.648719",
+  "visto_em": "2026-12-04T08:04:05.649206",
+  "extra": {
+   "prioridade": 40
+  },
+  "atualizado_em": "2026-12-04T08:04:40.155141"
+ },
+ {
+  "id": 126,
+  "fonte": "visitesaopaulo",
+  "fonte_id": "2df6197e22212be4a824",
+  "titulo": "Clássicos do Forró, Limão com Mel, Magníficos e Mastruz com Leite",
+  "descricao": "",
+  "inicio": "2026-12-04T00:00:00",
+  "fim": "2026-12-04T00:00:00",
+  "local_nome": "CTN - Centro de Tradições Nordestinas",
+  "endereco": "Rua Jacofer, 615 - Bairro do Limão - São Paulo - SP, São Paulo",
+  "lat": null,
+  "lon": null,
+  "url": "https://visitesaopaulo.com/evento/classicos-do-forro-limao-com-mel-magnificos-e-mastruz-com-leite-2026/",
+  "lugar_fonte": "",
+  "lugar_fonte_id": "",
+  "categoria": "forro",
+  "imagem_url": "",
+  "preco_min": null,
+  "gratuito": false,
+  "ingresso_url": "",
+  "nome_norm": "classicos do forro limao com mel magnificos e mastruz com leite",
+  "status": "encerrado",
+  "fuso": "",
+  "data_incerta": false,
+  "preco_max": null,
+  "moeda": "",
+  "classificacao_indicativa": "",
+  "acessibilidade": "",
+  "url_oficial": "https://visitesaopaulo.com/evento/classicos-do-forro-limao-com-mel-magnificos-e-mastruz-com-leite-2026/",
+  "local_id": 23,
+  "organizador_id": null,
+  "coletado_em": "2026-12-04T08:04:18.515617",
+  "visto_em": "2026-12-04T08:04:18.516286",
+  "extra": {
+   "prioridade": 40
+  },
+  "atualizado_em": "2026-12-04T08:04:40.155141"
+ },
+ {
+  "id": 127,
+  "fonte": "visitesaopaulo",
+  "fonte_id": "e7754c5a8eb07ce84877",
+  "titulo": "Bruno Sutter Executa Iron Maiden! Comemorando 50 Anos da Banda",
+  "descricao": "Bruno Sutter Executa Iron Maiden! Comemorando 50 Anos da Banda\n\nO cantor e humorista Bruno Sutter sobe ao palco em um show especial celebrando os 50 anos da lendária Iron Maiden! Uma noite imperdível para os fãs do metal, com grandes clássicos, muita energia e uma homenagem inesquecível a uma das maiores bandas da história do rock.\nBanda de apoio: The Best Experience",
+  "inicio": "2026-12-04T00:00:00",
+  "fim": "2026-12-04T00:00:00",
+  "local_nome": "Carioca Club Pinheiros",
+  "endereco": "Rua Cardeal Arcoverde, 2899 - Pinheiros - São Paulo, São Paulo",
+  "lat": null,
+  "lon": null,
+  "url": "https://visitesaopaulo.com/evento/bruno-sutter-executa-iron-maiden-comemorando-50-anos-da-banda-2026/",
+  "lugar_fonte": "",
+  "lugar_fonte_id": "",
+  "categoria": "shows",
+  "imagem_url": "",
+  "preco_min": null,
+  "gratuito": false,
+  "ingresso_url": "",
+  "nome_norm": "bruno sutter executa iron maiden comemorando 50 anos da banda",
+  "status": "encerrado",
+  "fuso": "",
+  "data_incerta": false,
+  "preco_max": null,
+  "moeda": "",
+  "classificacao_indicativa": "",
+  "acessibilidade": "",
+  "url_oficial": "https://visitesaopaulo.com/evento/bruno-sutter-executa-iron-maiden-comemorando-50-anos-da-banda-2026/",
+  "local_id": 16,
+  "organizador_id": null,
+  "coletado_em": "2026-12-04T08:04:28.308039",
+  "visto_em": "2026-12-04T08:04:28.308669",
+  "extra": {
+   "prioridade": 40
+  },
+  "atualizado_em": "2026-12-04T08:04:40.155142"
+ },
+ {
+  "id": 128,
+  "fonte": "visitesaopaulo",
+  "fonte_id": "15904edbee667ca51845",
+  "titulo": "Congresso de Auxiliar de Oftalmologia USP*",
+  "descricao": "",
+  "inicio": "2026-12-04T00:00:00",
+  "fim": "2026-12-05T00:00:00",
+  "local_nome": "Centro de Convenções Rebouças",
+  "endereco": "Av. Rebouças, 600 - Cerqueira César\nSão Paulo-SP\n05402-000, São Paulo",
+  "lat": null,
+  "lon": null,
+  "url": "https://visitesaopaulo.com/evento/congresso-de-auxiliar-de-oftalmologia-usp-2026/",
+  "lugar_fonte": "",
+  "lugar_fonte_id": "",
+  "categoria": "",
+  "imagem_url": "",
+  "preco_min": null,
+  "gratuito": false,
+  "ingresso_url": "",
+  "nome_norm": "congresso de auxiliar de oftalmologia usp",
+  "status": "agendado",
+  "fuso": "",
+  "data_incerta": false,
+  "preco_max": null,
+  "moeda": "",
+  "classificacao_indicativa": "",
+  "acessibilidade": "",
+  "url_oficial": "https://visitesaopaulo.com/evento/congresso-de-auxiliar-de-oftalmologia-usp-2026/",
+  "local_id": 49,
+  "organizador_id": null,
+  "coletado_em": "2026-12-04T08:04:35.053934",
+  "visto_em": "2026-12-04T08:04:35.054386",
+  "extra": {
+   "prioridade": 40
+  },
+  "atualizado_em": "2026-12-04T08:04:35.054750"
  }
 ]
