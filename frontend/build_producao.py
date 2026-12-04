@@ -35,6 +35,11 @@ def main():
     if n != 1:
         erros.append("não consegui remover o login de teste")
     h = re.sub(r'(<script type="application/json" id="api-fotos-ex">).*?(</script>)', r"\1{}\2", h, flags=re.S)       # sem fotos ilustrativas
+    # painel do empreendedor: a demonstração com dados de exemplo (servidor simulado) sai do arquivo, não só fica desligada
+    if "/* ===== TURIZ EMPREENDEDOR ===== */" in h:
+        h, n_demo = re.subn(r"/\*EMP-DEMO-INI\*/.*?/\*EMP-DEMO-FIM\*/", "", h, flags=re.S)
+        if n_demo != 1:
+            erros.append(f"não consegui remover a demonstração do painel do empreendedor ({n_demo} blocos)")
 
     # dependências locais
     fonts_css = open(f"{a.vendor}/fonts.css", encoding="utf-8").read()
@@ -67,9 +72,16 @@ def main():
     sem_dados = re.sub(r"data:[a-z/0-9+.-]+;base64,[A-Za-z0-9+/=]+", "data:", sem_dados)
     sem_jsqr = sem_dados.replace(jsqr, "")
     for rotulo, rx in (("login de teste", r'mail==="admin"'), ("CDN de terceiros", r"cdn\.jsdelivr|googleapis|gstatic|cloudflare"), ("handler inline", r"\son(error|load|click)=\""),
+                       ("demonstração do painel do empreendedor", r"EMP-DEMO|Casa Exemplo|DEMO1234|PNL\._mock\s*="),
                        ("segredo", r"AKIA[0-9A-Z]{16}|AIza[0-9A-Za-z_-]{35}|ghp_[A-Za-z0-9]{36}|xox[baprs]-|BEGIN [A-Z ]*PRIVATE KEY|sk-[A-Za-z0-9]{20,}|chave-super|TICKETMASTER_API|apikey=")):
         if re.search(rx, sem_jsqr):
             erros.append(f"encontrado no bundle: {rotulo}")
+    ini = sem_jsqr.find("/* ===== TURIZ EMPREENDEDOR ===== */")
+    if ini >= 0:        # o código do painel nunca embute CNPJ/CPF/e-mail de ninguém (CNPJ só entra como dado digitado e vira hash no servidor)
+        fim = sem_jsqr.find("applyDemo(", ini)
+        trecho = sem_jsqr[ini:fim if fim > 0 else None].replace("00.000.000/0000-00", "")        # máscara de exemplo do campo, não é um CNPJ
+        if re.search(r"\d{2}\.\d{3}\.\d{3}/\d{4}-\d{2}|\d{3}\.\d{3}\.\d{3}-\d{2}", trecho):
+            erros.append("CNPJ/CPF formatado no código do painel do empreendedor")
     for bloco in re.findall(r'<script type="application/json"[^>]*>(.*?)</script>', doc, flags=re.S):
         sem_b64 = re.sub(r"data:[a-z/0-9+.-]+;base64,[A-Za-z0-9+/=]+", "", bloco)
         if re.search(r"\d{2}\.\d{3}\.\d{3}/\d{4}-\d{2}|\d{3}\.\d{3}\.\d{3}-\d{2}|[\w.+-]+@[\w-]+\.[a-z]{2,}", sem_b64):
