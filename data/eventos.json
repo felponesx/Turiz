@@ -1704,7 +1704,7 @@
   "gratuito": false,
   "ingresso_url": "https://www.ticket360.com.br/evento/34447/ingressos-para-samba-90-com-netinho-de-paula-chrigor-e-marcio-art",
   "nome_norm": "samba 90 com netinho de paula chrigor e marcio art",
-  "status": "agendado",
+  "status": "encerrado",
   "fuso": "",
   "data_incerta": false,
   "preco_max": null,
@@ -1719,7 +1719,7 @@
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-04T08:02:15.081928"
+  "atualizado_em": "2026-12-05T08:00:14.342485"
  },
  {
   "id": 48,
@@ -4440,7 +4440,7 @@
   "gratuito": false,
   "ingresso_url": "",
   "nome_norm": "congresso brasileiro do sono",
-  "status": "agendado",
+  "status": "encerrado",
   "fuso": "",
   "data_incerta": false,
   "preco_max": null,
@@ -4455,7 +4455,7 @@
   "extra": {
    "prioridade": 40
   },
-  "atualizado_em": "2026-12-02T03:00:40.242663"
+  "atualizado_em": "2026-12-05T08:00:14.342488"
  },
  {
   "id": 120,
@@ -4782,7 +4782,7 @@
   "gratuito": false,
   "ingresso_url": "",
   "nome_norm": "congresso de auxiliar de oftalmologia usp",
-  "status": "agendado",
+  "status": "encerrado",
   "fuso": "",
   "data_incerta": false,
   "preco_max": null,
@@ -4797,6 +4797,6 @@
   "extra": {
    "prioridade": 40
   },
-  "atualizado_em": "2026-12-04T08:04:35.054750"
+  "atualizado_em": "2026-12-05T08:00:14.342489"
  }
 ]
