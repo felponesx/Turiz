@@ -427,9 +427,9 @@
   "local_id": 8,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-12-04T08:02:53.457773",
+  "visto_em": "2026-12-05T20:41:54.100469",
   "extra": {},
-  "atualizado_em": "2026-12-04T08:02:53.457919"
+  "atualizado_em": "2026-12-05T20:41:54.100687"
  },
  {
   "id": 13,
@@ -463,9 +463,9 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-12-04T08:02:55.782234",
+  "visto_em": "2026-12-05T20:41:56.333645",
   "extra": {},
-  "atualizado_em": "2026-12-04T08:02:55.782396"
+  "atualizado_em": "2026-12-05T20:41:56.333841"
  },
  {
   "id": 14,
@@ -535,9 +535,9 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-12-04T08:03:00.534878",
+  "visto_em": "2026-12-05T20:42:00.815701",
   "extra": {},
-  "atualizado_em": "2026-12-04T08:03:00.535047"
+  "atualizado_em": "2026-12-05T20:42:00.815901"
  },
  {
   "id": 16,
@@ -571,9 +571,9 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-12-04T08:03:02.847745",
+  "visto_em": "2026-12-05T20:42:03.023146",
   "extra": {},
-  "atualizado_em": "2026-12-04T08:03:02.847909"
+  "atualizado_em": "2026-12-05T20:42:03.023356"
  },
  {
   "id": 17,
@@ -679,9 +679,9 @@
   "local_id": 2,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-12-04T08:02:29.367104",
+  "visto_em": "2026-12-05T20:41:27.021550",
   "extra": {},
-  "atualizado_em": "2026-12-04T08:02:29.367530"
+  "atualizado_em": "2026-12-05T20:41:27.021760"
  },
  {
   "id": 20,
@@ -715,9 +715,9 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-12-04T08:02:48.728617",
+  "visto_em": "2026-12-05T20:41:47.462967",
   "extra": {},
-  "atualizado_em": "2026-12-04T08:02:48.728785"
+  "atualizado_em": "2026-12-05T20:41:47.463193"
  },
  {
   "id": 21,
@@ -751,9 +751,9 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-12-04T08:03:05.163874",
+  "visto_em": "2026-12-05T20:42:05.195531",
   "extra": {},
-  "atualizado_em": "2026-12-04T08:03:05.164038"
+  "atualizado_em": "2026-12-05T20:42:05.195732"
  },
  {
   "id": 22,
@@ -2095,11 +2095,11 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": "2026-11-19T20:46:44.783824",
-  "visto_em": "2026-12-04T08:02:40.917593",
+  "visto_em": "2026-12-05T20:42:43.532847",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-04T08:02:40.917772"
+  "atualizado_em": "2026-12-05T20:42:43.533066"
  },
  {
   "id": 58,
@@ -2285,11 +2285,11 @@
   "local_id": 7,
   "organizador_id": null,
   "coletado_em": "2026-11-21T07:24:04.946110",
-  "visto_em": "2026-12-04T08:02:17.457655",
+  "visto_em": "2026-12-05T20:41:15.955519",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-04T08:02:17.457824"
+  "atualizado_em": "2026-12-05T20:41:15.956115"
  },
  {
   "id": 63,
@@ -2323,11 +2323,11 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": "2026-11-21T07:24:07.158982",
-  "visto_em": "2026-12-04T08:02:19.824248",
+  "visto_em": "2026-12-05T20:41:18.170146",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-04T08:02:19.824413"
+  "atualizado_em": "2026-12-05T20:41:18.170350"
  },
  {
   "id": 64,
@@ -2361,11 +2361,11 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": "2026-11-21T07:24:09.415626",
-  "visto_em": "2026-12-04T08:02:22.168471",
+  "visto_em": "2026-12-05T20:41:20.385841",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-04T08:02:22.168659"
+  "atualizado_em": "2026-12-05T20:41:20.386070"
  },
  {
   "id": 65,
@@ -2399,11 +2399,11 @@
   "local_id": 6,
   "organizador_id": null,
   "coletado_em": "2026-11-21T07:24:11.651000",
-  "visto_em": "2026-12-04T08:02:24.689275",
+  "visto_em": "2026-12-05T20:41:22.601621",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-04T08:02:24.689438"
+  "atualizado_em": "2026-12-05T20:41:22.601827"
  },
  {
   "id": 66,
@@ -2422,7 +2422,7 @@
   "lugar_fonte_id": "node/2981644654",
   "categoria": "shows",
   "imagem_url": "https://images.ticket360.com.br/images.ticket360/eventos/principal/33222-20260901150844.webp",
-  "preco_min": 96.0,
+  "preco_min": 120.0,
   "gratuito": false,
   "ingresso_url": "https://www.ticket360.com.br/evento/33222/ingressos-para-armandinho-se-o-tempo-passa",
   "nome_norm": "armandinho se o tempo passa",
@@ -2437,11 +2437,11 @@
   "local_id": 7,
   "organizador_id": null,
   "coletado_em": "2026-11-21T07:24:13.833835",
-  "visto_em": "2026-12-04T08:03:09.784883",
+  "visto_em": "2026-12-05T20:41:31.554373",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-04T08:03:09.785045"
+  "atualizado_em": "2026-12-05T20:41:31.555858"
  },
  {
   "id": 67,
@@ -2475,11 +2475,11 @@
   "local_id": 5,
   "organizador_id": null,
   "coletado_em": "2026-11-21T07:24:16.016488",
-  "visto_em": "2026-12-04T08:02:46.425982",
+  "visto_em": "2026-12-05T20:41:33.781331",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-04T08:02:46.426141"
+  "atualizado_em": "2026-12-05T20:41:33.781534"
  },
  {
   "id": 68,
@@ -2650,7 +2650,7 @@
   "lugar_fonte_id": "node/2981644654",
   "categoria": "shows",
   "imagem_url": "https://images.ticket360.com.br/images.ticket360/eventos/principal/34178-20260915101242.webp",
-  "preco_min": 96.0,
+  "preco_min": 102.0,
   "gratuito": false,
   "ingresso_url": "https://www.ticket360.com.br/evento/34178/ingressos-para-deixa-arder-let-it-burn-chico-chico-show-de-encerramento",
   "nome_norm": "deixa arder let it burn chico chico show de encerramento",
@@ -2665,11 +2665,11 @@
   "local_id": 7,
   "organizador_id": null,
   "coletado_em": "2026-11-22T19:50:57.230516",
-  "visto_em": "2026-12-04T08:03:12.082403",
+  "visto_em": "2026-12-05T20:42:11.774811",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-04T08:03:12.082595"
+  "atualizado_em": "2026-12-05T20:42:11.775317"
  },
  {
   "id": 73,
@@ -2703,11 +2703,11 @@
   "local_id": 6,
   "organizador_id": null,
   "coletado_em": "2026-11-22T19:50:59.859246",
-  "visto_em": "2026-12-04T08:03:14.385540",
+  "visto_em": "2026-12-05T20:41:51.854172",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-04T08:03:14.385709"
+  "atualizado_em": "2026-12-05T20:41:51.854379"
  },
  {
   "id": 74,
@@ -2741,11 +2741,11 @@
   "local_id": 9,
   "organizador_id": null,
   "coletado_em": "2026-11-22T19:51:03.568204",
-  "visto_em": "2026-12-04T08:03:16.704252",
+  "visto_em": "2026-12-05T20:42:13.964231",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-04T08:03:16.704413"
+  "atualizado_em": "2026-12-05T20:42:13.964446"
  },
  {
   "id": 75,
@@ -3311,11 +3311,11 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": "2026-11-25T21:50:49.237860",
-  "visto_em": "2026-12-04T08:03:19.094565",
+  "visto_em": "2026-12-05T20:42:16.161619",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-04T08:03:19.094740"
+  "atualizado_em": "2026-12-05T20:42:16.161822"
  },
  {
   "id": 90,
@@ -3501,11 +3501,11 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": "2026-11-27T08:48:26.914372",
-  "visto_em": "2026-12-04T08:03:21.399465",
+  "visto_em": "2026-12-05T20:42:18.331202",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-04T08:03:21.399645"
+  "atualizado_em": "2026-12-05T20:42:18.331405"
  },
  {
   "id": 95,
@@ -3691,11 +3691,11 @@
   "local_id": 37,
   "organizador_id": null,
   "coletado_em": "2026-11-28T20:19:15.743031",
-  "visto_em": "2026-12-04T08:03:23.741925",
+  "visto_em": "2026-12-05T20:42:20.642939",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-04T08:03:23.742092"
+  "atualizado_em": "2026-12-05T20:42:20.643161"
  },
  {
   "id": 100,
@@ -3729,11 +3729,11 @@
   "local_id": 5,
   "organizador_id": null,
   "coletado_em": "2026-11-28T20:19:18.130300",
-  "visto_em": "2026-12-04T08:03:26.041157",
+  "visto_em": "2026-12-05T20:42:22.834327",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-04T08:03:26.041318"
+  "atualizado_em": "2026-12-05T20:42:22.834534"
  },
  {
   "id": 101,
@@ -3767,11 +3767,11 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": "2026-11-28T20:19:20.416781",
-  "visto_em": "2026-12-04T08:03:28.850170",
+  "visto_em": "2026-12-05T20:42:25.051032",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-04T08:03:28.850329"
+  "atualizado_em": "2026-12-05T20:42:25.051240"
  },
  {
   "id": 102,
@@ -3790,7 +3790,7 @@
   "lugar_fonte_id": "",
   "categoria": "shows",
   "imagem_url": "https://images.ticket360.com.br/images.ticket360/eventos/principal/34572-20261125140216.webp",
-  "preco_min": 54.0,
+  "preco_min": 60.0,
   "gratuito": false,
   "ingresso_url": "https://www.ticket360.com.br/evento/34572/ingressos-para-sorriso-maroto",
   "nome_norm": "sorriso maroto",
@@ -3805,11 +3805,11 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": "2026-11-28T20:19:22.720017",
-  "visto_em": "2026-12-04T08:03:31.544693",
+  "visto_em": "2026-12-05T20:42:27.228368",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-04T08:03:31.544857"
+  "atualizado_em": "2026-12-05T20:42:27.228867"
  },
  {
   "id": 103,
@@ -3843,11 +3843,11 @@
   "local_id": 38,
   "organizador_id": null,
   "coletado_em": "2026-11-28T20:19:24.988867",
-  "visto_em": "2026-12-04T08:03:33.815667",
+  "visto_em": "2026-12-05T20:42:29.376995",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-04T08:03:33.815835"
+  "atualizado_em": "2026-12-05T20:42:29.377223"
  },
  {
   "id": 104,
@@ -3881,11 +3881,11 @@
   "local_id": 39,
   "organizador_id": null,
   "coletado_em": "2026-11-28T20:19:27.284563",
-  "visto_em": "2026-12-04T08:03:36.107342",
+  "visto_em": "2026-12-05T20:42:31.513872",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-04T08:03:36.107800"
+  "atualizado_em": "2026-12-05T20:42:31.514092"
  },
  {
   "id": 105,
@@ -3919,11 +3919,11 @@
   "local_id": 40,
   "organizador_id": null,
   "coletado_em": "2026-11-29T20:41:50.089137",
-  "visto_em": "2026-12-04T08:03:38.496671",
+  "visto_em": "2026-12-05T20:42:34.786232",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-04T08:03:38.496817"
+  "atualizado_em": "2026-12-05T20:42:34.786434"
  },
  {
   "id": 106,
@@ -3957,11 +3957,11 @@
   "local_id": 5,
   "organizador_id": null,
   "coletado_em": "2026-11-29T20:41:52.349660",
-  "visto_em": "2026-12-04T08:03:40.840856",
+  "visto_em": "2026-12-05T20:42:36.953159",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-04T08:03:40.841018"
+  "atualizado_em": "2026-12-05T20:42:36.953363"
  },
  {
   "id": 107,
@@ -3995,11 +3995,11 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": "2026-11-29T20:41:54.528125",
-  "visto_em": "2026-12-04T08:02:51.063266",
+  "visto_em": "2026-12-05T20:41:49.659492",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-04T08:02:51.063426"
+  "atualizado_em": "2026-12-05T20:41:49.659695"
  },
  {
   "id": 108,
@@ -4033,11 +4033,11 @@
   "local_id": 5,
   "organizador_id": null,
   "coletado_em": "2026-11-29T20:41:56.679287",
-  "visto_em": "2026-12-04T08:03:43.126683",
+  "visto_em": "2026-12-05T20:42:39.158896",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-04T08:03:43.126851"
+  "atualizado_em": "2026-12-05T20:42:39.159122"
  },
  {
   "id": 109,
@@ -4299,11 +4299,11 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": "2026-12-02T02:59:10.735344",
-  "visto_em": "2026-12-04T08:03:07.463853",
+  "visto_em": "2026-12-05T20:42:07.379042",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-04T08:03:07.464016"
+  "atualizado_em": "2026-12-05T20:42:07.379243"
  },
  {
   "id": 116,
@@ -4337,11 +4337,11 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": "2026-12-02T02:59:48.782962",
-  "visto_em": "2026-12-04T08:03:45.428714",
+  "visto_em": "2026-12-05T20:42:41.347208",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-04T08:03:45.428882"
+  "atualizado_em": "2026-12-05T20:42:41.347409"
  },
  {
   "id": 117,
@@ -4641,11 +4641,11 @@
   "local_id": 8,
   "organizador_id": null,
   "coletado_em": "2026-12-04T08:02:58.161811",
-  "visto_em": "2026-12-04T08:02:58.162976",
+  "visto_em": "2026-12-05T20:41:58.550176",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-04T08:02:58.166549"
+  "atualizado_em": "2026-12-05T20:41:58.550378"
  },
  {
   "id": 125,
@@ -4798,5 +4798,195 @@
    "prioridade": 40
   },
   "atualizado_em": "2026-12-05T08:00:14.342489"
+ },
+ {
+  "id": 129,
+  "fonte": "ticket360",
+  "fonte_id": "91f807eff61e0e1ef96f",
+  "titulo": "Menos é Mais",
+  "descricao": "Ingresso Solidário Este show conta com a modalidade de Ingresso Solidário , o público pode adquirir esse ingresso com desconto mediante a entrega de 1 kg de alimento não perecível na entrada do evento, exceto sal e farinha. São Paulo, Espaço Unimed, Samba/Pagode, Grupo Menos é Mais, Solidário São Paulo Apresentação:…",
+  "inicio": "2027-03-13T01:30:00",
+  "fim": "2027-03-13T13:30:00",
+  "local_nome": "Espaço Unimed",
+  "endereco": "Rua Tagipuru, 795, São Paulo",
+  "lat": -23.527600841437025,
+  "lon": -46.667878583035034,
+  "url": "https://www.ticket360.com.br/evento/34592/ingressos-para-menos-e-mais",
+  "lugar_fonte": "",
+  "lugar_fonte_id": "",
+  "categoria": "shows",
+  "imagem_url": "https://images.ticket360.com.br/images.ticket360/eventos/principal/34592-20261203132639.webp",
+  "preco_min": 96.0,
+  "gratuito": false,
+  "ingresso_url": "https://www.ticket360.com.br/evento/34592/ingressos-para-menos-e-mais",
+  "nome_norm": "menos e mais",
+  "status": "agendado",
+  "fuso": "",
+  "data_incerta": false,
+  "preco_max": null,
+  "moeda": "",
+  "classificacao_indicativa": "",
+  "acessibilidade": "",
+  "url_oficial": "https://www.ticket360.com.br/evento/34592/ingressos-para-menos-e-mais",
+  "local_id": 1,
+  "organizador_id": null,
+  "coletado_em": "2026-12-05T20:42:09.567290",
+  "visto_em": "2026-12-05T20:42:09.568830",
+  "extra": {
+   "prioridade": 50
+  },
+  "atualizado_em": "2026-12-05T20:42:09.573226"
+ },
+ {
+  "id": 130,
+  "fonte": "visitesaopaulo",
+  "fonte_id": "ea0ade31bac9d0972d20",
+  "titulo": "FUSA Festival Gastronomia",
+  "descricao": "",
+  "inicio": "2026-12-05T00:00:00",
+  "fim": "2026-12-05T00:00:00",
+  "local_nome": "Parque da Mooca",
+  "endereco": "Rua Taquari, 573 - Mooca, São Paulo - SP, São Paulo",
+  "lat": null,
+  "lon": null,
+  "url": "https://visitesaopaulo.com/evento/fusa-festival-gastronomia-2026/",
+  "lugar_fonte": "",
+  "lugar_fonte_id": "",
+  "categoria": "festivais",
+  "imagem_url": "",
+  "preco_min": null,
+  "gratuito": false,
+  "ingresso_url": "",
+  "nome_norm": "fusa festival gastronomia",
+  "status": "encerrado",
+  "fuso": "",
+  "data_incerta": false,
+  "preco_max": null,
+  "moeda": "",
+  "classificacao_indicativa": "",
+  "acessibilidade": "",
+  "url_oficial": "https://visitesaopaulo.com/evento/fusa-festival-gastronomia-2026/",
+  "local_id": 50,
+  "organizador_id": null,
+  "coletado_em": "2026-12-05T20:42:56.677993",
+  "visto_em": "2026-12-05T20:42:56.678598",
+  "extra": {
+   "prioridade": 40
+  },
+  "atualizado_em": "2026-12-05T20:43:26.502857"
+ },
+ {
+  "id": 131,
+  "fonte": "visitesaopaulo",
+  "fonte_id": "3e8160fd88736d2e8c9f",
+  "titulo": "Summit de Cardiopatia Estrutural",
+  "descricao": "O São Paulo Valves 2026 é um summit científico dedicado à cardiopatia estrutural. Reúne especialistas em heart team para discussão de casos reais, atualização técnica e troca qualificada de experiências entre cardiologistas clínicos, intervencionistas, cirurgiões e especialistas em imagem.",
+  "inicio": "2026-12-05T00:00:00",
+  "fim": "2026-12-05T00:00:00",
+  "local_nome": "Tivoli Mofarrej - São Paulo",
+  "endereco": "Alameda Santos, 1437, São Paulo",
+  "lat": null,
+  "lon": null,
+  "url": "https://visitesaopaulo.com/evento/summit-de-cardiopatia-estrutural-2026/",
+  "lugar_fonte": "",
+  "lugar_fonte_id": "",
+  "categoria": "",
+  "imagem_url": "",
+  "preco_min": null,
+  "gratuito": false,
+  "ingresso_url": "",
+  "nome_norm": "summit de cardiopatia estrutural",
+  "status": "encerrado",
+  "fuso": "",
+  "data_incerta": false,
+  "preco_max": null,
+  "moeda": "",
+  "classificacao_indicativa": "",
+  "acessibilidade": "",
+  "url_oficial": "https://visitesaopaulo.com/evento/summit-de-cardiopatia-estrutural-2026/",
+  "local_id": 51,
+  "organizador_id": null,
+  "coletado_em": "2026-12-05T20:43:02.785796",
+  "visto_em": "2026-12-05T20:43:02.786354",
+  "extra": {
+   "prioridade": 40
+  },
+  "atualizado_em": "2026-12-05T20:43:26.502860"
+ },
+ {
+  "id": 132,
+  "fonte": "visitesaopaulo",
+  "fonte_id": "cad61c6221e1f0438d8f",
+  "titulo": "Tarja Turunen – The Spirit of Christmas",
+  "descricao": "A contagem regressiva para o Natal de 2026 já começou.\n\nNo dia 5 de dezembro, Tarja Turunen apresenta em São Paulo o concerto “The Spirit Of Christmas”, uma performance especial pensada para a temporada do Advento e marcada por clima intimista, elegante e emocional.\n\nA apresentação acontece no Terra SP, às 22h, e traz um diferencial importante nesta nova edição: a cantora será acompanhada por um quarteto de cordas, ampliando as nuances e a dramaticidade dos arranjos.\n\nOs concertos natalinos de Tarja se tornaram uma tradição para o público que busca uma experiência diferente no fim do ano.\n\nEntre interpretações impactantes e momentos de contemplação, o espetáculo costuma deixar a plateia profundamente tocada, reforçando a atmosfera festiva sem abrir mão de intensidade artística.\n\nEm “The Spirit Of Christmas”, as cordas ganham protagonismo ao lado da voz da artista, criando um cenário sonoro que aproxima a noite de um concerto de câmara, mantendo a assinatura grandiosa que consagrou Tarja.",
+  "inicio": "2026-12-05T00:00:00",
+  "fim": "2026-12-05T00:00:00",
+  "local_nome": "Terra SP",
+  "endereco": "Av. Salim Antônio Curiati, 160 – São Paulo, São Paulo",
+  "lat": null,
+  "lon": null,
+  "url": "https://visitesaopaulo.com/evento/tarja-turunen-the-spirit-of-christmas-2026/",
+  "lugar_fonte": "",
+  "lugar_fonte_id": "",
+  "categoria": "shows",
+  "imagem_url": "",
+  "preco_min": null,
+  "gratuito": false,
+  "ingresso_url": "",
+  "nome_norm": "tarja turunen the spirit of christmas",
+  "status": "encerrado",
+  "fuso": "",
+  "data_incerta": false,
+  "preco_max": null,
+  "moeda": "",
+  "classificacao_indicativa": "",
+  "acessibilidade": "",
+  "url_oficial": "https://visitesaopaulo.com/evento/tarja-turunen-the-spirit-of-christmas-2026/",
+  "local_id": 52,
+  "organizador_id": null,
+  "coletado_em": "2026-12-05T20:43:12.197926",
+  "visto_em": "2026-12-05T20:43:12.198479",
+  "extra": {
+   "prioridade": 40
+  },
+  "atualizado_em": "2026-12-05T20:43:26.502860"
+ },
+ {
+  "id": 133,
+  "fonte": "visitesaopaulo",
+  "fonte_id": "0a5a3e9cba385ecbd12b",
+  "titulo": "Ed Sheeran Loop Tour",
+  "descricao": "",
+  "inicio": "2026-12-05T00:00:00",
+  "fim": "2026-12-06T00:00:00",
+  "local_nome": "Nubank Parque",
+  "endereco": "Av. Francisco Matarazzo, 1705 - Água Branca, 05001200 São Paulo, São Paulo",
+  "lat": null,
+  "lon": null,
+  "url": "https://visitesaopaulo.com/evento/ed-sheeran-loop-tour-2026/",
+  "lugar_fonte": "",
+  "lugar_fonte_id": "",
+  "categoria": "shows",
+  "imagem_url": "",
+  "preco_min": null,
+  "gratuito": false,
+  "ingresso_url": "",
+  "nome_norm": "ed sheeran loop tour",
+  "status": "agendado",
+  "fuso": "",
+  "data_incerta": false,
+  "preco_max": null,
+  "moeda": "",
+  "classificacao_indicativa": "",
+  "acessibilidade": "",
+  "url_oficial": "https://visitesaopaulo.com/evento/ed-sheeran-loop-tour-2026/",
+  "local_id": 53,
+  "organizador_id": null,
+  "coletado_em": "2026-12-05T20:43:22.481976",
+  "visto_em": "2026-12-05T20:43:22.482542",
+  "extra": {
+   "prioridade": 40
+  },
+  "atualizado_em": "2026-12-05T20:43:22.484536"
  }
 ]
