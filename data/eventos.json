@@ -4592,7 +4592,7 @@
   "gratuito": false,
   "ingresso_url": "",
   "nome_norm": "ccxp26",
-  "status": "agendado",
+  "status": "encerrado",
   "fuso": "",
   "data_incerta": false,
   "preco_max": null,
@@ -4607,7 +4607,7 @@
   "extra": {
    "prioridade": 40
   },
-  "atualizado_em": "2026-12-03T07:48:22.442136"
+  "atualizado_em": "2026-12-06T07:46:31.861962"
  },
  {
   "id": 124,
@@ -4972,7 +4972,7 @@
   "gratuito": false,
   "ingresso_url": "",
   "nome_norm": "ed sheeran loop tour",
-  "status": "agendado",
+  "status": "encerrado",
   "fuso": "",
   "data_incerta": false,
   "preco_max": null,
@@ -4987,6 +4987,6 @@
   "extra": {
    "prioridade": 40
   },
-  "atualizado_em": "2026-12-05T20:43:22.484536"
+  "atualizado_em": "2026-12-06T07:46:31.861965"
  }
 ]
