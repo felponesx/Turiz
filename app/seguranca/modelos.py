@@ -27,6 +27,7 @@ class Auditoria(Base):
     ip_hash: Mapped[str] = mapped_column(String(24), default="")
     request_id: Mapped[str] = mapped_column(String(32), default="")
     detalhe: Mapped[str] = mapped_column(String(300), default="")
+    assinatura: Mapped[str] = mapped_column(String(64), default="")          # HMAC dos campos: alteração posterior da linha é detectável
 
 
 class Usuario(Base):

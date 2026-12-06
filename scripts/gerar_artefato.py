@@ -14,8 +14,12 @@ RAW = f"https://raw.githubusercontent.com/{REPO}"
 
 
 def baixar(branch, caminho):
+    # só https no host fixo do GitHub; ramo e caminho sem "..", esquema ou caracteres estranhos (nada de file:// ou outro host)
+    if not re.fullmatch(r"[A-Za-z0-9._/-]{1,60}", branch) or not re.fullmatch(r"[A-Za-z0-9._/-]{1,200}", caminho) or ".." in branch + caminho:
+        return None
+    url = f"{RAW}/{branch}/{caminho}"
     try:
-        with urllib.request.urlopen(urllib.request.Request(f"{RAW}/{branch}/{caminho}", headers={"User-Agent": "turiz-artefato"}), timeout=60) as r:
+        with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "turiz-artefato"}), timeout=60) as r:  # nosec B310 - URL validada acima (https fixo)
             return r.read()
     except Exception:  # noqa: BLE001
         return None

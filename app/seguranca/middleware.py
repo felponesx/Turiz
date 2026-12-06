@@ -35,7 +35,7 @@ class SegurancaMiddleware:
         qs = scope.get("query_string", b"").decode("latin-1")
         tem_busca = any(k in qs for k in ("q=", "aberto_agora=", "bairro=", "culinaria=")) or "busca" in caminho
         ip = cliente_ip_scope(scope)
-        eh_pagina = not caminho.startswith(("/lugares", "/eventos", "/avaliacoes", "/ingest", "/imagens", "/admin", "/conta", "/health", "/docs", "/openapi", "/empreendedor", "/analitico"))
+        eh_pagina = not caminho.startswith(("/lugares", "/eventos", "/avaliacoes", "/ingest", "/imagens", "/admin", "/conta", "/health", "/docs", "/openapi", "/empreendedor", "/analitico", "/notificacoes", "/privacidade", "/xp"))
 
         async def responder(status, cab, corpo=b""):
             await send({"type": "http.response.start", "status": status, "headers": self._cab_seg(cab, eh_pagina, rid, caminho)})
@@ -106,13 +106,13 @@ class SegurancaMiddleware:
         nomes = {k.lower() for k, _ in cab}
         extra = {
             b"x-content-type-options": b"nosniff", b"referrer-policy": b"strict-origin-when-cross-origin",
-            b"permissions-policy": b"camera=(), microphone=(), payment=(), geolocation=(self)", b"x-frame-options": b"DENY",
+            b"permissions-policy": b"camera=(), microphone=(), payment=(), geolocation=(), usb=(), browsing-topics=()", b"x-frame-options": b"DENY",
             b"cross-origin-opener-policy": b"same-origin", b"cross-origin-resource-policy": b"same-site",
             b"content-security-policy": (config.csp_pagina(CSP_PAGINA) if eh_pagina else CSP_API).encode(), b"x-request-id": rid.encode(),
         }
         if config.https_obrigatorio():
             extra[b"strict-transport-security"] = b"max-age=31536000; includeSubDomains"
-        if caminho.startswith(("/admin", "/conta", "/analitico")) or (caminho.startswith("/empreendedor") and not caminho.startswith(("/empreendedor/midia/", "/empreendedor/publico/"))):
+        if caminho.startswith(("/admin", "/conta", "/analitico", "/notificacoes", "/privacidade", "/xp")) or (caminho.startswith("/empreendedor") and not caminho.startswith(("/empreendedor/midia/", "/empreendedor/publico/"))):
             extra[b"cache-control"] = b"no-store"                 # nada de dados administrativos/pessoais em cache
         return [(k, v) for k, v in cab if k.lower() not in extra] + list(extra.items())
 

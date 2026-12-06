@@ -8,7 +8,7 @@ from datetime import datetime, timedelta, timezone
 import pyotp
 from fastapi import APIRouter, Depends, HTTPException, Request, Response
 from pydantic import BaseModel, Field
-from sqlalchemy import delete, func, select
+from sqlalchemy import delete, func, select, update
 from sqlalchemy.orm import Session
 from ..db import get_db
 from ..seguranca import config, limites
@@ -17,6 +17,7 @@ from ..seguranca.entrada import IdPositivo, email_valido, ref_valida, texto_limp
 from ..seguranca.ip import cliente_ip, ip_hash
 from ..seguranca.modelos import Auditoria, FavoritoUsuario, Sessao, TokenConta, Usuario
 from . import cripto, email as correio, senhas, sessoes
+from ..notificacoes.servico import notificar
 from .sessoes import Autenticado, agora, utc
 
 router = APIRouter(prefix="/conta")
@@ -88,6 +89,9 @@ def _falha_login(db: Session, u: Usuario | None):
         passos = u.falhas_login - 5
         u.bloqueado_ate = agora() + min(BLOQUEIO_MAX, BLOQUEIO_BASE * (2 ** passos))
     db.commit()
+    if u.falhas_login == 5:                            # avisa o dono da conta uma vez por sequência (sem dizer de onde nem revelar nada a quem tenta)
+        notificar(db, u.id, "seguranca", "Tentativas de acesso com senha errada", "Pausamos novas tentativas por alguns minutos. Se não foi você, troque sua senha.",
+                  chave=f"bloqueio:{u.id}:{agora():%Y%m%d%H}", link="security", email_tipo="alerta_bloqueio")
 
 
 @router.post("/login")
@@ -128,7 +132,9 @@ def login(b: Login, request: Request, response: Response, db: Session = Depends(
     novo = bool(anteriores) and ip_hash(ip) not in anteriores
     _auditar(db, request, u, "login", "alerta" if novo else "ok", "novo_dispositivo" if novo else "")
     if novo:
-        correio.enviar("alerta_login", u.email_norm)
+        disp = (request.headers.get("user-agent", "") or "navegador desconhecido")[:60]
+        notificar(db, u.id, "seguranca", "Novo acesso à sua conta", f"Entrada em um dispositivo novo ({disp}). Se não foi você, troque sua senha e encerre as sessões.",
+                  chave=f"login:{u.id}:{ip_hash(ip)}:{agora():%Y%m%d}", link="security", email_tipo="alerta_login")
     corpo = {"usuario": _usuario_dict(u), "mfa_configuracao_necessaria": u.papel == "admin" and not u.mfa_ativo}
     if b.retornar_token:
         corpo["token"] = token                         # clientes não-navegador (app nativo): usam Authorization: Bearer
@@ -152,6 +158,8 @@ def logout_todos(request: Request, response: Response, a: Autenticado = Depends(
         s.revogada_em = agora()
     db.commit()
     _auditar(db, request, a.usuario, "logout_todos")
+    notificar(db, a.usuario.id, "seguranca", "Todas as sessões foram encerradas", "Você saiu de todos os dispositivos.", chave=f"sairtodos:{a.usuario.id}:{agora():%Y%m%d%H%M}",
+              link="security", email_tipo="alerta_sessoes")
     sessoes.limpar_cookies(response)
     return {"ok": True}
 
@@ -179,12 +187,13 @@ def listar_sessoes(a: Autenticado = Depends(sessoes.sessao_atual), db: Session =
 
 
 @router.delete("/sessoes/{sessao_id}")
-def encerrar_sessao(sessao_id: IdPositivo, a: Autenticado = Depends(sessoes.sessao_atual), db: Session = Depends(get_db)):
+def encerrar_sessao(sessao_id: IdPositivo, request: Request, a: Autenticado = Depends(sessoes.sessao_atual), db: Session = Depends(get_db)):
     s = db.get(Sessao, sessao_id)
     if s is None or s.usuario_id != a.usuario.id:          # sessão de outra pessoa = "não existe" (sem vazar nada)
         raise HTTPException(404, "Não encontrada")
     s.revogada_em = agora()
     db.commit()
+    _auditar(db, request, a.usuario, "sessao_encerrada")
     return {"ok": True}
 
 
@@ -224,6 +233,8 @@ def trocar_senha(b: TrocaSenha, request: Request, a: Autenticado = Depends(sesso
         s.revogada_em = agora()                          # trocou a senha: todos os outros dispositivos saem
     db.commit()
     _auditar(db, request, a.usuario, "trocar_senha")
+    notificar(db, a.usuario.id, "seguranca", "Sua senha foi alterada", "Os outros dispositivos foram desconectados. Se não foi você, use “Esqueci minha senha”.",
+              chave=f"senha:{a.usuario.id}:{agora():%Y%m%d%H%M%S}", link="security", email_tipo="alerta_senha")
     return {"ok": True}
 
 
@@ -279,6 +290,8 @@ def recuperar_confirmar(b: ConfirmarRecuperacao, request: Request, db: Session =
         s.revogada_em = agora()                          # recuperar senha derruba todas as sessões (conta pode estar comprometida)
     db.commit()
     _auditar(db, request, u, "recuperar_senha_concluida")
+    notificar(db, u.id, "seguranca", "Sua senha foi redefinida", "Todas as sessões foram encerradas. Se não foi você, fale com a gente.",
+              chave=f"senha:{u.id}:{agora():%Y%m%d%H%M%S}", link="security", email_tipo="alerta_senha")
     return {"ok": True}
 
 
@@ -301,6 +314,9 @@ def trocar_email(b: TrocaEmail, request: Request, a: Autenticado = Depends(sesso
         db.add(TokenConta(usuario_id=a.usuario.id, tipo="trocar_email", token_hash=th, alvo=novo, expira_em=agora() + timedelta(hours=2)))
         db.commit()
         correio.enviar("trocar_email", novo, token)
+    _auditar(db, request, a.usuario, "trocar_email_pedido")
+    notificar(db, a.usuario.id, "seguranca", "Pedido de troca de e-mail", "A troca só vale depois da confirmação no novo endereço. Se não foi você, troque sua senha.",
+              chave=f"email:{a.usuario.id}:{agora():%Y%m%d%H%M}", link="security", email_tipo="alerta_email", email_destino=a.usuario.email_norm)
     return GENERICA
 
 
@@ -325,6 +341,8 @@ def confirmar_email(b: Codigo, request: Request, db: Session = Depends(get_db)):
             u.email_verificado = True
             db.commit()
             _auditar(db, request, u, tipo)
+            if tipo == "trocar_email":
+                notificar(db, u.id, "seguranca", "E-mail da conta alterado", "Seu novo e-mail foi confirmado.", chave=f"emailok:{t.id}", link="security")
             return {"ok": True}
     raise HTTPException(400, "Código inválido ou expirado")
 
@@ -382,6 +400,8 @@ def mfa_confirmar(b: CodigoMfa, request: Request, a: Autenticado = Depends(sesso
     a.sessao.mfa_ok = True
     db.commit()
     _auditar(db, request, a.usuario, "mfa_ativado")
+    notificar(db, a.usuario.id, "seguranca", "Verificação em duas etapas ativada", "Sua conta pede um código do app autenticador ao entrar.",
+              chave=f"mfa:{a.usuario.id}:on:{agora():%Y%m%d%H%M%S}", link="security", email_tipo="alerta_mfa")
     return {"codigos_de_recuperacao": codigos, "aviso": "Guarde estes códigos agora: eles não serão mostrados de novo."}
 
 
@@ -394,12 +414,17 @@ class DesativarMfa(BaseModel):
 def mfa_desativar(b: DesativarMfa, request: Request, a: Autenticado = Depends(sessoes.sessao_atual), db: Session = Depends(get_db)):
     if a.usuario.papel == "admin":
         raise HTTPException(403, "Administradores não podem desativar a verificação em duas etapas")
+    permitido, esp = limites.SENSIVEL.verificar(f"mfa_off:{a.usuario.id}")          # senha + código: sem limite viraria força bruta com sessão roubada
+    if not permitido:
+        raise HTTPException(429, "Muitas tentativas", headers={"Retry-After": str(esp)})
     if not senhas.verificar(b.senha, a.usuario.senha_hash) or not _validar_codigo_mfa(db, a.usuario, b.codigo):
         _auditar(db, request, a.usuario, "mfa_desativar", "falha")
         raise HTTPException(401, "Senha ou código incorretos")
     a.usuario.mfa_ativo, a.usuario.mfa_segredo, a.usuario.mfa_recuperacao = False, "", []
     db.commit()
     _auditar(db, request, a.usuario, "mfa_desativado")
+    notificar(db, a.usuario.id, "seguranca", "Verificação em duas etapas desativada", "Se não foi você, troque sua senha agora.",
+              chave=f"mfa:{a.usuario.id}:off:{agora():%Y%m%d%H%M%S}", link="security", email_tipo="alerta_mfa")
     return {"ok": True}
 
 
@@ -448,25 +473,74 @@ def remover_favorito(tipo: str, ref: str, a: Autenticado = Depends(sessoes.sessa
 @router.get("/exportar")
 def exportar(a: Autenticado = Depends(sessoes.exigir_reauth), db: Session = Depends(get_db)):
     """Direito de acesso/portabilidade (LGPD art. 18): tudo o que guardamos sobre a pessoa, em JSON."""
+    from ..notificacoes.modelos import Notificacao, NotificacaoPreferencia, PushInscricao
+    from ..privacidade.modelos import Consentimento, SolicitacaoTitular
+    from ..xp.modelos import ExperienciaXP
+    from ..empreendedor.modelos import CupomResgate, EmpresaMembro
+    from ..empreendedor.permissoes import pessoa_hash
     u = a.usuario
+    pref = db.get(NotificacaoPreferencia, u.id)
     return {"conta": {**_usuario_dict(u), "criado_em": utc(u.criado_em), "ultimo_login_em": utc(u.ultimo_login_em)},
             "favoritos": [{"tipo": f.tipo, "ref": f.ref} for f in db.scalars(select(FavoritoUsuario).where(FavoritoUsuario.usuario_id == u.id))],
             "sessoes": [{"dispositivo": s.dispositivo, "criado_em": utc(s.criado_em), "ativa": s.revogada_em is None} for s in db.scalars(select(Sessao).where(Sessao.usuario_id == u.id))],
             "atividade": [{"quando": utc(l.quando), "acao": l.detalhe, "resultado": l.resultado} for l in db.scalars(select(Auditoria).where(Auditoria.ator == f"usuario:{u.id}").order_by(Auditoria.id.desc()).limit(200))],
-            "observacao": "Senhas são guardadas apenas como hash e não podem ser exportadas."}
+            "notificacoes": [{"categoria": n.categoria, "titulo": n.titulo, "corpo": n.corpo, "criado_em": utc(n.criado_em), "lida": n.lida_em is not None}
+                             for n in db.scalars(select(Notificacao).where(Notificacao.usuario_id == u.id, Notificacao.apagada_em.is_(None)).order_by(Notificacao.id.desc()).limit(500))],
+            "preferencias_de_notificacao": pref.prefs if pref else {},
+            "aparelhos_com_push": db.scalar(select(func.count(PushInscricao.id)).where(PushInscricao.usuario_id == u.id)),
+            "consentimentos": [{"quando": utc(c.criado_em), "versao": c.versao, "preferencias": c.preferencias, "analise": c.analise, "marketing": c.marketing, "origem": c.origem}
+                               for c in db.scalars(select(Consentimento).where(Consentimento.usuario_id == u.id).order_by(Consentimento.id.desc()).limit(200))],
+            "solicitacoes_de_privacidade": [{"tipo": x.tipo, "status": x.status, "criado_em": utc(x.criado_em), "resposta": x.resposta}
+                                            for x in db.scalars(select(SolicitacaoTitular).where(SolicitacaoTitular.usuario_id == u.id))],
+            "experiencias_xp": [{"lugar": e.lugar_ref, "status": e.status, "pontos": e.pontos, "uf": e.uf, "criado_em": utc(e.criado_em)}
+                                for e in db.scalars(select(ExperienciaXP).where(ExperienciaXP.usuario_id == u.id))],
+            "empresas": [{"empresa_id": m.empresa_id, "papel": m.papel} for m in db.scalars(select(EmpresaMembro).where(EmpresaMembro.usuario_id == u.id))],
+            "cupons_resgatados": [{"empresa_id": r.empresa_id, "codigo": r.codigo, "estado": r.estado, "criado_em": utc(r.criado_em)}
+                                  for r in db.scalars(select(CupomResgate).where(CupomResgate.pessoa_hash == pessoa_hash(u.id)))],
+            "observacao": "Senhas são guardadas apenas como hash e não podem ser exportadas. Notas fiscais não são guardadas: só uma impressão digital (HMAC) de cada uma."}
+
+
+def _apagar_dados_pessoais(db: Session, uid: int) -> bool:
+    """Apaga o que é da pessoa. Devolve True se a linha da conta puder ser apagada; False se outra tabela ainda aponta para ela
+    (ex.: imagem enviada para uma empresa que continua no ar) — nesse caso a conta é ANONIMIZADA em vez de apagada."""
+    from ..notificacoes.modelos import Notificacao, NotificacaoPreferencia, PushInscricao
+    from ..privacidade.modelos import Consentimento, SolicitacaoTitular
+    from ..xp.modelos import ExperienciaXP
+    from ..empreendedor import modelos as em
+    for modelo in (FavoritoUsuario, TokenConta, Sessao, Notificacao, NotificacaoPreferencia, PushInscricao, SolicitacaoTitular, ExperienciaXP, em.EmpresaMembro):
+        db.execute(delete(modelo).where(modelo.usuario_id == uid))
+    db.execute(update(Consentimento).where(Consentimento.usuario_id == uid).values(usuario_id=None))   # a prova da escolha fica, sem ligação com a conta
+    for modelo, coluna in ((em.Empresa, "criado_por"), (em.EmpresaConvite, "usado_por"), (em.EmpresaPublicacao, "criado_por"), (em.EmpresaCampanha, "criado_por"),
+                           (em.CupomResgate, "confirmado_por"), (em.EmpresaHistorico, "usuario_id")):
+        db.execute(update(modelo).where(getattr(modelo, coluna) == uid).values({coluna: None}))
+    presos = sum(db.scalar(select(func.count()).select_from(m).where(getattr(m, c) == uid)) for m, c in
+                 ((em.EmpresaConvite, "criado_por"), (em.EmpresaDocumento, "enviado_por"), (em.EmpresaMidia, "enviado_por")))
+    return presos == 0
 
 
 @router.delete("")
 def excluir_conta(b: Senha, request: Request, response: Response, a: Autenticado = Depends(sessoes.sessao_atual), db: Session = Depends(get_db)):
-    """Direito de eliminação (LGPD art. 18, VI): apaga conta, sessões, tokens e favoritos. A trilha de segurança fica só com o
-    identificador numérico, por até 12 meses (legítimo interesse: prevenção a fraudes), e depois é apagada."""
+    """Direito de eliminação (LGPD art. 18, VI): apaga conta, sessões, tokens, favoritos, notificações, XP e vínculos com empresas. A trilha de
+    segurança fica só com o identificador numérico, por até 12 meses (legítimo interesse: prevenção a fraudes), e depois é apagada."""
+    from ..empreendedor.modelos import Empresa, EmpresaMembro
+    permitido, esp = limites.SENSIVEL.verificar(f"excluir:{a.usuario.id}")
+    if not permitido:
+        raise HTTPException(429, "Muitas tentativas", headers={"Retry-After": str(esp)})
     if not senhas.verificar(b.senha, a.usuario.senha_hash):
         _auditar(db, request, a.usuario, "excluir_conta", "falha")
         raise HTTPException(401, "Senha incorreta")
     uid = a.usuario.id
-    for modelo in (FavoritoUsuario, TokenConta, Sessao):
-        db.execute(delete(modelo).where(modelo.usuario_id == uid))
-    db.execute(delete(Usuario).where(Usuario.id == uid))
+    for m in db.scalars(select(EmpresaMembro).where(EmpresaMembro.usuario_id == uid, EmpresaMembro.papel == "dono")).all():
+        emp = db.get(Empresa, m.empresa_id)
+        outros_donos = db.scalar(select(func.count(EmpresaMembro.id)).where(EmpresaMembro.empresa_id == m.empresa_id, EmpresaMembro.papel == "dono", EmpresaMembro.usuario_id != uid))
+        if emp is not None and emp.exclusao_solicitada_em is None and not outros_donos:
+            raise HTTPException(409, "Você é o único dono de uma empresa no Turiz Empreendedor. Passe a posse para outra pessoa da equipe ou exclua a empresa antes de excluir sua conta.")
+    if _apagar_dados_pessoais(db, uid):
+        db.execute(delete(Usuario).where(Usuario.id == uid))
+    else:
+        u = a.usuario                                       # anonimização: nada que identifique a pessoa continua na linha
+        u.email_norm, u.nome, u.senha_hash, u.email_pendente = f"excluida-{uid}-{secrets.token_hex(6)}@invalido.turiz", "", "!" + secrets.token_hex(16), ""
+        u.email_verificado, u.mfa_ativo, u.mfa_segredo, u.mfa_recuperacao, u.papel = False, False, "", [], "usuario"
     db.commit()
     _auditar(db, request, uid, "conta_excluida")
     sessoes.limpar_cookies(response)

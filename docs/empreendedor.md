@@ -77,6 +77,8 @@ No protótipo (sem servidor) o painel mostra “Prévia sem servidor” e nenhum
 - **E-mail de suporte** (`SUPORTE_EMAIL` em `emp-mais.js`): vazio, a tela diz “Canal de atendimento ainda não configurado” e oferece copiar um diagnóstico.
 - **Revisão jurídica** dos Termos do empreendedor v1 e da Política de privacidade do painel (o build de produção já exige `--juridico-revisado`).
 - **Anúncios pagos**: não há infraestrutura de cobrança nem de veiculação; a tela está pronta para quando existir.
-- **Texto da política de privacidade do app**: o app agora mede, de forma anônima, visualização do perfil, abertura de localização/rota e favoritar (arquivo `emp-app.js`). Não há GPS, conta
-  nem identificação, e o app respeita “Não rastrear” e Global Privacy Control, mas a Política de privacidade existente precisa citar essa medição (revisão jurídica).
+- **Medição anônima e consentimento** (atualizado em 06/12/2026): visualização do perfil, abertura de localização/rota e favoritar (arquivo `emp-app.js`) só são medidos
+  com a permissão “Análise e estatísticas” do aviso de cookies (`PV.pode("analise")` em `eventoApp`). Sem GPS, conta ou identificação; “Não rastrear” e
+  Global Privacy Control continuam respeitados. A Política de privacidade e a de cookies do app já descrevem essa medição (ver `docs/privacidade/cookies.md`);
+  a revisão jurídica continua pendente. Consequência: os números do painel contam só quem permitiu a medição (subcontagem esperada).
 - **Risco residual**: eventos anônimos podem ser inflados por quem controla muitos aparelhos (e a própria equipe da empresa, ao abrir o perfil do seu lugar, gera uma visualização); há limite por visitante/dia e por IP, mas não há como provar “pessoa real” sem identificar pessoas.

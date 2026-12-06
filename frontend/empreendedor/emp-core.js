@@ -308,7 +308,7 @@ h.galeria=(alvo,tipo,lista,max)=>`<div class="emp-gal">${(lista||[]).map(m=>`<di
 
 /* ---------- entrada pública do módulo ---------- */
 function eventoApp(tipo,o){ /* mede o que as pessoas fazem no app: anônimo, só o necessário, nunca bloqueia a tela */
-  if(PROTO||st.demo)return;
+  if(PROTO||st.demo||!(window.PV&&PV.pode("analise")))return;
   if(navigator.globalPrivacyControl||navigator.doNotTrack==="1"||window.doNotTrack==="1")return;       // quem pediu para não ser medido não é medido
   try{const hoje=new Date().toLocaleDateString("sv-SE");       // o sorteio muda todo dia: nada no aparelho liga uma visita de hoje à de ontem
     let vis="";try{const g=JSON.parse(localStorage.getItem("turiz-vis")||"null");if(g&&g.d===hoje&&typeof g.v==="string")vis=g.v}catch(x){}

@@ -21,7 +21,8 @@ Usar
 Token do GitHub (só para rodar/cancelar bots e adicionar sites)
   GitHub > Settings > Developer settings > Fine-grained tokens > Generate new token.
   Repositório: só "Turiz". Permissões: Actions = Read and write; Contents = Read and write.
-  Cole em Ajustes > Token. Fica guardado somente neste aparelho. Sem token o app só acompanha.
+  Cole em Ajustes > Token. Por segurança, o token fica só enquanto o app está aberto (sessionStorage):
+  ao fechar o app ele é apagado. Use um token com validade curta. Sem token o app só acompanha.
 
 Estados
   Rodando · Concluído · Concluído com avisos · Erro · Aguardando chave (falta um secret no GitHub)

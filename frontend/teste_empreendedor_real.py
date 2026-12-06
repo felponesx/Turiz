@@ -123,6 +123,7 @@ def main():
                 pag.on("response", captura)
                 pag.goto(BASE + "/turiz")
                 pag.wait_for_selector("#authform, .splash", timeout=20000)
+                pag.wait_for_selector("#pv-banner", timeout=10000); pag.click('#pv-banner [data-act="pv:aceitar"]')      # a pessoa permite a contagem anônima (sem isso, nada é medido: ver teste_e2e_producao.py)
                 pag.evaluate("go('login',null,true)")
                 pag.wait_for_selector("#authform")
                 pag.click('[data-act="authmode:reg"]')
@@ -329,6 +330,7 @@ def main():
             pag3 = ctx3.new_page(); pag3.violacoes = []
             pag3.on("console", lambda m: pag3.violacoes.append(m.text) if ("Content Security Policy" in m.text or "Refused to" in m.text) else None)
             pag3.goto(BASE + "/turiz"); pag3.wait_for_selector("#authform, .splash", timeout=20000)
+            pag3.wait_for_selector("#pv-banner", timeout=10000); pag3.click('#pv-banner [data-act="pv:aceitar"]')
             pag3.evaluate("go('login',null,true)"); pag3.wait_for_selector("#authform")
             pag3.fill("#f-mail", "dona.e2e@exemplo.com"); pag3.fill("#f-pass", "uma frase bem longa 2026")
             pag3.evaluate("document.querySelector('#authform').requestSubmit()")

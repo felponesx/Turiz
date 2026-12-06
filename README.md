@@ -122,8 +122,16 @@ Auditoria completa, correções e status: [docs/seguranca/RELATORIO.md](docs/seg
 - **API**: cabeçalhos de segurança, limites por IP e por classe de rota com bloqueio progressivo (nunca permanente), limite de corpo, timeout, erros sem vazamento, `/docs` desligado por padrão, chaves de API com escopo (`ingest` < `moderacao` < `admin`) e trilha de auditoria. Variáveis em `.env.example`.
 - **Contas** (`/conta/*`): Argon2id, sessões de servidor com cookie HttpOnly + CSRF, MFA (TOTP) obrigatório para administradores, recuperação de senha sem enumeração de e-mails, exportar/excluir dados (LGPD). Primeiro admin: `python -m app.conta.cli seu@email.com`.
 - **Front de produção**: `python frontend/build_producao.py turiz.html dist/turiz.html --vendor frontend/vendor --empresa empresa.json --juridico-revisado` gera uma página com CSP estrita, sem CDN, sem login de teste e sem dados de exemplo (o build recusa se faltar dado da empresa ou revisão jurídica).
-- **Testes**: `pytest tests` (inclui `tests/seguranca`); `python scripts/verificar_privacidade.py`; `python scripts/testar_restauracao.py`; E2E `frontend/teste_e2e_producao.py`; carga controlada `scripts/teste_carga.py`.
-- **CI** (`.github/workflows`): testes, Bandit, pip-audit, Gitleaks, CodeQL, Dependabot, backup com teste de restauração e monitor externo.
+- **Testes**: `pytest tests` (inclui `tests/seguranca`); `python scripts/verificar_privacidade.py`; `python scripts/testar_restauracao.py`; E2E `frontend/teste_e2e_producao.py`, `frontend/teste_empreendedor_real.py` e `frontend/teste_acessibilidade_privacidade.py` (axe); carga controlada `scripts/teste_carga.py`.
+- **Privacidade e notificações** (`/privacidade/*`, `/notificacoes/*`, `/xp/*`): consentimento de cookies com prova da escolha (sem IP), pedidos ao
+  encarregado de dados, central de notificações (dedupe, limite por hora, alertas de segurança que não podem ser desligados), avisos no aparelho
+  (Web Push opcional: `pip install -r requirements-push.txt` + `TURIZ_VAPID_PUBLICA`, `TURIZ_VAPID_PRIVADA`, `TURIZ_VAPID_CONTATO`) e XP por nota
+  fiscal (só HMAC da nota; validação humana). O front entra pelo `frontend/patch_master.py` (tema branco e ouro, aviso de cookies, telas reais).
+  Inventário de cookies: [docs/privacidade/cookies.md](docs/privacidade/cookies.md). Mapa de dados: [docs/seguranca/dados-pessoais.md](docs/seguranca/dados-pessoais.md).
+- **Tarefas agendadas (produção)**: `python -m app.seguranca.retencao` (diária), `python -m app.notificacoes.agendador` (de hora em hora: lembretes de
+  eventos salvos e novidades de lugares favoritos) e `python -m app.seguranca.alertas` (a cada 10–15 min: força bruta, credential stuffing, acesso a
+  outra empresa, uploads recusados, trilha adulterada → aviso aos administradores). Limites ajustáveis: `TURIZ_LIM_XP`, `TURIZ_LIM_SENSIVEL`.
+- **CI** (`.github/workflows`): testes, Bandit, pip-audit, Gitleaks, CodeQL, Dependabot, sintaxe do front, backup com teste de restauração e monitor externo.
 
 
 ## Central de bots (painel no celular)

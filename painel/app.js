@@ -11,8 +11,24 @@ const STALE_MIN = 20;
 const TZ = "America/Sao_Paulo";
 
 /* ---------- utilidades ---------- */
-const lerCfg = () => { try { return { ...PADRAO, ...JSON.parse(localStorage.getItem("turiz-painel") || "{}") }; } catch { return { ...PADRAO }; } };
-const salvarCfg = (c) => { try { localStorage.setItem("turiz-painel", JSON.stringify(c)); } catch { /* sem armazenamento */ } };
+/* O token do GitHub NUNCA vai para o localStorage (que fica no aparelho para sempre e é lido por qualquer script da página):
+   fica só no sessionStorage desta aba e some quando o app é fechado. Configurações sem segredo (repositório, ramos) ficam no localStorage. */
+const CHAVE_TOKEN = "turiz-painel-token";
+const lerToken = () => { try { return sessionStorage.getItem(CHAVE_TOKEN) || ""; } catch { return ""; } };
+const lerCfg = () => {
+  let c = { ...PADRAO };
+  try { c = { ...PADRAO, ...JSON.parse(localStorage.getItem("turiz-painel") || "{}") }; } catch { /* sem armazenamento */ }
+  if (c.token) {             /* versões antigas guardavam o token no localStorage: move para a sessão e apaga do aparelho */
+    try { sessionStorage.setItem(CHAVE_TOKEN, c.token); } catch { /* sem armazenamento */ }
+    const { token: _t, ...resto } = c; try { localStorage.setItem("turiz-painel", JSON.stringify(resto)); } catch { /* sem armazenamento */ }
+  }
+  return { ...c, token: lerToken() || c.token || "" };
+};
+const salvarCfg = (c) => {
+  const { token, ...resto } = c;
+  try { localStorage.setItem("turiz-painel", JSON.stringify(resto)); } catch { /* sem armazenamento */ }
+  try { token ? sessionStorage.setItem(CHAVE_TOKEN, token) : sessionStorage.removeItem(CHAVE_TOKEN); } catch { /* sem armazenamento */ }
+};
 let cfg = lerCfg();
 if (PARAMS.get("repo")) cfg.repo = PARAMS.get("repo");
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -946,7 +962,7 @@ function telaAjustes() {
   const conc = h("input", { type: "number", min: 1, max: 4, value: g.max_concorrencia || 1 }), ttl = h("input", { type: "number", min: 1, max: 168, value: g.ttl_espera_horas || 24 }), ret = h("input", { type: "number", min: 1, max: 90, value: g.retencao_dias || 14 });
   return h("div", {}, h("a", { class: "voltar", href: "#/mais" }, icone("back"), "Sistema"), h("h2", { style: "margin-bottom:4px", text: "Conexão com o GitHub" }),
     h("label", { for: "f-repo", text: "Repositório" }), repo, h("label", { for: "f-tok", text: "Token do GitHub (opcional)" }), tok,
-    h("p", { class: "dica", text: "Sem token você só acompanha. Com token também comanda os bots (executar, pausar, agendar, cancelar). Crie em GitHub → Settings → Developer settings → Fine-grained tokens, só para este repositório, com Actions: leitura e escrita (e Contents: leitura e escrita só se for adicionar sites de eventos). Fica guardado só neste aparelho." }),
+    h("p", { class: "dica", text: "Sem token você só acompanha. Com token também comanda os bots (executar, pausar, agendar, cancelar). Crie em GitHub → Settings → Developer settings → Fine-grained tokens, só para este repositório, com Actions: leitura e escrita (e Contents: leitura e escrita só se for adicionar sites de eventos). Por segurança, fica só enquanto o app está aberto: ao fechar, o token é apagado e você cola de novo. Use um token com validade curta." }),
     h("div", { class: "acoes" },
       h("button", { class: "btn prim", onclick: () => { cfg = { ...cfg, repo: repo.value.trim(), token: tok.value.trim() }; salvarCfg(cfg); aviso("Salvo."); atualizar(true); } }, "Salvar"),
       h("button", { class: "btn", onclick: async () => { cfg = { ...cfg, repo: repo.value.trim(), token: tok.value.trim() };

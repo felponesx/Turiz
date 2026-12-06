@@ -64,7 +64,7 @@ def main():
             continue
         hashes.append("'sha256-" + base64.b64encode(hashlib.sha256(m.group("corpo").encode()).digest()).decode() + "'")
     csp = ("default-src 'none'; script-src " + " ".join(hashes) + "; style-src 'unsafe-inline'; img-src 'self' data: https:; font-src data:; "
-           "connect-src 'self'; base-uri 'none'; form-action 'self'; object-src 'none'; frame-src 'none'; worker-src 'none'; upgrade-insecure-requests")
+           "connect-src 'self'; base-uri 'none'; form-action 'self'; object-src 'none'; frame-src 'none'; worker-src 'self'; manifest-src 'self'; upgrade-insecure-requests")
     doc = '<!doctype html>\n<html lang="pt-BR"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="' + csp + '">\n' + h.replace('<meta charset="utf-8">', "", 1) + "\n</html>\n"
 
     # verificações finais

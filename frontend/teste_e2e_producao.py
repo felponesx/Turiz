@@ -1,12 +1,15 @@
 #!/usr/bin/env python3
 """Teste ponta a ponta do front de PRODUÇÃO contra a API real (mesma origem): CSP aplicada sem violações, cadastro, login, cookies HttpOnly,
-bloqueio por tentativas, MFA de administrador, exportar/excluir dados (LGPD), segurança (sessões, trocar senha), ausência de dados falsos.
+bloqueio por tentativas, MFA de administrador, exportar/excluir dados (LGPD), segurança (sessões, trocar senha), ausência de dados falsos,
+consentimento de cookies (nada não essencial antes da escolha, rejeitar com o mesmo peso, medição anônima só com permissão), central de
+notificações, verificação em duas etapas pela tela, pedidos de privacidade, XP pela API e favoritos salvos na conta.
 Uso: python frontend/teste_e2e_producao.py dist/turiz.prod.html"""
 import os
 import re
 import subprocess
 import sys
 import time
+import random
 import httpx
 import pyotp
 from playwright.sync_api import sync_playwright
@@ -33,6 +36,15 @@ def esperar(pag, expr, timeout=15):
     raise TimeoutError(expr)
 
 
+def chave_nfce() -> str:
+    """Chave de acesso de NFC-e com dígito verificador válido (dados aleatórios, só para o banco temporário do teste)."""
+    sys.path.insert(0, os.getcwd())
+    from app.seguranca import notas
+    base = "35" + time.strftime("%y%m") + "".join(str(random.randint(0, 9)) for _ in range(14)) + "65001" + "".join(str(random.randint(0, 9)) for _ in range(9)) + "1" + \
+        "".join(str(random.randint(0, 9)) for _ in range(8))
+    return base + str(notas._dv(base))
+
+
 def main():
     totp = pyotp.random_base32()
     env = {**os.environ, "TURIZ_FRONT": HTML, "PYTHONPATH": os.getcwd(), "TURIZ_E2E_TOTP": totp}
@@ -54,8 +66,24 @@ def main():
             pag.on("console", lambda m: violacoes.append(m.text) if ("Content Security Policy" in m.text or "Refused to" in m.text) else None)
             pag.on("pageerror", lambda e: erros.append(str(e)))
             pag.on("dialog", lambda d: d.dismiss())
+            medicoes = []
+            pag.on("request", lambda r: medicoes.append(r.url) if "/analitico/evento" in r.url else None)
             pag.goto(BASE + "/turiz")
             pag.wait_for_selector("#authform, .splash", timeout=15000)
+            # -------- consentimento de cookies
+            esperar(pag, "!!document.getElementById('pv-banner')")
+            bts = pag.evaluate("[...document.querySelectorAll('#pv-banner .pv-acoes button')].map(b=>[b.textContent.trim(),Math.round(b.getBoundingClientRect().width),getComputedStyle(b).backgroundColor,getComputedStyle(b).fontWeight])")
+            rej = next(b for b in bts if b[0].startswith("Rejeitar")); ace = next(b for b in bts if b[0].startswith("Aceitar"))
+            ok(rej[1:] == ace[1:], f"banner: 'Rejeitar não essenciais' e 'Aceitar todos' com o mesmo peso visual ({rej} / {ace})")
+            ok(pag.evaluate("document.querySelector('#pv-banner').getAttribute('aria-modal')") == "false", "banner não bloqueia o app (não modal)")
+            pag.evaluate("applyTheme('dark');PV.guardar(THEME_KEY,'dark')")
+            chaves = pag.evaluate("Object.keys(localStorage)")
+            ok(not any(k in chaves for k in ("turiz-theme", "turiz-motion", "turiz-vis")), f"nada não essencial gravado antes da escolha ({chaves})")
+            pag.click('#pv-banner [data-act="pv:rejeitar"]')
+            ok(not pag.evaluate("!!document.getElementById('pv-banner')") and pag.evaluate("PV.escolha().c.analise===false&&PV.escolha().c.preferencias===false"), "rejeitar não essenciais fecha o banner e grava só a escolha")
+            pag.reload(); pag.wait_for_selector("#authform, .splash", timeout=15000); pag.wait_for_timeout(1500)
+            ok(not pag.evaluate("!!document.getElementById('pv-banner')"), "escolha válida: o banner não volta a cada visita")
+            ok(pag.evaluate("document.documentElement.dataset.theme") == "light", "sem permissão de preferências, o tema escolhido não fica salvo no aparelho")
             pag.evaluate("go('login',null,true)")
             pag.wait_for_selector("#authform")
             resp = httpx.get(BASE + "/turiz")
@@ -76,23 +104,83 @@ def main():
             texto = pag.inner_text("body")
             ok("Maria" in texto and "Lucas" not in texto and "EXEMPLO" not in texto.upper().replace("EXEMPLOS", ""), "tela inicial mostra o usuário real e nenhum dado de exemplo")
             ok(pag.evaluate("DEMO.on") is False, "dados de exemplo desligados")
-            for rota in ("ranking", "rewards", "missions", "notifs"):
-                pag.evaluate(f"S.stack=[];go('{rota}',null,true)"); pag.wait_for_timeout(150)
-                ok("Em breve" in pag.inner_text("body"), f"/{rota} sem dados falsos (Em breve)")
+            falsos = ("Ana Beatriz", "Mariana Silva", "Marina Silva", "Lucas Ferreira", "Biometria", "Jantar Harmonizado", "Navegador, São Paulo")
+            for rota, txt in (("ranking", "Ranking ainda não disponível"), ("rewards", "Meus cupons"), ("missions", "0/1"), ("badges", "Conquistadas: 0 de 5"),
+                              ("history", "Nenhuma experiência"), ("notifs", "Notificações"), ("security", "Dispositivos conectados")):
+                pag.evaluate(f"S.stack=[];go('{rota}',null,true)")
+                try:
+                    esperar(pag, f"document.body.innerText.includes({txt!r})", 6)
+                except TimeoutError:
+                    pass
+                corpo = pag.inner_text("body")
+                ok(txt in corpo and not any(f in corpo for f in falsos), f"/{rota} com dados reais ou estado vazio honesto")
+            # -------- medição anônima só com consentimento
+            lugar = pag.evaluate("(P.find(p=>/^api-\\d+$/.test(String(p.id)))||{}).id||null")
+            if lugar:
+                pag.evaluate(f"go('place','{lugar}')"); pag.wait_for_timeout(800)
+                ok(not medicoes, "sem permissão de análise, nenhuma medição é enviada")
+                pag.evaluate("PV.act(['pv','aceitar'])"); pag.evaluate(f"S.stack=[];go('home',null,true);go('place','{lugar}')"); pag.wait_for_timeout(1200)
+                ok(len(medicoes) >= 1, "com permissão de análise, a visita ao perfil é contada (anônima)")
+            else:
+                pag.evaluate("PV.act(['pv','aceitar'])")
+            pag.wait_for_timeout(500)
+            cons = pag.evaluate("api('/privacidade/consentimentos').then(r=>r.j)")
+            ok(isinstance(cons, list) and len(cons) >= 1 and cons[0]["analise"] is True and cons[0]["versao"], "prova do consentimento registrada no servidor (versão, data, escolha)")
+            # -------- favoritos salvos na conta
+            if lugar:
+                pag.evaluate(f"act(['fav','p','{lugar}'],document.body)"); pag.wait_for_timeout(700)
+                favs = pag.evaluate("api('/conta/favoritos').then(r=>r.j)")
+                ok(any(f["tipo"] == "lugar" and f["ref"] == lugar for f in favs), "favorito salvo na conta (aparece em outros aparelhos)")
+            # -------- XP pela API: chave válida vira experiência pendente (o QR é lido no aparelho; a imagem não é enviada)
+            pid = pag.evaluate("P[0].id")
+            chave = chave_nfce()
+            pag.evaluate(f"startRegister('{pid}')"); pag.wait_for_timeout(300)
+            ok("Usar nota de exemplo" not in pag.inner_text("body"), "registro de experiência sem nota de exemplo na produção")
+            pag.evaluate(f"S.flow.stage='proc';render();handleQR('https://www.nfce.fazenda.sp.gov.br/qrcode?p={chave}|2|1|1|ABC')")
+            esperar(pag, "S.flow&&S.flow.stage==='done'", 10)
+            ok("Experiência em análise" in pag.inner_text("body"), "nota com chave válida: experiência registrada e em análise (XP pendente)")
+            xp = pag.evaluate("api('/xp').then(r=>r.j)")
+            ok(xp["pendente"] >= 100 and xp["xp"] == 0, "XP fica pendente até a validação pela equipe")
+            pag.evaluate(f"S.flow=null;startRegister('{pid}');S.docs.clear();S.flow.stage='proc';render();handleQR('{chave}')")
+            esperar(pag, "S.flow&&S.flow.stage==='err'", 10)
+            ok("já foi usada" in pag.inner_text("body"), "a mesma nota não gera XP duas vezes (bloqueio no servidor)")
+            pag.evaluate("S.flow=null")
             # -------- percorre telas sob CSP
             for rota in ("explore", "parties", "favs", "profile", "settings", "security", "legal"):
                 pag.evaluate(f"S.stack=[];go('{rota}',null,true)"); pag.wait_for_timeout(250)
             ok(not violacoes, f"nenhuma violação de CSP ao navegar ({violacoes[:2]})")
             ok(not erros, f"sem erros de JavaScript ({erros[:2]})")
-            # -------- exportar (LGPD)
-            pag.evaluate("S.stack=[];go('settings',null,true)"); pag.wait_for_timeout(250)
+            # -------- exportar (LGPD) pela central de privacidade
+            pag.evaluate("S.stack=[];go('privacy',null,true)"); pag.wait_for_timeout(500)
             with pag.expect_download() as d:
-                pag.evaluate("exportarDados()")
+                pag.click('[data-act="pvn:exportar"]')
             conteudo = open(d.value.path(), encoding="utf-8").read()
             ok("maria.teste@exemplo.com" in conteudo and "argon2" not in conteudo, "exportação traz os dados da conta e nunca o hash da senha")
-            # -------- segurança: sessões e trocar senha
-            pag.evaluate("S.sessApi=undefined;S.stack=[];go('security',null,true)"); pag.wait_for_timeout(700)
+            ok("consentimentos" in conteudo and "experiencias_xp" in conteudo and "hash_nota" not in conteudo, "exportação inclui consentimentos e XP, sem os códigos internos da nota")
+            # -------- pedido ao encarregado de dados
+            pag.click('[data-act="pvn:pedido"]'); pag.wait_for_selector("#pv-tipo")
+            pag.select_option("#pv-tipo", "compartilhamento"); pag.fill("#pv-msg", "Com quem meus dados são compartilhados?")
+            pag.click('form[data-pv-form="pedido"] button[type=submit]')
+            esperar(pag, "document.body.innerText.includes('Aberto')", 8)
+            ok(True, "pedido de privacidade aberto pela tela e listado com prazo")
+            # -------- segurança: sessões, verificação em duas etapas e trocar senha
+            pag.evaluate("S.stack=[];go('security',null,true)"); pag.wait_for_timeout(900)
             ok("Este" in pag.inner_text("body"), "tela de segurança lista a sessão atual")
+            pag.click('[data-act="pvn:mfa"]')
+            esperar(pag, "!!document.getElementById('pv-chave')||!!document.getElementById('pv-senha')", 8)
+            if pag.evaluate("!!document.getElementById('pv-senha')"):
+                pag.fill("#pv-senha", "uma frase bem longa 2026"); pag.click('form[data-pv-form="senha"] button[type=submit]'); esperar(pag, "!!document.getElementById('pv-chave')", 8)
+            segredo = pag.inner_text("#pv-chave").replace(" ", "")
+            pag.fill("#pv-cod", pyotp.TOTP(segredo).now()); pag.click('form[data-pv-form="mfa"] button[type=submit]')
+            esperar(pag, "!!document.getElementById('pv-cods')", 8)
+            ok(len(pag.query_selector_all("#pv-cods code")) >= 8 and pag.evaluate("S.user.mfa_ativo"), "verificação em duas etapas ativada pela tela, com códigos de recuperação")
+            pag.evaluate("closeSheet();S.stack=[];go('notifs',null,true)")
+            esperar(pag, "document.body.innerText.includes('duas etapas')", 8)
+            ok(pag.evaluate("!!document.querySelector('.nt-item.novo')"), "aviso de segurança real (2FA ativada) aparece na central como não lido")
+            pag.click('[data-act="pvn:todas"]'); pag.wait_for_timeout(600)
+            ok(pag.evaluate("api('/notificacoes/contagem').then(r=>r.j.nao_lidas)") == 0, "marcar todas como lidas zera o contador no servidor")
+            outra = httpx.get(BASE + "/notificacoes", timeout=5).status_code
+            ok(outra == 401, "sem sessão, a central de notificações é negada")
             pag.evaluate("sheet(senhaSheet())"); pag.fill("#f-sa", "uma frase bem longa 2026"); pag.fill("#f-sn", "outra frase muito longa 2027")
             pag.click('[data-act="senhago"]'); pag.wait_for_timeout(800)
             ok(not pag.evaluate("document.querySelector('#sheet').classList.contains('open')"), "senha trocada pela tela")

@@ -21,7 +21,7 @@ jobs:
       - name: Análise estática (Bandit) — falha em severidade média ou alta
         run: bandit -r app bots core revisao cobertura geoscanner contratos mapeamento scripts *.py -q -ll -x tests
       - name: Vulnerabilidades em dependências (pip-audit)
-        run: pip-audit -r requirements.txt
+        run: pip-audit -r requirements.txt && pip-audit -r requirements-push.txt
       - name: Privacidade — nenhum CNPJ/CPF/e-mail nos dados versionados
         run: python scripts/verificar_privacidade.py
   segredos:
@@ -33,3 +33,18 @@ jobs:
       - uses: gitleaks/gitleaks-action@v2
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+  front:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: "20" }
+      - name: Sintaxe dos módulos do front (privacidade, empreendedor, service workers, painel)
+        run: |
+          for f in frontend/privacidade/*.js frontend/empreendedor/*.js app/static/sw-turiz.js painel/*.js; do
+            node -e 'new Function(require("fs").readFileSync(process.argv[1],"utf8"))' "$f" || { echo "erro de sintaxe: $f"; exit 1; }
+          done
+      - name: Nada de token ou segredo gravado no navegador
+        run: |
+          ! grep -nE 'localStorage\.setItem\([^)]*(token|senha|password|secret)' frontend/privacidade/*.js frontend/empreendedor/*.js

@@ -2,15 +2,71 @@
 
 **Data:** 22/11/2026 · **Escopo:** repositório `felponesx/Turiz` (API FastAPI, coletores, dados, CI) e protótipo do front (artefato). **Não há ambiente de produção ainda** (sem hospedagem, domínio, banco gerenciado, CDN/WAF).
 
+## Revisão de 06/12/2026 — privacidade, notificações, segurança da conta, XP e visual
+
+**Escopo:** API (FastAPI), front do app (artefato + build de produção), painel de bots (`painel/`), CI. Testes só no ambiente local, com banco
+temporário. Nenhum ataque a serviço de terceiros, nenhum teste em produção (não existe produção), nenhum dado real alterado.
+
+### Achados e correções (classificação: Crítico · Alto · Médio · Baixo · Informativo)
+| # | Sev. | Achado | Correção | Situação |
+|---|---|---|---|---|
+| R1 | Médio | Excluir a conta falhava quando havia dados ligados em outras tabelas (direito de eliminação não atendido) | `_apagar_dados_pessoais`: apaga o que é da pessoa, desvincula a prova de consentimento, anonimiza a conta se restar referência obrigatória; 409 claro se for a única dona de empresa ativa | Corrigido + teste |
+| R2 | Médio | Desativar 2FA e excluir conta sem limite próprio de tentativas (adivinhação de senha por rotas sensíveis) | Limitador `SENSIVEL` (5 por 15 min, por conta, com bloqueio progressivo que não é permanente) | Corrigido + teste |
+| R3 | Médio | Sem aviso de mudança de credenciais (senha, e-mail, 2FA, sessões, bloqueio, novo dispositivo) — dificulta perceber tomada de conta | Notificação no app + e-mail; na troca de e-mail, aviso ao endereço **antigo**; avisos de segurança não podem ser desligados | Corrigido + teste |
+| R4 | Médio | Painel de bots guardava o **token do GitHub no localStorage** (persistente, legível por qualquer script da página) | Token só no `sessionStorage` (apagado ao fechar o app), migração automática que apaga o antigo, cache do app atualizado | Corrigido + verificado no navegador |
+| R5 | Médio | Telas com dados fictícios que pareciam reais (notificações inventadas, biometria, amigos, ranking com pessoas fictícias, 5 medalhas grátis, recompensas fictícias, “Perto de você” sem localização) | Removidos; telas usam dados reais da API ou estado vazio honesto; distâncias rotuladas “do centro” | Corrigido + E2E |
+| R6 | Médio | Medição anônima rodava sem consentimento (só respeitava DNT/GPC) | Exige a categoria “Análise e estatísticas”; nada não essencial é gravado antes da escolha | Corrigido + E2E |
+| R7 | Médio | Aviso de cookies inexistente; textos de privacidade desatualizados (“localização só no aparelho”, aviso “sem rastreadores” sem escolha) | Aviso sem bloqueio, Rejeitar/Aceitar com o mesmo peso, preferências por categoria, revogação, renovação por versão/12 meses, prova no servidor sem IP; políticas reescritas conforme o código | Corrigido + E2E + axe |
+| R8 | Baixo | Exportação pedia senha por `prompt()` e não trazia notificações, consentimentos, pedidos, XP, empresas, cupons | Confirmação de senha em folha própria; exportação completa (sem hash de senha, segredo MFA ou HMAC de nota) | Corrigido + E2E |
+| R9 | Baixo | Tentativa de acessar empresa de terceiros e uploads recusados não eram auditados | Auditados + regras de alerta (`app/seguranca/alertas.py`) | Corrigido + teste |
+| R10 | Baixo | `Permissions-Policy` permitia geolocalização sem uso | `geolocation=()`, `browsing-topics=()` | Corrigido |
+| R11 | Baixo | Trilha de auditoria sem evidência de adulteração | HMAC por linha + verificação em `GET /admin/seguranca/alertas` | Corrigido + teste |
+| R12 | Baixo | Bandit B310: `urlopen` com URL montada em `scripts/gerar_artefato.py` | Ramo/caminho validados, host https fixo | Corrigido (Bandit limpo) |
+| R13 | Baixo | Aviso de cookies cobria os botões da folha de preferências (encontrado no teste de acessibilidade) | Aviso escondido enquanto a folha está aberta; volta se ela fechar sem escolha | Corrigido |
+| R14 | Informativo | XP só existia no protótipo (cálculo no aparelho) | `POST /xp/notas`: chave validada, duplicidade global bloqueada, antifraude segura para revisão humana, XP pendente até a equipe validar | Implementado + teste |
+
+### Implementado nesta revisão
+- **Notificações:** central (filtros, não lidas, marcar lida/todas, apagar, paginação por cursor, estados vazios), preferências por categoria × canal
+  (app, e-mail, aparelho), deduplicação por chave, limite por hora, destinatário validado, só o dono lê (outra pessoa recebe 404), avisos de
+  segurança obrigatórios, Web Push opcional com endpoint cifrado e lista de hosts (anti-SSRF), service worker sem cache.
+- **Segurança da conta (tela):** 2FA com app autenticador e códigos de recuperação, desativar com senha + código, sessões por dispositivo,
+  encerrar uma ou todas, atividade recente, troca de senha.
+- **Privacidade (tela):** exportar, corrigir nome, trocar e-mail com código, excluir conta, preferências de cookies e histórico, pedidos ao encarregado.
+- **Monitoramento:** `python -m app.seguranca.alertas` (força bruta, credential stuffing, chave de API negada, acesso a outra empresa, uploads
+  recusados, nota repetida, documentos em massa, trilha adulterada) → aviso aos administradores.
+- **Visual:** tema “branco e ouro” como padrão (fundo branco, neutros quentes, dourado discreto, sombras suaves); modo escuro mantido.
+
+### Testes executados (06/12/2026, ambiente local)
+| Teste | Resultado |
+|---|---|
+| `pytest tests` (unidade, integração, segurança, isolamento, migração 0005) | **425 passaram** |
+| E2E do front de produção contra a API real (`frontend/teste_e2e_producao.py`) | **46/46** |
+| E2E do Turiz Empreendedor (`frontend/teste_empreendedor_real.py`) | **74/74** |
+| Acessibilidade axe WCAG 2 A/AA + 360 px, claro e escuro (`frontend/teste_acessibilidade_privacidade.py`) | **34/34 telas sem violação** |
+| Bandit (média/alta) | **0** |
+| pip-audit (`requirements.txt`, `requirements-push.txt`) | **0 vulnerabilidades conhecidas** |
+| Varredura de segredos (padrões de chaves; Gitleaks roda no CI) e de CNPJ/CPF/e-mail nos dados | **0** |
+
+**Limitações dos testes:** sem DAST externo nem teste de intrusão; sem ambiente de staging; Gitleaks e CodeQL só no CI; Web Push testado sem um
+serviço de push real (a entrega depende de VAPID configurado); e-mail testado com o backend de teste (sem SMTP real).
+
+### Riscos remanescentes desta revisão
+- A validação de notas não consulta a SEFAZ: uma nota real de outra pessoa (com chave válida) pode ser registrada; mitigado por duplicidade global,
+  antifraude e revisão humana antes de qualquer XP valer.
+- A prova de consentimento sem login usa um identificador aleatório guardado no aparelho: prova a escolha daquele aparelho, não de uma pessoa.
+- Os números do painel do empreendedor passam a contar só quem permite a medição (subcontagem esperada).
+- Avisos de segurança por e-mail dependem de SMTP configurado; sem isso, só aparecem no app.
+- Textos jurídicos continuam **sem revisão de advogado**; nada aqui atesta conformidade legal.
+
 ## G. Status final: **CONTROLADO**
-Proteções implementadas e **testadas** no código, no CI e no front; **não** declaramos o TURIZ seguro para lançamento público. Faltam itens que dependem de hospedagem e de decisões do dono (seção C), e a validação de XP/notas no servidor. Enquanto isso, o build de produção do front **desliga** XP, ranking, recompensas e notificações simuladas ("Em breve").
+Proteções implementadas e **testadas** no código, no CI e no front; **não** declaramos o TURIZ seguro para lançamento público. Faltam itens que dependem de hospedagem e de decisões do dono (seção C), e a validação de XP/notas no servidor. Desde 06/12/2026, XP, notificações e conquistas usam dados reais da API (XP só vale após validação humana); ranking segue indisponível, sem dados simulados.
 Escala: CRÍTICO · VULNERÁVEL · **CONTROLADO** · PREPARADO · VALIDADO. Para chegar a PREPARADO: infraestrutura (item F), backups de banco testados e validação de XP no servidor. VALIDADO exige teste de intrusão externo na infraestrutura real.
 
 ## A. Diagnóstico (o que encontramos)
 | # | Sev. | Achado | Causa / impacto | Onde | Situação |
 |---|---|---|---|---|---|
 | 1 | **CRÍTICA** | Login `admin/admin` embutido no front e **qualquer** e-mail+senha(8+) "entrava" | Autenticação inexistente no protótipo; publicado = acesso livre | `turiz.html` (`submitAuth`) | **Contido**: flag `PROTO`; o build de produção remove o código e usa a API real (testado E2E) |
-| 2 | **CRÍTICA** | XP, ranking, notas fiscais, recompensas e "usuários" rodam só no navegador | Forjável por qualquer pessoa; ranking/cupons falsos = "promessa falsa" | `turiz.html` | **Contido**: em produção viram "Em breve". **Pendente**: validação no servidor (libs prontas: `notas.py`, `fraude.py`) |
+| 2 | **CRÍTICA** | XP, ranking, notas fiscais, recompensas e "usuários" rodam só no navegador | Forjável por qualquer pessoa; ranking/cupons falsos = "promessa falsa" | `turiz.html` | **Resolvido em 06/12/2026**: XP no servidor (`/xp`, `notas.py` + `fraude.py`, revisão humana); conquistas calculadas de experiências validadas; ranking indisponível, sem dados simulados |
 | 3 | **ALTA** | **XSS**: `p.cuisine` e outros campos entravam no HTML sem escape (≥ 6 pontos) + links `javascript:` aceitos em site/redes/cardápio | Dado externo (OSM/Receita/sites) poderia executar script na sessão | `turiz.html` | **Corrigido** (escape na saída + saneamento ao carregar + URLs só http(s)); teste dinâmico com payload em todos os campos: 0 execuções |
 | 4 | **ALTA** | Limite de requisições contornável (`X-Forwarded-For` falso); só o módulo de eventos tinha limite | Scraping/DoS livres; **achado extra do teste de carga**: `uvicorn --proxy-headers` padrão confia no XFF de 127.0.0.1 | `eventos/api.py`, deploy | **Corrigido** (IP real, `TURIZ_PROXY_HOPS`, `--no-proxy-headers` documentado) |
 | 5 | **ALTA** | Chave de API única, comparação não constante, sem bloqueio de força bruta, sem escopos, sem auditoria | Roubo/adivinhação da chave = controle total sem rastro | `main.py` | **Corrigido**: chaves com escopo, `hmac.compare_digest`, bloqueio progressivo, trilha de auditoria, ≥ 32 caracteres em produção |
@@ -95,7 +151,7 @@ Anti-DDoS: **não ativo** (configuração pronta em `infraestrutura.md`). Firewa
 | 9 Alt nas imagens | Fotos de lugar com `alt`; decorativas sem |
 | 10 Contraste | Corrigido (AA) nos dois temas |
 | 11 Navegação por teclado | Testada (Tab, Enter, Esc, foco preso e devolvido) |
-| 12 Sem avaliações falsas | **Em produção os exemplos ficam desligados**; avaliações/ranking/cupons simulados viram "Em breve" |
+| 12 Sem avaliações falsas | **Em produção os exemplos ficam desligados**; avaliações e ranking simulados não aparecem; cupons são os reais das empresas aprovadas |
 | 13 Sem promessas falsas | Telas simuladas (segurança/2FA, recompensas, missões) removidas do build de produção |
 | 14 Copyright das imagens | Crédito + link + canal de remoção; **autorização formal pendente (sua decisão)** |
 | 15 Dados da empresa | Aba "Empresa"; o build **recusa** se razão social, CNPJ da empresa, endereço, contato e encarregado estiverem vazios |

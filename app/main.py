@@ -271,5 +271,17 @@ app.include_router(cobertura_router)
 from .empreendedor import routers as _routers_empreendedor  # noqa: E402
 for _r in _routers_empreendedor():
     app.include_router(_r)
+from .notificacoes.api import router as _router_notificacoes  # noqa: E402
+from .privacidade.api import router as _router_privacidade  # noqa: E402
+from .xp.api import router as _router_xp  # noqa: E402
+for _r in (_router_notificacoes, _router_privacidade, _router_xp):
+    app.include_router(_r)
+
+
+@app.get("/admin/seguranca/alertas", dependencies=[Depends(exigir_escopo("admin"))])
+def alertas_de_seguranca(db: Session = Depends(get_db)):
+    """Regras do monitor sobre os últimos 15 min (só leitura: não notifica) + linhas da trilha com assinatura que não confere."""
+    from .seguranca import alertas
+    return {"alertas": [a.__dict__ for a in alertas.avaliar(db)], "trilha_adulterada": alertas.verificar_integridade(db, limite=5000)}
 
 app.mount("/", StaticFiles(directory=os.path.join(os.path.dirname(__file__), "static"), html=True), name="static")

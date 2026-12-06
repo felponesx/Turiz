@@ -1,0 +1,2 @@
+# Opcional: notificações no aparelho (Web Push). Sem este pacote e sem TURIZ_VAPID_* o app simplesmente não oferece push.
+pywebpush>=2.0

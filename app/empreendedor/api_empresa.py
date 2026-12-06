@@ -375,6 +375,7 @@ def enviar_imagem(request: Request, tipo: Literal["logo", "capa", "galeria", "it
     try:
         m = armazem.salvar_imagem(ctx.db, ctx.empresa, ctx.usuario_id, tipo, dados, alt)
     except uploads.UploadInvalido as exc:
+        registrar(ctx.db, request, ator=f"usuario:{ctx.usuario_id}", escopo="empreendedor", resultado="falha", detalhe=f"upload_recusado imagem empresa={ctx.empresa.id}")
         raise HTTPException(422, str(exc))
     registrar_hist(ctx.db, ctx.empresa.id, ctx.usuario_id, "imagem_enviada", "midia", m.id, [tipo])
     from .servicos import midia_dict
@@ -447,6 +448,7 @@ def enviar_documento(request: Request, tipo: Literal["cartao_cnpj", "contrato_so
     try:
         d = armazem.salvar_documento(ctx.db, ctx.empresa, ctx.usuario_id, tipo, dados)
     except uploads.UploadInvalido as exc:
+        registrar(ctx.db, request, ator=f"usuario:{ctx.usuario_id}", escopo="empreendedor", resultado="falha", detalhe=f"upload_recusado documento empresa={ctx.empresa.id}")
         raise HTTPException(422, str(exc))
     registrar_hist(ctx.db, ctx.empresa.id, ctx.usuario_id, "documento_enviado", "documento", d.id, [tipo])
     auditar(ctx.db, request, ctx, "documento_enviado", ctx.empresa.id)
@@ -589,6 +591,15 @@ def admin_decidir(empresa_id: IdPositivo, b: S.Decisao, request: Request, chave=
     db.commit()
     registrar_hist(db, e.id, None, "decisao_" + (b.cadastro or b.verificacao), "empresa", e.id)
     registrar(db, request, ator=chave.nome, escopo="moderacao", detalhe=f"decisao empresa={e.id} cadastro={b.cadastro} verificacao={b.verificacao}")
+    from ..notificacoes.servico import notificar as notificar_pessoa       # avisa a equipe da empresa na central do app (dono e gerentes)
+    textos = {"aprovado": ("Cadastro da empresa aprovado", "Seu perfil já está visível no Turiz."), "recusado": ("Cadastro da empresa recusado", "Veja o motivo no painel."),
+              "verificada": ("Empresa verificada", "O selo de verificada já aparece no perfil."), "recusada": ("Verificação não concluída", "Veja o motivo no painel."),
+              "necessita_atualizacao": ("Verificação precisa de atualização", "Envie os documentos pedidos no painel.")}
+    for chave_estado in (b.cadastro, b.verificacao):
+        if chave_estado in textos:
+            for (uid,) in db.execute(select(EmpresaMembro.usuario_id).where(EmpresaMembro.empresa_id == e.id, EmpresaMembro.papel.in_(("dono", "gerente")))):
+                notificar_pessoa(db, uid, "empreendedor", f"{textos[chave_estado][0]}: {e.nome_comercial[:50]}", textos[chave_estado][1],
+                                 chave=f"emp:{e.id}:{chave_estado}:{agora():%Y%m%d%H%M}", link="emp")
     return {"ok": True, "status_cadastro": e.status_cadastro, "status_verificacao": e.status_verificacao}
 
 

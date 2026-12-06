@@ -6,12 +6,13 @@ import hashlib
 import hmac
 import re
 from dataclasses import dataclass
-from fastapi import Depends, HTTPException
+from fastapi import Depends, HTTPException, Request
 from sqlalchemy import select
 from sqlalchemy.orm import Session
 from ..conta.sessoes import Autenticado, sessao_atual
 from ..db import get_db
 from ..seguranca import config
+from ..seguranca.auditoria import registrar
 from ..seguranca.entrada import IdPositivo
 from .modelos import Empresa, EmpresaMembro
 
@@ -40,10 +41,12 @@ class Ctx:
 
 def com_permissao(permissao: str):
     """Dependência: exige sessão, associação à empresa do caminho e a permissão pedida."""
-    def dep(empresa_id: IdPositivo, a: Autenticado = Depends(sessao_atual), db: Session = Depends(get_db)) -> Ctx:
+    def dep(request: Request, empresa_id: IdPositivo, a: Autenticado = Depends(sessao_atual), db: Session = Depends(get_db)) -> Ctx:
         e = db.get(Empresa, empresa_id)
         m = db.scalar(select(EmpresaMembro).where(EmpresaMembro.empresa_id == empresa_id, EmpresaMembro.usuario_id == a.usuario.id)) if e else None
         if e is None or m is None:
+            if e is not None:                       # empresa existe e a pessoa não é da equipe: tentativa de acesso a dados de terceiros (fica na trilha)
+                registrar(db, request, ator=f"usuario:{a.usuario.id}", escopo="empreendedor", resultado="negado", detalhe=f"acesso_outra_empresa empresa={empresa_id}")
             raise HTTPException(404, "Empresa não encontrada")
         if permissao not in PERMISSOES.get(m.papel, set()):
             raise HTTPException(403, "Seu papel nesta empresa não permite esta ação")

@@ -11,10 +11,19 @@ log = logging.getLogger("turiz.conta")
 CAIXA_TESTE: list[tuple[str, str, str]] = []
 
 ASSUNTOS = {"recuperar_senha": "Redefinir sua senha no TURIZ", "verificar_email": "Confirme seu e-mail no TURIZ", "trocar_email": "Confirme seu novo e-mail no TURIZ",
-            "alerta_login": "Novo acesso à sua conta TURIZ"}
+            "alerta_login": "Novo acesso à sua conta TURIZ", "alerta_senha": "Sua senha do TURIZ foi alterada",
+            "alerta_email": "Pedido de troca do e-mail da sua conta TURIZ", "alerta_mfa": "Verificação em duas etapas alterada no TURIZ",
+            "alerta_bloqueio": "Tentativas de acesso à sua conta TURIZ", "alerta_sessoes": "Sessões encerradas na sua conta TURIZ",
+            "alerta_admin": "Alerta de segurança do TURIZ (administração)"}
 CORPOS = {"recuperar_senha": "Recebemos um pedido para redefinir sua senha. Se foi você, use o código abaixo em até 1 hora. Se não foi, ignore este e-mail.",
           "verificar_email": "Use o código abaixo para confirmar seu e-mail.", "trocar_email": "Use o código abaixo para confirmar este novo e-mail.",
-          "alerta_login": "Detectamos um acesso à sua conta de um dispositivo novo. Se não foi você, troque sua senha e encerre as sessões."}
+          "alerta_login": "Detectamos um acesso à sua conta de um dispositivo novo. Se não foi você, troque sua senha e encerre as sessões.",
+          "alerta_senha": "A senha da sua conta foi alterada. Se não foi você, use \"Esqueci minha senha\" agora e fale com a gente.",
+          "alerta_email": "Pediram para trocar o e-mail da sua conta para outro endereço. Se não foi você, troque sua senha agora: a troca só vale depois da confirmação no novo e-mail.",
+          "alerta_mfa": "A verificação em duas etapas da sua conta foi ativada ou desativada. Se não foi você, troque sua senha agora.",
+          "alerta_bloqueio": "Houve várias tentativas de entrar na sua conta com a senha errada. O acesso foi pausado por alguns minutos. Se não foi você, considere trocar a senha.",
+          "alerta_sessoes": "Todas as sessões da sua conta foram encerradas. Se não foi você, troque sua senha agora.",
+          "alerta_admin": "Há um alerta de segurança novo no painel do TURIZ. Entre com verificação em duas etapas para ver os detalhes."}
 
 
 def enviar(tipo: str, destino: str, token: str = "") -> bool:
