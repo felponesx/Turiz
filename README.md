@@ -127,6 +127,9 @@ Auditoria completa, correções e status: [docs/seguranca/RELATORIO.md](docs/seg
   encarregado de dados, central de notificações (dedupe, limite por hora, alertas de segurança que não podem ser desligados), avisos no aparelho
   (Web Push opcional: `pip install -r requirements-push.txt` + `TURIZ_VAPID_PUBLICA`, `TURIZ_VAPID_PRIVADA`, `TURIZ_VAPID_CONTATO`) e XP por nota
   fiscal (só HMAC da nota; validação humana). O front entra pelo `frontend/patch_master.py` (tema branco e ouro, aviso de cookies, telas reais).
+  A última camada visual é `frontend/patch_polimento.py` (`frontend/polimento/`): abas e filtros num só estilo, ícones com tamanho exato,
+  correções de contraste no modo claro, painel da empresa no computador e animações que respeitam "Reduzir animações". Reaplicável (troca o bloco).
+  Teste: `node frontend/teste_polimento.js turiz.html`.
   Inventário de cookies: [docs/privacidade/cookies.md](docs/privacidade/cookies.md). Mapa de dados: [docs/seguranca/dados-pessoais.md](docs/seguranca/dados-pessoais.md).
 - **Tarefas agendadas (produção)**: `python -m app.seguranca.retencao` (diária), `python -m app.notificacoes.agendador` (de hora em hora: lembretes de
   eventos salvos e novidades de lugares favoritos) e `python -m app.seguranca.alertas` (a cada 10–15 min: força bruta, credential stuffing, acesso a

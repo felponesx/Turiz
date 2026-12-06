@@ -40,11 +40,11 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: { node-version: "20" }
-      - name: Sintaxe dos módulos do front (privacidade, empreendedor, service workers, painel)
+      - name: Sintaxe dos módulos do front (privacidade, empreendedor, polimento, service workers, painel)
         run: |
-          for f in frontend/privacidade/*.js frontend/empreendedor/*.js app/static/sw-turiz.js painel/*.js; do
+          for f in frontend/privacidade/*.js frontend/empreendedor/*.js frontend/polimento/*.js app/static/sw-turiz.js painel/*.js; do
             node -e 'new Function(require("fs").readFileSync(process.argv[1],"utf8"))' "$f" || { echo "erro de sintaxe: $f"; exit 1; }
           done
       - name: Nada de token ou segredo gravado no navegador
         run: |
-          ! grep -nE 'localStorage\.setItem\([^)]*(token|senha|password|secret)' frontend/privacidade/*.js frontend/empreendedor/*.js
+          ! grep -nE 'localStorage\.setItem\([^)]*(token|senha|password|secret)' frontend/privacidade/*.js frontend/empreendedor/*.js frontend/polimento/*.js
