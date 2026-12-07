@@ -448,6 +448,25 @@
    "categorias": [],
    "reprocessar": "ignorar_existentes",
    "regras_revisao": {}
+  },
+  "wikidata": {
+   "ativo": true,
+   "gerenciado": false,
+   "prioridade": "normal",
+   "agenda": {
+    "tipo": "manual"
+   },
+   "depende_de": [],
+   "max_tentativas": 3,
+   "limites": {
+    "max_minutos": 180,
+    "lote": null
+   },
+   "parametros": {},
+   "regiao": null,
+   "categorias": [],
+   "reprocessar": "ignorar_existentes",
+   "regras_revisao": {}
   }
  }
 }
