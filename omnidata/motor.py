@@ -14,7 +14,7 @@ from datetime import datetime, timezone
 
 import httpx
 
-from . import arquivos, config, entidades, fontes, insights, log, monitoramento, mudancas, proveniencia, qualidade
+from . import arquivos, base, config, entidades, fontes, insights, log, monitoramento, mudancas, proveniencia, qualidade
 
 VERSAO = "omnidata-1.0"
 
@@ -107,8 +107,10 @@ class Motor:
             extras = arquivos.ler(d, "observacoes.json.gz", [])
             correcoes = [{"ref": x["ref"], "campo": x["campo"], "valor": x["valor"], "coletado_em": x.get("quando"), "url_fonte": ""}
                          for x in decisoes if x.get("acao") == "corrigir_campo" and x.get("ref") and x.get("campo")]
-            p = proveniencia.calcular(lugares, ent["fusoes"], extras, correcoes, conf)
+            todos = {}
+            p = proveniencia.calcular(lugares, ent["fusoes"], extras, correcoes, conf, todos=todos)
             arquivos.gravar(d, "proveniencia.json.gz", p, gz=True)
+            self._escolhidos = todos
             return p
         prov = self.etapa("proveniencia", _prov) or {"conflitos": [], "resumo": {}}
         self._prog(3, 8, "Score de qualidade")
@@ -118,6 +120,13 @@ class Motor:
             arquivos.gravar(d, "qualidade.json.gz", q, gz=True)
             return q
         qual = self.etapa("qualidade", _qual) or {}
+
+        def _base():
+            b = base.montar(getattr(self, "_escolhidos", {}) or {}, arquivos.ler(d, "social.json", {}) or {}, arquivos.ler(d, "wikidata.json", {}) or {},
+                            arquivos.ler(d, "mencoes.json.gz", []) or [], qual, ent.get("fusoes", {}), self.iso)
+            arquivos.gravar(d, "base.json.gz", b, gz=True)
+            return b["resumo"]
+        base_res = self.etapa("base", _base) or {}
         self._prog(4, 8, "Detecção de mudanças")
 
         def _mud():
@@ -160,7 +169,7 @@ class Motor:
                   "sugestoes": _contar(d, "sugestoes.json", "itens"), "eventos": _eventos(arquivos.ler_dados(d, "eventos", []) or [], arquivos.ler(d, "noticias.json", {})),
                   "config": {k: self.cfg.get(k) for k in ("qualidade", "entidades", "editorial", "enriquecimento", "social", "monitoramento", "ia")},
                   "ia_provedor": self.env.get("TURIZ_IA_PROVEDOR") or self.cfg["ia"].get("provedor_padrao"),
-                  "etapas": self.resultado["etapas"], "falhas": self.falhas}
+                  "base": base_res, "etapas": self.resultado["etapas"], "falhas": self.falhas}
         arquivos.gravar(d, "resumo.json", resumo)
         log.gravar(d)
         self._prog(8, 8, "Concluído")

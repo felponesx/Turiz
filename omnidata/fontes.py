@@ -1,6 +1,7 @@
 """Source Registry: registro central das fontes, com estado calculado a partir das execuções REAIS.
 
-Status possíveis: desativada (desligada no painel ou no arquivo), aguardando_autorizacao, aguardando_credencial, aguardando_hospedagem,
+Status possíveis: desativada (desligada no painel ou no arquivo), opcional (depende de chave/autorização que não está configurada, mas o
+resultado vem de fontes próprias sem chave — `substituida_por`), aguardando_autorizacao, aguardando_credencial, aguardando_hospedagem,
 nunca_executada, com_falha (falhas seguidas), sem_resultados (execuções recentes sem achar nada), atrasada (passou de 2× a frequência
 sem rodar), ok. Nenhuma fonte é mostrada como "ok" sem execução registrada."""
 import os
@@ -12,7 +13,7 @@ import yaml
 
 _RAIZ = os.path.dirname(__file__)
 MAX_HISTORICO = 30
-STATUS_ROTULO = {"ok": "Funcionando", "desativada": "Desativada", "aguardando_autorizacao": "Aguardando autorização", "aguardando_credencial": "Aguardando credencial",
+STATUS_ROTULO = {"ok": "Funcionando", "desativada": "Desativada", "opcional": "Opcional (substituída por fonte própria)", "aguardando_autorizacao": "Aguardando autorização", "aguardando_credencial": "Aguardando credencial",
                  "aguardando_hospedagem": "Aguardando hospedagem da API", "nunca_executada": "Ainda não executada", "com_falha": "Com falhas seguidas",
                  "sem_resultados": "Sem resultados recentes", "atrasada": "Atrasada"}
 
@@ -155,6 +156,11 @@ def status(f: dict, estado: dict, env=os.environ, overrides: dict | None = None,
         return {**base, "status": "desativada", "motivo": "desligada no painel" if ov.get("ativo") is False else "desligada no registro"}
     if f.get("autorizacao") == "bloqueada":
         return {**base, "status": "desativada", "motivo": "bloqueada (termos da fonte não permitem)"}
+    sem_acesso = not ok_cred or (f.get("autorizacao") == "aguardando_autorizacao" and (f.get("implementado") is False or not f.get("credenciais")))
+    if f.get("opcional") and sem_acesso:
+        por = ", ".join(f.get("substituida_por") or [])
+        return {**base, "status": "opcional", "motivo": f"opcional: substituída por {por} (sem chave)" + (f"; com {', '.join(faltam)} ela complementa" if faltam else ""),
+                "substituida_por": f.get("substituida_por") or []}
     if f.get("autorizacao") == "aguardando_autorizacao" and (f.get("implementado") is False or not ok_cred or not f.get("credenciais")):
         return {**base, "status": "aguardando_autorizacao", "motivo": "precisa de autorização/aprovação externa" + (f"; faltam {', '.join(faltam)}" if faltam else "")}
     if not ok_cred:
@@ -206,5 +212,6 @@ def painel(fontes: list[dict], estado: dict, env=os.environ, overrides=None, ago
                     "termos": f.get("termos", ""), "frequencia_horas": f.get("frequencia_horas"), "autorizacao": f.get("autorizacao"), "bot": f.get("bot"),
                     "status": s["status"], "status_rotulo": STATUS_ROTULO[s["status"]], "motivo": s["motivo"], "credenciais_faltando": s["credenciais_faltando"],
                     "ultima_execucao": s["ultima_execucao"], "proxima_execucao": s["proxima_execucao"], "confiabilidade": confiabilidade(f, estado),
-                    "totais": totais(estado, f["id"]), "historico": execs[-10:], "feeds": len(f.get("feeds") or []) if f.get("tipo") == "rss" else None})
+                    "totais": totais(estado, f["id"]), "historico": execs[-10:], "feeds": len(f.get("feeds") or []) if f.get("tipo") == "rss" else None,
+                    "opcional": bool(f.get("opcional")), "substituida_por": f.get("substituida_por") or []})
     return out

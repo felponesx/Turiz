@@ -409,3 +409,39 @@ def test_regra_nova_refaz_decisao_antiga_e_retira_o_que_deixou_de_valer(tmp_path
     obs = arquivos.ler(d, "observacoes.json.gz")
     assert [(o["ref"], o["campo"], o["metodo"]) for o in obs] == [("receita:dm0", "telefone", "jsonld_site_oficial")]    # o que não é da descoberta fica
     assert {v["status"] for v in arquivos.ler(d, "sites_descobertos.json")["lugares"].values()} == {"nao_encontrado"}
+
+
+def test_fonte_com_chave_vira_opcional_quando_ha_substituta_propria():
+    from omnidata import fontes
+    reg = {f["id"]: f for f in fontes.carregar_registro()}
+    g = fontes.status(reg["google_places"], {}, env={})
+    assert g["status"] == "opcional" and "descoberta_sites" in g["motivo"] and g["credenciais_faltando"] == ["GOOGLE_PLACES_API_KEY"]
+    assert fontes.status(reg["google_places"], {}, env={"GOOGLE_PLACES_API_KEY": "x"})["status"] == "nunca_executada"     # com chave, roda normalmente
+    assert fontes.status(reg["tiktok_research"], {}, env={})["status"] == "opcional"
+    for fid in ("google_places", "ticketmaster", "youtube_data", "instagram_graph", "ia_claude", "ia_openai"):
+        assert all(s in reg for s in reg[fid]["substituida_por"]), fid        # a substituta existe de verdade no registro
+
+
+def test_consultas_sparql_sem_o_erro_de_sintaxe_da_execucao_real():
+    """07/12: a consulta por raio voltou HTTP 400 — depois de ';' o sujeito bd:serviceParam era repetido (SPARQL inválido)."""
+    import re
+    for q in wd.CONSULTAS.values():
+        assert not re.search(r";\s*bd:serviceParam", q)
+        assert q.count("{") == q.count("}") and "%s" not in q
+
+
+def test_base_consolidada_um_registro_por_estabelecimento_com_origem():
+    from omnidata import base
+    esc = {"receita:r1": {"nome": {"valor": "Feijão de Corda", "fonte": "receita", "status": "observado", "confianca": 0.9},
+                          "site": {"valor": "https://feijaodecorda.com.br/", "fonte": "sites", "status": "verificado", "confianca": 0.85},
+                          "telefone": {"valor": "", "fonte": "osm", "status": "observado", "confianca": 0.7}},
+           "osm:n/2": {"nome": {"valor": "Bar X", "fonte": "osm", "status": "observado", "confianca": 0.75}}}
+    social = {"referencias": [{"ref": "receita:r9", "rede": "instagram", "url": "https://www.instagram.com/feijao/", "status": "confirmado", "origem": "site_descoberto"}],
+              "videos": [{"id": "v", "situacao": "ok", "lugares": [{"ref": "receita:r1"}]}, {"id": "w", "situacao": "indisponivel", "lugares": [{"ref": "receita:r1"}]}]}
+    wdj = {"casados": {"Q1": "receita:r1"}, "itens": [{"qid": "Q1", "premios": ["Bib Gourmand"]}]}
+    b = base.montar(esc, social, wdj, [{"ref": "osm:n/2"}], {"lugares": {"receita:r1": [80, 1]}}, {"receita:r9": "receita:r1"}, "2026-12-07T12:00:00+00:00")
+    e = b["entidades"]["receita:r1"]
+    assert e["site"] == ["https://feijaodecorda.com.br/", "sites", "verificado", 0.85] and "telefone" not in e      # campo vazio não entra
+    assert e["redes"][0][0] == "instagram" and e["videos"] == 1 and e["wikidata"] == "Q1" and e["premios"] == ["Bib Gourmand"] and e["qualidade"] == 80
+    assert b["entidades"]["osm:n/2"]["mencoes"] == 1
+    assert b["resumo"]["cobertura"]["site"] == 1 and b["resumo"]["sem_chave"]["site"] == 1 and b["resumo"]["por_fonte"]["site"] == {"sites": 1}

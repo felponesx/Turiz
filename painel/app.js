@@ -778,7 +778,7 @@ const SUB_OMNI = [["visao", "Visão geral"], ["fontes", "Central de fontes"], ["
 const BOTS_OMNI = ["omnidata", "editorial", "enriquecimento", "social"];
 const BOTS_CAPTACAO = ["receita", "osm", "geo_scanner", "sites", "instagram", "eventos", "deduplicador", "cobertura"];
 const OMNI_VER = { filtroFonte: null, tipoNoticia: null, revisao: 15, fusoes: 10, conflitos: 15, noticias: 20, mencoes: 15, social: 20, logs: 80, hist: 30 };
-const FST_COR = { ok: "ok", com_falha: "err", atrasada: "warn", sem_resultados: "warn", aguardando_credencial: "warn", aguardando_autorizacao: "warn", aguardando_hospedagem: "run", desativada: "", nunca_executada: "" };
+const FST_COR = { ok: "ok", opcional: "", com_falha: "err", atrasada: "warn", sem_resultados: "warn", aguardando_credencial: "warn", aguardando_autorizacao: "warn", aguardando_hospedagem: "run", desativada: "", nunca_executada: "" };
 const NIVEL_ENT = { confirmada: "Confirmada", provavel: "Provável", incerta: "Incerta", distinta: "Distinta" };
 const TIPO_NOT = { inauguracao: "Inauguração", fechamento: "Fechamento", mudanca_endereco: "Mudança de endereço", novo_chef: "Novo chef", novo_prato: "Novo prato", evento: "Evento",
   premiacao: "Premiação", expansao: "Expansão", mudanca_cardapio: "Mudança de cardápio", tendencia: "Tendência", outro: "Outro" };
@@ -843,7 +843,7 @@ function omniVisao() {
   raiz.append(h("div", { class: "kpis g4" },
     kpi("Estabelecimentos únicos", r.estabelecimentos, `${num(r.lugares_registros)} registros antes de unir duplicados`),
     kpi("Qualidade média", virgula(q.media), "de 100"),
-    kpi("Fontes funcionando", `${num(f.ok || 0)} de ${num(r.fontes_total)}`, `${num((f.aguardando_credencial || 0) + (f.aguardando_autorizacao || 0))} aguardando chave ou autorização`),
+    kpi("Fontes funcionando", `${num(f.ok || 0)} de ${num(r.fontes_total)}`, `${num((f.aguardando_credencial || 0) + (f.aguardando_autorizacao || 0))} aguardando chave ou autorização · ${num(f.opcional || 0)} opcionais (trocadas por fontes próprias sem chave)`),
     kpi("Alertas ativos", r.alertas_ativos),
     kpi("Duplicados para revisar", e.pendentes_revisao, `${num(e.fusoes_ativas)} já unidos`),
     kpi("Campos com fontes discordando", p.conflitos_para_revisao),

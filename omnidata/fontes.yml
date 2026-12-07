@@ -98,6 +98,8 @@ fontes:
     bot: wikidata
     confiabilidade: 0.75
   - id: google_places
+    opcional: true          # depende de chave/autorização externa; o resultado vem das fontes próprias abaixo
+    substituida_por: [descoberta_sites, wikidata, osm_overpass, sites_oficiais]
     nome: Google Places API
     categoria: cadastral
     tipo: api_oficial
@@ -134,6 +136,8 @@ fontes:
     bot: eventos
     confiabilidade: 0.8
   - id: ticketmaster
+    opcional: true          # depende de chave/autorização externa; o resultado vem das fontes próprias abaixo
+    substituida_por: [eventos_cadastrados]
     nome: Ticketmaster Discovery API
     categoria: eventos
     tipo: api_oficial
@@ -183,6 +187,8 @@ fontes:
     bot: instagram
     confiabilidade: 0.7
   - id: instagram_graph
+    opcional: true          # depende de chave/autorização externa; o resultado vem das fontes próprias abaixo
+    substituida_por: [links_publicados]
     nome: Instagram Graph API (Business Discovery)
     categoria: social
     tipo: api_oficial
@@ -206,6 +212,8 @@ fontes:
     bot: social
     confiabilidade: 0.8
   - id: youtube_data
+    opcional: true          # depende de chave/autorização externa; o resultado vem das fontes próprias abaixo
+    substituida_por: [youtube_oembed]
     nome: YouTube Data API v3
     categoria: social
     tipo: api_oficial
@@ -218,6 +226,8 @@ fontes:
     bot: social
     confiabilidade: 0.5
   - id: facebook_pages
+    opcional: true          # depende de chave/autorização externa; o resultado vem das fontes próprias abaixo
+    substituida_por: [links_publicados]
     implementado: false     # sem aprovação/contrato não há API utilizável; não simulamos esta integração
     nome: Facebook (Graph API de Páginas)
     categoria: social
@@ -231,6 +241,8 @@ fontes:
     bot: social
     confiabilidade: 0.6
   - id: tiktok_research
+    opcional: true          # depende de chave/autorização externa; o resultado vem das fontes próprias abaixo
+    substituida_por: [links_publicados]
     implementado: false     # sem aprovação/contrato não há API utilizável; não simulamos esta integração
     nome: TikTok Research API
     categoria: social
@@ -244,6 +256,8 @@ fontes:
     bot: social
     confiabilidade: 0.5
   - id: provedor_social_licenciado
+    opcional: true          # depende de chave/autorização externa; o resultado vem das fontes próprias abaixo
+    substituida_por: [links_publicados, youtube_oembed]
     implementado: false     # sem aprovação/contrato não há API utilizável; não simulamos esta integração
     nome: Provedor licenciado de inteligência social
     categoria: social
@@ -282,6 +296,8 @@ fontes:
     bot: omnidata
     confiabilidade: 0.7
   - id: ia_claude
+    opcional: true          # depende de chave/autorização externa; o resultado vem das fontes próprias abaixo
+    substituida_por: [ia_regras]
     nome: Claude (Anthropic API)
     categoria: ia
     tipo: api_oficial
@@ -294,6 +310,8 @@ fontes:
     bot: omnidata
     confiabilidade: 0.8
   - id: ia_openai
+    opcional: true          # depende de chave/autorização externa; o resultado vem das fontes próprias abaixo
+    substituida_por: [ia_regras]
     nome: Provedor compatível com OpenAI (OpenAI ou modelo aberto)
     categoria: ia
     tipo: api_oficial

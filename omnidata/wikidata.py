@@ -44,9 +44,9 @@ MODELO = """SELECT ?item ?nome ?coord ?site ?tel ?insta ?fb ?tiktok ?yt ?inicio 
 _VALORES = " ".join(f"wd:{q}" for q in CLASSES)
 CONSULTAS = {   # duas consultas simples em vez de uma pesada: se uma estourar o tempo do serviço, a outra ainda vale
     # por município: classe direta (P31), porque subir a árvore de classes E a de localização juntas estoura o tempo do serviço
-    "municipio": MODELO % (_VALORES, "?item wdt:P131+ wd:Q174 .", "wdt:P31"),
+    "municipio": MODELO % (_VALORES, "?item wdt:P131/wdt:P131? wd:Q174 .", "wdt:P31"),     # no município ou num distrito dele (1 ou 2 níveis)
     # por raio: o serviço geográfico já reduz o conjunto, então dá para aceitar subclasses (pizzaria, churrascaria...)
-    "raio_35km": MODELO % (_VALORES, 'SERVICE wikibase:around { ?item wdt:P625 ?c0 . bd:serviceParam wikibase:center "Point(-46.6333 -23.5505)"^^geo:wktLiteral ; '
+    "raio_35km": MODELO % (_VALORES, 'SERVICE wikibase:around { ?item wdt:P625 ?c0 . bd:serviceParam wikibase:center "Point(-46.6333 -23.5505)"^^geo:wktLiteral . '
                                      'bd:serviceParam wikibase:radius "35" . }', "wdt:P31/wdt:P279*"),
 }
 

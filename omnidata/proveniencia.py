@@ -88,9 +88,10 @@ def consolidar(obs: list[dict]) -> tuple[dict, dict | None]:
     return esc, conflito
 
 
-def calcular(lugares, fusoes: dict, extras: list[dict], correcoes: list[dict], conf_fontes: dict) -> dict:
+def calcular(lugares, fusoes: dict, extras: list[dict], correcoes: list[dict], conf_fontes: dict, todos: dict | None = None) -> dict:
     """Observações derivadas dos lugares + observações extras (sites, editorial) + correções do revisor, agrupadas por ENTIDADE
-    (registros fundidos contam juntos). Só grava o detalhe de entidades com mais de uma fonte ou com conflito."""
+    (registros fundidos contam juntos). Só grava o detalhe de entidades com mais de uma fonte ou com conflito.
+    `todos` (opcional): recebe o valor escolhido de cada campo de TODAS as entidades (usado para montar a base consolidada)."""
     por_ent = defaultdict(list)
     cont_fonte, cont_campo = Counter(), Counter()
     for l in lugares:
@@ -123,6 +124,8 @@ def calcular(lugares, fusoes: dict, extras: list[dict], correcoes: list[dict], c
                 conflitos.append(conf)
         if multi:
             detalhe[ent] = escolhidos
+        if todos is not None:
+            todos[ent] = escolhidos
     resumo = {"observacoes": sum(cont_fonte.values()), "entidades": len(por_ent), "por_fonte": dict(cont_fonte), "por_campo": dict(cont_campo),
               "conflitos": len(conflitos), "conflitos_para_revisao": sum(1 for c in conflitos if c["precisa_revisao"]),
               "confirmados_manualmente": sum(1 for obs in por_ent.values() for o in obs if o["status"] == "confirmado"),
