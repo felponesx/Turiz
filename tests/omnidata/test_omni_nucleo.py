@@ -380,3 +380,11 @@ def test_insights_trazem_evidencia_e_marcam_estimativa():
     lac = next(i for i in out if i["id"] == "lacunas_categoria")
     assert "estimativa" in lac["titulo"].lower()
     assert insights.gerar({}, AGORA) == []                      # sem dado, sem insight
+
+
+def test_receita_sem_status_publicado_usa_o_resumo_gravado_pelo_bot(tmp_path):
+    p = tmp_path / "receita_resumo.md"
+    p.write_text("# Resumo\n\nGerado em 2026-11-20 14:06 (UTC), pasta **2026-11**.\n\n- **Registros gravados: 19166**\n", encoding="utf-8")
+    e = fontes.execucao_do_resumo_receita(str(p))
+    assert e["inicio"] == "2026-11-20T14:06:00+00:00" and e["encontrados"] == 19166 and e["status"] == "ok"
+    assert fontes.execucao_do_resumo_receita(str(tmp_path / "nao_existe.md")) is None

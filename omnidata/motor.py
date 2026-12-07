@@ -75,6 +75,11 @@ class Motor:
             ov = self._overrides if self._overrides is not None else (fontes.ler_overrides() if self.rede else {})
             estado = arquivos.ler(d, "fontes_estado.json", {})
             fontes.atualizar_de_bots(estado, registro, sb)
+            if not (sb.get("receita") or {}).get("historico"):          # Receita ainda sem status publicado: usa o resumo que o bot gravou
+                e = fontes.execucao_do_resumo_receita(os.path.join(d, "receita_resumo.md"))
+                for fid in ("receita_cnpj", "ibge_cnefe") if e else ():
+                    fontes.registrar_execucao(estado, fid, e["inicio"], e["fim"], "ok", e["encontrados"], mensagem=e["mensagem"], origem="arquivo:receita_resumo",
+                                              sem_contagem=e["sem_contagem"])
             arquivos.gravar(d, "fontes_estado.json", estado)
             painel = fontes.painel(registro, estado, self.env, ov, self.agora)
             arquivos.gravar(d, "fontes.json", {"gerado_em": self.iso, "fontes": painel})

@@ -4,6 +4,7 @@ Status possíveis: desativada (desligada no painel ou no arquivo), aguardando_au
 nunca_executada, com_falha (falhas seguidas), sem_resultados (execuções recentes sem achar nada), atrasada (passou de 2× a frequência
 sem rodar), ok. Nenhuma fonte é mostrada como "ok" sem execução registrada."""
 import os
+import re
 from datetime import datetime, timedelta, timezone
 
 import httpx
@@ -87,6 +88,21 @@ def atualizar_de_bots(estado: dict, fontes: list[dict], status_bots: dict) -> in
                                    e["mensagem"], origem=f"bot:{b}", sem_contagem=e["sem_contagem"])
                 n += 1
     return n
+
+
+def execucao_do_resumo_receita(caminho: str) -> dict | None:
+    """O bot da Receita roda 1×/mês e a última execução pode ser anterior ao painel de status. O resumo que ele grava
+    (data/receita_resumo.md: "Gerado em AAAA-MM-DD HH:MM (UTC)" e "Registros gravados: N") é evidência real da execução."""
+    try:
+        txt = open(caminho, encoding="utf-8").read()
+    except OSError:
+        return None
+    m = re.search(r"Gerado em (\d{4}-\d{2}-\d{2}) (\d{2}:\d{2}) \(UTC\)", txt)
+    n = re.search(r"Registros gravados:\s*(\d+)", txt)
+    if not m:
+        return None
+    return {"inicio": f"{m.group(1)}T{m.group(2)}:00+00:00", "fim": f"{m.group(1)}T{m.group(2)}:00+00:00", "status": "ok",
+            "encontrados": int(n.group(1)) if n else 0, "mensagem": "pelo resumo gravado pelo bot (data/receita_resumo.md)", "sem_contagem": not n}
 
 
 def ler_status_bots(ids, repo=None, cliente=None, timeout=15) -> dict:
