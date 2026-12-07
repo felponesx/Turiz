@@ -8,7 +8,7 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.760988"
+  "atualizado_em": "2026-12-07T20:35:17.834760"
  },
  {
   "id": 2,
@@ -19,7 +19,7 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.761669"
+  "atualizado_em": "2026-12-07T20:35:17.835286"
  },
  {
   "id": 3,
@@ -30,7 +30,7 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.762030"
+  "atualizado_em": "2026-12-07T20:35:17.835560"
  },
  {
   "id": 4,
@@ -41,7 +41,7 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.762360"
+  "atualizado_em": "2026-12-07T20:35:17.835824"
  },
  {
   "id": 5,
@@ -52,7 +52,7 @@
   "origem": "osm_tag",
   "itens": [],
   "status": "confirmado",
-  "atualizado_em": "2026-11-30T20:15:09.762729"
+  "atualizado_em": "2026-12-07T20:35:17.836061"
  },
  {
   "id": 6,
@@ -63,7 +63,7 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.763053"
+  "atualizado_em": "2026-12-07T20:35:17.836287"
  },
  {
   "id": 7,
@@ -74,7 +74,7 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.763360"
+  "atualizado_em": "2026-12-07T20:35:17.836510"
  },
  {
   "id": 8,
@@ -85,10 +85,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.763687"
+  "atualizado_em": "2026-12-07T20:35:17.836757"
  },
  {
-  "id": 309,
+  "id": 9,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/1056698096",
   "url": "https://www.diggy.menu/61f84376185cc87f0662b1c6",
@@ -96,10 +96,10 @@
   "origem": "osm_tag",
   "itens": [],
   "status": "confirmado",
-  "atualizado_em": "2026-11-30T20:37:47.304914"
+  "atualizado_em": "2026-12-07T20:35:17.837111"
  },
  {
-  "id": 9,
+  "id": 10,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/1059511085",
   "url": "https://www.ifood.com.br/delivery/sao-paulo-sp/la-caballeriza-jardim-paulista/37c77194-6c07-4613-8b77-d2f4fb3d0a0f",
@@ -107,10 +107,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.764176"
+  "atualizado_em": "2026-12-07T20:35:17.837337"
  },
  {
-  "id": 10,
+  "id": 11,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/1059511085",
   "url": "https://www.lacaballeriza.com.br/menu",
@@ -118,10 +118,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.764509"
+  "atualizado_em": "2026-12-07T20:35:17.837553"
  },
  {
-  "id": 11,
+  "id": 12,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/10676629605",
   "url": "https://miski.com.br/cardapio/",
@@ -129,10 +129,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.764847"
+  "atualizado_em": "2026-12-07T20:35:17.837794"
  },
  {
-  "id": 12,
+  "id": 13,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/10812435805",
   "url": "https://gateriacatcafe.com.br/menu.pdf",
@@ -140,10 +140,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.765182"
+  "atualizado_em": "2026-12-07T20:35:17.838015"
  },
  {
-  "id": 13,
+  "id": 14,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/10876838059",
   "url": "https://livemenu.app/menu/62601dabe5d0390011da99fe",
@@ -151,10 +151,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.765501"
+  "atualizado_em": "2026-12-07T20:35:17.838226"
  },
  {
-  "id": 14,
+  "id": 15,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/10969885713",
   "url": "https://selvagemibirapuera.com.br/menu-chandon-50-anos/",
@@ -162,10 +162,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.765836"
+  "atualizado_em": "2026-12-07T20:35:17.838435"
  },
  {
-  "id": 15,
+  "id": 16,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/10969885713",
   "url": "https://selvagemibirapuera.com.br/menu-completo-selvagem/",
@@ -173,10 +173,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.766140"
+  "atualizado_em": "2026-12-07T20:35:17.838647"
  },
  {
-  "id": 16,
+  "id": 17,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/10969885713",
   "url": "https://selvagemibirapuera.com.br/menu/",
@@ -184,10 +184,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.766450"
+  "atualizado_em": "2026-12-07T20:35:17.838869"
  },
  {
-  "id": 17,
+  "id": 18,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/11079440680",
   "url": "https://www.primobasilico.com.br/cardapio",
@@ -195,10 +195,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.766772"
+  "atualizado_em": "2026-12-07T20:35:17.839080"
  },
  {
-  "id": 313,
+  "id": 19,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/11110241749",
   "url": "https://www.casadopastelsp.com.br/_files/ugd/2b59b5_347d75e29c244c18a219fea8ecb036ca.pdf",
@@ -206,10 +206,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:37:47.366089"
+  "atualizado_em": "2026-12-07T20:35:17.839287"
  },
  {
-  "id": 18,
+  "id": 20,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/11110241749",
   "url": "https://www.casadopastelsp.com.br/_files/ugd/2b59b5_b0b15266d0b54917ad28571e564e3607.pdf",
@@ -217,10 +217,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.767074"
+  "atualizado_em": "2026-12-07T20:35:17.839492"
  },
  {
-  "id": 19,
+  "id": 21,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/11110241749",
   "url": "https://www.casadopastelsp.com.br/cardapio-online",
@@ -228,10 +228,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.767362"
+  "atualizado_em": "2026-12-07T20:35:17.839711"
  },
  {
-  "id": 20,
+  "id": 22,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/11146601551",
   "url": "https://linktr.ee/seucubas",
@@ -239,10 +239,10 @@
   "origem": "osm_tag",
   "itens": [],
   "status": "confirmado",
-  "atualizado_em": "2026-11-30T20:15:09.767660"
+  "atualizado_em": "2026-12-07T20:35:17.839920"
  },
  {
-  "id": 21,
+  "id": 23,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/11281793604",
   "url": "https://drive.google.com/file/d/13DcnCdNA_S0S_ogJydfkCP6-Lw5lqbl4/view?usp=sharing",
@@ -250,10 +250,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.767950"
+  "atualizado_em": "2026-12-07T20:35:17.840127"
  },
  {
-  "id": 22,
+  "id": 24,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/11281793604",
   "url": "https://www.ifood.com.br/delivery/sao-paulo-sp/all-sanduba-nao-e-shawarma-e-shish-tawoo-bom-retiro/50b6f230-a10b-4e37-8125-219a7ee86c42",
@@ -261,10 +261,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.768242"
+  "atualizado_em": "2026-12-07T20:35:17.840336"
  },
  {
-  "id": 23,
+  "id": 25,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/11409772170",
   "url": "http://sternacafe.com.br/menu-sterna-cafe-2.pdf",
@@ -272,10 +272,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.768536"
+  "atualizado_em": "2026-12-07T20:35:17.840546"
  },
  {
-  "id": 24,
+  "id": 26,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/11410900569",
   "url": "https://comodoroburguer.com/cardapio",
@@ -283,10 +283,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.768846"
+  "atualizado_em": "2026-12-07T20:35:17.840765"
  },
  {
-  "id": 25,
+  "id": 27,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/11471993309",
   "url": "https://jeronimoburger.com.br/cardapio",
@@ -294,10 +294,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.769150"
+  "atualizado_em": "2026-12-07T20:35:17.840974"
  },
  {
-  "id": 26,
+  "id": 28,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/11785009472",
   "url": "https://gopubbrooklin.com.br/menu/",
@@ -305,10 +305,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.769442"
+  "atualizado_em": "2026-12-07T20:35:17.841180"
  },
  {
-  "id": 27,
+  "id": 29,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/11810594906",
   "url": "https://www.alyahsweets.com/pages/cardapio-em-atualizacao",
@@ -316,10 +316,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.769741"
+  "atualizado_em": "2026-12-07T20:35:17.841383"
  },
  {
-  "id": 28,
+  "id": 30,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/11810594906",
   "url": "https://www.ifood.com.br/delivery/sao-paulo-sp/alyah-sweets-indianopolis/c6172545-8503-402b-9e7d-ac12cccd451f?utm_medium=share",
@@ -327,10 +327,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.770025"
+  "atualizado_em": "2026-12-07T20:35:17.841612"
  },
  {
-  "id": 29,
+  "id": 31,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/12091678935",
   "url": "https://cdn.me-qr.com/pdf/12607216.pdf?time=1712578944",
@@ -338,10 +338,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.770343"
+  "atualizado_em": "2026-12-07T20:35:17.841834"
  },
  {
-  "id": 30,
+  "id": 32,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/12091678935",
   "url": "https://cdn.me-qr.com/pdf/12607344.pdf?time=1712690862",
@@ -349,10 +349,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.770649"
+  "atualizado_em": "2026-12-07T20:35:17.842041"
  },
  {
-  "id": 31,
+  "id": 33,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/12091678935",
   "url": "https://cdn.me-qr.com/pdf/12607404.pdf?time=1712578858",
@@ -360,10 +360,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.770941"
+  "atualizado_em": "2026-12-07T20:35:17.842247"
  },
  {
-  "id": 32,
+  "id": 34,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/12101548856",
   "url": "https://deliverydireto.com.br/charlespizzaria/charlespizzaria?dd=menu",
@@ -371,10 +371,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.771221"
+  "atualizado_em": "2026-12-07T20:35:17.842451"
  },
  {
-  "id": 33,
+  "id": 35,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/12101548856",
   "url": "https://site.charlespizzaria.com.br/cardapio.html",
@@ -382,10 +382,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.771500"
+  "atualizado_em": "2026-12-07T20:35:17.842655"
  },
  {
-  "id": 34,
+  "id": 36,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/12258003259",
   "url": "https://app.anota.ai/la-forno",
@@ -393,10 +393,10 @@
   "origem": "osm_tag",
   "itens": [],
   "status": "confirmado",
-  "atualizado_em": "2026-11-30T20:15:09.771797"
+  "atualizado_em": "2026-12-07T20:35:17.842872"
  },
  {
-  "id": 35,
+  "id": 37,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/12405135055",
   "url": "https://app.gula.menu/mainMenu?pPlace=6FvJHNotztwPjRJDuePL",
@@ -404,10 +404,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.772077"
+  "atualizado_em": "2026-12-07T20:35:17.843078"
  },
  {
-  "id": 36,
+  "id": 38,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/12405135055",
   "url": "https://app.gula.menu/mainMenu?pPlace=QJw6EkOWKhoMr1eFRy37",
@@ -415,10 +415,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.772362"
+  "atualizado_em": "2026-12-07T20:35:17.843304"
  },
  {
-  "id": 37,
+  "id": 39,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/12405135055",
   "url": "https://app.gula.menu/mainMenu?pPlace=n6v0aF4dJ5NPBGoSqoo1",
@@ -426,10 +426,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.772664"
+  "atualizado_em": "2026-12-07T20:35:17.843525"
  },
  {
-  "id": 38,
+  "id": 40,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/12409668701",
   "url": "https://tascadaesquina.com.br/carta/",
@@ -437,10 +437,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.772953"
+  "atualizado_em": "2026-12-07T20:35:17.843758"
  },
  {
-  "id": 39,
+  "id": 41,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/12409668701",
   "url": "https://tascadaesquina.com.br/menu/",
@@ -448,10 +448,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.773253"
+  "atualizado_em": "2026-12-07T20:35:17.843980"
  },
  {
-  "id": 40,
+  "id": 42,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/12409668701",
   "url": "https://www.ifood.com.br/delivery/sao-paulo-sp/tasca-da-esquina-pinheiros/0d1e5cc7-c3c8-4860-9dc6-d76ace8499c1?srsltid=AfmBOooJePhTDEwbGBTAeWe5UsjpNXxUXLSfE30QVED0ixCpbxHMwvR6",
@@ -459,10 +459,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.773539"
+  "atualizado_em": "2026-12-07T20:35:17.844192"
  },
  {
-  "id": 41,
+  "id": 43,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/12469595301",
   "url": "https://menu.getinapp.com.br/pt-br/EP0bGn63/menus/KxkKvz6w/banners",
@@ -470,10 +470,10 @@
   "origem": "jsonld",
   "itens": [],
   "status": "confirmado",
-  "atualizado_em": "2026-11-30T20:15:09.773857"
+  "atualizado_em": "2026-12-07T20:35:17.844428"
  },
  {
-  "id": 42,
+  "id": 44,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/12469595301",
   "url": "https://www.fazendachurrascada.com.br/menu",
@@ -481,10 +481,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.774152"
+  "atualizado_em": "2026-12-07T20:35:17.844651"
  },
  {
-  "id": 43,
+  "id": 45,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/12469595301",
   "url": "https://www.fazendachurrascada.com.br/menu#menu-especial",
@@ -492,10 +492,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.774438"
+  "atualizado_em": "2026-12-07T20:35:17.844887"
  },
  {
-  "id": 44,
+  "id": 46,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/12535377705",
   "url": "https://brevo.com.br/menu/l/alvorada-cervejaria",
@@ -503,10 +503,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.774741"
+  "atualizado_em": "2026-12-07T20:35:17.845099"
  },
  {
-  "id": 45,
+  "id": 47,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/12552452321",
   "url": "https://www.letspoke.com.br/_files/ugd/f622bb_2dd6422a90c24a489cda93d2cdd9097a.pdf",
@@ -514,10 +514,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.775028"
+  "atualizado_em": "2026-12-07T20:35:17.845316"
  },
  {
-  "id": 46,
+  "id": 48,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/12553970313",
   "url": "https://insalata.com.br/wp-content/uploads/2026/09/cardapio-digital-ago26.pdf",
@@ -525,10 +525,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.775320"
+  "atualizado_em": "2026-12-07T20:35:17.845524"
  },
  {
-  "id": 47,
+  "id": 49,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/12553970313",
   "url": "https://www.ifood.com.br/delivery/sao-paulo-sp/insalata-jardim-paulista/c629898d-ea21-4138-99d6-dfa0239de1a0?utm_medium=share",
@@ -536,10 +536,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.775610"
+  "atualizado_em": "2026-12-07T20:35:17.845745"
  },
  {
-  "id": 48,
+  "id": 50,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/12699068942",
   "url": "https://www.sukiya-brasil.com.br/menu/",
@@ -547,10 +547,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.775914"
+  "atualizado_em": "2026-12-07T20:35:17.845957"
  },
  {
-  "id": 49,
+  "id": 51,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/12699068942",
   "url": "https://www.sukiya-brasil.com.br/menu/fair.html",
@@ -558,10 +558,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.776196"
+  "atualizado_em": "2026-12-07T20:35:17.846165"
  },
  {
-  "id": 50,
+  "id": 52,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/12699068942",
   "url": "https://www.sukiya-brasil.com.br/menu/grandmenu.html",
@@ -569,10 +569,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.776470"
+  "atualizado_em": "2026-12-07T20:35:17.846371"
  },
  {
-  "id": 51,
+  "id": 53,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/12748377245",
   "url": "https://app.cardapioweb.com/fortal_cuscuz",
@@ -580,10 +580,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.776765"
+  "atualizado_em": "2026-12-07T20:35:17.846579"
  },
  {
-  "id": 52,
+  "id": 54,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/12748377245",
   "url": "https://www.ifood.com.br/delivery/sao-paulo-sp/fortal-cuscuz---aclimacao-cambuci/7ad6d85d-29ee-4ade-bec6-1ac683c1406c",
@@ -591,10 +591,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.777070"
+  "atualizado_em": "2026-12-07T20:35:17.846800"
  },
  {
-  "id": 53,
+  "id": 55,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/12750164559",
   "url": "https://www.lepainquotidien.com/br/pt/menu",
@@ -602,10 +602,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.777368"
+  "atualizado_em": "2026-12-07T20:35:17.847012"
  },
  {
-  "id": 54,
+  "id": 56,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/12840806701",
   "url": "https://www.kintaro.com.br/menu",
@@ -613,10 +613,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.777663"
+  "atualizado_em": "2026-12-07T20:35:17.847220"
  },
  {
-  "id": 55,
+  "id": 57,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/12861662077",
   "url": "https://www.tamashiiramen.com.br/menu",
@@ -624,10 +624,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.777946"
+  "atualizado_em": "2026-12-07T20:35:17.847430"
  },
  {
-  "id": 56,
+  "id": 58,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/12861662077",
   "url": "https://www.tamashiiramen.com.br/menu/",
@@ -635,10 +635,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.778220"
+  "atualizado_em": "2026-12-07T20:35:17.847636"
  },
  {
-  "id": 57,
+  "id": 59,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/13141694988",
   "url": "https://www.ifood.com.br/delivery/sao-paulo-sp/ze-do-hamburguer---itapicuru-perdizes/53b28ce8-1126-4ca2-95dc-e6416a78eb50?utm_medium=share",
@@ -646,10 +646,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.778490"
+  "atualizado_em": "2026-12-07T20:35:17.847857"
  },
  {
-  "id": 58,
+  "id": 60,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/13141694988",
   "url": "https://www.ifood.com.br/delivery/sao-paulo-sp/ze-do-hamburguer-pompeia-perdizes/2f8b64f6-1eb6-4d5c-a2c2-ef0a4ee558ad?utm_medium=share",
@@ -657,10 +657,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.778793"
+  "atualizado_em": "2026-12-07T20:35:17.848067"
  },
  {
-  "id": 59,
+  "id": 61,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/13141694988",
   "url": "https://www.zedohamburger.com.br/pdf/cardapio_2024.pdf",
@@ -668,10 +668,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.779080"
+  "atualizado_em": "2026-12-07T20:35:17.848275"
  },
  {
-  "id": 60,
+  "id": 62,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/13255955101",
   "url": "https://drive.google.com/drive/folders/15qQdcU3xZK5OCKjH8E05_XnFsD73agUe",
@@ -679,10 +679,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.779356"
+  "atualizado_em": "2026-12-07T20:35:17.848486"
  },
  {
-  "id": 61,
+  "id": 63,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/13277367201",
   "url": "http://www.carlospizza.com.br/cardapio-1",
@@ -690,10 +690,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.779644"
+  "atualizado_em": "2026-12-07T20:35:17.848704"
  },
  {
-  "id": 62,
+  "id": 64,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/13277367201",
   "url": "https://www.ifood.com.br/delivery/sao-paulo-sp/carlos-pizza---jardins-jardim-paulista/6a56019e-7c8d-4e5f-a456-f534dd2b6ecd",
@@ -701,10 +701,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.779924"
+  "atualizado_em": "2026-12-07T20:35:17.848915"
  },
  {
-  "id": 63,
+  "id": 65,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/13277367201",
   "url": "https://www.ifood.com.br/delivery/sao-paulo-sp/carlos-pizza---vila-madalena-sumarezinho/6edf82dc-e585-4c47-b93b-1b3c129cbcde",
@@ -712,10 +712,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.780194"
+  "atualizado_em": "2026-12-07T20:35:17.849124"
  },
  {
-  "id": 64,
+  "id": 66,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/13505699801",
   "url": "https://www.ifood.com.br/delivery/sao-paulo-sp/la-guapa-empanadas-jardim-paulista/714d3112-8e96-497a-84b4-503e5ec802bb",
@@ -723,10 +723,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.780471"
+  "atualizado_em": "2026-12-07T20:35:17.849338"
  },
  {
-  "id": 65,
+  "id": 67,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/13505699801",
   "url": "https://www.laguapa.com.br/cardapio-completo",
@@ -734,10 +734,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.780778"
+  "atualizado_em": "2026-12-07T20:35:17.849546"
  },
  {
-  "id": 66,
+  "id": 68,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/13505702401",
   "url": "http://santocolomba.com.br/arquivos/MENU-SC-2025-(ENGLISH).pdf",
@@ -745,10 +745,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.781075"
+  "atualizado_em": "2026-12-07T20:35:17.849763"
  },
  {
-  "id": 67,
+  "id": 69,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/13505702401",
   "url": "http://santocolomba.com.br/arquivos/MENU-SC-2026-(PORT).pdf",
@@ -756,10 +756,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.781379"
+  "atualizado_em": "2026-12-07T20:35:17.849976"
  },
  {
-  "id": 68,
+  "id": 70,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/13505702401",
   "url": "http://santocolomba.com.br/cardapio",
@@ -767,10 +767,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.781684"
+  "atualizado_em": "2026-12-07T20:35:17.850185"
  },
  {
-  "id": 69,
+  "id": 71,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/13605419843",
   "url": "http://noryosushi.com.br/wp-content/uploads/2024/05/Cardapios-A-la-carte.pdf",
@@ -778,10 +778,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.781972"
+  "atualizado_em": "2026-12-07T20:35:17.850391"
  },
  {
-  "id": 70,
+  "id": 72,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/13605419843",
   "url": "http://noryosushi.com.br/wp-content/uploads/2024/05/Cardapios-Drinks.pdf",
@@ -789,10 +789,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.782246"
+  "atualizado_em": "2026-12-07T20:35:17.850595"
  },
  {
-  "id": 71,
+  "id": 73,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/13897949011",
   "url": "https://dguests.com/cardapio/ParrillaSecreta",
@@ -800,10 +800,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.782519"
+  "atualizado_em": "2026-12-07T20:35:17.850814"
  },
  {
-  "id": 72,
+  "id": 74,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/14085979242",
   "url": "https://marenacucina.com.br/menu/",
@@ -811,10 +811,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.782814"
+  "atualizado_em": "2026-12-07T20:35:17.851024"
  },
  {
-  "id": 73,
+  "id": 75,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/14162719601",
   "url": "https://www.ifood.com.br/delivery/sao-paulo-sp/tempero-das-gerais---santo-amaro-santo-amaro/e4c2e084-9fa2-427c-a1fc-5f11ab276745?UTM_Medium=share",
@@ -822,10 +822,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.783098"
+  "atualizado_em": "2026-12-07T20:35:17.851231"
  },
  {
-  "id": 74,
+  "id": 76,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/14162719601",
   "url": "https://www.temperodasgerais.com.br/cardapiotemperodasgerais/",
@@ -833,10 +833,10 @@
   "origem": "osm_tag",
   "itens": [],
   "status": "confirmado",
-  "atualizado_em": "2026-11-30T20:15:09.783372"
+  "atualizado_em": "2026-12-07T20:35:17.851437"
  },
  {
-  "id": 75,
+  "id": 77,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/14165212987",
   "url": "http://www.rosinaemporio.com.br/qrcode/cardapio.pdf",
@@ -844,10 +844,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.783663"
+  "atualizado_em": "2026-12-07T20:35:17.851642"
  },
  {
-  "id": 76,
+  "id": 78,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/14165229975",
   "url": "https://restaurantepastissimo.com.br/restaurante-pastissimo-o-seu-restaurante-italiano-favorito-em-sumare/cardapio/",
@@ -855,10 +855,43 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.783941"
+  "atualizado_em": "2026-12-07T20:35:17.851862"
  },
  {
-  "id": 77,
+  "id": 317,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/14232812863",
+  "url": "https://bullguer.com/cardapio",
+  "plataforma": "proprio",
+  "origem": "osm_tag",
+  "itens": [],
+  "status": "confirmado",
+  "atualizado_em": "2026-12-07T21:06:05.530746"
+ },
+ {
+  "id": 319,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/14232812863",
+  "url": "https://bullguer.com/menu-portugal",
+  "plataforma": "proprio",
+  "origem": "link_site",
+  "itens": [],
+  "status": "provavel",
+  "atualizado_em": "2026-12-07T21:06:05.531290"
+ },
+ {
+  "id": 318,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/14232812863",
+  "url": "https://www.ifood.com.br/delivery/sao-paulo-sp/bullguer---berrini-cidade-moncoes/3a4a3d39-026c-4a14-9f1c-ed6d7847668b",
+  "plataforma": "ifood",
+  "origem": "link_site",
+  "itens": [],
+  "status": "provavel",
+  "atualizado_em": "2026-12-07T21:06:05.531043"
+ },
+ {
+  "id": 79,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/14349582501",
   "url": "https://connectplug.com.br/smartmenu/694021e52a311-ab80f0e1e4ca04f4ddb8d0dee9c60090-RiYSrnBVX0UCcYaa9/cardapio?t=40948adc-eef0-4e4e-a027-4739ddba46ea",
@@ -866,10 +899,10 @@
   "origem": "osm_tag",
   "itens": [],
   "status": "confirmado",
-  "atualizado_em": "2026-11-30T20:15:09.784221"
+  "atualizado_em": "2026-12-07T20:35:17.852071"
  },
  {
-  "id": 314,
+  "id": 80,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/14384365101",
   "url": "https://menu.getin.app/pt-br/d1VWBQ6v",
@@ -877,10 +910,505 @@
   "origem": "jsonld",
   "itens": [],
   "status": "confirmado",
-  "atualizado_em": "2026-11-30T20:37:47.369547"
+  "atualizado_em": "2026-12-07T20:35:17.852278"
  },
  {
-  "id": 78,
+  "id": 320,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/14455330958",
+  "url": "https://bullguer.com/cardapio",
+  "plataforma": "proprio",
+  "origem": "osm_tag",
+  "itens": [],
+  "status": "confirmado",
+  "atualizado_em": "2026-12-07T21:06:05.547940"
+ },
+ {
+  "id": 322,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/14455330958",
+  "url": "https://bullguer.com/menu-portugal",
+  "plataforma": "proprio",
+  "origem": "link_site",
+  "itens": [],
+  "status": "provavel",
+  "atualizado_em": "2026-12-07T21:06:05.548460"
+ },
+ {
+  "id": 321,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/14455330958",
+  "url": "https://www.ifood.com.br/delivery/sao-paulo-sp/bullguer---jardins-jardim-paulista/d339c949-1c3a-4264-bf05-cf925c0f0c81",
+  "plataforma": "ifood",
+  "origem": "link_site",
+  "itens": [],
+  "status": "provavel",
+  "atualizado_em": "2026-12-07T21:06:05.548218"
+ },
+ {
+  "id": 323,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/14455330960",
+  "url": "https://bullguer.com/cardapio",
+  "plataforma": "proprio",
+  "origem": "osm_tag",
+  "itens": [],
+  "status": "confirmado",
+  "atualizado_em": "2026-12-07T21:06:05.548707"
+ },
+ {
+  "id": 325,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/14455330960",
+  "url": "https://bullguer.com/menu-portugal",
+  "plataforma": "proprio",
+  "origem": "link_site",
+  "itens": [],
+  "status": "provavel",
+  "atualizado_em": "2026-12-07T21:06:05.549203"
+ },
+ {
+  "id": 324,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/14455330960",
+  "url": "https://www.ifood.com.br/delivery/sao-paulo-sp/bullguer---moema-planalto-paulista/57587e4e-a3d9-46e4-a0e6-ea993e6df558",
+  "plataforma": "ifood",
+  "origem": "link_site",
+  "itens": [],
+  "status": "provavel",
+  "atualizado_em": "2026-12-07T21:06:05.548941"
+ },
+ {
+  "id": 326,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/14455330962",
+  "url": "https://bullguer.com/cardapio",
+  "plataforma": "proprio",
+  "origem": "osm_tag",
+  "itens": [],
+  "status": "confirmado",
+  "atualizado_em": "2026-12-07T21:06:05.549433"
+ },
+ {
+  "id": 328,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/14455330962",
+  "url": "https://bullguer.com/menu-portugal",
+  "plataforma": "proprio",
+  "origem": "link_site",
+  "itens": [],
+  "status": "provavel",
+  "atualizado_em": "2026-12-07T21:06:05.549910"
+ },
+ {
+  "id": 327,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/14455330962",
+  "url": "https://www.ifood.com.br/delivery/sao-paulo-sp/bullguer---pamplona-jardim-paulista/d4a4ebd5-fadf-4137-ac12-0366a2a60d1b",
+  "plataforma": "ifood",
+  "origem": "link_site",
+  "itens": [],
+  "status": "provavel",
+  "atualizado_em": "2026-12-07T21:06:05.549664"
+ },
+ {
+  "id": 329,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/14455330963",
+  "url": "https://bullguer.com/cardapio",
+  "plataforma": "proprio",
+  "origem": "osm_tag",
+  "itens": [],
+  "status": "confirmado",
+  "atualizado_em": "2026-12-07T21:06:05.550137"
+ },
+ {
+  "id": 331,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/14455330963",
+  "url": "https://bullguer.com/menu-portugal",
+  "plataforma": "proprio",
+  "origem": "link_site",
+  "itens": [],
+  "status": "provavel",
+  "atualizado_em": "2026-12-07T21:06:05.550607"
+ },
+ {
+  "id": 330,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/14455330963",
+  "url": "https://www.ifood.com.br/delivery/sao-paulo-sp/bullguer---paraiso-vila-mariana/78f9f903-9ea8-434d-96df-140969693c92",
+  "plataforma": "ifood",
+  "origem": "link_site",
+  "itens": [],
+  "status": "provavel",
+  "atualizado_em": "2026-12-07T21:06:05.550361"
+ },
+ {
+  "id": 332,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/14455330965",
+  "url": "https://bullguer.com/cardapio",
+  "plataforma": "proprio",
+  "origem": "osm_tag",
+  "itens": [],
+  "status": "confirmado",
+  "atualizado_em": "2026-12-07T21:06:05.550844"
+ },
+ {
+  "id": 334,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/14455330965",
+  "url": "https://bullguer.com/menu-portugal",
+  "plataforma": "proprio",
+  "origem": "link_site",
+  "itens": [],
+  "status": "provavel",
+  "atualizado_em": "2026-12-07T21:06:05.551311"
+ },
+ {
+  "id": 333,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/14455330965",
+  "url": "https://www.ifood.com.br/delivery/sao-paulo-sp/bullguer---republica-republica/47883b65-fb7e-4f4a-bbb5-fb16fc5de7cb",
+  "plataforma": "ifood",
+  "origem": "link_site",
+  "itens": [],
+  "status": "provavel",
+  "atualizado_em": "2026-12-07T21:06:05.551071"
+ },
+ {
+  "id": 335,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/14455330967",
+  "url": "https://bullguer.com/cardapio",
+  "plataforma": "proprio",
+  "origem": "osm_tag",
+  "itens": [],
+  "status": "confirmado",
+  "atualizado_em": "2026-12-07T21:06:05.551532"
+ },
+ {
+  "id": 337,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/14455330967",
+  "url": "https://bullguer.com/menu-portugal",
+  "plataforma": "proprio",
+  "origem": "link_site",
+  "itens": [],
+  "status": "provavel",
+  "atualizado_em": "2026-12-07T21:06:05.551993"
+ },
+ {
+  "id": 336,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/14455330967",
+  "url": "https://www.ifood.com.br/delivery/sao-paulo-sp/bullguer---shopping-light-republica/9a94f025-79cc-4677-87af-285c67df486a",
+  "plataforma": "ifood",
+  "origem": "link_site",
+  "itens": [],
+  "status": "provavel",
+  "atualizado_em": "2026-12-07T21:06:05.551765"
+ },
+ {
+  "id": 359,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/14455330970",
+  "url": "https://bullguer.com/cardapio",
+  "plataforma": "proprio",
+  "origem": "osm_tag",
+  "itens": [],
+  "status": "confirmado",
+  "atualizado_em": "2026-12-07T21:06:05.556876"
+ },
+ {
+  "id": 361,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/14455330970",
+  "url": "https://bullguer.com/menu-portugal",
+  "plataforma": "proprio",
+  "origem": "link_site",
+  "itens": [],
+  "status": "provavel",
+  "atualizado_em": "2026-12-07T21:06:05.557345"
+ },
+ {
+  "id": 360,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/14455330970",
+  "url": "https://www.ifood.com.br/delivery/sao-paulo-sp/bullguer---tatuape-vila-gomes-cardim/6be69809-3ae0-4967-8e39-67cc53b989cd",
+  "plataforma": "ifood",
+  "origem": "link_site",
+  "itens": [],
+  "status": "provavel",
+  "atualizado_em": "2026-12-07T21:06:05.557122"
+ },
+ {
+  "id": 338,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/14455330972",
+  "url": "https://bullguer.com/cardapio",
+  "plataforma": "proprio",
+  "origem": "osm_tag",
+  "itens": [],
+  "status": "confirmado",
+  "atualizado_em": "2026-12-07T21:06:05.552215"
+ },
+ {
+  "id": 340,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/14455330972",
+  "url": "https://bullguer.com/menu-portugal",
+  "plataforma": "proprio",
+  "origem": "link_site",
+  "itens": [],
+  "status": "provavel",
+  "atualizado_em": "2026-12-07T21:06:05.552660"
+ },
+ {
+  "id": 339,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/14455330972",
+  "url": "https://www.ifood.com.br/delivery/sao-paulo-sp/bullguer---vila-nova-conceicao-vila-nova-conceicao/e1db8756-e3a6-47dc-84f6-d9e50173f2af",
+  "plataforma": "ifood",
+  "origem": "link_site",
+  "itens": [],
+  "status": "provavel",
+  "atualizado_em": "2026-12-07T21:06:05.552439"
+ },
+ {
+  "id": 341,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/14455330973",
+  "url": "https://bullguer.com/cardapio",
+  "plataforma": "proprio",
+  "origem": "osm_tag",
+  "itens": [],
+  "status": "confirmado",
+  "atualizado_em": "2026-12-07T21:06:05.552894"
+ },
+ {
+  "id": 343,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/14455330973",
+  "url": "https://bullguer.com/menu-portugal",
+  "plataforma": "proprio",
+  "origem": "link_site",
+  "itens": [],
+  "status": "provavel",
+  "atualizado_em": "2026-12-07T21:06:05.553338"
+ },
+ {
+  "id": 342,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/14455330973",
+  "url": "https://www.ifood.com.br/delivery/sao-paulo-sp/bullguer---vila-olimpia-vila-olimpia/30f1fe6b-06dd-4117-9883-8672a8777f1e",
+  "plataforma": "ifood",
+  "origem": "link_site",
+  "itens": [],
+  "status": "provavel",
+  "atualizado_em": "2026-12-07T21:06:05.553116"
+ },
+ {
+  "id": 344,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/14455331658",
+  "url": "https://bullguer.com/cardapio",
+  "plataforma": "proprio",
+  "origem": "osm_tag",
+  "itens": [],
+  "status": "confirmado",
+  "atualizado_em": "2026-12-07T21:06:05.553556"
+ },
+ {
+  "id": 346,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/14455331658",
+  "url": "https://bullguer.com/menu-portugal",
+  "plataforma": "proprio",
+  "origem": "link_site",
+  "itens": [],
+  "status": "provavel",
+  "atualizado_em": "2026-12-07T21:06:05.554008"
+ },
+ {
+  "id": 345,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/14455331658",
+  "url": "https://www.ifood.com.br/delivery/sao-paulo-sp/bullguer---vila-mariana-vila-mariana/81a3fa44-a9ae-4535-91f3-497c1701d224",
+  "plataforma": "ifood",
+  "origem": "link_site",
+  "itens": [],
+  "status": "provavel",
+  "atualizado_em": "2026-12-07T21:06:05.553788"
+ },
+ {
+  "id": 362,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/14455331659",
+  "url": "https://bullguer.com/cardapio",
+  "plataforma": "proprio",
+  "origem": "osm_tag",
+  "itens": [],
+  "status": "confirmado",
+  "atualizado_em": "2026-12-07T21:06:05.557567"
+ },
+ {
+  "id": 364,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/14455331659",
+  "url": "https://bullguer.com/menu-portugal",
+  "plataforma": "proprio",
+  "origem": "link_site",
+  "itens": [],
+  "status": "provavel",
+  "atualizado_em": "2026-12-07T21:06:05.558026"
+ },
+ {
+  "id": 363,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/14455331659",
+  "url": "https://www.ifood.com.br/delivery/sao-paulo-sp/bullguer---mooca-vila-prudente/1b59fda3-dad4-49b8-8fdc-f19c6f170baf",
+  "plataforma": "ifood",
+  "origem": "link_site",
+  "itens": [],
+  "status": "provavel",
+  "atualizado_em": "2026-12-07T21:06:05.557803"
+ },
+ {
+  "id": 347,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/14455331660",
+  "url": "https://bullguer.com/cardapio",
+  "plataforma": "proprio",
+  "origem": "osm_tag",
+  "itens": [],
+  "status": "confirmado",
+  "atualizado_em": "2026-12-07T21:06:05.554228"
+ },
+ {
+  "id": 349,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/14455331660",
+  "url": "https://bullguer.com/menu-portugal",
+  "plataforma": "proprio",
+  "origem": "link_site",
+  "itens": [],
+  "status": "provavel",
+  "atualizado_em": "2026-12-07T21:06:05.554666"
+ },
+ {
+  "id": 348,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/14455331660",
+  "url": "https://www.ifood.com.br/delivery/sao-paulo-sp/bullguer---perdizes-pacaembu/d338685c-6650-4d3e-8c7c-9c742b3e559c",
+  "plataforma": "ifood",
+  "origem": "link_site",
+  "itens": [],
+  "status": "provavel",
+  "atualizado_em": "2026-12-07T21:06:05.554445"
+ },
+ {
+  "id": 350,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/14455331661",
+  "url": "https://bullguer.com/cardapio",
+  "plataforma": "proprio",
+  "origem": "osm_tag",
+  "itens": [],
+  "status": "confirmado",
+  "atualizado_em": "2026-12-07T21:06:05.554895"
+ },
+ {
+  "id": 352,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/14455331661",
+  "url": "https://bullguer.com/menu-portugal",
+  "plataforma": "proprio",
+  "origem": "link_site",
+  "itens": [],
+  "status": "provavel",
+  "atualizado_em": "2026-12-07T21:06:05.555335"
+ },
+ {
+  "id": 351,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/14455331661",
+  "url": "https://www.ifood.com.br/delivery/sao-paulo-sp/bullguer---alto-das-nacoes-vila-gertrudes/49c7e991-1845-4537-81ba-a8785c9fca1c",
+  "plataforma": "ifood",
+  "origem": "link_site",
+  "itens": [],
+  "status": "provavel",
+  "atualizado_em": "2026-12-07T21:06:05.555114"
+ },
+ {
+  "id": 353,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/14455331665",
+  "url": "https://bullguer.com/cardapio",
+  "plataforma": "proprio",
+  "origem": "osm_tag",
+  "itens": [],
+  "status": "confirmado",
+  "atualizado_em": "2026-12-07T21:06:05.555555"
+ },
+ {
+  "id": 355,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/14455331665",
+  "url": "https://bullguer.com/menu-portugal",
+  "plataforma": "proprio",
+  "origem": "link_site",
+  "itens": [],
+  "status": "provavel",
+  "atualizado_em": "2026-12-07T21:06:05.556002"
+ },
+ {
+  "id": 354,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/14455331665",
+  "url": "https://www.ifood.com.br/delivery/sao-paulo-sp/bullguer---center-norte-vila-guilherme/e8242dff-6baa-425d-8fa9-7a13b50f77cb",
+  "plataforma": "ifood",
+  "origem": "link_site",
+  "itens": [],
+  "status": "provavel",
+  "atualizado_em": "2026-12-07T21:06:05.555783"
+ },
+ {
+  "id": 356,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/14455331667",
+  "url": "https://bullguer.com/cardapio",
+  "plataforma": "proprio",
+  "origem": "osm_tag",
+  "itens": [],
+  "status": "confirmado",
+  "atualizado_em": "2026-12-07T21:06:05.556219"
+ },
+ {
+  "id": 358,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/14455331667",
+  "url": "https://bullguer.com/menu-portugal",
+  "plataforma": "proprio",
+  "origem": "link_site",
+  "itens": [],
+  "status": "provavel",
+  "atualizado_em": "2026-12-07T21:06:05.556648"
+ },
+ {
+  "id": 357,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/14455331667",
+  "url": "https://www.ifood.com.br/delivery/sao-paulo-sp/bullguer---shopping-eldorado-pinheiros/4115beca-dc50-4868-97f6-f84c3621c9b8",
+  "plataforma": "ifood",
+  "origem": "link_site",
+  "itens": [],
+  "status": "provavel",
+  "atualizado_em": "2026-12-07T21:06:05.556434"
+ },
+ {
+  "id": 81,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/1654663498",
   "url": "https://qr.cocobambu.com/todos-cardapios",
@@ -888,10 +1416,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.784501"
+  "atualizado_em": "2026-12-07T20:35:17.852483"
  },
  {
-  "id": 79,
+  "id": 82,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/1738042648",
   "url": "https://livemenu.app/menu/64c7bab2f4cca00054b76dcc",
@@ -899,10 +1427,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.784792"
+  "atualizado_em": "2026-12-07T20:35:17.852700"
  },
  {
-  "id": 80,
+  "id": 83,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/2283621582",
   "url": "https://drive.google.com/file/d/17veMGBCFjp7H2J-mBZdycnLyL7EolTLc/view?usp=sharing",
@@ -910,10 +1438,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.785082"
+  "atualizado_em": "2026-12-07T20:35:17.852911"
  },
  {
-  "id": 81,
+  "id": 84,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/2283621582",
   "url": "https://drive.google.com/file/d/1SCSHF5bOwxmr2ao2gxHekw8OUjcIAcA1/view?usp=sharing",
@@ -921,10 +1449,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.785382"
+  "atualizado_em": "2026-12-07T20:35:17.853117"
  },
  {
-  "id": 82,
+  "id": 85,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/2312081049",
   "url": "https://nobrepasteis.saipos.com/home",
@@ -932,10 +1460,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.785679"
+  "atualizado_em": "2026-12-07T20:35:17.853324"
  },
  {
-  "id": 83,
+  "id": 86,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/2312081049",
   "url": "https://www.ifood.com.br/delivery/sao-paulo-sp/pasteis-cantinho-nobre---mooca-mooca/a65114fa-6cfa-47e0-bfa8-1f2f2c834745?UTM_Medium=share",
@@ -943,10 +1471,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.785958"
+  "atualizado_em": "2026-12-07T20:35:17.853534"
  },
  {
-  "id": 84,
+  "id": 87,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/2380731344",
   "url": "https://www.ifood.com.br/delivery/sao-paulo-sp/coffee-lab-pinheiros/08c30a11-a239-40f4-8ad9-73093e40a1ba?UTM_Medium=share",
@@ -954,10 +1482,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.786231"
+  "atualizado_em": "2026-12-07T20:35:17.853774"
  },
  {
-  "id": 85,
+  "id": 88,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/2558589778",
   "url": "https://livemenu.app/menu/6453c51993c09d005616b234",
@@ -965,10 +1493,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.786516"
+  "atualizado_em": "2026-12-07T20:35:17.853996"
  },
  {
-  "id": 86,
+  "id": 89,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/2558589778",
   "url": "https://livemenu.app/menu/6453c51993c09d005616b234?cross_session=done",
@@ -976,10 +1504,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.786817"
+  "atualizado_em": "2026-12-07T20:35:17.854209"
  },
  {
-  "id": 87,
+  "id": 90,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/2637707882",
   "url": "https://www.sukiya-brasil.com.br/menu/",
@@ -987,10 +1515,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.787099"
+  "atualizado_em": "2026-12-07T20:35:17.854416"
  },
  {
-  "id": 88,
+  "id": 91,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/2637707882",
   "url": "https://www.sukiya-brasil.com.br/menu/fair.html",
@@ -998,10 +1526,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.787369"
+  "atualizado_em": "2026-12-07T20:35:17.854623"
  },
  {
-  "id": 89,
+  "id": 92,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/2637707882",
   "url": "https://www.sukiya-brasil.com.br/menu/grandmenu.html",
@@ -1009,10 +1537,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.787654"
+  "atualizado_em": "2026-12-07T20:35:17.854846"
  },
  {
-  "id": 90,
+  "id": 93,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/2964766095",
   "url": "https://fornalipizzaria.wabiz.delivery/",
@@ -1020,10 +1548,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.787945"
+  "atualizado_em": "2026-12-07T20:35:17.855053"
  },
  {
-  "id": 91,
+  "id": 94,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/3719540067",
   "url": "https://cdn.me-qr.com/pdf/12607216.pdf?time=1712578944",
@@ -1031,10 +1559,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.788221"
+  "atualizado_em": "2026-12-07T20:35:17.855259"
  },
  {
-  "id": 92,
+  "id": 95,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/3719540067",
   "url": "https://cdn.me-qr.com/pdf/12607344.pdf?time=1712690862",
@@ -1042,10 +1570,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.788494"
+  "atualizado_em": "2026-12-07T20:35:17.855463"
  },
  {
-  "id": 93,
+  "id": 96,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/3719540067",
   "url": "https://cdn.me-qr.com/pdf/12607404.pdf?time=1712578858",
@@ -1053,10 +1581,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.788788"
+  "atualizado_em": "2026-12-07T20:35:17.855670"
  },
  {
-  "id": 94,
+  "id": 97,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/3722298685",
   "url": "http://www.cantinaroperto.com/cardapio/card_vinhos.pdf",
@@ -1064,10 +1592,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.789087"
+  "atualizado_em": "2026-12-07T20:35:17.855891"
  },
  {
-  "id": 95,
+  "id": 98,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/3722298685",
   "url": "http://www.cantinaroperto.com/cardapio/cardapio.pdf",
@@ -1075,10 +1603,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.789379"
+  "atualizado_em": "2026-12-07T20:35:17.856099"
  },
  {
-  "id": 96,
+  "id": 99,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/3722298685",
   "url": "https://www.ifood.com.br/delivery/sao-paulo-sp/roperto-bela-vista/c398b9be-d8f2-4642-9805-a7fa68e8185d",
@@ -1086,10 +1614,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.789668"
+  "atualizado_em": "2026-12-07T20:35:17.856305"
  },
  {
-  "id": 97,
+  "id": 100,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/3873686200",
   "url": "http://www.cafepiupiu.com.br/cardapio.php",
@@ -1097,10 +1625,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.789945"
+  "atualizado_em": "2026-12-07T20:35:17.856510"
  },
  {
-  "id": 98,
+  "id": 101,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4124598111",
   "url": "https://gato.zmenu.com.br/",
@@ -1108,10 +1636,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.790212"
+  "atualizado_em": "2026-12-07T20:35:17.856726"
  },
  {
-  "id": 99,
+  "id": 102,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4124598111",
   "url": "https://www.ifood.com.br/delivery/sao-paulo-sp/o-gato-que-ri-republica/",
@@ -1119,10 +1647,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.790499"
+  "atualizado_em": "2026-12-07T20:35:17.856937"
  },
  {
-  "id": 100,
+  "id": 103,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4128376190",
   "url": "https://usetag.me/america",
@@ -1130,10 +1658,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.790826"
+  "atualizado_em": "2026-12-07T20:35:17.857144"
  },
  {
-  "id": 101,
+  "id": 104,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4150329895",
   "url": "https://reservation-widget.tagme.com.br/group/638f6c0610eead004a4507cf",
@@ -1141,10 +1669,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.791118"
+  "atualizado_em": "2026-12-07T20:35:17.857349"
  },
  {
-  "id": 102,
+  "id": 105,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4210898997",
   "url": "https://www.starbucks.com.br/cardapio/",
@@ -1152,10 +1680,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.791394"
+  "atualizado_em": "2026-12-07T20:35:17.857554"
  },
  {
-  "id": 103,
+  "id": 106,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4285462391",
   "url": "https://www.esfihajuventus.com.br/cardapio",
@@ -1163,10 +1691,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.791693"
+  "atualizado_em": "2026-12-07T20:35:17.857768"
  },
  {
-  "id": 104,
+  "id": 107,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4285462391",
   "url": "https://www.esfihajuventus.com.br/cardapio.html",
@@ -1174,10 +1702,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.791975"
+  "atualizado_em": "2026-12-07T20:35:17.857975"
  },
  {
-  "id": 105,
+  "id": 108,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4285462391",
   "url": "https://www.esfihajuventus.com.br/cardapio/pratos-e-salgados/esfihas",
@@ -1185,10 +1713,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.792246"
+  "atualizado_em": "2026-12-07T20:35:17.858178"
  },
  {
-  "id": 106,
+  "id": 109,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4296702489",
   "url": "https://bit.ly/Card%C3%A1pioBarGuanabara",
@@ -1196,10 +1724,10 @@
   "origem": "osm_tag",
   "itens": [],
   "status": "confirmado",
-  "atualizado_em": "2026-11-30T20:15:09.792515"
+  "atualizado_em": "2026-12-07T20:35:17.858382"
  },
  {
-  "id": 107,
+  "id": 110,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4339110864",
   "url": "https://www.ifood.com.br/delivery/sao-paulo-sp/jamies-italian-vila-nova-conceicao/60b2b131-66d2-4e53-b7bb-602b9203fb42",
@@ -1207,10 +1735,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.792815"
+  "atualizado_em": "2026-12-07T20:35:17.858596"
  },
  {
-  "id": 108,
+  "id": 111,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4339110864",
   "url": "https://www.jamiesitalian.com.br/en/ji-sao-paulo/menu/",
@@ -1218,10 +1746,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.793109"
+  "atualizado_em": "2026-12-07T20:35:17.858816"
  },
  {
-  "id": 109,
+  "id": 112,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4341891590",
   "url": "https://davvero.com.br/cardapio.html",
@@ -1229,10 +1757,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.793397"
+  "atualizado_em": "2026-12-07T20:35:17.859025"
  },
  {
-  "id": 110,
+  "id": 113,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4341891590",
   "url": "https://davvero.com.br/cardapio.html#cafeteria",
@@ -1240,10 +1768,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.793694"
+  "atualizado_em": "2026-12-07T20:35:17.859231"
  },
  {
-  "id": 111,
+  "id": 114,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4341891590",
   "url": "https://davvero.com.br/cardapio.html#gelatos",
@@ -1251,10 +1779,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.793990"
+  "atualizado_em": "2026-12-07T20:35:17.859442"
  },
  {
-  "id": 112,
+  "id": 115,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4366660090",
   "url": "https://menu.getinapp.com.br/pt-br/2Pr2DmP8",
@@ -1262,10 +1790,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.794273"
+  "atualizado_em": "2026-12-07T20:35:17.859647"
  },
  {
-  "id": 113,
+  "id": 116,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4366660090",
   "url": "https://menu.getinapp.com.br/pt-br/D6W30g6Q",
@@ -1273,10 +1801,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.794553"
+  "atualizado_em": "2026-12-07T20:35:17.859863"
  },
  {
-  "id": 114,
+  "id": 117,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4366660090",
   "url": "https://menu.getinapp.com.br/pt-br/g6GA7AP0",
@@ -1284,10 +1812,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.794865"
+  "atualizado_em": "2026-12-07T20:35:17.860069"
  },
  {
-  "id": 115,
+  "id": 118,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4367772290",
   "url": "https://www.ifood.com.br/delivery/sao-paulo-sp/z-deli---pinheiros-pinheiros/74aaa21c-82b6-4089-bd3b-d3d72ae71f6d",
@@ -1295,10 +1823,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.795145"
+  "atualizado_em": "2026-12-07T20:35:17.860273"
  },
  {
-  "id": 116,
+  "id": 119,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4367772290",
   "url": "https://www.zdeli.com.br/unidades/CentroIAB/cardapios.html",
@@ -1306,10 +1834,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.795418"
+  "atualizado_em": "2026-12-07T20:35:17.860477"
  },
  {
-  "id": 117,
+  "id": 120,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4367772290",
   "url": "https://www.zdeli.com.br/unidades/Pinheiros/cardapios.html",
@@ -1317,10 +1845,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.795704"
+  "atualizado_em": "2026-12-07T20:35:17.860680"
  },
  {
-  "id": 118,
+  "id": 121,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4369789880",
   "url": "https://www.apizzaria.com.br/cardapio",
@@ -1328,10 +1856,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.795992"
+  "atualizado_em": "2026-12-07T20:35:17.860899"
  },
  {
-  "id": 119,
+  "id": 122,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4394024912",
   "url": "http://www.estadaolanches.com.br/cardapio-portugues.pdf",
@@ -1339,10 +1867,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.796267"
+  "atualizado_em": "2026-12-07T20:35:17.861104"
  },
  {
-  "id": 120,
+  "id": 123,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4398192524",
   "url": "https://lamenkazu.com.br/cardapio#Cardapio",
@@ -1350,10 +1878,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.796539"
+  "atualizado_em": "2026-12-07T20:35:17.861311"
  },
  {
-  "id": 121,
+  "id": 124,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4398192524",
   "url": "https://lamenkazu.com.br/cardapio/",
@@ -1361,10 +1889,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.796839"
+  "atualizado_em": "2026-12-07T20:35:17.861514"
  },
  {
-  "id": 122,
+  "id": 125,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4398192524",
   "url": "https://www.ifood.com.br/delivery/sao-paulo-sp/lamen-kazu---liberdade-liberdade/860f1904-e37c-4265-ad2c-6d6cdfbee061",
@@ -1372,10 +1900,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.797132"
+  "atualizado_em": "2026-12-07T20:35:17.861734"
  },
  {
-  "id": 310,
+  "id": 126,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4416945589",
   "url": "https://tanukisushi.com.br/cardapio",
@@ -1383,10 +1911,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:37:47.316503"
+  "atualizado_em": "2026-12-07T20:35:17.861945"
  },
  {
-  "id": 123,
+  "id": 127,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4449679689",
   "url": "https://www.rinconcitoperuano.com.br/files/menu-rinconcito-peruano.pdf",
@@ -1394,10 +1922,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.797417"
+  "atualizado_em": "2026-12-07T20:35:17.862151"
  },
  {
-  "id": 124,
+  "id": 128,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4449679689",
   "url": "https://www.rinconcitoperuano.com.br/menu-restaurante/17/pr",
@@ -1405,10 +1933,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.797702"
+  "atualizado_em": "2026-12-07T20:35:17.862353"
  },
  {
-  "id": 125,
+  "id": 129,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4449679689",
   "url": "https://www.rinconcitoperuano.com.br/menu-restaurante/18/pr",
@@ -1416,10 +1944,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.797990"
+  "atualizado_em": "2026-12-07T20:35:17.862559"
  },
  {
-  "id": 126,
+  "id": 130,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4460098489",
   "url": "https://www.ecully.com.br/cardápio-retomada",
@@ -1427,10 +1955,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.798264"
+  "atualizado_em": "2026-12-07T20:35:17.862773"
  },
  {
-  "id": 127,
+  "id": 131,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4470687910",
   "url": "https://www.consuladodabahia.com.br/cardapio/",
@@ -1438,10 +1966,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.798538"
+  "atualizado_em": "2026-12-07T20:35:17.862979"
  },
  {
-  "id": 128,
+  "id": 132,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4470727724",
   "url": "https://empanadasbar.com.br/cardapio",
@@ -1449,10 +1977,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.798840"
+  "atualizado_em": "2026-12-07T20:35:17.863181"
  },
  {
-  "id": 129,
+  "id": 133,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4470727724",
   "url": "https://empanadasbar.com.br/cardapio/#g-intro",
@@ -1460,10 +1988,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.799116"
+  "atualizado_em": "2026-12-07T20:35:17.863388"
  },
  {
-  "id": 130,
+  "id": 134,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4470727724",
   "url": "https://www.ifood.com.br/delivery/sao-paulo-sp/empanadas-bar-vila-madalena?Origem=SiteParceiro&produto=intermediario",
@@ -1471,10 +1999,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.799386"
+  "atualizado_em": "2026-12-07T20:35:17.863592"
  },
  {
-  "id": 131,
+  "id": 135,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4510838660",
   "url": "http://www.botecoouzar.com.br/Cardápio/",
@@ -1482,10 +2010,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.799671"
+  "atualizado_em": "2026-12-07T20:35:17.863808"
  },
  {
-  "id": 132,
+  "id": 136,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4527197091",
   "url": "https://camaroes.com.br/cardapios/",
@@ -1493,10 +2021,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.799955"
+  "atualizado_em": "2026-12-07T20:35:17.864017"
  },
  {
-  "id": 133,
+  "id": 137,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4527197091",
   "url": "https://deliveryapp.neemo.com.br/delivery/4630/menu",
@@ -1504,10 +2032,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.800228"
+  "atualizado_em": "2026-12-07T20:35:17.864223"
  },
  {
-  "id": 134,
+  "id": 138,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4528875793",
   "url": "https://www.starbucks.com.br/cardapio/",
@@ -1515,10 +2043,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.800499"
+  "atualizado_em": "2026-12-07T20:35:17.864429"
  },
  {
-  "id": 135,
+  "id": 139,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4528907291",
   "url": "https://www.starbucks.com.br/cardapio/",
@@ -1526,10 +2054,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.800794"
+  "atualizado_em": "2026-12-07T20:35:17.864639"
  },
  {
-  "id": 136,
+  "id": 140,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4528920989",
   "url": "https://bardadonaonca.com.br/menu/",
@@ -1537,10 +2065,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.801090"
+  "atualizado_em": "2026-12-07T20:35:17.864859"
  },
  {
-  "id": 137,
+  "id": 141,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4529885389",
   "url": "http://www.botecoouzar.com.br/Cardápio/",
@@ -1548,10 +2076,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.801380"
+  "atualizado_em": "2026-12-07T20:35:17.865066"
  },
  {
-  "id": 138,
+  "id": 142,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4566867799",
   "url": "http://paodequeijohaddocklobo.com.br/menu",
@@ -1559,10 +2087,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.801680"
+  "atualizado_em": "2026-12-07T20:35:17.865270"
  },
  {
-  "id": 139,
+  "id": 143,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4566867799",
   "url": "https://www.ifood.com.br/delivery/sao-paulo-sp/pao-de-queijo-haddock-lobo-cerqueira-cesar/f9758a28-0033-404e-b62e-06bccaa4a6ac",
@@ -1570,10 +2098,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.801975"
+  "atualizado_em": "2026-12-07T20:35:17.865475"
  },
  {
-  "id": 140,
+  "id": 144,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4641297791",
   "url": "https://www.ristorantecarlino.com.br/cardapio-carlino.pdf",
@@ -1581,10 +2109,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.802253"
+  "atualizado_em": "2026-12-07T20:35:17.865678"
  },
  {
-  "id": 141,
+  "id": 145,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4676624389",
   "url": "https://confeitariachristina.com.br/cardapio/",
@@ -1592,10 +2120,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.802524"
+  "atualizado_em": "2026-12-07T20:35:17.865897"
  },
  {
-  "id": 142,
+  "id": 146,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4785226033",
   "url": "https://livemenu.app/menu/5df22f550a4ababa6d96e22a?_ga=2.149436342.1638794767.1677165904-1738001062.1672833683",
@@ -1603,10 +2131,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.802814"
+  "atualizado_em": "2026-12-07T20:35:17.866111"
  },
  {
-  "id": 143,
+  "id": 147,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4785226033",
   "url": "https://www.ifood.com.br/delivery/sao-paulo-sp/rendez-vous-pinheiros/c5735308-ee9b-4b62-8836-722aa5411f7a?utm_medium=share",
@@ -1614,10 +2142,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.803099"
+  "atualizado_em": "2026-12-07T20:35:17.866316"
  },
  {
-  "id": 144,
+  "id": 148,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4804394122",
   "url": "https://tabernadaesquina.com/wp-content/uploads/2024/06/menu_taberna_1.1.pdf",
@@ -1625,10 +2153,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.803376"
+  "atualizado_em": "2026-12-07T20:35:17.866520"
  },
  {
-  "id": 145,
+  "id": 149,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4899871493",
   "url": "https://www.rascal.com.br/restaurante/cardapio-e-bebidas-rascal-guarulhos/",
@@ -1636,10 +2164,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.803667"
+  "atualizado_em": "2026-12-07T20:35:17.866733"
  },
  {
-  "id": 146,
+  "id": 150,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4899871493",
   "url": "https://www.rascal.com.br/restaurante/cardapio-e-bebidas-rascal-rio-de-janeiro/",
@@ -1647,10 +2175,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.803946"
+  "atualizado_em": "2026-12-07T20:35:17.866938"
  },
  {
-  "id": 147,
+  "id": 151,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4899871493",
   "url": "https://www.rascal.com.br/restaurante/cardapio-e-bebidas-rascal-sao-paulo/",
@@ -1658,10 +2186,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.804216"
+  "atualizado_em": "2026-12-07T20:35:17.867142"
  },
  {
-  "id": 148,
+  "id": 152,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4915679021",
   "url": "https://www.hamburgueriacalifornia.com/cardapio",
@@ -1669,10 +2197,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.804493"
+  "atualizado_em": "2026-12-07T20:35:17.867346"
  },
  {
-  "id": 149,
+  "id": 153,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4944684721",
   "url": "https://cardapio-casa-da-coxinha-vegana.goomer.app/",
@@ -1680,10 +2208,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.804790"
+  "atualizado_em": "2026-12-07T20:35:17.867549"
  },
  {
-  "id": 150,
+  "id": 154,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4947353945",
   "url": "https://www.labarbara.com.br",
@@ -1691,10 +2219,10 @@
   "origem": "osm_tag",
   "itens": [],
   "status": "confirmado",
-  "atualizado_em": "2026-11-30T20:15:09.805082"
+  "atualizado_em": "2026-12-07T20:35:17.867762"
  },
  {
-  "id": 151,
+  "id": 155,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4960843326",
   "url": "http://www.paulistaburger.com.br/cardapio.html",
@@ -1702,10 +2230,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.805381"
+  "atualizado_em": "2026-12-07T20:35:17.867971"
  },
  {
-  "id": 152,
+  "id": 156,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4960843326",
   "url": "http://www.paulistaburger.com.br/cardapio.html#itens-hamburgers",
@@ -1713,10 +2241,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.805673"
+  "atualizado_em": "2026-12-07T20:35:17.868176"
  },
  {
-  "id": 153,
+  "id": 157,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4960843326",
   "url": "http://www.paulistaburger.com.br/cardapio.html#itens-porcoes",
@@ -1724,10 +2252,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.805958"
+  "atualizado_em": "2026-12-07T20:35:17.868380"
  },
  {
-  "id": 154,
+  "id": 158,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4962188946",
   "url": "https://www.reidomate.com.br/cardapio",
@@ -1735,10 +2263,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.806233"
+  "atualizado_em": "2026-12-07T20:35:17.868589"
  },
  {
-  "id": 155,
+  "id": 159,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4985185141",
   "url": "https://formosahifi.com/cardapio/",
@@ -1746,10 +2274,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.806509"
+  "atualizado_em": "2026-12-07T20:35:17.868802"
  },
  {
-  "id": 156,
+  "id": 160,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/5046052946",
   "url": "https://app.cardapioweb.com/raful_cozinha_arabe",
@@ -1757,10 +2285,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.806813"
+  "atualizado_em": "2026-12-07T20:35:17.869008"
  },
  {
-  "id": 157,
+  "id": 161,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/5049076690",
   "url": "https://deliveryapp.neemo.com.br/select_voucher/3497/48007288",
@@ -1768,10 +2296,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.807097"
+  "atualizado_em": "2026-12-07T20:35:17.869211"
  },
  {
-  "id": 158,
+  "id": 162,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/5103818949",
   "url": "https://gruporubaiyat.com/casas-menu/a-figueira-rubaiyat/",
@@ -1779,10 +2307,10 @@
   "origem": "osm_tag",
   "itens": [],
   "status": "confirmado",
-  "atualizado_em": "2026-11-30T20:15:09.807370"
+  "atualizado_em": "2026-12-07T20:35:17.869414"
  },
  {
-  "id": 159,
+  "id": 163,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/5138039022",
   "url": "https://www.cafemartinellimidi.com.br/cardapio",
@@ -1790,10 +2318,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.807651"
+  "atualizado_em": "2026-12-07T20:35:17.869622"
  },
  {
-  "id": 160,
+  "id": 164,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/5160291825",
   "url": "https://burdog.com.br/cardapio/",
@@ -1801,10 +2329,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.807938"
+  "atualizado_em": "2026-12-07T20:35:17.869839"
  },
  {
-  "id": 161,
+  "id": 165,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/5209256522",
   "url": "http://www.ifood.com.br",
@@ -1812,10 +2340,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.808214"
+  "atualizado_em": "2026-12-07T20:35:17.870043"
  },
  {
-  "id": 162,
+  "id": 166,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/5209256522",
   "url": "https://www.ifood.com.br/delivery/sao-paulo-sp/hakka-delivery-paulista-cerqueira-cesar/ea082ba8-246d-463f-9c38-0399352fda00",
@@ -1823,10 +2351,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.808492"
+  "atualizado_em": "2026-12-07T20:35:17.870245"
  },
  {
-  "id": 163,
+  "id": 167,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/5209256522",
   "url": "https://www.ifood.com.br/delivery/sao-paulo-sp/hakka-delivery-vila-olimpia-vila-olimpia/7ebe8746-95e0-4909-a336-81299d179930",
@@ -1834,10 +2362,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.808780"
+  "atualizado_em": "2026-12-07T20:35:17.870450"
  },
  {
-  "id": 164,
+  "id": 168,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/5249431521",
   "url": "https://www.agilizaiapp.com.br/cardapio/highline",
@@ -1845,10 +2373,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.809065"
+  "atualizado_em": "2026-12-07T20:35:17.870652"
  },
  {
-  "id": 165,
+  "id": 169,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/5323842922",
   "url": "https://jucalemao.com.br/cardapio/",
@@ -1856,10 +2384,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.809369"
+  "atualizado_em": "2026-12-07T20:35:17.870865"
  },
  {
-  "id": 166,
+  "id": 170,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/5323842922",
   "url": "https://www.ifood.com.br/delivery/sao-paulo-sp/jucalemao---brooklin-vila-cordeiro/e9802289-9cbb-4b80-a1d5-9ab3a26a3954",
@@ -1867,10 +2395,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.809663"
+  "atualizado_em": "2026-12-07T20:35:17.871068"
  },
  {
-  "id": 167,
+  "id": 171,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/5323842922",
   "url": "https://www.ifood.com.br/delivery/sao-paulo-sp/jucalemao-vila-cordeiro/1dd0429a-437f-402d-8a12-7157064fbcc9",
@@ -1878,10 +2406,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.809955"
+  "atualizado_em": "2026-12-07T20:35:17.871271"
  },
  {
-  "id": 168,
+  "id": 172,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/5573896421",
   "url": "https://futuro.goomer.app",
@@ -1889,10 +2417,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.810233"
+  "atualizado_em": "2026-12-07T20:35:17.871473"
  },
  {
-  "id": 169,
+  "id": 173,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/5573896421",
   "url": "https://www.dropbox.com/scl/fi/5n11rcu8mbi587zx9memj/POR-CARD-PIO_JUN2026.pdf?rlkey=sfgnizwt84ql5o9jzi841l1pl&st=lt39ggcf&dl=0",
@@ -1900,10 +2428,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.810515"
+  "atualizado_em": "2026-12-07T20:35:17.871681"
  },
  {
-  "id": 170,
+  "id": 174,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/5573896421",
   "url": "https://www.dropbox.com/scl/fi/xqc9ra3q4uuy3mr6tkh4u/CardapioPARQUE_fev26_v4.pdf?rlkey=gsv6z0dat94r33mayun71kv3q&st=wtb76w9l&e=1&dl=0",
@@ -1911,10 +2439,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.810828"
+  "atualizado_em": "2026-12-07T20:35:17.871896"
  },
  {
-  "id": 171,
+  "id": 175,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/5595301022",
   "url": "https://www.tchecafe.com.br/menu",
@@ -1922,10 +2450,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.811114"
+  "atualizado_em": "2026-12-07T20:35:17.872100"
  },
  {
-  "id": 172,
+  "id": 176,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/5628634061",
   "url": "https://popveganfood.com.br/cardapio/",
@@ -1933,10 +2461,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.811393"
+  "atualizado_em": "2026-12-07T20:35:17.872304"
  },
  {
-  "id": 173,
+  "id": 177,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/5628634061",
   "url": "https://www.ifood.com.br/delivery/sao-paulo-sp/pop-vegan-food---pinheiros-pinheiros/b57d94ce-d123-4f79-800e-2c67a3728f38",
@@ -1944,10 +2472,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.811694"
+  "atualizado_em": "2026-12-07T20:35:17.872509"
  },
  {
-  "id": 174,
+  "id": 178,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/5628634061",
   "url": "https://www.ifood.com.br/delivery/sao-paulo-sp/pop-vegan-food-consolacao/6a674272-e07c-4b71-b171-6c477e57fd38",
@@ -1955,10 +2483,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.811984"
+  "atualizado_em": "2026-12-07T20:35:17.872728"
  },
  {
-  "id": 175,
+  "id": 179,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/5648011827",
   "url": "https://reservation-widget.tagme.com.br/group/638f6c0610eead004a4507cf",
@@ -1966,10 +2494,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.812264"
+  "atualizado_em": "2026-12-07T20:35:17.872937"
  },
  {
-  "id": 176,
+  "id": 180,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/6109038386",
   "url": "https://pastificioprimo.com.br/cardapio/",
@@ -1977,10 +2505,10 @@
   "origem": "jsonld",
   "itens": [],
   "status": "confirmado",
-  "atualizado_em": "2026-11-30T20:15:09.812561"
+  "atualizado_em": "2026-12-07T20:35:17.873141"
  },
  {
-  "id": 177,
+  "id": 181,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/6109038386",
   "url": "https://www.ifood.com.br/delivery/sorocaba-sp/pastificio-primo---massas-artesanais-recheadas-e-parmegianas-vila-independencia/1fbfb27f-b1ab-416f-9838-ad55f4137298?utm_source=site&utm_medium=referral&utm_campaign=pastificioprimo",
@@ -1988,10 +2516,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.812890"
+  "atualizado_em": "2026-12-07T20:35:17.873351"
  },
  {
-  "id": 178,
+  "id": 182,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/6109038386",
   "url": "https://www.pastificioprimo.com.br/cardapio/",
@@ -1999,10 +2527,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.813202"
+  "atualizado_em": "2026-12-07T20:35:17.873557"
  },
  {
-  "id": 179,
+  "id": 183,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/6418727765",
   "url": "https://www.brodo.com.br/menu",
@@ -2010,10 +2538,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.813486"
+  "atualizado_em": "2026-12-07T20:35:17.873776"
  },
  {
-  "id": 180,
+  "id": 184,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/6422063345",
   "url": "https://www.ifood.com.br/delivery/sao-paulo-sp/restaurante-taste-and-see-paraiso/5d593001-d8f7-4efc-9cd9-ee37d75c5d90",
@@ -2021,10 +2549,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.813785"
+  "atualizado_em": "2026-12-07T20:35:17.873984"
  },
  {
-  "id": 181,
+  "id": 185,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/6422063345",
   "url": "https://www.tasteandsee.com.br/cardapios",
@@ -2032,10 +2560,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.814063"
+  "atualizado_em": "2026-12-07T20:35:17.874189"
  },
  {
-  "id": 182,
+  "id": 186,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/6443914041",
   "url": "https://loja.deliverydireto.com.br/letsbeer/sp",
@@ -2043,10 +2571,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.814338"
+  "atualizado_em": "2026-12-07T20:35:17.874440"
  },
  {
-  "id": 183,
+  "id": 187,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/6443914041",
   "url": "https://www.deliverydireto.com.br/letsbeer/sp",
@@ -2054,10 +2582,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.814636"
+  "atualizado_em": "2026-12-07T20:35:17.874665"
  },
  {
-  "id": 184,
+  "id": 188,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/6530576385",
   "url": "https://www.dguests.com/cardapio/saobentoitaim",
@@ -2065,10 +2593,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.814924"
+  "atualizado_em": "2026-12-07T20:35:17.874907"
  },
  {
-  "id": 185,
+  "id": 189,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/6530576385",
   "url": "https://www.dguests.com/cardapio/saobentosantoandre",
@@ -2076,10 +2604,10 @@
   "origem": "jsonld",
   "itens": [],
   "status": "confirmado",
-  "atualizado_em": "2026-11-30T20:15:09.815199"
+  "atualizado_em": "2026-12-07T20:35:17.875119"
  },
  {
-  "id": 186,
+  "id": 190,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/6530576385",
   "url": "https://www.dguests.com/cardapio/saobentovilamadalena",
@@ -2087,10 +2615,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.815471"
+  "atualizado_em": "2026-12-07T20:35:17.875328"
  },
  {
-  "id": 187,
+  "id": 191,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/6628695265",
   "url": "https://meemo.menu/ristorantino",
@@ -2098,10 +2626,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.815770"
+  "atualizado_em": "2026-12-07T20:35:17.875536"
  },
  {
-  "id": 188,
+  "id": 192,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/6628695265",
   "url": "https://meemo.menu/ristorantino-delivery",
@@ -2109,10 +2637,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.816059"
+  "atualizado_em": "2026-12-07T20:35:17.875763"
  },
  {
-  "id": 189,
+  "id": 193,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/6628695265",
   "url": "https://www.ristorantino.com.br/ristorantino-executivo.pdf",
@@ -2120,10 +2648,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.816337"
+  "atualizado_em": "2026-12-07T20:35:17.875977"
  },
  {
-  "id": 190,
+  "id": 194,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/6646716512",
   "url": "https://www.cameliaododo.com.br/menu",
@@ -2131,10 +2659,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.816608"
+  "atualizado_em": "2026-12-07T20:35:17.876187"
  },
  {
-  "id": 191,
+  "id": 195,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/6646716512",
   "url": "https://www.cameliaododo.com.br/menu-geral",
@@ -2142,21 +2670,21 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.816903"
+  "atualizado_em": "2026-12-07T20:35:17.876396"
  },
  {
-  "id": 192,
+  "id": 196,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/6670536620",
   "url": "https://bullguer.com/cardapio",
   "plataforma": "proprio",
-  "origem": "link_site",
+  "origem": "osm_tag",
   "itens": [],
-  "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.817197"
+  "status": "confirmado",
+  "atualizado_em": "2026-12-07T21:06:05.514696"
  },
  {
-  "id": 193,
+  "id": 197,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/6670536620",
   "url": "https://bullguer.com/cardapio#lumberjack-br",
@@ -2164,10 +2692,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.817491"
+  "atualizado_em": "2026-12-07T20:35:17.876826"
  },
  {
-  "id": 194,
+  "id": 198,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/6670536620",
   "url": "https://bullguer.com/cardapio#standard-br",
@@ -2175,10 +2703,32 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.817793"
+  "atualizado_em": "2026-12-07T20:35:17.877036"
  },
  {
-  "id": 195,
+  "id": 316,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/6670536620",
+  "url": "https://bullguer.com/menu-portugal",
+  "plataforma": "proprio",
+  "origem": "link_site",
+  "itens": [],
+  "status": "provavel",
+  "atualizado_em": "2026-12-07T21:06:05.515547"
+ },
+ {
+  "id": 315,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/6670536620",
+  "url": "https://www.ifood.com.br/delivery/sao-paulo-sp/bullguer---vila-madalena-vila-madalena/e2e08bc1-d53a-4d44-97d7-e64e5b688623",
+  "plataforma": "ifood",
+  "origem": "link_site",
+  "itens": [],
+  "status": "provavel",
+  "atualizado_em": "2026-12-07T21:06:05.515211"
+ },
+ {
+  "id": 199,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/6703484699",
   "url": "https://deliverydireto.com.br/originaletrattoria/sp",
@@ -2186,10 +2736,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.818079"
+  "atualizado_em": "2026-12-07T20:35:17.877244"
  },
  {
-  "id": 196,
+  "id": 200,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/6703484699",
   "url": "https://deliverydireto.com.br/originaletrattoria/sp?dd=menu",
@@ -2197,10 +2747,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.818354"
+  "atualizado_em": "2026-12-07T20:35:17.877450"
  },
  {
-  "id": 197,
+  "id": 201,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/6703484699",
   "url": "https://originaletrattoria.com.br/cardapio/",
@@ -2208,10 +2758,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.818646"
+  "atualizado_em": "2026-12-07T20:35:17.877657"
  },
  {
-  "id": 198,
+  "id": 202,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/6736650585",
   "url": "https://m.odionisio.com/bar-charles-edward/menu-principal/view",
@@ -2219,10 +2769,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.818943"
+  "atualizado_em": "2026-12-07T20:35:17.877892"
  },
  {
-  "id": 199,
+  "id": 203,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/6789357704",
   "url": "https://losteriadopiero.com.br/cardapio/",
@@ -2230,10 +2780,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.819221"
+  "atualizado_em": "2026-12-07T20:35:17.878108"
  },
  {
-  "id": 200,
+  "id": 204,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/6789357704",
   "url": "https://www.ifood.com.br/delivery/sao-paulo-sp/losteria-do-piero-jardim-paulista/ba2c1edd-3e99-403b-87ee-a427ed52c162?utm_medium=share",
@@ -2241,10 +2791,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.819490"
+  "atualizado_em": "2026-12-07T20:35:17.878316"
  },
  {
-  "id": 201,
+  "id": 205,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/7004330307",
   "url": "https://www.ifood.com.br/delivery/sao-paulo-sp/astor---vila-madalena-vila-madalena/979d73aa-2b33-4925-b7c9-0f8480260ecd",
@@ -2252,10 +2802,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.819779"
+  "atualizado_em": "2026-12-07T20:35:17.878529"
  },
  {
-  "id": 202,
+  "id": 206,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/7234959580",
   "url": "https://www.restaurantemaraja.com/menu",
@@ -2263,10 +2813,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.820063"
+  "atualizado_em": "2026-12-07T20:35:17.878747"
  },
  {
-  "id": 203,
+  "id": 207,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/7234959580",
   "url": "https://www.restaurantemaraja.com/menu-do-dia",
@@ -2274,10 +2824,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.820346"
+  "atualizado_em": "2026-12-07T20:35:17.878959"
  },
  {
-  "id": 204,
+  "id": 208,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/7569552171",
   "url": "https://livemenu.app/menu/62601dabe5d0390011da99fe",
@@ -2285,10 +2835,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.820629"
+  "atualizado_em": "2026-12-07T20:35:17.879166"
  },
  {
-  "id": 205,
+  "id": 209,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/7619829384",
   "url": "http://nouzin.com.br",
@@ -2296,10 +2846,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.820906"
+  "atualizado_em": "2026-12-07T20:35:17.879374"
  },
  {
-  "id": 206,
+  "id": 210,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/7619829384",
   "url": "https://nou.com.br/menu",
@@ -2307,10 +2857,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.821215"
+  "atualizado_em": "2026-12-07T20:35:17.879579"
  },
  {
-  "id": 207,
+  "id": 211,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/7850807416",
   "url": "http://www.karaokekampai.com.br/pdf/cardapio.pdf",
@@ -2318,10 +2868,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.821506"
+  "atualizado_em": "2026-12-07T20:35:17.879798"
  },
  {
-  "id": 208,
+  "id": 212,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/8098031826",
   "url": "https://www.vicolonostro.com.br/cardapio-restautante-en/",
@@ -2329,10 +2879,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.821809"
+  "atualizado_em": "2026-12-07T20:35:17.880007"
  },
  {
-  "id": 209,
+  "id": 213,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/8098031826",
   "url": "https://www.vicolonostro.com.br/cardapio-restautante-pt/",
@@ -2340,10 +2890,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.822093"
+  "atualizado_em": "2026-12-07T20:35:17.880217"
  },
  {
-  "id": 210,
+  "id": 214,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/8098031826",
   "url": "https://www.vicolonostro.com.br/carta-de-vinhos/",
@@ -2351,10 +2901,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.822381"
+  "atualizado_em": "2026-12-07T20:35:17.880424"
  },
  {
-  "id": 211,
+  "id": 215,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/8425982197",
   "url": "https://pedido.brendi.com.br/la-fortunata-pizzaria-vila-da-saude",
@@ -2362,10 +2912,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.822698"
+  "atualizado_em": "2026-12-07T20:35:17.880630"
  },
  {
-  "id": 212,
+  "id": 216,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/865280465",
   "url": "https://www.mcdonalds.com.br/cardapio",
@@ -2373,10 +2923,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.822994"
+  "atualizado_em": "2026-12-07T20:35:17.880850"
  },
  {
-  "id": 213,
+  "id": 217,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/8825298645",
   "url": "https://mais1cafe.com.br/cardapio-mais1/",
@@ -2384,10 +2934,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.823281"
+  "atualizado_em": "2026-12-07T20:35:17.881059"
  },
  {
-  "id": 214,
+  "id": 218,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/8825298645",
   "url": "https://mais1cafe.com.br/cardapio/",
@@ -2395,10 +2945,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.823555"
+  "atualizado_em": "2026-12-07T20:35:17.881266"
  },
  {
-  "id": 215,
+  "id": 219,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/8825298645",
   "url": "https://mais1cafe.com.br/cardapio/#quentes",
@@ -2406,10 +2956,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.823866"
+  "atualizado_em": "2026-12-07T20:35:17.881476"
  },
  {
-  "id": 216,
+  "id": 220,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/9923104917",
   "url": "https://oliviobar.com.br/cardapios/Menu_Bebidas.jpg",
@@ -2417,10 +2967,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.824149"
+  "atualizado_em": "2026-12-07T20:35:17.881695"
  },
  {
-  "id": 217,
+  "id": 221,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/9923104917",
   "url": "https://oliviobar.com.br/cardapios/Menu_Comidas.jpg",
@@ -2428,10 +2978,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.824424"
+  "atualizado_em": "2026-12-07T20:35:17.881905"
  },
  {
-  "id": 218,
+  "id": 222,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/9923104917",
   "url": "https://www.oliviobar.com.br/cardapios/Eventos/Eventos_Olivio_1.jpg",
@@ -2439,10 +2989,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.824714"
+  "atualizado_em": "2026-12-07T20:35:17.882115"
  },
  {
-  "id": 219,
+  "id": 223,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/9946480566",
   "url": "https://www.pizzariamoraes.com.br/cardapio",
@@ -2450,10 +3000,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.824993"
+  "atualizado_em": "2026-12-07T20:35:17.882321"
  },
  {
-  "id": 220,
+  "id": 224,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/9946480566",
   "url": "https://www.pizzariamoraes.com.br/cardapio-completo.html#pizzas",
@@ -2461,10 +3011,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.825308"
+  "atualizado_em": "2026-12-07T20:35:17.882534"
  },
  {
-  "id": 221,
+  "id": 225,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/9946480566",
   "url": "https://www.pizzariamoraes.com.br/cardapio-completo.html#saladas-massas-porcoes",
@@ -2472,10 +3022,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.825597"
+  "atualizado_em": "2026-12-07T20:35:17.882776"
  },
  {
-  "id": 222,
+  "id": 226,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1058336450",
   "url": "https://degaspompeia.com.br/cardapio.pdf",
@@ -2483,10 +3033,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.825894"
+  "atualizado_em": "2026-12-07T20:35:17.882990"
  },
  {
-  "id": 223,
+  "id": 227,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1058336450",
   "url": "https://www.ifood.com.br/delivery/sao-paulo-sp/degas-pompeia-pompeia/54ccc8f7-c699-4bcd-adf4-f3f66888a23f",
@@ -2494,10 +3044,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.826167"
+  "atualizado_em": "2026-12-07T20:35:17.883202"
  },
  {
-  "id": 224,
+  "id": 228,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1062175770",
   "url": "https://pastificioprimo.com.br/cardapio/",
@@ -2505,10 +3055,10 @@
   "origem": "jsonld",
   "itens": [],
   "status": "confirmado",
-  "atualizado_em": "2026-11-30T20:15:09.826435"
+  "atualizado_em": "2026-12-07T20:35:17.883409"
  },
  {
-  "id": 225,
+  "id": 229,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1062175770",
   "url": "https://www.ifood.com.br/delivery/sorocaba-sp/pastificio-primo---massas-artesanais-recheadas-e-parmegianas-vila-independencia/1fbfb27f-b1ab-416f-9838-ad55f4137298?utm_source=site&utm_medium=referral&utm_campaign=pastificioprimo",
@@ -2516,10 +3066,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.826732"
+  "atualizado_em": "2026-12-07T20:35:17.883619"
  },
  {
-  "id": 226,
+  "id": 230,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1062175770",
   "url": "https://www.pastificioprimo.com.br/cardapio/",
@@ -2527,10 +3077,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.827014"
+  "atualizado_em": "2026-12-07T20:35:17.883840"
  },
  {
-  "id": 227,
+  "id": 231,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1084458726",
   "url": "https://halim.com.br/cardapio/",
@@ -2538,10 +3088,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.827287"
+  "atualizado_em": "2026-12-07T20:35:17.884047"
  },
  {
-  "id": 228,
+  "id": 232,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1086107387",
   "url": "https://www.jeronimoburger.com.br/cardapio",
@@ -2549,10 +3099,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.827556"
+  "atualizado_em": "2026-12-07T20:35:17.884252"
  },
  {
-  "id": 229,
+  "id": 233,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1087736689",
   "url": "https://www.ifood.com.br/delivery/sao-paulo-sp/ponto-chic---perdizes-barra-funda/",
@@ -2560,10 +3110,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.827845"
+  "atualizado_em": "2026-12-07T20:35:17.884456"
  },
  {
-  "id": 230,
+  "id": 234,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1087736689",
   "url": "https://www.pontochicperdizes.com.br/_files/ugd/0b1a69_79e33fa0d3304cfdab9211d08bdab9cb.pdf",
@@ -2571,10 +3121,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.828129"
+  "atualizado_em": "2026-12-07T20:35:17.884661"
  },
  {
-  "id": 231,
+  "id": 235,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1087736689",
   "url": "https://www.pontochicperdizes.com.br/_files/ugd/0b1a69_e750040d11044fc0a3e06fcb7cdd7799.pdf",
@@ -2582,10 +3132,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.828405"
+  "atualizado_em": "2026-12-07T20:35:17.884880"
  },
  {
-  "id": 232,
+  "id": 236,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1096850477",
   "url": "https://www.spoleto.com.br/tabs/cardapio",
@@ -2593,10 +3143,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.828694"
+  "atualizado_em": "2026-12-07T20:35:17.885087"
  },
  {
-  "id": 233,
+  "id": 237,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1104123599",
   "url": "https://www.outback.com.br/menu-de-almoco",
@@ -2604,10 +3154,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.828983"
+  "atualizado_em": "2026-12-07T20:35:17.885294"
  },
  {
-  "id": 234,
+  "id": 238,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1104123599",
   "url": "https://www.outback.com.br/nossosprodutos/menu-principal",
@@ -2615,10 +3165,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.829286"
+  "atualizado_em": "2026-12-07T20:35:17.885502"
  },
  {
-  "id": 235,
+  "id": 239,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1148905649",
   "url": "https://www.dguests.com.br/cardapio/doryosushi",
@@ -2626,10 +3176,10 @@
   "origem": "jsonld",
   "itens": [],
   "status": "confirmado",
-  "atualizado_em": "2026-11-30T20:15:09.829568"
+  "atualizado_em": "2026-12-07T20:35:17.885719"
  },
  {
-  "id": 236,
+  "id": 240,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1171316458",
   "url": "https://drive.google.com/file/d/1s7GHW2xdsauEU55oIFPCojKY-nSrrKTB/view?usp=drivesdk",
@@ -2637,10 +3187,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.829878"
+  "atualizado_em": "2026-12-07T20:35:17.885930"
  },
  {
-  "id": 237,
+  "id": 241,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1171316459",
   "url": "https://deliveryapp.neemo.com.br/franquia/speranza",
@@ -2648,10 +3198,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.830166"
+  "atualizado_em": "2026-12-07T20:35:17.886139"
  },
  {
-  "id": 238,
+  "id": 242,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1171316459",
   "url": "https://l.odionisio.com/pizzaria-speranzaa",
@@ -2659,10 +3209,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.830447"
+  "atualizado_em": "2026-12-07T20:35:17.886348"
  },
  {
-  "id": 239,
+  "id": 243,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1180734344",
   "url": "https://livemenu.app/menu/64c8066fdf8c3700552da34b",
@@ -2670,10 +3220,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.830745"
+  "atualizado_em": "2026-12-07T20:35:17.886556"
  },
  {
-  "id": 240,
+  "id": 244,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1187642396",
   "url": "https://flyingsushi.com.br/cardapio-2",
@@ -2681,10 +3231,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.831039"
+  "atualizado_em": "2026-12-07T20:35:17.886773"
  },
  {
-  "id": 241,
+  "id": 245,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1187642396",
   "url": "https://flyingsushi.com.br/cardapio-2/",
@@ -2692,10 +3242,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.831322"
+  "atualizado_em": "2026-12-07T20:35:17.886982"
  },
  {
-  "id": 242,
+  "id": 246,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1214538180",
   "url": "https://thecoffee.jp/shortcut/brasil/sao-paulo/the-coffee-faria-lima/menu",
@@ -2703,10 +3253,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.831592"
+  "atualizado_em": "2026-12-07T20:35:17.887189"
  },
  {
-  "id": 243,
+  "id": 247,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1214538180",
   "url": "https://thecoffee.jp/shortcut/brasil/sao-paulo/the-coffee-moema/menu",
@@ -2714,10 +3264,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.831888"
+  "atualizado_em": "2026-12-07T20:35:17.887399"
  },
  {
-  "id": 244,
+  "id": 248,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1214538180",
   "url": "https://thecoffee.jp/shortcut/brasil/sao-paulo/the-coffee-pinheiros/menu",
@@ -2725,10 +3275,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.832178"
+  "atualizado_em": "2026-12-07T20:35:17.887604"
  },
  {
-  "id": 245,
+  "id": 249,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1217908989",
   "url": "https://lellis.com.br/cardapio-cwb-jun-2026/",
@@ -2736,10 +3286,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.832459"
+  "atualizado_em": "2026-12-07T20:35:17.887831"
  },
  {
-  "id": 246,
+  "id": 250,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1217908989",
   "url": "https://www.lellis.com.br/cardapio-sp-jun-2026/",
@@ -2747,10 +3297,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.832751"
+  "atualizado_em": "2026-12-07T20:35:17.888042"
  },
  {
-  "id": 247,
+  "id": 251,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1217908989",
   "url": "https://www.lellis.com.br/cardapios/",
@@ -2758,10 +3308,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.833037"
+  "atualizado_em": "2026-12-07T20:35:17.888252"
  },
  {
-  "id": 248,
+  "id": 252,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1218157405",
   "url": "https://www.starbucks.com.br/cardapio/",
@@ -2769,10 +3319,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.833340"
+  "atualizado_em": "2026-12-07T20:35:17.888465"
  },
  {
-  "id": 249,
+  "id": 253,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1219671767",
   "url": "https://wecoffee.com.br/cardapio-digital",
@@ -2780,10 +3330,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.833635"
+  "atualizado_em": "2026-12-07T20:35:17.888673"
  },
  {
-  "id": 250,
+  "id": 254,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1219671767",
   "url": "https://wecoffee.com.br/cardapio-digital/analia-franco/",
@@ -2791,10 +3341,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.833925"
+  "atualizado_em": "2026-12-07T20:35:17.888893"
  },
  {
-  "id": 251,
+  "id": 255,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1219671767",
   "url": "https://wecoffee.com.br/cardapio-digital/liberdade/",
@@ -2802,10 +3352,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.834198"
+  "atualizado_em": "2026-12-07T20:35:17.889102"
  },
  {
-  "id": 252,
+  "id": 256,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1221374247",
   "url": "https://www.pizzariacasella.com.br/menu",
@@ -2813,10 +3363,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.834482"
+  "atualizado_em": "2026-12-07T20:35:17.889310"
  },
  {
-  "id": 253,
+  "id": 257,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1225208591",
   "url": "https://www.thegoodcopdonut.com/_files/ugd/8afe4e_72dbc9c22124471c99eec5018b0d458e.pdf",
@@ -2824,10 +3374,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.834778"
+  "atualizado_em": "2026-12-07T20:35:17.889518"
  },
  {
-  "id": 254,
+  "id": 258,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1225726934",
   "url": "https://www.sushimarvegano.com.br/cardapio",
@@ -2835,10 +3385,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.835055"
+  "atualizado_em": "2026-12-07T20:35:17.889744"
  },
  {
-  "id": 255,
+  "id": 259,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1228465378",
   "url": "https://pateo-sp.leadsfood.app/menu",
@@ -2846,10 +3396,10 @@
   "origem": "jsonld",
   "itens": [],
   "status": "confirmado",
-  "atualizado_em": "2026-11-30T20:15:09.835326"
+  "atualizado_em": "2026-12-07T20:35:17.889957"
  },
  {
-  "id": 256,
+  "id": 260,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1228465378",
   "url": "https://www.ifood.com.br/delivery/sao-paulo-sp/pateo-sabor-paulista-jardim-paulista/cca77075-ab44-458e-8ef3-7511c1240a63",
@@ -2857,10 +3407,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.835624"
+  "atualizado_em": "2026-12-07T20:35:17.890164"
  },
  {
-  "id": 257,
+  "id": 261,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1229455890",
   "url": "https://margherita.com.br/cardapio/",
@@ -2868,10 +3418,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.835914"
+  "atualizado_em": "2026-12-07T20:35:17.890371"
  },
  {
-  "id": 258,
+  "id": 262,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1229455890",
   "url": "https://margheritadelivery.wabiz.delivery/",
@@ -2879,10 +3429,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.836188"
+  "atualizado_em": "2026-12-07T20:35:17.890580"
  },
  {
-  "id": 259,
+  "id": 263,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1271254778",
   "url": "https://www.ifood.com.br/delivery/sao-paulo-sp/a-casa-do-porco-republica/f34186af-ac6b-44a7-8319-d53aab067372",
@@ -2890,10 +3440,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.836458"
+  "atualizado_em": "2026-12-07T20:35:17.890807"
  },
  {
-  "id": 260,
+  "id": 264,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1271254778",
   "url": "https://www.qrmenu.net.br/casadoporco/",
@@ -2901,10 +3451,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.836747"
+  "atualizado_em": "2026-12-07T20:35:17.891020"
  },
  {
-  "id": 261,
+  "id": 265,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1327957623",
   "url": "https://www.ifood.com.br/delivery/sao-paulo-sp/happyauer---salgados-e-doces-vila-leopoldina/7e873e4d-b940-4727-8fae-16b83eb0b7c0",
@@ -2912,10 +3462,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.837053"
+  "atualizado_em": "2026-12-07T20:35:17.891233"
  },
  {
-  "id": 262,
+  "id": 266,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1353488907",
   "url": "https://www.ifood.com.br/delivery/sao-paulo-sp/hospedaria----itaim-vila-nova-conceicao/96b9be2d-3f5b-47c3-99a5-aa31bd313626?prato=38560543",
@@ -2923,10 +3473,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.837347"
+  "atualizado_em": "2026-12-07T20:35:17.891440"
  },
  {
-  "id": 263,
+  "id": 267,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1353488907",
   "url": "https://www.ifood.com.br/delivery/sao-paulo-sp/hospedaria-mooca/6090cef5-9156-4897-8c06-b3239d0bdc31?utm_medium=share",
@@ -2934,10 +3484,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.837662"
+  "atualizado_em": "2026-12-07T20:35:17.891648"
  },
  {
-  "id": 264,
+  "id": 268,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1376188419",
   "url": "https://menu.getinapp.com.br/store/VPzz2DPQ/1",
@@ -2945,10 +3495,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.837952"
+  "atualizado_em": "2026-12-07T20:35:17.891869"
  },
  {
-  "id": 265,
+  "id": 269,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1421737373",
   "url": "https://phdrone.com.br/wp-content/uploads/2026/09/aa43ae27-0144-4443-a804-cbf2da55047f.pdf",
@@ -2956,10 +3506,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.838226"
+  "atualizado_em": "2026-12-07T20:35:17.892077"
  },
  {
-  "id": 266,
+  "id": 270,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1421737373",
   "url": "https://www.ifood.com.br/delivery/sao-paulo-sp/good-market--burgers--sandwiches-jardins/c4bb7386-d704-4e0d-826b-820137d78eca",
@@ -2967,10 +3517,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.838499"
+  "atualizado_em": "2026-12-07T20:35:17.892284"
  },
  {
-  "id": 267,
+  "id": 271,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1421737373",
   "url": "https://www.ifood.com.br/delivery/sao-paulo-sp/good-market--pizzas--pasta-jardins/234c7dfa-c3c5-4c8a-9708-45566e093f56",
@@ -2978,10 +3528,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.838788"
+  "atualizado_em": "2026-12-07T20:35:17.892491"
  },
  {
-  "id": 268,
+  "id": 272,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1442932704",
   "url": "https://achapa.com.br/cardapio/",
@@ -2989,10 +3539,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.839067"
+  "atualizado_em": "2026-12-07T20:35:17.892707"
  },
  {
-  "id": 269,
+  "id": 273,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1442932704",
   "url": "https://achapa.ifood.com.br/?gclid=CJOWjZvY1NQCFQsGkQodsb0I9A",
@@ -3000,10 +3550,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.839351"
+  "atualizado_em": "2026-12-07T20:35:17.892920"
  },
  {
-  "id": 270,
+  "id": 274,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1442932704",
   "url": "https://livemenu.app/menu/629e4334ca923600110830fd",
@@ -3011,10 +3561,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.839643"
+  "atualizado_em": "2026-12-07T20:35:17.893127"
  },
  {
-  "id": 312,
+  "id": 275,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1557419754",
   "url": "https://www.exploretock.com/oizumi-sushi/",
@@ -3022,10 +3572,10 @@
   "origem": "osm_tag",
   "itens": [],
   "status": "confirmado",
-  "atualizado_em": "2026-11-30T20:37:47.365657"
+  "atualizado_em": "2026-12-07T20:35:17.893333"
  },
  {
-  "id": 271,
+  "id": 276,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/222065667",
   "url": "https://pracasaolourenco.com.br/menu-bar/",
@@ -3033,10 +3583,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.839927"
+  "atualizado_em": "2026-12-07T20:35:17.893541"
  },
  {
-  "id": 272,
+  "id": 277,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/242397151",
   "url": "http://www.restaurantespot.com.br/cardapio/#entradas",
@@ -3044,10 +3594,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.840198"
+  "atualizado_em": "2026-12-07T20:35:17.893759"
  },
  {
-  "id": 273,
+  "id": 278,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/242397151",
   "url": "http://www.restaurantespot.com.br/cardapio/#especiais",
@@ -3055,10 +3605,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.840468"
+  "atualizado_em": "2026-12-07T20:35:17.893967"
  },
  {
-  "id": 274,
+  "id": 279,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/242397151",
   "url": "http://www.restaurantespot.com.br/cardapio/#saladas",
@@ -3066,10 +3616,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.840773"
+  "atualizado_em": "2026-12-07T20:35:17.894173"
  },
  {
-  "id": 275,
+  "id": 280,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/304375141",
   "url": "https://www.dguests.com/cardapio/saobentoitaim",
@@ -3077,10 +3627,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.841071"
+  "atualizado_em": "2026-12-07T20:35:17.894378"
  },
  {
-  "id": 276,
+  "id": 281,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/304375141",
   "url": "https://www.dguests.com/cardapio/saobentosantoandre",
@@ -3088,10 +3638,10 @@
   "origem": "jsonld",
   "itens": [],
   "status": "confirmado",
-  "atualizado_em": "2026-11-30T20:15:09.841361"
+  "atualizado_em": "2026-12-07T20:35:17.894584"
  },
  {
-  "id": 277,
+  "id": 282,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/304375141",
   "url": "https://www.dguests.com/cardapio/saobentovilamadalena",
@@ -3099,10 +3649,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.841656"
+  "atualizado_em": "2026-12-07T20:35:17.894805"
  },
  {
-  "id": 278,
+  "id": 283,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/380629725",
   "url": "http://nouzin.com.br",
@@ -3110,10 +3660,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.841939"
+  "atualizado_em": "2026-12-07T20:35:17.895013"
  },
  {
-  "id": 279,
+  "id": 284,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/380629725",
   "url": "https://nou.com.br/menu",
@@ -3121,10 +3671,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.842217"
+  "atualizado_em": "2026-12-07T20:35:17.895219"
  },
  {
-  "id": 280,
+  "id": 285,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/414738188",
   "url": "https://restaurantemaracuja.com.br/Menu/cardapionovo.pdf",
@@ -3132,10 +3682,10 @@
   "origem": "jsonld",
   "itens": [],
   "status": "confirmado",
-  "atualizado_em": "2026-11-30T20:15:09.842505"
+  "atualizado_em": "2026-12-07T20:35:17.895424"
  },
  {
-  "id": 281,
+  "id": 286,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/416295991",
   "url": "https://www.bigkahunaburger.com.br/menu/cardapiobaconday.pdf",
@@ -3143,10 +3693,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.842812"
+  "atualizado_em": "2026-12-07T20:35:17.895628"
  },
  {
-  "id": 282,
+  "id": 287,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/416295991",
   "url": "https://www.ifood.com.br/delivery/sao-paulo-sp/big-kahuna-burger-jardim-paulista/6bddae64-a73d-4b99-bd63-98218f9423d8",
@@ -3154,10 +3704,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.843094"
+  "atualizado_em": "2026-12-07T20:35:17.895847"
  },
  {
-  "id": 283,
+  "id": 288,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/421150784",
   "url": "https://m.odionisio.com/solar-da-republica",
@@ -3165,10 +3715,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.843362"
+  "atualizado_em": "2026-12-07T20:35:17.896057"
  },
  {
-  "id": 311,
+  "id": 289,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/421541761",
   "url": "https://labraciera.com.br/cardapio/completo",
@@ -3176,10 +3726,10 @@
   "origem": "osm_tag",
   "itens": [],
   "status": "confirmado",
-  "atualizado_em": "2026-11-30T20:37:47.351985"
+  "atualizado_em": "2026-12-07T20:35:17.896262"
  },
  {
-  "id": 284,
+  "id": 290,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/427410157",
   "url": "https://acasamadal.saipos.com/home",
@@ -3187,10 +3737,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.843649"
+  "atualizado_em": "2026-12-07T20:35:17.896469"
  },
  {
-  "id": 285,
+  "id": 291,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/427410157",
   "url": "https://cardapioacasamadal.saipos.com/a-casa-madal/table/drrmxpm",
@@ -3198,10 +3748,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.843939"
+  "atualizado_em": "2026-12-07T20:35:17.896672"
  },
  {
-  "id": 286,
+  "id": 292,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/440962614",
   "url": "https://chefbenon.com.br/Cardapio%20novo%20(1).pdf",
@@ -3209,10 +3759,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.844212"
+  "atualizado_em": "2026-12-07T20:35:17.896888"
  },
  {
-  "id": 287,
+  "id": 293,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/458971453",
   "url": "https://www.rascal.com.br/restaurante/cardapio-e-bebidas-rascal-guarulhos/",
@@ -3220,10 +3770,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.844483"
+  "atualizado_em": "2026-12-07T20:35:17.897094"
  },
  {
-  "id": 288,
+  "id": 294,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/458971453",
   "url": "https://www.rascal.com.br/restaurante/cardapio-e-bebidas-rascal-rio-de-janeiro/",
@@ -3231,10 +3781,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.844793"
+  "atualizado_em": "2026-12-07T20:35:17.897300"
  },
  {
-  "id": 289,
+  "id": 295,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/458971453",
   "url": "https://www.rascal.com.br/restaurante/cardapio-e-bebidas-rascal-sao-paulo/",
@@ -3242,10 +3792,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.845090"
+  "atualizado_em": "2026-12-07T20:35:17.897507"
  },
  {
-  "id": 290,
+  "id": 296,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/520830534",
   "url": "https://www.mcdonalds.com.br/cardapio",
@@ -3253,21 +3803,21 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.845383"
+  "atualizado_em": "2026-12-07T20:35:17.897724"
  },
  {
-  "id": 291,
+  "id": 297,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/521407735",
   "url": "https://koi.com.br/cardapio-koi/",
   "plataforma": "proprio",
-  "origem": "link_site",
+  "origem": "jsonld",
   "itens": [],
-  "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.845674"
+  "status": "confirmado",
+  "atualizado_em": "2026-12-07T21:06:05.535207"
  },
  {
-  "id": 292,
+  "id": 298,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/521407735",
   "url": "https://loja.neemo.com.br/koirestaurante",
@@ -3275,10 +3825,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.845956"
+  "atualizado_em": "2026-12-07T20:35:17.898140"
  },
  {
-  "id": 293,
+  "id": 299,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/553187300",
   "url": "https://app.orbitaa.com.br/menu/sisenor",
@@ -3286,10 +3836,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.846237"
+  "atualizado_em": "2026-12-07T20:35:17.898355"
  },
  {
-  "id": 294,
+  "id": 300,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/619055861",
   "url": "https://www.mcdonalds.com.br/cardapio",
@@ -3297,10 +3847,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.846513"
+  "atualizado_em": "2026-12-07T20:35:17.898562"
  },
  {
-  "id": 295,
+  "id": 301,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/621005163",
   "url": "https://mocoto.com.br/menu-vcl/",
@@ -3308,10 +3858,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.846805"
+  "atualizado_em": "2026-12-07T20:35:17.898778"
  },
  {
-  "id": 296,
+  "id": 302,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/621005163",
   "url": "https://mocoto.com.br/menu-vmd/",
@@ -3319,10 +3869,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.847078"
+  "atualizado_em": "2026-12-07T20:35:17.898987"
  },
  {
-  "id": 297,
+  "id": 303,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/621005163",
   "url": "https://mocoto.com.br/menu-vmden/",
@@ -3330,10 +3880,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.847346"
+  "atualizado_em": "2026-12-07T20:35:17.899192"
  },
  {
-  "id": 298,
+  "id": 304,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/685336152",
   "url": "https://menu.getin.app/pt-br/qDk75N14/menus/d1VWG76v",
@@ -3341,10 +3891,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.847636"
+  "atualizado_em": "2026-12-07T20:35:17.899414"
  },
  {
-  "id": 299,
+  "id": 305,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/685336152",
   "url": "https://menu.getinapp.com.br/pt-br/qDk75N14",
@@ -3352,10 +3902,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.847920"
+  "atualizado_em": "2026-12-07T20:35:17.899622"
  },
  {
-  "id": 300,
+  "id": 306,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/685336152",
   "url": "https://ruella.com.br/menu-ruella/",
@@ -3363,10 +3913,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.848193"
+  "atualizado_em": "2026-12-07T20:35:17.899845"
  },
  {
-  "id": 301,
+  "id": 307,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/696032967",
   "url": "https://www.ifood.com.br/delivery/sao-paulo-sp/tembui-restaurante-pinheiros/ed774e0b-4223-4ce7-a948-e1d64fd33098",
@@ -3374,10 +3924,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.848459"
+  "atualizado_em": "2026-12-07T20:35:17.900054"
  },
  {
-  "id": 302,
+  "id": 308,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/714052636",
   "url": "https://pizzariadodudu.com.br/menu/",
@@ -3385,10 +3935,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.848756"
+  "atualizado_em": "2026-12-07T20:35:17.900261"
  },
  {
-  "id": 303,
+  "id": 309,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/714052636",
   "url": "https://pizzariadodudu.wabiz.delivery/",
@@ -3396,10 +3946,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.849049"
+  "atualizado_em": "2026-12-07T20:35:17.900473"
  },
  {
-  "id": 304,
+  "id": 310,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/714078089",
   "url": "https://jardineiragrill.com.br/buffet/",
@@ -3407,10 +3957,43 @@
   "origem": "jsonld",
   "itens": [],
   "status": "confirmado",
-  "atualizado_em": "2026-11-30T20:15:09.849338"
+  "atualizado_em": "2026-12-07T20:35:17.900678"
  },
  {
-  "id": 305,
+  "id": 366,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "way/717697023",
+  "url": "https://www.euamomundoanimal.com.br/cardapios/Bebidas+/12",
+  "plataforma": "proprio",
+  "origem": "link_site",
+  "itens": [],
+  "status": "provavel",
+  "atualizado_em": "2026-12-07T21:06:05.558477"
+ },
+ {
+  "id": 367,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "way/717697023",
+  "url": "https://www.euamomundoanimal.com.br/cardapios/Massas/21",
+  "plataforma": "proprio",
+  "origem": "link_site",
+  "itens": [],
+  "status": "provavel",
+  "atualizado_em": "2026-12-07T21:06:05.558656"
+ },
+ {
+  "id": 365,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "way/717697023",
+  "url": "https://www.euamomundoanimal.com.br/cardapios/Rodizio+de+Pizzas/20",
+  "plataforma": "proprio",
+  "origem": "link_site",
+  "itens": [],
+  "status": "provavel",
+  "atualizado_em": "2026-12-07T21:06:05.558245"
+ },
+ {
+  "id": 311,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/732230696",
   "url": "https://www.ifood.com.br/delivery/sao-paulo-sp/torta-no-quintal-vila-nova-conceicao/351bb612-58dc-45df-9ddd-fe84fd846cf1",
@@ -3418,10 +4001,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.849639"
+  "atualizado_em": "2026-12-07T20:35:17.900898"
  },
  {
-  "id": 306,
+  "id": 312,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/998395941",
   "url": "https://www.rinconcitoperuano.com.br/files/menu-rinconcito-peruano.pdf",
@@ -3429,10 +4012,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.849941"
+  "atualizado_em": "2026-12-07T20:35:17.901107"
  },
  {
-  "id": 307,
+  "id": 313,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/998395941",
   "url": "https://www.rinconcitoperuano.com.br/menu-restaurante/17/pr",
@@ -3440,10 +4023,10 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.850222"
+  "atualizado_em": "2026-12-07T20:35:17.901313"
  },
  {
-  "id": 308,
+  "id": 314,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/998395941",
   "url": "https://www.rinconcitoperuano.com.br/menu-restaurante/18/pr",
@@ -3451,6 +4034,6 @@
   "origem": "link_site",
   "itens": [],
   "status": "provavel",
-  "atualizado_em": "2026-11-30T20:15:09.850446"
+  "atualizado_em": "2026-12-07T20:35:17.901479"
  }
 ]
