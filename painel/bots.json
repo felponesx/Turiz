@@ -321,6 +321,24 @@
    ]
   },
   {
+   "id": "descoberta_sites",
+   "entradas": {
+    "etapa": "descoberta"
+   },
+   "nome": "Descoberta de sites",
+   "fonte": "Busca própria, sem chave de API",
+   "grupo": "Enriquecimento",
+   "icone": "globe",
+   "descricao": "Para lugares sem site: testa domínios prováveis pelo nome, visita os que existem (robots.txt respeitado) e só aceita com o nome do lugar E o CEP, telefone ou endereço na página. Extrai telefone, horário, redes e eventos.",
+   "workflow": "omnidata.yml",
+   "agenda": "diário",
+   "requer": [],
+   "saidas": [
+    "data/omnidata/sites_descobertos.json",
+    "data/omnidata/observacoes.json.gz"
+   ]
+  },
+  {
    "id": "social",
    "entradas": {
     "etapa": "social"

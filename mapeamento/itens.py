@@ -66,6 +66,9 @@ def contexto(dados: str) -> dict:
     enr = (omni.ler(dados, "enriquecimento.json", {}) or {}).get("sites", {})
     c["site_oficial"] = {r for r, v in enr.items() if v.get("status") == "oficial"}
     c["site_com_dados"] = {r for r, v in enr.items() if v.get("campos")}
+    desc = (omni.ler(dados, "sites_descobertos.json", {}) or {}).get("lugares", {})
+    c["site_descoberto"] = {r for r, v in desc.items() if v.get("status") in ("oficial", "rede")}
+    c["contato_descoberto"] = {r for r, v in desc.items() if v.get("status") == "oficial" and (v.get("campos") or {}).get("telefone")}
     soc = omni.ler(dados, "social.json", {}) or {}
     c["com_perfil"] = {r["ref"] for r in soc.get("referencias", [])}
     c["em_video"] = {x["ref"] for v in soc.get("videos", []) for x in v.get("lugares", [])}
@@ -146,6 +149,9 @@ def itens_por_bot() -> dict:
         "editorial": [Item("mencionado", "Citado por guia ou jornal", "lugares", lambda l, c: _ent(l, c) in c["mencionados"], nota="Só feeds públicos verificados; nada de nota inventada")],
         "enriquecimento": [Item("oficial", "Site oficial verificado", "lugares_com_site", lambda l, c: _ref(l) in c["site_oficial"]),
                            Item("dados", "Com dados extraídos do site oficial", "lugares_com_site", lambda l, c: _ref(l) in c["site_com_dados"])],
+        "descoberta_sites": [Item("achado", "Site oficial achado pela busca própria", "lugares", lambda l, c: _ref(l) in c["site_descoberto"],
+                                  nota="Sem chave de API: domínio pelo nome + prova de local na página"),
+                             Item("telefone", "Telefone tirado do site achado", "lugares", lambda l, c: _ref(l) in c["contato_descoberto"])],
         "social": [Item("perfil", "Com perfil publicado pelo próprio lugar", "lugares", lambda l, c: _ent(l, c) in c["com_perfil"]),
                    Item("video", "Citado em vídeo do YouTube", "lugares", lambda l, c: _ent(l, c) in c["em_video"],
                         nota="Depende da YOUTUBE_API_KEY (API oficial); sem a chave fica em 0")],

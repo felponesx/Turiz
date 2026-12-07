@@ -15,6 +15,15 @@ enriquecimento:
   max_sites_por_execucao: 60
   intervalo_dias: 30       # site sem mudança é revisitado depois disso; com mudança recente, na metade
   pausa_s: 2
+descoberta_sites:         # sites oficiais achados pelo nome (sem chave de API)
+  max_lugares_por_execucao: 1500
+  max_dominios_por_lugar: 24
+  max_visitas_por_lugar: 3
+  max_paginas: 1200        # teto de páginas visitadas por execução
+  trabalhadores: 12        # visitas em paralelo (cada uma num domínio diferente)
+  trabalhadores_dns: 48
+  retentar_dias: 120       # lugar sem site achado: tenta de novo depois disso
+  reverificar_dias: 30     # site oficial achado: confere de novo depois disso
 social:
   max_buscas_youtube: 8    # search.list custa 100 unidades de cota; a cota gratuita diária é 10.000
   max_perfis_instagram: 25   # business_discovery: limite da Meta é 200 chamadas/hora por usuário
@@ -28,7 +37,7 @@ rede:
 monitoramento:             # horas esperadas entre execuções bem-sucedidas de cada bot (alerta se passar do dobro)
   intervalo_horas: {osm: 168, sites: 168, enderecos: 168, imagens: 168, instagram: 168, cardapios: 168, fotos: 168, receita: 744, eventos: 6,
                     revisor: 24, deduplicador: 24, location_check: 24, cobertura: 24, geo_scanner: 24, mapeamento: 24, omnidata: 24,
-                    editorial: 12, enriquecimento: 24, social: 24}
+                    editorial: 12, enriquecimento: 24, social: 24, descoberta_sites: 24}
   falhas_seguidas_alerta: 3
   queda_resultado: 0.3     # captura abaixo de 30% da mediana recente vira alerta
 ia:

@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
     inputs:
       etapa:
-        description: "tudo, motor, editorial, enriquecimento, social ou sondar (confere os feeds candidatos)"
+        description: "tudo, motor, editorial, enriquecimento, descoberta, social ou sondar (confere os feeds candidatos)"
         default: "tudo"
       encadear:
         description: "Sem efeito (o OMNIDATA não encadeia outros bots)"
@@ -49,12 +49,13 @@ jobs:
         env:
           ETAPA: ${{ inputs.etapa || (github.event.schedule == '17 22 * * *' && 'editorial' || 'tudo') }}
         run: |
-          case "$ETAPA" in tudo|motor|editorial|enriquecimento|social|sondar) ;; *) echo "etapa inválida"; exit 2;; esac
+          case "$ETAPA" in tudo|motor|editorial|enriquecimento|descoberta|social|sondar) ;; *) echo "etapa inválida"; exit 2;; esac
           set +e
           falhou=0
           if [ "$ETAPA" = "sondar" ] || { [ "$ETAPA" = "tudo" ] && [ ! -f omnidata/feeds_verificados.yml ]; }; then python -m omnidata.editorial --sondar || falhou=1; fi
           if [ "$ETAPA" = "tudo" ] || [ "$ETAPA" = "editorial" ]; then python -m omnidata.editorial --coletar || falhou=1; fi
           if [ "$ETAPA" = "tudo" ] || [ "$ETAPA" = "enriquecimento" ]; then python -m omnidata.enriquecimento || falhou=1; fi
+          if [ "$ETAPA" = "tudo" ] || [ "$ETAPA" = "descoberta" ]; then python -m omnidata.descoberta_sites || falhou=1; fi
           if [ "$ETAPA" = "tudo" ] || [ "$ETAPA" = "social" ]; then python -m omnidata.social || falhou=1; fi
           if [ "$ETAPA" != "sondar" ]; then python -m omnidata.motor || falhou=1; fi
           exit $falhou

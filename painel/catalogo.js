@@ -148,7 +148,8 @@ window.CATALOGO_BOTS = {
    "funcao": "Pesquisa sites oficiais",
    "estado": "parcial",
    "bot_atual": [
-    "sites"
+    "sites",
+    "descoberta_sites"
    ],
    "tarefa": "encontrar_site",
    "depende": [],
@@ -341,6 +342,7 @@ window.CATALOGO_BOTS = {
     "sites",
     "instagram",
     "enriquecimento",
+    "descoberta_sites",
     "social"
    ],
    "tarefa": "enriquecer",
@@ -372,7 +374,8 @@ window.CATALOGO_BOTS = {
    "estado": "parcial",
    "bot_atual": [
     "osm",
-    "enriquecimento"
+    "enriquecimento",
+    "descoberta_sites"
    ],
    "tarefa": "enriquecer",
    "depende": [],

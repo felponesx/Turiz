@@ -75,6 +75,17 @@ fontes:
     bot: enriquecimento
     bots_extras: [sites, cardapios, imagens, instagram]
     confiabilidade: 0.9
+  - id: descoberta_sites
+    nome: Descoberta própria de sites oficiais (sem chave)
+    categoria: site_oficial
+    tipo: coleta_propria
+    url: ""
+    metodo: domínios prováveis gerados pelo nome + DNS + visita à página (robots.txt respeitado); só aceita com o nome do lugar E uma prova de local (CEP, telefone, rua e número ou coordenada)
+    termos: Só páginas públicas dos próprios estabelecimentos; no máximo 3 domínios visitados por lugar; nada atrás de login.
+    frequencia_horas: 24
+    autorizacao: nao_requer
+    bot: descoberta_sites
+    confiabilidade: 0.85
   - id: google_places
     nome: Google Places API
     categoria: cadastral
