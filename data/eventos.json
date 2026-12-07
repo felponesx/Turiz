@@ -2274,7 +2274,7 @@
   "gratuito": false,
   "ingresso_url": "https://www.ticket360.com.br/evento/34442/ingressos-para-foto-em-grupo",
   "nome_norm": "foto em grupo",
-  "status": "agendado",
+  "status": "encerrado",
   "fuso": "",
   "data_incerta": false,
   "preco_max": null,
@@ -2289,7 +2289,7 @@
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-05T20:41:15.956115"
+  "atualizado_em": "2026-12-07T11:14:52.197974"
  },
  {
   "id": 63,
@@ -2312,7 +2312,7 @@
   "gratuito": false,
   "ingresso_url": "https://www.ticket360.com.br/evento/33543/ingressos-para-mauricio-manieri-classics-tour-inesquecivel",
   "nome_norm": "mauricio manieri classics tour inesquecivel",
-  "status": "agendado",
+  "status": "encerrado",
   "fuso": "",
   "data_incerta": false,
   "preco_max": null,
@@ -2327,7 +2327,7 @@
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-05T20:41:18.170350"
+  "atualizado_em": "2026-12-07T11:14:52.197976"
  },
  {
   "id": 64,
@@ -5140,5 +5140,43 @@
    "prioridade": 40
   },
   "atualizado_em": "2026-12-07T08:33:39.909152"
+ },
+ {
+  "id": 138,
+  "fonte": "theatro-municipal",
+  "fonte_id": "51ecb3bb2bb4f6bd2b6e",
+  "titulo": "Noite de Festa",
+  "descricao": "No encerramento da temporada, a Orquestra Sinfônica Municipal se une aos corais Lírico e Paulistano , sob a regência de Roberto Minczuk , em um espetáculo grandioso. O programa abre com a Fantasia Brasileira nº 3 , de Francisco Mignone , que celebra ritmos e melodias da música popular brasileira, com Pablo Rossi ao piano. Segue a monumental Fantasia Coral , de Beethoven , precursora da Nona Sinfonia, reunindo orquestra, coro e solista em uma performance histórica. A contemporânea Frontispício , de Unsuk Chin , traz uma viagem pela história da música em moldes inovadores e envolventes. O espetáculo se encerra com a poderosa cantata A Festa de Belsazar , de William Walton , com o barítono Bongani J Kubheka , prometendo emoção e brilho até o último acorde.",
+  "inicio": "2026-12-18T00:00:00",
+  "fim": null,
+  "local_nome": "Theatro Municipal",
+  "endereco": "Theatro Municipal de São Paulo, Brasil",
+  "lat": null,
+  "lon": null,
+  "url": "https://theatromunicipal.org.br",
+  "lugar_fonte": "",
+  "lugar_fonte_id": "",
+  "categoria": "teatro",
+  "imagem_url": "https://theatromunicipal.org.br/wp-content/uploads/2025/08/LARISSAPAZ-7084-e1755567673937.jpg",
+  "preco_min": null,
+  "gratuito": false,
+  "ingresso_url": "",
+  "nome_norm": "noite de festa",
+  "status": "agendado",
+  "fuso": "",
+  "data_incerta": false,
+  "preco_max": null,
+  "moeda": "",
+  "classificacao_indicativa": "",
+  "acessibilidade": "",
+  "url_oficial": "https://theatromunicipal.org.br",
+  "local_id": 57,
+  "organizador_id": null,
+  "coletado_em": "2026-12-07T11:14:39.164959",
+  "visto_em": "2026-12-07T11:14:39.166350",
+  "extra": {
+   "prioridade": 60
+  },
+  "atualizado_em": "2026-12-07T11:14:39.174244"
  }
 ]
