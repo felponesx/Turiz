@@ -34,3 +34,12 @@
 {"quando": "2026-12-07T01:30:45+00:00", "nivel": "info", "modulo": "editorial", "evento": "sondagem", "veiculo": "Veja São Paulo", "resultado": "ok"}
 {"quando": "2026-12-07T01:30:45+00:00", "nivel": "info", "modulo": "editorial", "evento": "sondagem", "veiculo": "Estadão — São Paulo", "resultado": "ok"}
 {"quando": "2026-12-07T01:30:45+00:00", "nivel": "info", "modulo": "editorial", "evento": "sondagem", "veiculo": "CNN Brasil", "resultado": "bloqueado: proibido pelo robots.txt"}
+{"quando": "2026-12-07T01:36:53+00:00", "nivel": "info", "modulo": "enriquecimento", "evento": "execução", "visitados": 33, "oficiais": 18, "nao_confirmados": 10, "agregadores": 16, "bloqueados_robots": 3, "erros": 13, "campos_extraidos": 6, "mudancas": 0}
+{"quando": "2026-12-07T01:36:58+00:00", "nivel": "info", "modulo": "social", "evento": "execução", "links_publicados": 375}
+{"quando": "2026-12-07T01:37:05+00:00", "nivel": "info", "modulo": "motor", "evento": "etapa fontes concluída", "duracao_s": 3.14}
+{"quando": "2026-12-07T01:37:06+00:00", "nivel": "info", "modulo": "motor", "evento": "etapa entidades concluída", "duracao_s": 0.24}
+{"quando": "2026-12-07T01:37:07+00:00", "nivel": "info", "modulo": "motor", "evento": "etapa proveniencia concluída", "duracao_s": 1.03}
+{"quando": "2026-12-07T01:37:07+00:00", "nivel": "info", "modulo": "motor", "evento": "etapa qualidade concluída", "duracao_s": 0.53}
+{"quando": "2026-12-07T01:37:08+00:00", "nivel": "info", "modulo": "motor", "evento": "etapa mudancas concluída", "duracao_s": 0.36}
+{"quando": "2026-12-07T01:37:08+00:00", "nivel": "info", "modulo": "motor", "evento": "etapa monitoramento concluída", "duracao_s": 0.0}
+{"quando": "2026-12-07T01:37:08+00:00", "nivel": "info", "modulo": "motor", "evento": "etapa insights concluída", "duracao_s": 0.02}
