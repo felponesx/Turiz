@@ -427,9 +427,9 @@
   "local_id": 8,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-12-05T20:41:54.100469",
+  "visto_em": "2026-12-07T08:32:16.802033",
   "extra": {},
-  "atualizado_em": "2026-12-05T20:41:54.100687"
+  "atualizado_em": "2026-12-07T08:32:16.802261"
  },
  {
   "id": 13,
@@ -463,9 +463,9 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-12-05T20:41:56.333645",
+  "visto_em": "2026-12-07T08:32:19.124107",
   "extra": {},
-  "atualizado_em": "2026-12-05T20:41:56.333841"
+  "atualizado_em": "2026-12-07T08:32:19.124308"
  },
  {
   "id": 14,
@@ -535,9 +535,9 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-12-05T20:42:00.815701",
+  "visto_em": "2026-12-07T08:32:24.128967",
   "extra": {},
-  "atualizado_em": "2026-12-05T20:42:00.815901"
+  "atualizado_em": "2026-12-07T08:32:24.129183"
  },
  {
   "id": 16,
@@ -571,9 +571,9 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-12-05T20:42:03.023146",
+  "visto_em": "2026-12-07T08:33:04.599520",
   "extra": {},
-  "atualizado_em": "2026-12-05T20:42:03.023356"
+  "atualizado_em": "2026-12-07T08:33:04.599738"
  },
  {
   "id": 17,
@@ -679,9 +679,9 @@
   "local_id": 2,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-12-05T20:41:27.021550",
+  "visto_em": "2026-12-07T08:31:41.230933",
   "extra": {},
-  "atualizado_em": "2026-12-05T20:41:27.021760"
+  "atualizado_em": "2026-12-07T08:31:41.231164"
  },
  {
   "id": 20,
@@ -715,9 +715,9 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-12-05T20:41:47.462967",
+  "visto_em": "2026-12-07T08:31:53.450612",
   "extra": {},
-  "atualizado_em": "2026-12-05T20:41:47.463193"
+  "atualizado_em": "2026-12-07T08:31:53.450834"
  },
  {
   "id": 21,
@@ -751,9 +751,9 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-12-05T20:42:05.195531",
+  "visto_em": "2026-12-07T08:32:26.441969",
   "extra": {},
-  "atualizado_em": "2026-12-05T20:42:05.195732"
+  "atualizado_em": "2026-12-07T08:32:26.442292"
  },
  {
   "id": 22,
@@ -2095,11 +2095,11 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": "2026-11-19T20:46:44.783824",
-  "visto_em": "2026-12-05T20:42:43.532847",
+  "visto_em": "2026-12-07T08:32:02.803570",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-05T20:42:43.533066"
+  "atualizado_em": "2026-12-07T08:32:02.803789"
  },
  {
   "id": 58,
@@ -2361,11 +2361,11 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": "2026-11-21T07:24:09.415626",
-  "visto_em": "2026-12-05T20:41:20.385841",
+  "visto_em": "2026-12-07T08:31:33.508519",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-05T20:41:20.386070"
+  "atualizado_em": "2026-12-07T08:31:33.509336"
  },
  {
   "id": 65,
@@ -2384,7 +2384,7 @@
   "lugar_fonte_id": "",
   "categoria": "shows",
   "imagem_url": "https://images.ticket360.com.br/images.ticket360/eventos/principal/34209-20261123150313.webp",
-  "preco_min": 96.0,
+  "preco_min": 115.2,
   "gratuito": false,
   "ingresso_url": "https://www.ticket360.com.br/evento/34209/ingressos-para-festa-do-branco-com-joelma",
   "nome_norm": "festa do branco com joelma",
@@ -2399,11 +2399,11 @@
   "local_id": 6,
   "organizador_id": null,
   "coletado_em": "2026-11-21T07:24:11.651000",
-  "visto_em": "2026-12-05T20:41:22.601621",
+  "visto_em": "2026-12-07T08:31:36.237687",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-05T20:41:22.601827"
+  "atualizado_em": "2026-12-07T08:31:36.239253"
  },
  {
   "id": 66,
@@ -2437,11 +2437,11 @@
   "local_id": 7,
   "organizador_id": null,
   "coletado_em": "2026-11-21T07:24:13.833835",
-  "visto_em": "2026-12-05T20:41:31.554373",
+  "visto_em": "2026-12-07T08:31:46.366355",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-05T20:41:31.555858"
+  "atualizado_em": "2026-12-07T08:31:46.366588"
  },
  {
   "id": 67,
@@ -2475,11 +2475,11 @@
   "local_id": 5,
   "organizador_id": null,
   "coletado_em": "2026-11-21T07:24:16.016488",
-  "visto_em": "2026-12-05T20:41:33.781331",
+  "visto_em": "2026-12-07T08:31:48.791115",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-05T20:41:33.781534"
+  "atualizado_em": "2026-12-07T08:31:48.791331"
  },
  {
   "id": 68,
@@ -2665,11 +2665,11 @@
   "local_id": 7,
   "organizador_id": null,
   "coletado_em": "2026-11-22T19:50:57.230516",
-  "visto_em": "2026-12-05T20:42:11.774811",
+  "visto_em": "2026-12-07T08:32:33.406289",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-05T20:42:11.775317"
+  "atualizado_em": "2026-12-07T08:32:33.406524"
  },
  {
   "id": 73,
@@ -2703,11 +2703,11 @@
   "local_id": 6,
   "organizador_id": null,
   "coletado_em": "2026-11-22T19:50:59.859246",
-  "visto_em": "2026-12-05T20:41:51.854172",
+  "visto_em": "2026-12-07T08:32:09.794910",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-05T20:41:51.854379"
+  "atualizado_em": "2026-12-07T08:32:09.795124"
  },
  {
   "id": 74,
@@ -2741,11 +2741,11 @@
   "local_id": 9,
   "organizador_id": null,
   "coletado_em": "2026-11-22T19:51:03.568204",
-  "visto_em": "2026-12-05T20:42:13.964231",
+  "visto_em": "2026-12-07T08:32:35.929109",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-05T20:42:13.964446"
+  "atualizado_em": "2026-12-07T08:32:35.929310"
  },
  {
   "id": 75,
@@ -3311,11 +3311,11 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": "2026-11-25T21:50:49.237860",
-  "visto_em": "2026-12-05T20:42:16.161619",
+  "visto_em": "2026-12-07T08:32:38.216661",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-05T20:42:16.161822"
+  "atualizado_em": "2026-12-07T08:32:38.216879"
  },
  {
   "id": 90,
@@ -3501,11 +3501,11 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": "2026-11-27T08:48:26.914372",
-  "visto_em": "2026-12-05T20:42:18.331202",
+  "visto_em": "2026-12-07T08:32:40.500838",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-05T20:42:18.331405"
+  "atualizado_em": "2026-12-07T08:32:40.501050"
  },
  {
   "id": 95,
@@ -3676,7 +3676,7 @@
   "lugar_fonte_id": "",
   "categoria": "shows",
   "imagem_url": "https://images.ticket360.com.br/images.ticket360/eventos/principal/34258-20261029175932.webp",
-  "preco_min": 48.0,
+  "preco_min": 144.0,
   "gratuito": false,
   "ingresso_url": "https://www.ticket360.com.br/evento/34258/ingressos-para-victor-e-leo-turne-essencia",
   "nome_norm": "victor leo turne essencia",
@@ -3691,11 +3691,11 @@
   "local_id": 37,
   "organizador_id": null,
   "coletado_em": "2026-11-28T20:19:15.743031",
-  "visto_em": "2026-12-05T20:42:20.642939",
+  "visto_em": "2026-12-07T08:32:42.956423",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-05T20:42:20.643161"
+  "atualizado_em": "2026-12-07T08:32:42.956946"
  },
  {
   "id": 100,
@@ -3729,11 +3729,11 @@
   "local_id": 5,
   "organizador_id": null,
   "coletado_em": "2026-11-28T20:19:18.130300",
-  "visto_em": "2026-12-05T20:42:22.834327",
+  "visto_em": "2026-12-07T08:32:45.254236",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-05T20:42:22.834534"
+  "atualizado_em": "2026-12-07T08:32:45.254445"
  },
  {
   "id": 101,
@@ -3767,11 +3767,11 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": "2026-11-28T20:19:20.416781",
-  "visto_em": "2026-12-05T20:42:25.051032",
+  "visto_em": "2026-12-07T08:32:47.571816",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-05T20:42:25.051240"
+  "atualizado_em": "2026-12-07T08:32:47.572028"
  },
  {
   "id": 102,
@@ -3805,11 +3805,11 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": "2026-11-28T20:19:22.720017",
-  "visto_em": "2026-12-05T20:42:27.228368",
+  "visto_em": "2026-12-07T08:32:49.879403",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-05T20:42:27.228867"
+  "atualizado_em": "2026-12-07T08:32:49.879633"
  },
  {
   "id": 103,
@@ -3843,11 +3843,11 @@
   "local_id": 38,
   "organizador_id": null,
   "coletado_em": "2026-11-28T20:19:24.988867",
-  "visto_em": "2026-12-05T20:42:29.376995",
+  "visto_em": "2026-12-07T08:32:52.157519",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-05T20:42:29.377223"
+  "atualizado_em": "2026-12-07T08:32:52.157737"
  },
  {
   "id": 104,
@@ -3881,11 +3881,11 @@
   "local_id": 39,
   "organizador_id": null,
   "coletado_em": "2026-11-28T20:19:27.284563",
-  "visto_em": "2026-12-05T20:42:31.513872",
+  "visto_em": "2026-12-07T08:32:54.435458",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-05T20:42:31.514092"
+  "atualizado_em": "2026-12-07T08:32:54.435703"
  },
  {
   "id": 105,
@@ -3903,7 +3903,7 @@
   "lugar_fonte": "",
   "lugar_fonte_id": "",
   "categoria": "festivais",
-  "imagem_url": "https://images.ticket360.com.br/images.ticket360/eventos/principal/32943-20260626130749.webp",
+  "imagem_url": "https://images.ticket360.com.br/images.ticket360/eventos/principal/32943-20261205185818.webp",
   "preco_min": 671.0,
   "gratuito": false,
   "ingresso_url": "https://www.ticket360.com.br/evento/32943/ingressos-para-reveillon-sampa-festival-2027",
@@ -3919,11 +3919,11 @@
   "local_id": 40,
   "organizador_id": null,
   "coletado_em": "2026-11-29T20:41:50.089137",
-  "visto_em": "2026-12-05T20:42:34.786232",
+  "visto_em": "2026-12-07T08:32:57.485964",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-05T20:42:34.786434"
+  "atualizado_em": "2026-12-07T08:32:57.486540"
  },
  {
   "id": 106,
@@ -3957,11 +3957,11 @@
   "local_id": 5,
   "organizador_id": null,
   "coletado_em": "2026-11-29T20:41:52.349660",
-  "visto_em": "2026-12-05T20:42:36.953159",
+  "visto_em": "2026-12-07T08:32:59.816819",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-05T20:42:36.953363"
+  "atualizado_em": "2026-12-07T08:32:59.817028"
  },
  {
   "id": 107,
@@ -3995,11 +3995,11 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": "2026-11-29T20:41:54.528125",
-  "visto_em": "2026-12-05T20:41:49.659492",
+  "visto_em": "2026-12-07T08:32:07.444137",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-05T20:41:49.659695"
+  "atualizado_em": "2026-12-07T08:32:07.444347"
  },
  {
   "id": 108,
@@ -4033,11 +4033,11 @@
   "local_id": 5,
   "organizador_id": null,
   "coletado_em": "2026-11-29T20:41:56.679287",
-  "visto_em": "2026-12-05T20:42:39.158896",
+  "visto_em": "2026-12-07T08:33:02.093184",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-05T20:42:39.159122"
+  "atualizado_em": "2026-12-07T08:33:02.093390"
  },
  {
   "id": 109,
@@ -4299,11 +4299,11 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": "2026-12-02T02:59:10.735344",
-  "visto_em": "2026-12-05T20:42:07.379042",
+  "visto_em": "2026-12-07T08:32:28.749320",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-05T20:42:07.379243"
+  "atualizado_em": "2026-12-07T08:32:28.749546"
  },
  {
   "id": 116,
@@ -4337,11 +4337,11 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": "2026-12-02T02:59:48.782962",
-  "visto_em": "2026-12-05T20:42:41.347208",
+  "visto_em": "2026-12-07T08:33:06.894996",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-05T20:42:41.347409"
+  "atualizado_em": "2026-12-07T08:33:06.895196"
  },
  {
   "id": 117,
@@ -4641,11 +4641,11 @@
   "local_id": 8,
   "organizador_id": null,
   "coletado_em": "2026-12-04T08:02:58.161811",
-  "visto_em": "2026-12-05T20:41:58.550176",
+  "visto_em": "2026-12-07T08:32:21.773589",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-05T20:41:58.550378"
+  "atualizado_em": "2026-12-07T08:32:21.773818"
  },
  {
   "id": 125,
@@ -4831,11 +4831,11 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": "2026-12-05T20:42:09.567290",
-  "visto_em": "2026-12-05T20:42:09.568830",
+  "visto_em": "2026-12-07T08:32:31.070730",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-05T20:42:09.573226"
+  "atualizado_em": "2026-12-07T08:32:31.070944"
  },
  {
   "id": 130,
@@ -4988,5 +4988,157 @@
    "prioridade": 40
   },
   "atualizado_em": "2026-12-06T07:46:31.861965"
+ },
+ {
+  "id": 134,
+  "fonte": "visitesaopaulo",
+  "fonte_id": "4ce4bdd09fb40bd19e47",
+  "titulo": "Latin-American Symposia on Nuclear Physics and Applications",
+  "descricao": "",
+  "inicio": "2026-12-07T00:00:00",
+  "fim": "2026-12-10T00:00:00",
+  "local_nome": "Instituto de Pesquisas Energéticas e Nucleares (IPEN)",
+  "endereco": "Av. Prof. Lineu Prestes, 2242 - Cidade Universitária, São Paulo - SP, 05508-000, São Paulo",
+  "lat": null,
+  "lon": null,
+  "url": "https://visitesaopaulo.com/evento/latin-american-symposia-on-nuclear-physics-and-applications-2026/",
+  "lugar_fonte": "",
+  "lugar_fonte_id": "",
+  "categoria": "",
+  "imagem_url": "",
+  "preco_min": null,
+  "gratuito": false,
+  "ingresso_url": "",
+  "nome_norm": "latin american symposia on nuclear physics and applications",
+  "status": "agendado",
+  "fuso": "",
+  "data_incerta": false,
+  "preco_max": null,
+  "moeda": "",
+  "classificacao_indicativa": "",
+  "acessibilidade": "",
+  "url_oficial": "https://visitesaopaulo.com/evento/latin-american-symposia-on-nuclear-physics-and-applications-2026/",
+  "local_id": 54,
+  "organizador_id": null,
+  "coletado_em": "2026-12-07T08:33:18.043240",
+  "visto_em": "2026-12-07T08:33:18.044671",
+  "extra": {
+   "prioridade": 40
+  },
+  "atualizado_em": "2026-12-07T08:33:18.045590"
+ },
+ {
+  "id": 135,
+  "fonte": "visitesaopaulo",
+  "fonte_id": "e8cb6cada8ec5fbea5de",
+  "titulo": "Latin American Symposium on Nuclear Physics and Applications",
+  "descricao": "",
+  "inicio": "2026-12-07T00:00:00",
+  "fim": "2026-12-10T00:00:00",
+  "local_nome": "USP",
+  "endereco": "R do Matão, 1371 - Butantã, São Paulo - SP, 05508-090, São Paulo",
+  "lat": null,
+  "lon": null,
+  "url": "https://visitesaopaulo.com/evento/latin-american-symposium-on-nuclear-physics-and-applications-2026/",
+  "lugar_fonte": "",
+  "lugar_fonte_id": "",
+  "categoria": "",
+  "imagem_url": "",
+  "preco_min": null,
+  "gratuito": false,
+  "ingresso_url": "",
+  "nome_norm": "latin american symposium on nuclear physics and applications",
+  "status": "agendado",
+  "fuso": "",
+  "data_incerta": false,
+  "preco_max": null,
+  "moeda": "",
+  "classificacao_indicativa": "",
+  "acessibilidade": "",
+  "url_oficial": "https://visitesaopaulo.com/evento/latin-american-symposium-on-nuclear-physics-and-applications-2026/",
+  "local_id": 55,
+  "organizador_id": null,
+  "coletado_em": "2026-12-07T08:33:24.274341",
+  "visto_em": "2026-12-07T08:33:24.274977",
+  "extra": {
+   "prioridade": 40
+  },
+  "atualizado_em": "2026-12-07T08:33:24.275410"
+ },
+ {
+  "id": 136,
+  "fonte": "visitesaopaulo",
+  "fonte_id": "3134873389622211315a",
+  "titulo": "Semana de Infraestrutura Da Internet No Brasil *",
+  "descricao": "",
+  "inicio": "2026-12-07T00:00:00",
+  "fim": "2026-12-11T00:00:00",
+  "local_nome": "Centro de Convenções Rebouças",
+  "endereco": "Av. Rebouças, 600 - Cerqueira César\nSão Paulo-SP\n05402-000, São Paulo",
+  "lat": null,
+  "lon": null,
+  "url": "https://visitesaopaulo.com/evento/semana-de-infraestrutura-da-internet-no-brasil-2026/",
+  "lugar_fonte": "",
+  "lugar_fonte_id": "",
+  "categoria": "",
+  "imagem_url": "",
+  "preco_min": null,
+  "gratuito": false,
+  "ingresso_url": "",
+  "nome_norm": "semana de infraestrutura da internet no brasil",
+  "status": "agendado",
+  "fuso": "",
+  "data_incerta": false,
+  "preco_max": null,
+  "moeda": "",
+  "classificacao_indicativa": "",
+  "acessibilidade": "",
+  "url_oficial": "https://visitesaopaulo.com/evento/semana-de-infraestrutura-da-internet-no-brasil-2026/",
+  "local_id": 49,
+  "organizador_id": null,
+  "coletado_em": "2026-12-07T08:33:30.467117",
+  "visto_em": "2026-12-07T08:33:30.467828",
+  "extra": {
+   "prioridade": 40
+  },
+  "atualizado_em": "2026-12-07T08:33:30.468327"
+ },
+ {
+  "id": 137,
+  "fonte": "visitesaopaulo",
+  "fonte_id": "a6cdfad76ac51bd9897d",
+  "titulo": "Campeonato Mundial de Clubes Feminino de Vôlei 2026",
+  "descricao": "O Campeonato Mundial de Clubes Feminino de Vôlei retorna ao Brasil em 2026. E São Paulo foi escolhida mais uma vez como palco das maiores estrelas do voleibol feminino. O ginásio Wlamir Marques já está preparado para receber grandes partidas e entregar toda a emoção para os fãs de voleibol.\n\nO sistema de disputa do Mundial de Clubes 2026 será o mesmo adotado nas últimas temporadas do torneio. Os oito times serão divididos em duas chaves de quatro e disputarão a Fase de Grupos entre os dias oito e dez. Os dois melhores de cada grupo vão às semifinais, que serão disputadas no dia 12. A final e a disputa de terceiro lugar acontecem no dia 13.",
+  "inicio": "2026-12-08T00:00:00",
+  "fim": "2026-12-13T00:00:00",
+  "local_nome": "Ginásio Poliesportivo Wlamir Marques",
+  "endereco": "R. São Jorge, 777 - Tatuapé, São Paulo - SP, 03086-035, São Paulo",
+  "lat": null,
+  "lon": null,
+  "url": "https://visitesaopaulo.com/evento/campeonato-mundial-de-clubes-feminino-de-volei-2026-2026/",
+  "lugar_fonte": "",
+  "lugar_fonte_id": "",
+  "categoria": "",
+  "imagem_url": "",
+  "preco_min": null,
+  "gratuito": false,
+  "ingresso_url": "",
+  "nome_norm": "campeonato mundial de clubes feminino de volei 2026",
+  "status": "agendado",
+  "fuso": "",
+  "data_incerta": false,
+  "preco_max": null,
+  "moeda": "",
+  "classificacao_indicativa": "",
+  "acessibilidade": "",
+  "url_oficial": "https://visitesaopaulo.com/evento/campeonato-mundial-de-clubes-feminino-de-volei-2026-2026/",
+  "local_id": 56,
+  "organizador_id": null,
+  "coletado_em": "2026-12-07T08:33:39.907674",
+  "visto_em": "2026-12-07T08:33:39.908294",
+  "extra": {
+   "prioridade": 40
+  },
+  "atualizado_em": "2026-12-07T08:33:39.909152"
  }
 ]
