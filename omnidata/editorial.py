@@ -73,9 +73,11 @@ def sondar(cliente=None, candidatos=CANDIDATOS, saida=VERIFICADOS, agora=None) -
                 st["resultado"] = "formato_invalido: " + type(exc).__name__
             relatorio.append(st)
             log.registrar("editorial", "sondagem", veiculo=c["veiculo"], resultado=st["resultado"])
+    recusados = [{"tipo": x["tipo"], "veiculo": x["veiculo"], "url": x["url"], "motivo": x["resultado"]} for x in relatorio if x["resultado"] != "ok"]
     with open(saida, "w", encoding="utf-8") as f:
-        f.write("# Gerado por `python -m omnidata.editorial --sondar`. Só feeds que responderam com itens válidos e permitidos pelo robots.txt.\n")
-        yaml.safe_dump(ok, f, allow_unicode=True, sort_keys=False)
+        f.write("# Gerado por `python -m omnidata.editorial --sondar`. Só feeds que responderam com itens válidos e permitidos pelo robots.txt.\n"
+                "# `recusados` fica só para consulta (com o motivo); a coleta usa apenas as listas editorial e noticias.\n")
+        yaml.safe_dump(ok | {"recusados": recusados}, f, allow_unicode=True, sort_keys=False)
     return {"verificado_em": agora.isoformat(timespec="seconds"), "aprovados": {k: len(v) for k, v in ok.items()}, "candidatos": relatorio}
 
 

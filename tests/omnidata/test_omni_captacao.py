@@ -91,6 +91,7 @@ def test_sondagem_grava_so_feeds_validos(tmp_path):
     assert [x["veiculo"] for x in v["editorial"]] == ["Bom"] and v["noticias"] == []
     res = {c["veiculo"]: c["resultado"] for c in r["candidatos"]}
     assert res["Bloq"].startswith("bloqueado") and res["Quebrado"].startswith("formato_invalido") and res["Fora"] == "http_404"
+    assert {x["veiculo"]: x["motivo"] for x in v["recusados"]} == {k: res[k] for k in ("Bloq", "Quebrado", "Fora")}
 
 
 def test_sem_feed_verificado_fica_aguardando_sem_inventar(tmp_path):
