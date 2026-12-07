@@ -30,6 +30,8 @@ def _baixar(ctx: Contexto, url: str) -> httpx.Response:
 def _conteudo(ctx: Contexto) -> tuple[bytes, str]:
     c = ctx.config
     if c.get("arquivo"):
+        if not Path(c["arquivo"]).is_file():
+            raise ErroFonte(f"arquivo {c['arquivo']} ainda não foi gerado")
         return Path(c["arquivo"]).read_bytes(), c["arquivo"]
     if not c.get("url"):
         raise ErroFonte("configure `url` ou `arquivo`")

@@ -398,6 +398,7 @@ def executar(dados="data", agora=None, maximo=None, desligadas: set | None = Non
            "com_redes_sociais": sum(1 for s in estado.values() if s.get("redes")),
            "eventos": sum(len(s.get("eventos") or []) for s in estado.values())}
     arquivos.gravar(dados, "sites_descobertos.json", {"gerado_em": iso, "resumo": tot | {"ultima_execucao": c}, "lugares": estado})
+    c |= exportar_eventos(dados, estado, lugares, agora)
     st = "ok" if c["paginas_visitadas"] or not alvos else "falha"
     est_f = arquivos.ler(dados, "fontes_estado.json", {})
     fontes.registrar_execucao(est_f, FONTE, iso, datetime.now(timezone.utc).isoformat(timespec="seconds"), st, len(alvos), c["oficiais"] + c["redes"], c["campos_extraidos"],
@@ -405,6 +406,33 @@ def executar(dados="data", agora=None, maximo=None, desligadas: set | None = Non
     arquivos.gravar(dados, "fontes_estado.json", est_f)
     log.registrar(FONTE, "execução", **c)
     return c | {"total": tot}
+
+
+def exportar_eventos(dados, estado: dict, lugares: list[dict], agora) -> dict:
+    """Eventos (JSON-LD) publicados nos sites OFICIAIS achados -> data/omnidata/eventos_sites.json, lido pelo coletor de eventos
+    (fonte `sites-oficiais`, conector feed_json com `arquivo`). Evento sem local declarado herda o lugar dono do site.
+    Só eventos de hoje em diante; nada é inventado: sem data de início, o evento fica de fora."""
+    por_ref = {f"{l['fonte']}:{l['fonte_id']}": l for l in lugares}
+    hoje = agora.date().isoformat()
+    out, vistos = [], set()
+    for ref, s in sorted(estado.items()):
+        if s.get("status") != "oficial":
+            continue
+        dono = por_ref.get(ref) or {}
+        for e in s.get("eventos") or []:
+            ini = str(e.get("inicio") or "")
+            if not e.get("titulo") or not ini or ini[:10] < hoje or e.get("fonte_id") in vistos:
+                continue
+            vistos.add(e.get("fonte_id"))
+            sem_local = not (e.get("local_nome") or e.get("endereco") or e.get("lat") is not None)
+            out.append({"id": e.get("fonte_id"), "titulo": str(e["titulo"])[:300], "descricao": str(e.get("descricao") or "")[:1000], "inicio": ini, "fim": e.get("fim"),
+                        "url": e.get("url") or s.get("url"), "imagem": e.get("imagem_url") or "", "categoria": e.get("categoria") or "",
+                        "local_nome": dono.get("nome", "") if sem_local else e.get("local_nome", ""), "endereco": dono.get("endereco", "") if sem_local else e.get("endereco", ""),
+                        "lat": dono.get("lat") if sem_local else e.get("lat"), "lon": dono.get("lon") if sem_local else e.get("lon"),
+                        "preco_min": e.get("preco_min"), "gratuito": e.get("gratuito") if e.get("preco_min") is not None else None, "ingresso_url": e.get("ingresso_url") or "",
+                        "organizador": dono.get("nome", ""), "lugar_ref": ref, "site": s.get("url")})
+    arquivos.gravar(dados, "eventos_sites.json", {"gerado_em": agora.isoformat(timespec="seconds"), "eventos": out})
+    return {"eventos_exportados": len(out)}
 
 
 def main(argv=None):

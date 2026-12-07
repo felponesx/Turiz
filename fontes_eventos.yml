@@ -38,6 +38,32 @@ fontes:
     autorizacao: autorizada
     config: {url: "https://visitesaopaulo.com/", cidade: São Paulo, listagem: true, padrao_link: "^/evento/", limite: 30, pausa: 4}
 
+  # Fontes próprias, sem chave de API (testadas de verdade com o workflow "Testar fonte" em 07/12/2026):
+  - slug: theatro-municipal
+    nome: Theatro Municipal de São Paulo (programação)
+    conector: jsonld
+    ativo: true
+    intervalo_horas: 24
+    prioridade: 60
+    autorizacao: nao_requer       # páginas públicas com JSON-LD de evento; robots.txt permite; o coletor respeita robots.txt
+    config: {url: "https://theatromunicipal.org.br/pt-br/programacao/", cidade: São Paulo, listagem: true, padrao_link: "^/eventos/", limite: 40, pausa: 3}
+    observacao: "Teste real: 8 eventos via páginas /eventos/ (JSON-LD em 5 de 5 páginas sondadas)."
+
+  - slug: sites-oficiais
+    nome: Eventos publicados nos sites oficiais dos lugares (busca própria)
+    conector: feed_json
+    ativo: true
+    intervalo_horas: 24
+    prioridade: 55
+    autorizacao: nao_requer       # gerado pelo bot descoberta_sites a partir do JSON-LD dos sites oficiais verificados
+    config:
+      arquivo: data/omnidata/eventos_sites.json
+      itens: eventos
+      mapa: {id: id, titulo: titulo, descricao: descricao, inicio: inicio, fim: fim, url: url, imagem: imagem, local_nome: local_nome, endereco: endereco, lat: lat, lon: lon,
+             preco_min: preco_min, gratuito: gratuito, ingresso_url: ingresso_url, categoria: categoria, organizador: organizador}
+      padroes: {cidade: São Paulo, estado: SP, pais: BR, fuso: America/Sao_Paulo}
+    observacao: "Sem chave: só eventos com data, de sites cujo nome E endereço/telefone/CEP batem com o lugar."
+
   # Exemplos desativados (copie e preencha com o parceiro):
   - slug: exemplo-organizador-json
     nome: "EXEMPLO — feed JSON de um organizador (desativado)"

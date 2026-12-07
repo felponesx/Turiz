@@ -309,3 +309,31 @@ def test_social_sem_chave_grava_videos_e_registra_fonte(tmp_path, monkeypatch):
     assert r["youtube_sem_chave_novos"] == 1 and s["resumo"]["videos"] == 1 and s["resumo"]["videos_com_lugar"] == 1
     assert arquivos.ler(d, "fontes_estado.json")["youtube_oembed"]["execucoes"][-1]["status"] == "ok"
     assert social.executar(d, cliente=cli, agora=AGORA, env={}, desligadas={"youtube_oembed"})["youtube_sem_chave"] == "desligada no painel"
+
+
+# ---------------- eventos dos sites oficiais -> coletor de eventos (sem Ticketmaster) ----------------
+
+def test_eventos_dos_sites_oficiais_viram_feed_do_coletor(tmp_path):
+    import yaml
+
+    from app.eventos.conectores import REGISTRO
+    from app.eventos.conectores.base import Contexto, Estatisticas, Requisitor
+    d = _dados(tmp_path, [L_CORDA, L_OUTRO])
+    estado = {"receita:r1": {"status": "oficial", "url": "https://feijaodecorda.com.br/", "eventos": [
+                  {"fonte_id": "e1", "titulo": "Forró de quinta", "inicio": "2026-12-10T21:00:00-03:00", "local_nome": "", "endereco": "", "lat": None,
+                   "url": "https://feijaodecorda.com.br/agenda", "preco_min": 0.0, "gratuito": True},
+                  {"fonte_id": "e0", "titulo": "Evento passado", "inicio": "2026-11-01T21:00:00-03:00"},
+                  {"fonte_id": "e2", "titulo": "Sem data"}]},
+              "receita:r2": {"status": "provavel", "eventos": [{"fonte_id": "e9", "titulo": "Não confirmado", "inicio": "2026-12-20T20:00:00-03:00"}]}}
+    r = ds.exportar_eventos(d, estado, [L_CORDA, L_OUTRO], AGORA)
+    assert r == {"eventos_exportados": 1}
+    ev = arquivos.ler(d, "eventos_sites.json")["eventos"][0]
+    assert ev["local_nome"] == "Restaurante Feijão de Corda" and ev["endereco"] == "Rua Augusta, 1500" and ev["organizador"] == "Restaurante Feijão de Corda"
+
+    fonte = next(f for f in yaml.safe_load(open("fontes_eventos.yml", encoding="utf-8"))["fontes"] if f["slug"] == "sites-oficiais")
+    cfg = dict(fonte["config"], arquivo=str(tmp_path / "data" / "omnidata" / "eventos_sites.json"))
+    st = Estatisticas()
+    c = Contexto(slug="sites-oficiais", config=cfg, requisitor=Requisitor(client=httpx.Client(transport=httpx.MockTransport(lambda q: httpx.Response(404))), intervalo=0, stats=st), stats=st)
+    out = list(REGISTRO["feed_json"]().coletar(c))
+    assert len(out) == 1 and out[0].titulo == "Forró de quinta" and out[0].local.nome == "Restaurante Feijão de Corda" and out[0].local.cidade == "São Paulo"
+    assert out[0].inicio.day == 10 and out[0].gratuito is True and out[0].organizador.nome == "Restaurante Feijão de Corda"
