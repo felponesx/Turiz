@@ -287,8 +287,9 @@ def executar_perto(dados, cfg, post, lat, lon, raio_m, categoria=None, agora=Non
             rep.progresso(i, len(cats), atual=f"Perto de ({lat:.4f}, {lon:.4f}) · {cat}")
         try:
             elementos, _, _ = consultar_quadriculado(post, caixa, filtros[cat], gs.get("quadricula_graus", 0.02), dormir, gs.get("pausa_quadricula_s", 2))
-        except Exception:  # noqa: BLE001
+        except Exception as exc:  # noqa: BLE001 - uma categoria ruim não derruba as outras; o motivo fica registrado
             total["falhas"] += 1
+            total.setdefault("motivos_falha", {})[cat] = f"{type(exc).__name__}: {str(exc)[:120]}"
             continue
         for d in g["distritos"]:
             x0, y0, x1, y1 = d["bbox"]

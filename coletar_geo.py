@@ -27,6 +27,8 @@ def main():
             res = scanner.executar_perto(DADOS, config("cobertura_config.yml"), lambda q: osm._post(q, tentativas=3, timeout=150), lat, lon, raio,
                                          categoria=a.categoria or None, rep=rep)
             rep.definir(descobertas_criadas=res["descobertas_criadas"], falhas=res["falhas"])
+            for cat, motivo in (res.get("motivos_falha") or {}).items():
+                rep.aviso(f"Categoria {cat} sem resposta do OpenStreetMap: {motivo}")
             print(res)
         return
     with bot("geo_scanner") as rep:

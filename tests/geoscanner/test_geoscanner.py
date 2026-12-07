@@ -228,3 +228,15 @@ def test_busca_por_proximidade_valida_entrada():
             scanner.executar_perto("data", CFG, lambda q: {"elements": []}, lat, lon, raio)
     s, w, n, e = scanner.caixa_perto(-23.56, -46.69, 1000)
     assert abs((n - s) * 111_320 - 2000) < 5
+
+
+def test_busca_por_proximidade_registra_o_motivo_de_cada_categoria_que_falhou(tmp_path):
+    d = montar(tmp_path)
+
+    def post(q):
+        if '"shop"="bakery"' in q:
+            raise RuntimeError("504 Gateway Timeout")
+        return {"elements": [el(30, "Doce Perto", -23.551, -46.651, shop="confectionery")]}
+    r = scanner.executar_perto(str(d), CFG, post, -23.55, -46.65, 500, dormir=lambda s: None)
+    assert r["falhas"] >= 1 and "504 Gateway Timeout" in r["motivos_falha"]["padaria"]
+    assert r["categorias"] - r["falhas"] == len(CFG["geo_scanner"]["filtros"]) - len(r["motivos_falha"])
