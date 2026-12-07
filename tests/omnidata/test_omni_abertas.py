@@ -133,7 +133,7 @@ def test_site_da_rede_vale_para_as_unidades(tmp_path):
     est = arquivos.ler(d, "sites_descobertos.json")["lugares"]
     assert r["redes"] == 5 and {v["status"] for v in est.values()} == {"rede"}
     obs = [o for o in arquivos.ler(d, "observacoes.json.gz") if o["campo"] == "site"]
-    assert len(obs) == 5 and all(o["confianca"] == 0.7 and o["metodo"] == "descoberta_rede" for o in obs)
+    assert len(obs) == 5 and all(o["confianca"] == 0.7 and o["metodo"] == "descoberta_rede" and o["status"] == "observado" for o in obs)   # não conferido unidade a unidade
     assert not any(o["campo"] == "telefone" for o in arquivos.ler(d, "observacoes.json.gz"))   # telefone da rede não é o da unidade
 
 

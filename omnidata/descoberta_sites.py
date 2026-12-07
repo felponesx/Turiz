@@ -445,7 +445,8 @@ def executar(dados="data", agora=None, maximo=None, desligadas: set | None = Non
             valores = {"site": reg["url"], **({k: v for k, v in (reg.get("campos") or {}).items()} if reg["status"] == "oficial" else {})}
             for campo, v in valores.items():
                 obs[(ref, campo, "sites")] = {"ref": ref, "campo": campo, "valor_original": v, "fonte": "sites", "url_fonte": reg.get("pagina_prova") or reg["url"],
-                                              "coletado_em": iso, "metodo": f"descoberta_{reg['status']}", "confianca": conf, "status": "verificado"}
+                                              "coletado_em": iso, "metodo": f"descoberta_{reg['status']}", "confianca": conf,
+                                              "status": "verificado" if reg["status"] == "oficial" else "observado"}   # site da rede: não conferido unidade a unidade
             c["campos_extraidos"] += len(valores)
             c["eventos"] += len(reg.get("eventos") or [])
             c["redes_sociais"] += len(reg.get("redes") or [])
