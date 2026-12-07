@@ -230,3 +230,14 @@
 {"quando": "2026-12-07T11:32:41+00:00", "nivel": "info", "modulo": "motor", "evento": "etapa mudancas concluída", "duracao_s": 0.47}
 {"quando": "2026-12-07T11:32:41+00:00", "nivel": "info", "modulo": "motor", "evento": "etapa monitoramento concluída", "duracao_s": 0.0}
 {"quando": "2026-12-07T11:32:41+00:00", "nivel": "info", "modulo": "motor", "evento": "etapa insights concluída", "duracao_s": 0.01}
+{"quando": "2026-12-07T11:35:33+00:00", "nivel": "aviso", "modulo": "wikidata", "evento": "consulta falhou", "consulta": "municipio", "erro": "HTTP 504"}
+{"quando": "2026-12-07T11:35:38+00:00", "nivel": "info", "modulo": "wikidata", "evento": "execução", "itens": 45, "casados": 21, "candidatos": 24, "com_site": 18, "com_redes": 20, "premiados": 12, "fechados": 0, "campos": 44, "consultas_ok": 1, "consultas_com_falha": ["municipio: HTTP 504"]}
+{"quando": "2026-12-07T11:35:43+00:00", "nivel": "info", "modulo": "social", "evento": "execução", "links_publicados": 566, "youtube_sem_chave_novos": 0}
+{"quando": "2026-12-07T11:35:49+00:00", "nivel": "info", "modulo": "motor", "evento": "etapa fontes concluída", "duracao_s": 2.57}
+{"quando": "2026-12-07T11:35:49+00:00", "nivel": "info", "modulo": "motor", "evento": "etapa entidades concluída", "duracao_s": 0.19}
+{"quando": "2026-12-07T11:35:50+00:00", "nivel": "info", "modulo": "motor", "evento": "etapa proveniencia concluída", "duracao_s": 0.96}
+{"quando": "2026-12-07T11:35:51+00:00", "nivel": "info", "modulo": "motor", "evento": "etapa qualidade concluída", "duracao_s": 0.44}
+{"quando": "2026-12-07T11:35:51+00:00", "nivel": "info", "modulo": "motor", "evento": "etapa base concluída", "duracao_s": 0.65}
+{"quando": "2026-12-07T11:35:52+00:00", "nivel": "info", "modulo": "motor", "evento": "etapa mudancas concluída", "duracao_s": 0.44}
+{"quando": "2026-12-07T11:35:52+00:00", "nivel": "info", "modulo": "motor", "evento": "etapa monitoramento concluída", "duracao_s": 0.0}
+{"quando": "2026-12-07T11:35:52+00:00", "nivel": "info", "modulo": "motor", "evento": "etapa insights concluída", "duracao_s": 0.01}
