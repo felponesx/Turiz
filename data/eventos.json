@@ -120,8 +120,8 @@
   "lat": -23.5721551484822,
   "lon": -46.58899952548829,
   "url": "https://www.ticket360.com.br/evento/34038/ingressos-para-swingueira-da-bahia-com-psirico-rubynho-e-filhos-do-sol",
-  "lugar_fonte": "",
-  "lugar_fonte_id": "",
+  "lugar_fonte": "receita",
+  "lugar_fonte_id": "5e87afae7224f74e",
   "categoria": "musica",
   "imagem_url": "https://images.ticket360.com.br/images.ticket360/eventos/principal/34038-20260824144421.webp",
   "preco_min": 54.0,
@@ -141,7 +141,7 @@
   "coletado_em": null,
   "visto_em": "2026-11-15T06:46:06.532199",
   "extra": {},
-  "atualizado_em": "2026-11-16T14:57:18.965589"
+  "atualizado_em": "2026-12-07T18:30:01.236056"
  },
  {
   "id": 5,
@@ -300,8 +300,8 @@
   "lat": -23.5721551484822,
   "lon": -46.58899952548829,
   "url": "https://www.ticket360.com.br/evento/33929/ingressos-para-hungria-e-delacruz",
-  "lugar_fonte": "",
-  "lugar_fonte_id": "",
+  "lugar_fonte": "receita",
+  "lugar_fonte_id": "5e87afae7224f74e",
   "categoria": "musica",
   "imagem_url": "https://images.ticket360.com.br/images.ticket360/eventos/principal/33929-20260807182931.webp",
   "preco_min": 60.0,
@@ -321,7 +321,7 @@
   "coletado_em": null,
   "visto_em": "2026-11-19T20:46:13.553363",
   "extra": {},
-  "atualizado_em": "2026-11-20T20:30:11.015354"
+  "atualizado_em": "2026-12-07T18:30:01.236062"
  },
  {
   "id": 10,
@@ -336,8 +336,8 @@
   "lat": -23.5721551484822,
   "lon": -46.58899952548829,
   "url": "https://www.ticket360.com.br/evento/34470/ingressos-para-belo-e-jeito-moleque",
-  "lugar_fonte": "",
-  "lugar_fonte_id": "",
+  "lugar_fonte": "receita",
+  "lugar_fonte_id": "5e87afae7224f74e",
   "categoria": "musica",
   "imagem_url": "https://images.ticket360.com.br/images.ticket360/eventos/principal/34470-20261109162814.webp",
   "preco_min": 42.0,
@@ -357,7 +357,7 @@
   "coletado_em": null,
   "visto_em": "2026-11-18T07:41:07.298768",
   "extra": {},
-  "atualizado_em": "2026-11-18T07:41:07.298916"
+  "atualizado_em": "2026-12-07T18:30:01.236062"
  },
  {
   "id": 11,
@@ -696,8 +696,8 @@
   "lat": -23.5721551484822,
   "lon": -46.58899952548829,
   "url": "https://www.ticket360.com.br/evento/34266/ingressos-para-paralamas-e-frejat",
-  "lugar_fonte": "",
-  "lugar_fonte_id": "",
+  "lugar_fonte": "receita",
+  "lugar_fonte_id": "5e87afae7224f74e",
   "categoria": "musica",
   "imagem_url": "https://images.ticket360.com.br/images.ticket360/eventos/principal/34266-20261006174203.webp",
   "preco_min": 78.0,
@@ -717,7 +717,7 @@
   "coletado_em": null,
   "visto_em": "2026-12-07T08:31:53.450612",
   "extra": {},
-  "atualizado_em": "2026-12-07T08:31:53.450834"
+  "atualizado_em": "2026-12-07T18:30:01.236063"
  },
  {
   "id": 21,
@@ -840,8 +840,8 @@
   "lat": -23.5721551484822,
   "lon": -46.58899952548829,
   "url": "https://www.ticket360.com.br/evento/34062/ingressos-para-retro-2-mil-com-dead-fish-hevo84-marcelo-strike-e-hateen",
-  "lugar_fonte": "",
-  "lugar_fonte_id": "",
+  "lugar_fonte": "receita",
+  "lugar_fonte_id": "5e87afae7224f74e",
   "categoria": "musica",
   "imagem_url": "https://images.ticket360.com.br/images.ticket360/eventos/principal/34062-20261027180334.webp",
   "preco_min": 72.0,
@@ -861,7 +861,7 @@
   "coletado_em": null,
   "visto_em": "2026-11-21T07:22:51.773731",
   "extra": {},
-  "atualizado_em": "2026-11-22T19:51:55.125966"
+  "atualizado_em": "2026-12-07T18:30:01.236063"
  },
  {
   "id": 25,
@@ -876,8 +876,8 @@
   "lat": -23.61050518499207,
   "lon": -46.58272872884246,
   "url": "https://www.ticket360.com.br/evento/34294/ingressos-para-seu-desejo-e-silvania-berg",
-  "lugar_fonte": "",
-  "lugar_fonte_id": "",
+  "lugar_fonte": "receita",
+  "lugar_fonte_id": "ea95e871004b995a",
   "categoria": "musica",
   "imagem_url": "https://images.ticket360.com.br/images.ticket360/eventos/principal/34294-20261016102012.webp",
   "preco_min": 103.5,
@@ -897,7 +897,7 @@
   "coletado_em": null,
   "visto_em": "2026-11-21T07:23:00.672083",
   "extra": {},
-  "atualizado_em": "2026-11-21T07:25:03.319423"
+  "atualizado_em": "2026-12-07T18:30:01.236063"
  },
  {
   "id": 26,
@@ -1164,8 +1164,8 @@
   "lat": -23.5721551484822,
   "lon": -46.58899952548829,
   "url": "https://www.ticket360.com.br/evento/33818/ingressos-para-festa-38-anos-overnight-com-turbo-b-e-djs",
-  "lugar_fonte": "",
-  "lugar_fonte_id": "",
+  "lugar_fonte": "receita",
+  "lugar_fonte_id": "5e87afae7224f74e",
   "categoria": "shows",
   "imagem_url": "https://images.ticket360.com.br/images.ticket360/eventos/principal/33818-20260810160627.webp",
   "preco_min": 114.0,
@@ -1187,7 +1187,7 @@
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-11-28T20:17:50.621803"
+  "atualizado_em": "2026-12-07T18:30:01.236064"
  },
  {
   "id": 34,
@@ -1544,8 +1544,8 @@
   "lat": -23.5721551484822,
   "lon": -46.58899952548829,
   "url": "https://visitesaopaulo.com/evento/swingueira-da-bahia-com-psirico-rubynho-e-filhos-do-sol-2026/",
-  "lugar_fonte": "",
-  "lugar_fonte_id": "",
+  "lugar_fonte": "receita",
+  "lugar_fonte_id": "5e87afae7224f74e",
   "categoria": "festas",
   "imagem_url": "",
   "preco_min": null,
@@ -1567,7 +1567,7 @@
   "extra": {
    "prioridade": 40
   },
-  "atualizado_em": "2026-11-15T06:48:40.047543"
+  "atualizado_em": "2026-12-07T18:30:01.236064"
  },
  {
   "id": 44,
@@ -1658,8 +1658,8 @@
   "lat": -23.61050518499207,
   "lon": -46.58272872884246,
   "url": "https://www.ticket360.com.br/evento/34475/ingressos-para-encontro-nordestino-com-limao-com-mel-e-magnificos",
-  "lugar_fonte": "",
-  "lugar_fonte_id": "",
+  "lugar_fonte": "receita",
+  "lugar_fonte_id": "ea95e871004b995a",
   "categoria": "shows",
   "imagem_url": "https://images.ticket360.com.br/images.ticket360/eventos/principal/34475-20261110105531.webp",
   "preco_min": 57.5,
@@ -1681,7 +1681,7 @@
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-04T08:04:40.155139"
+  "atualizado_em": "2026-12-07T18:30:01.236064"
  },
  {
   "id": 47,
@@ -1848,8 +1848,8 @@
   "lat": null,
   "lon": null,
   "url": "https://visitesaopaulo.com/evento/congress-of-the-building-and-wood-workers-international-2026/",
-  "lugar_fonte": "",
-  "lugar_fonte_id": "",
+  "lugar_fonte": "receita",
+  "lugar_fonte_id": "c85466e95b7c85c7",
   "categoria": "",
   "imagem_url": "",
   "preco_min": null,
@@ -1871,7 +1871,7 @@
   "extra": {
    "prioridade": 40
   },
-  "atualizado_em": "2026-11-20T07:27:46.073836"
+  "atualizado_em": "2026-12-07T18:30:01.236065"
  },
  {
   "id": 52,
@@ -2076,8 +2076,8 @@
   "lat": -23.5721551484822,
   "lon": -46.58899952548829,
   "url": "https://www.ticket360.com.br/evento/34470/ingressos-para-belo-e-jeito-moleque-e-bg",
-  "lugar_fonte": "",
-  "lugar_fonte_id": "",
+  "lugar_fonte": "receita",
+  "lugar_fonte_id": "5e87afae7224f74e",
   "categoria": "shows",
   "imagem_url": "https://images.ticket360.com.br/images.ticket360/eventos/principal/34470-20261119112810.webp",
   "preco_min": 42.0,
@@ -2099,7 +2099,7 @@
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-07T08:32:02.803789"
+  "atualizado_em": "2026-12-07T18:30:01.236066"
  },
  {
   "id": 58,
@@ -2114,8 +2114,8 @@
   "lat": -23.5721551484822,
   "lon": -46.58899952548829,
   "url": "https://visitesaopaulo.com/evento/hungria-e-delacruz-2026/",
-  "lugar_fonte": "",
-  "lugar_fonte_id": "",
+  "lugar_fonte": "receita",
+  "lugar_fonte_id": "5e87afae7224f74e",
   "categoria": "",
   "imagem_url": "",
   "preco_min": null,
@@ -2137,7 +2137,7 @@
   "extra": {
    "prioridade": 40
   },
-  "atualizado_em": "2026-11-19T20:49:10.909966"
+  "atualizado_em": "2026-12-07T18:30:01.236066"
  },
  {
   "id": 59,
@@ -2342,8 +2342,8 @@
   "lat": -23.5721551484822,
   "lon": -46.58899952548829,
   "url": "https://www.ticket360.com.br/evento/34182/ingressos-para-fabio-jr",
-  "lugar_fonte": "",
-  "lugar_fonte_id": "",
+  "lugar_fonte": "receita",
+  "lugar_fonte_id": "5e87afae7224f74e",
   "categoria": "shows",
   "imagem_url": "https://images.ticket360.com.br/images.ticket360/eventos/principal/34182-20260915115747.webp",
   "preco_min": 72.0,
@@ -2365,7 +2365,7 @@
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-07T08:31:33.509336"
+  "atualizado_em": "2026-12-07T18:30:01.236066"
  },
  {
   "id": 65,
@@ -2532,8 +2532,8 @@
   "lat": -23.5721551484822,
   "lon": -46.58899952548829,
   "url": "https://visitesaopaulo.com/evento/retro-2-mil-com-hevo84-marcelo-strike-e-hateen-2026/",
-  "lugar_fonte": "",
-  "lugar_fonte_id": "",
+  "lugar_fonte": "receita",
+  "lugar_fonte_id": "5e87afae7224f74e",
   "categoria": "",
   "imagem_url": "",
   "preco_min": null,
@@ -2555,7 +2555,7 @@
   "extra": {
    "prioridade": 40
   },
-  "atualizado_em": "2026-11-21T07:25:03.319424"
+  "atualizado_em": "2026-12-07T18:30:01.236067"
  },
  {
   "id": 70,
@@ -2722,8 +2722,8 @@
   "lat": -23.61050518499207,
   "lon": -46.58272872884246,
   "url": "https://www.ticket360.com.br/evento/34515/ingressos-para-mari-fernandez",
-  "lugar_fonte": "",
-  "lugar_fonte_id": "",
+  "lugar_fonte": "receita",
+  "lugar_fonte_id": "ea95e871004b995a",
   "categoria": "shows",
   "imagem_url": "https://images.ticket360.com.br/images.ticket360/eventos/principal/34515-20261125152258.webp",
   "preco_min": 69.0,
@@ -2745,7 +2745,7 @@
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-07T08:32:35.929310"
+  "atualizado_em": "2026-12-07T18:30:01.236067"
  },
  {
   "id": 75,
@@ -2874,8 +2874,8 @@
   "lat": null,
   "lon": null,
   "url": "https://visitesaopaulo.com/evento/diego-estevam-2026/",
-  "lugar_fonte": "",
-  "lugar_fonte_id": "",
+  "lugar_fonte": "receita",
+  "lugar_fonte_id": "443c24bcc0c96972",
   "categoria": "shows",
   "imagem_url": "",
   "preco_min": null,
@@ -2897,7 +2897,7 @@
   "extra": {
    "prioridade": 40
   },
-  "atualizado_em": "2026-11-22T19:51:55.125968"
+  "atualizado_em": "2026-12-07T18:30:01.236068"
  },
  {
   "id": 79,
@@ -2950,8 +2950,8 @@
   "lat": null,
   "lon": null,
   "url": "https://visitesaopaulo.com/evento/ze-manoel-2026/",
-  "lugar_fonte": "",
-  "lugar_fonte_id": "",
+  "lugar_fonte": "receita",
+  "lugar_fonte_id": "a6bbdb026e8efb0f",
   "categoria": "shows",
   "imagem_url": "",
   "preco_min": null,
@@ -2973,7 +2973,7 @@
   "extra": {
    "prioridade": 40
   },
-  "atualizado_em": "2026-11-22T19:51:55.125970"
+  "atualizado_em": "2026-12-07T18:30:01.236068"
  },
  {
   "id": 81,
@@ -3482,8 +3482,8 @@
   "lat": -23.5721551484822,
   "lon": -46.58899952548829,
   "url": "https://www.ticket360.com.br/evento/34255/ingressos-para-mundo-torajo-especial-de-natal",
-  "lugar_fonte": "",
-  "lugar_fonte_id": "",
+  "lugar_fonte": "receita",
+  "lugar_fonte_id": "5e87afae7224f74e",
   "categoria": "shows",
   "imagem_url": "https://images.ticket360.com.br/images.ticket360/eventos/principal/34255-20261001143017.webp",
   "preco_min": null,
@@ -3505,7 +3505,7 @@
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-07T08:32:40.501050"
+  "atualizado_em": "2026-12-07T18:30:01.236068"
  },
  {
   "id": 95,
@@ -3748,8 +3748,8 @@
   "lat": -23.5721551484822,
   "lon": -46.58899952548829,
   "url": "https://www.ticket360.com.br/evento/34460/ingressos-para-mundo-torajo-especial-de-natal-data-extra",
-  "lugar_fonte": "",
-  "lugar_fonte_id": "",
+  "lugar_fonte": "receita",
+  "lugar_fonte_id": "5e87afae7224f74e",
   "categoria": "shows",
   "imagem_url": "https://images.ticket360.com.br/images.ticket360/eventos/principal/34460-20261107121223.webp",
   "preco_min": 90.0,
@@ -3771,7 +3771,7 @@
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-07T08:32:47.572028"
+  "atualizado_em": "2026-12-07T18:30:01.236069"
  },
  {
   "id": 102,
@@ -3786,8 +3786,8 @@
   "lat": -23.5721551484822,
   "lon": -46.58899952548829,
   "url": "https://www.ticket360.com.br/evento/34572/ingressos-para-sorriso-maroto",
-  "lugar_fonte": "",
-  "lugar_fonte_id": "",
+  "lugar_fonte": "receita",
+  "lugar_fonte_id": "5e87afae7224f74e",
   "categoria": "shows",
   "imagem_url": "https://images.ticket360.com.br/images.ticket360/eventos/principal/34572-20261125140216.webp",
   "preco_min": 60.0,
@@ -3809,7 +3809,7 @@
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-07T08:32:49.879633"
+  "atualizado_em": "2026-12-07T18:30:01.236069"
  },
  {
   "id": 103,
@@ -4318,8 +4318,8 @@
   "lat": -23.5721551484822,
   "lon": -46.58899952548829,
   "url": "https://www.ticket360.com.br/evento/34236/ingressos-para-humberto-gessinger-turne-3x4-um-retrato",
-  "lugar_fonte": "",
-  "lugar_fonte_id": "",
+  "lugar_fonte": "receita",
+  "lugar_fonte_id": "5e87afae7224f74e",
   "categoria": "shows",
   "imagem_url": "https://images.ticket360.com.br/images.ticket360/eventos/principal/34236-20260925181951.webp",
   "preco_min": 66.0,
@@ -4341,7 +4341,7 @@
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-07T08:33:06.895196"
+  "atualizado_em": "2026-12-07T18:30:01.236070"
  },
  {
   "id": 117,
@@ -4356,8 +4356,8 @@
   "lat": null,
   "lon": null,
   "url": "https://visitesaopaulo.com/evento/biofuels-academy-brasil-2026-bfa-2026/",
-  "lugar_fonte": "",
-  "lugar_fonte_id": "",
+  "lugar_fonte": "receita",
+  "lugar_fonte_id": "2df9a8a019d8c9d1",
   "categoria": "",
   "imagem_url": "",
   "preco_min": null,
@@ -4379,7 +4379,7 @@
   "extra": {
    "prioridade": 40
   },
-  "atualizado_em": "2026-12-03T07:48:26.456950"
+  "atualizado_em": "2026-12-07T18:30:01.236070"
  },
  {
   "id": 118,
@@ -4508,8 +4508,8 @@
   "lat": null,
   "lon": null,
   "url": "https://visitesaopaulo.com/evento/nxt-media-days-brasil-2026/",
-  "lugar_fonte": "",
-  "lugar_fonte_id": "",
+  "lugar_fonte": "receita",
+  "lugar_fonte_id": "32ce746c36e87993",
   "categoria": "",
   "imagem_url": "",
   "preco_min": null,
@@ -4531,7 +4531,7 @@
   "extra": {
    "prioridade": 40
   },
-  "atualizado_em": "2026-12-03T07:48:26.456952"
+  "atualizado_em": "2026-12-07T18:30:01.236070"
  },
  {
   "id": 122,
@@ -5040,8 +5040,8 @@
   "lat": null,
   "lon": null,
   "url": "https://visitesaopaulo.com/evento/latin-american-symposium-on-nuclear-physics-and-applications-2026/",
-  "lugar_fonte": "",
-  "lugar_fonte_id": "",
+  "lugar_fonte": "ibge",
+  "lugar_fonte_id": "57a172f1a5b1903e",
   "categoria": "",
   "imagem_url": "",
   "preco_min": null,
@@ -5063,7 +5063,7 @@
   "extra": {
    "prioridade": 40
   },
-  "atualizado_em": "2026-12-07T08:33:24.275410"
+  "atualizado_em": "2026-12-07T18:30:01.236071"
  },
  {
   "id": 136,
