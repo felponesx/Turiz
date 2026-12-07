@@ -353,6 +353,82 @@
    "categorias": [],
    "reprocessar": "ignorar_existentes",
    "regras_revisao": {}
+  },
+  "omnidata": {
+   "ativo": true,
+   "gerenciado": false,
+   "prioridade": "normal",
+   "agenda": {
+    "tipo": "manual"
+   },
+   "depende_de": [],
+   "max_tentativas": 3,
+   "limites": {
+    "max_minutos": 180,
+    "lote": null
+   },
+   "parametros": {},
+   "regiao": null,
+   "categorias": [],
+   "reprocessar": "ignorar_existentes",
+   "regras_revisao": {}
+  },
+  "editorial": {
+   "ativo": true,
+   "gerenciado": false,
+   "prioridade": "normal",
+   "agenda": {
+    "tipo": "manual"
+   },
+   "depende_de": [],
+   "max_tentativas": 3,
+   "limites": {
+    "max_minutos": 180,
+    "lote": null
+   },
+   "parametros": {},
+   "regiao": null,
+   "categorias": [],
+   "reprocessar": "ignorar_existentes",
+   "regras_revisao": {}
+  },
+  "enriquecimento": {
+   "ativo": true,
+   "gerenciado": false,
+   "prioridade": "normal",
+   "agenda": {
+    "tipo": "manual"
+   },
+   "depende_de": [],
+   "max_tentativas": 3,
+   "limites": {
+    "max_minutos": 180,
+    "lote": null
+   },
+   "parametros": {},
+   "regiao": null,
+   "categorias": [],
+   "reprocessar": "ignorar_existentes",
+   "regras_revisao": {}
+  },
+  "social": {
+   "ativo": true,
+   "gerenciado": false,
+   "prioridade": "normal",
+   "agenda": {
+    "tipo": "manual"
+   },
+   "depende_de": [],
+   "max_tentativas": 3,
+   "limites": {
+    "max_minutos": 180,
+    "lote": null
+   },
+   "parametros": {},
+   "regiao": null,
+   "categorias": [],
+   "reprocessar": "ignorar_existentes",
+   "regras_revisao": {}
   }
  }
 }
