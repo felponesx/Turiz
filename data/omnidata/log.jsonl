@@ -98,3 +98,12 @@
 {"quando": "2026-12-07T04:18:57+00:00", "nivel": "info", "modulo": "motor", "evento": "etapa mudancas concluída", "duracao_s": 0.29}
 {"quando": "2026-12-07T04:18:57+00:00", "nivel": "info", "modulo": "motor", "evento": "etapa monitoramento concluída", "duracao_s": 0.0}
 {"quando": "2026-12-07T04:18:57+00:00", "nivel": "info", "modulo": "motor", "evento": "etapa insights concluída", "duracao_s": 0.01}
+{"quando": "2026-12-07T10:45:47+00:00", "nivel": "info", "modulo": "descoberta_sites", "evento": "execução", "alvos": 1500, "dominios_testados": 28476, "dns_sem_resposta": 10577, "dominios_existentes": 921, "minutos": 10.2, "adiados": 0, "paginas_visitadas": 954, "oficiais": 29, "redes": 94, "provaveis": 161, "campos_extraidos": 159, "eventos": 0, "redes_sociais": 198}
+{"quando": "2026-12-07T10:45:53+00:00", "nivel": "info", "modulo": "social", "evento": "execução", "links_publicados": 586}
+{"quando": "2026-12-07T10:45:59+00:00", "nivel": "info", "modulo": "motor", "evento": "etapa fontes concluída", "duracao_s": 2.4}
+{"quando": "2026-12-07T10:45:59+00:00", "nivel": "info", "modulo": "motor", "evento": "etapa entidades concluída", "duracao_s": 0.18}
+{"quando": "2026-12-07T10:46:00+00:00", "nivel": "info", "modulo": "motor", "evento": "etapa proveniencia concluída", "duracao_s": 0.77}
+{"quando": "2026-12-07T10:46:00+00:00", "nivel": "info", "modulo": "motor", "evento": "etapa qualidade concluída", "duracao_s": 0.36}
+{"quando": "2026-12-07T10:46:01+00:00", "nivel": "info", "modulo": "motor", "evento": "etapa mudancas concluída", "duracao_s": 0.33}
+{"quando": "2026-12-07T10:46:01+00:00", "nivel": "info", "modulo": "motor", "evento": "etapa monitoramento concluída", "duracao_s": 0.0}
+{"quando": "2026-12-07T10:46:01+00:00", "nivel": "info", "modulo": "motor", "evento": "etapa insights concluída", "duracao_s": 0.01}
