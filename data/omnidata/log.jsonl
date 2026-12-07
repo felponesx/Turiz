@@ -43,3 +43,21 @@
 {"quando": "2026-12-07T01:37:08+00:00", "nivel": "info", "modulo": "motor", "evento": "etapa mudancas concluída", "duracao_s": 0.36}
 {"quando": "2026-12-07T01:37:08+00:00", "nivel": "info", "modulo": "motor", "evento": "etapa monitoramento concluída", "duracao_s": 0.0}
 {"quando": "2026-12-07T01:37:08+00:00", "nivel": "info", "modulo": "motor", "evento": "etapa insights concluída", "duracao_s": 0.02}
+{"quando": "2026-12-07T01:37:58+00:00", "nivel": "info", "modulo": "editorial", "evento": "sondagem", "veiculo": "Veja São Paulo — Comer & Beber", "resultado": "sem_itens"}
+{"quando": "2026-12-07T01:38:00+00:00", "nivel": "info", "modulo": "editorial", "evento": "sondagem", "veiculo": "Veja São Paulo", "resultado": "ok"}
+{"quando": "2026-12-07T01:38:02+00:00", "nivel": "info", "modulo": "editorial", "evento": "sondagem", "veiculo": "Folha — Comida", "resultado": "ok"}
+{"quando": "2026-12-07T01:38:03+00:00", "nivel": "info", "modulo": "editorial", "evento": "sondagem", "veiculo": "Folha — Guia Folha", "resultado": "http_404"}
+{"quando": "2026-12-07T01:38:05+00:00", "nivel": "info", "modulo": "editorial", "evento": "sondagem", "veiculo": "Estadão — Paladar", "resultado": "ok"}
+{"quando": "2026-12-07T01:38:13+00:00", "nivel": "info", "modulo": "editorial", "evento": "sondagem", "veiculo": "Estadão — Paladar (antigo)", "resultado": "bloqueado: redirecionamentos demais"}
+{"quando": "2026-12-07T01:38:16+00:00", "nivel": "info", "modulo": "editorial", "evento": "sondagem", "veiculo": "Prazeres da Mesa", "resultado": "ok"}
+{"quando": "2026-12-07T01:38:20+00:00", "nivel": "info", "modulo": "editorial", "evento": "sondagem", "veiculo": "Revista Menu", "resultado": "formato_invalido: ParseError"}
+{"quando": "2026-12-07T01:38:22+00:00", "nivel": "info", "modulo": "editorial", "evento": "sondagem", "veiculo": "CNN Brasil — Viagem & Gastronomia", "resultado": "http_404"}
+{"quando": "2026-12-07T01:38:24+00:00", "nivel": "info", "modulo": "editorial", "evento": "sondagem", "veiculo": "Exame Casual", "resultado": "http_404"}
+{"quando": "2026-12-07T01:38:27+00:00", "nivel": "info", "modulo": "editorial", "evento": "sondagem", "veiculo": "Gastrolândia", "resultado": "ok"}
+{"quando": "2026-12-07T01:38:28+00:00", "nivel": "info", "modulo": "editorial", "evento": "sondagem", "veiculo": "Casa e Comida", "resultado": "bloqueado: não resolveu o host: gaierror"}
+{"quando": "2026-12-07T01:38:31+00:00", "nivel": "info", "modulo": "editorial", "evento": "sondagem", "veiculo": "g1 São Paulo", "resultado": "ok"}
+{"quando": "2026-12-07T01:38:32+00:00", "nivel": "info", "modulo": "editorial", "evento": "sondagem", "veiculo": "Folha — Cotidiano", "resultado": "ok"}
+{"quando": "2026-12-07T01:38:38+00:00", "nivel": "info", "modulo": "editorial", "evento": "sondagem", "veiculo": "Agência SP (Governo do Estado)", "resultado": "ok"}
+{"quando": "2026-12-07T01:38:38+00:00", "nivel": "info", "modulo": "editorial", "evento": "sondagem", "veiculo": "Veja São Paulo", "resultado": "ok"}
+{"quando": "2026-12-07T01:38:39+00:00", "nivel": "info", "modulo": "editorial", "evento": "sondagem", "veiculo": "Estadão — São Paulo", "resultado": "ok"}
+{"quando": "2026-12-07T01:38:39+00:00", "nivel": "info", "modulo": "editorial", "evento": "sondagem", "veiculo": "CNN Brasil", "resultado": "bloqueado: proibido pelo robots.txt"}

@@ -1,4 +1,5 @@
 # Gerado por `python -m omnidata.editorial --sondar`. Só feeds que responderam com itens válidos e permitidos pelo robots.txt.
+# `recusados` fica só para consulta (com o motivo); a coleta usa apenas as listas editorial e noticias.
 editorial:
 - veiculo: Veja São Paulo
   url: https://vejasp.abril.com.br/feed/
@@ -17,11 +18,6 @@ editorial:
   itens_na_sondagem: 20
 - veiculo: Prazeres da Mesa
   url: https://prazeresdamesa.com.br/feed/
-  filtrar: false
-  verificado_em: '2026-12-07'
-  itens_na_sondagem: 10
-- veiculo: Revista Menu
-  url: https://revistamenu.com.br/feed/
   filtrar: false
   verificado_em: '2026-12-07'
   itens_na_sondagem: 10
@@ -56,3 +52,36 @@ noticias:
   filtrar: true
   verificado_em: '2026-12-07'
   itens_na_sondagem: 20
+recusados:
+- tipo: editorial
+  veiculo: Veja São Paulo — Comer & Beber
+  url: https://vejasp.abril.com.br/comida-bebida/feed/
+  motivo: sem_itens
+- tipo: editorial
+  veiculo: Folha — Guia Folha
+  url: https://feeds.folha.uol.com.br/guia/rss091.xml
+  motivo: http_404
+- tipo: editorial
+  veiculo: Estadão — Paladar (antigo)
+  url: https://paladar.estadao.com.br/feed/
+  motivo: 'bloqueado: redirecionamentos demais'
+- tipo: editorial
+  veiculo: Revista Menu
+  url: https://revistamenu.com.br/feed/
+  motivo: 'formato_invalido: ParseError'
+- tipo: editorial
+  veiculo: CNN Brasil — Viagem & Gastronomia
+  url: https://www.cnnbrasil.com.br/viagemegastronomia/feed/
+  motivo: http_404
+- tipo: editorial
+  veiculo: Exame Casual
+  url: https://exame.com/casual/feed/
+  motivo: http_404
+- tipo: editorial
+  veiculo: Casa e Comida
+  url: https://casaecomida.com.br/feed/
+  motivo: 'bloqueado: não resolveu o host: gaierror'
+- tipo: noticias
+  veiculo: CNN Brasil
+  url: https://www.cnnbrasil.com.br/feed/
+  motivo: 'bloqueado: proibido pelo robots.txt'
