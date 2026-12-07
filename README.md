@@ -104,16 +104,24 @@ Só avaliações **do próprio TURIZ**, enviadas pelo backend do app depois de u
 `GOOGLE_PLACES_API_KEY`, `EVENTBRITE_TOKEN`, `TICKETMASTER_API_KEY`, `INSTAGRAM_TOKEN`, `INSTAGRAM_USER_ID` em Settings → Secrets → Actions. Sem eles, a fonte correspondente é simplesmente ignorada.
 
 ## Bot da Receita (amplia a base de bares e restaurantes)
-`python coletar_receita.py [--arquivos 0,1,...,9]` lê os **dados abertos oficiais da Receita Federal** (CNPJ) e as coordenadas do **IBGE (CNEFE 2022)** e gera `data/lugares_receita.json.gz`: bares, restaurantes e lanchonetes (CNAE 5611-2/01 a 05) **ativos em São Paulo, com nome fantasia**. A coordenada vem do CNEFE por CEP + número (`extra.coordenada_aproximada` = `true` quando só há o centro do CEP). Workflow: `receita.yml` (todo dia 20 e manual).
+`python coletar_receita.py [--arquivos 0,1,...,9]` lê os **dados abertos oficiais da Receita Federal** (CNPJ) e o **IBGE (CNEFE 2022)** e gera os registros da **capital** (`data/lugares_receita.json.gz` e `data/lugares_ibge.json.gz`, carregados no banco) e dos **demais municípios do estado** (`data/estado/`, com `resumo.json` por município). Coordenada pelo CNEFE por CEP + número (`extra.coordenada_aproximada` = `true` quando só há o centro do CEP). Workflow: `receita.yml` (todo dia 20 e manual). Regras em `app/sources/ampliacao.py`.
+
+Meta: chegar perto das estatísticas públicas do setor (Abrasel-SP: ~110 mil bares e restaurantes na capital, ~390 mil no estado) só com dados abertos. Cada registro diz em `extra.categoria` por que entrou (inclusões aprovadas pelo responsável em 07/12/2026):
+- `empresa_com_nome`: empresa (não MEI) ativa com nome fantasia (a regra original);
+- `mei_endereco_comercial`: MEI com nome fantasia, **só** quando o IBGE registra um estabelecimento no endereço e nenhuma moradia;
+- `empresa_sem_nome`: empresa sem nome fantasia (CNAE principal de alimentação). Nome = a descrição de comida que o IBGE anotou no endereço, ou "<tipo> (sem nome comercial registrado)"; a razão social nunca é usada;
+- `ibge_censo_2022` (fonte `ibge`): bar/lanchonete/restaurante que o recenseador anotou em 2022, inclusive informal, onde não há moradia nem CNPJ de alimentação. Confiança menor (0,55): pode ter fechado desde 2022; nunca vira o registro principal numa fusão.
 
 **Privacidade (regra do projeto): o CNPJ de ninguém é gravado, exibido ou devolvido pela API.**
 - O número do CNPJ existe só na memória, durante a ligação entre os arquivos da Receita, e é descartado. Os registros de saída nem têm esse campo.
 - Não são lidos nem guardados: razão social (em MEI costuma ter o CPF da pessoa), e-mail, telefone (pode ser pessoal) e sócios.
-- **MEIs e empresários individuais ficam de fora** por padrão: muitos funcionam na casa da própria pessoa e o endereço seria o endereço residencial dela.
+- **MEI sem nome fantasia e MEI em endereço com moradia nunca são listados** (só contados): o endereço seria o residencial da pessoa. Empresa sem nome em endereço só residencial, ou sem natureza jurídica conhecida, também não.
 - Uma trava (`validar_privacidade`) examina todos os registros antes de gravar e **aborta** se achar padrão de CNPJ, CPF, e-mail ou número longo em qualquer campo.
-- O `fonte_id` é um hash do endereço e do nome (dados públicos), não do CNPJ. Os logs do Actions só mostram contagens.
+- O `fonte_id` é um hash do endereço e do nome (dados públicos), não do CNPJ. Os logs do Actions e `data/receita_resumo.md` / `data/receita_funil.json` só mostram contagens.
 
-Limites: "ativo na Receita" não garante que o lugar esteja aberto (pode ser só escritório ou cozinha de delivery) e a coordenada aproximada pode errar algumas centenas de metros. Lugares que já existem no OSM são tratados em `mesclar_com_osm`.
+No app: entram os registros com nome de verdade; o Censo IBGE e os nomes que só dizem o tipo ficam no banco e no painel. Se a página passar do limite de tamanho, as inclusões novas de posição aproximada saem primeiro (`frontend/build_api_all.py`).
+
+Limites: "ativo na Receita" não garante que o lugar esteja aberto (pode ser só escritório ou cozinha de delivery), a coordenada aproximada pode errar algumas centenas de metros e o Censo é de 2022. Lugares que já existem no OSM são tratados em `mesclar_com_osm`.
 
 `python sondar_receita.py` (workflow *Sondagem Receita e IBGE*) mostra o formato dos arquivos sem imprimir nenhum dado real.
 

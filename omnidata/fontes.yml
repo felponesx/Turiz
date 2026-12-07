@@ -27,6 +27,17 @@ fontes:
     autorizacao: nao_requer
     bot: receita
     confiabilidade: 0.85
+  - id: ibge_censo_estabelecimentos
+    nome: IBGE — Censo 2022 (bares e restaurantes anotados pelo recenseador)
+    categoria: cadastral
+    tipo: dados_abertos
+    url: https://www.ibge.gov.br/estatisticas/sociais/populacao/38734-cadastro-nacional-de-enderecos-para-fins-estatisticos.html
+    metodo: descrição do estabelecimento no CNEFE 2022 (mesmo arquivo do ibge_cnefe); entra só onde não há moradia nem CNPJ de alimentação no endereço
+    termos: Dados abertos do IBGE. Inclui comércio informal visto em 2022; pode ter fechado desde então (confiança menor; fusão só com prova forte).
+    frequencia_horas: 744
+    autorizacao: nao_requer
+    bot: receita
+    confiabilidade: 0.55
   # ---------------- geográfica ----------------
   - id: osm_overpass
     nome: OpenStreetMap (Overpass API)

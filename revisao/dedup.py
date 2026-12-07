@@ -11,7 +11,7 @@ RAIO_CONFIRMADO_M = 60
 SIM_CONFIRMADO = 0.97
 SIM_POSSIVEL = 0.86
 MIN_UNIDADES_FRANQUIA = 4  # mesmo nome em ≥4 pontos diferentes = rede/franquia
-PREFERENCIA_FONTE = {"google": 0, "osm": 1, "sites": 2, "receita": 3}
+PREFERENCIA_FONTE = {"google": 0, "osm": 1, "sites": 2, "receita": 3, "ibge": 4}   # ibge (Censo 2022) nunca vira o canônico de outra fonte
 
 CONFIRMADO, POSSIVEL, UNIDADE = "duplicado_confirmado", "possivel_duplicado", "unidade_diferente"
 

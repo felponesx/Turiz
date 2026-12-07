@@ -29,17 +29,20 @@ def restaurar(pasta="data"):
                         r[k] = datetime.fromisoformat(r[k])
                 r.pop("id", None)
             saida[nome] = upsert(db, modelo, regs)
-        # base ampliada (Receita + IBGE): arquivo grande, comprimido. Sem CNPJ (veja app/sources/receita.py).
-        p = os.path.join(pasta, "lugares_receita.json.gz")
-        if os.path.exists(p):
+        # base ampliada da CAPITAL (Receita + Censo IBGE 2022): arquivos grandes, comprimidos. Sem CNPJ (veja app/sources/ampliacao.py).
+        # Os demais municípios do estado ficam em data/estado/ (contados no painel, fora do banco do app).
+        for arq, fonte in (("lugares_receita.json.gz", "receita"), ("lugares_ibge.json.gz", "ibge")):
+            p = os.path.join(pasta, arq)
+            if not os.path.exists(p):
+                continue
             with gzip.open(p, "rt", encoding="utf-8") as f:
                 regs = json.load(f)
-            if db.query(Lugar).filter(Lugar.fonte == "receita").count() == 0:   # banco novo: carga em bloco (rápida)
+            if db.query(Lugar).filter(Lugar.fonte == fonte).count() == 0:   # banco novo: carga em bloco (rápida)
                 db.bulk_insert_mappings(Lugar, regs)
                 db.commit()
-                saida["lugares_receita"] = {"novos": len(regs), "atualizados": 0}
+                saida[f"lugares_{fonte}"] = {"novos": len(regs), "atualizados": 0}
             else:
-                saida["lugares_receita"] = upsert(db, Lugar, regs)
+                saida[f"lugares_{fonte}"] = upsert(db, Lugar, regs)
         # OMNIDATA (fontes, proveniência, entidades, editorial, social, qualidade, alertas): tabelas derivadas, recarregadas inteiras
         if os.path.isdir(os.path.join(pasta, "omnidata")):
             from omnidata import banco

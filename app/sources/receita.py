@@ -1,5 +1,8 @@
 """Amplia a base de bares e restaurantes de São Paulo com os dados abertos da Receita Federal (CNPJ) + endereços do IBGE (CNEFE).
 
+A ampliação para o estado e as inclusões aprovadas em 07/12/2026 (MEI em endereço comercial, empresa sem nome fantasia, Censo
+IBGE 2022) ficam em `ampliacao.py`, que usa as funções daqui.
+
 PRIVACIDADE (regra central deste módulo):
   * o CNPJ é usado só na MEMÓRIA, para ligar os arquivos da Receita entre si, e nunca é gravado: os registros de saída
     não têm campo de CNPJ, e `validar_privacidade` aborta se qualquer padrão de CNPJ/CPF/e-mail aparecer;
@@ -33,9 +36,6 @@ CNAE_EXTRA = {"5612100": ("restaurante", "Comida de rua"), "4721102": ("restaura
 SITUACAO = {"01": "nula", "02": "ativa", "03": "suspensa", "04": "inapta", "08": "baixada"}
 INDIVIDUAIS = {"2135"}             # natureza jurídica: Empresário (Individual)
 _MINUSCULAS = {"de", "da", "do", "das", "dos", "e", "em", "a", "o", "na", "no", "para"}
-# descrição do estabelecimento no CNEFE (IBGE) que indica comércio de comida: só para CONTAR (o texto não é gravado)
-COMIDA_IBGE = re.compile(r"\b(BAR|BARES|BOTECO|BOTEQUIM|RESTAURANTE|LANCHONETE|LANCHES?|PIZZARIA|CHURRASCARIA|PADARIA|PASTELARIA|CAFE|CAFETERIA|"
-                         r"HAMBURGUERIA|SORVETERIA|ESPETINHO|CANTINA|BISTRO|SUSHI|ACAI|MARMITARIA|ADEGA|CERVEJARIA|CHOPERIA|COMIDA)\b")
 
 
 def _sem_acento(s: str) -> str:
@@ -84,14 +84,9 @@ def filtrar_estabelecimentos(caminho_zip: str) -> dict:
     return achados
 
 
-def filtrar_completo(caminho_zip: str, cnaes: dict | None = None, secundarios: bool = True, funil: dict | None = None,
-                     sem_nome: dict | None = None) -> tuple[dict, dict]:
+def filtrar_completo(caminho_zip: str, cnaes: dict | None = None, secundarios: bool = True) -> tuple[dict, dict]:
     """Versão ampliada: CNAE principal OU secundário (se `secundarios`) dentro de `cnaes`, e também os INATIVOS
-    (suspensa, inapta, baixada) para marcar encerramentos. Devolve (ativos, inativos), ambos {(basico, ordem): dados} só em memória.
-
-    `funil` (opcional) recebe CONTAGENS do universo comparável às estatísticas públicas (ativos com CNAE principal 5611);
-    `sem_nome` (opcional) recebe, só em memória, CNAE/CEP/número dos ativos 5611 sem nome fantasia, para medir o funil.
-    Nenhum dos dois vira registro."""
+    (suspensa, inapta, baixada) para marcar encerramentos. Devolve (ativos, inativos), ambos {(basico, ordem): dados} só em memória."""
     cnaes = cnaes or CNAE_TIPO
     ativos, inativos = {}, {}
     alvo = f';"SP";"{MUNICIPIO_SP_RFB}";'.encode()
@@ -101,13 +96,6 @@ def filtrar_completo(caminho_zip: str, cnaes: dict | None = None, secundarios: b
         c = _campos(linha)
         if len(c) < 20 or c[19] != "SP" or c[20] != MUNICIPIO_SP_RFB:
             continue
-        sem = not c[4].strip() or re.search(r"\d{9,}", c[4])
-        if funil is not None and c[5] == "02" and c[11] in CNAE_TIPO:
-            funil["universo_5611"] = funil.get("universo_5611", 0) + 1
-            if sem:
-                funil["universo_5611_sem_nome"] = funil.get("universo_5611_sem_nome", 0) + 1
-                if sem_nome is not None:
-                    sem_nome[(c[0], c[1])] = {"cnae": c[11], "cep": c[18], "numero": c[15]}
         cnae, origem = (c[11], "principal") if c[11] in cnaes else (None, None)
         if cnae is None and secundarios:
             cnae = next((x for x in (c[12] or "").split(",") if x.strip() in cnaes), None)
@@ -174,10 +162,8 @@ def _num(s: str):
     return int(m.group(1)) if m else None
 
 
-def indexar_cnefe(caminho_zip: str, ceps: set[str], perfil_de: set | None = None, perfil: dict | None = None):
-    """CNEFE: para os CEPs pedidos, {(cep, numero): (lat, lon)} e {cep: (lat, lon)} (centro do CEP).
-    Com `perfil_de`/`perfil`: para cada (cep, numero) pedido, marca se há DOMICÍLIO no endereço (espécie 1 ou 2) e se o IBGE descreve
-    ali um comércio de comida. Só booleanos: a descrição do IBGE não é guardada."""
+def indexar_cnefe(caminho_zip: str, ceps: set[str]):
+    """CNEFE: para os CEPs pedidos, {(cep, numero): (lat, lon)} e {cep: (lat, lon)} (centro do CEP)."""
     z = zipfile.ZipFile(caminho_zip)
     pontos, por_cep = {}, {}
     with z.open(z.namelist()[0]) as f:
@@ -186,10 +172,6 @@ def indexar_cnefe(caminho_zip: str, ceps: set[str], perfil_de: set | None = None
             cep = r.get("CEP", "")
             if cep not in ceps or r.get("COD_MUNICIPIO") != MUNICIPIO_SP_IBGE:
                 continue
-            if perfil is not None and perfil_de and (cep, _num(r.get("NUM_ENDERECO", ""))) in perfil_de:
-                pf = perfil.setdefault((cep, _num(r.get("NUM_ENDERECO", ""))), {"domicilio": False, "comida": False})
-                pf["domicilio"] |= (r.get("COD_ESPECIE") or "").strip() in ("1", "2")      # 1 domicílio particular, 2 domicílio coletivo
-                pf["comida"] |= bool(COMIDA_IBGE.search(_sem_acento(r.get("DSC_ESTABELECIMENTO") or "")))
             try:
                 ll = (float(r["LATITUDE"]), float(r["LONGITUDE"]))
             except (KeyError, ValueError):
@@ -203,23 +185,8 @@ def indexar_cnefe(caminho_zip: str, ceps: set[str], perfil_de: set | None = None
 
 
 def individual(d: dict) -> bool:
+    """MEI ou empresário individual (o estabelecimento é de uma pessoa física)."""
     return d.get("natureza") in INDIVIDUAIS or bool(d.get("mei"))
-
-
-def calcular_funil(cands: dict, sem_nome: dict, perfil: dict, contagem: dict) -> dict:
-    """Onde está o universo oficial (ativos, CNAE principal 5611) e por que cada parte fica fora da base. Só contagens.
-    Os itens "potencial_*" medem o que uma regra mais aberta traria; nada disso é gravado sem decisão do responsável."""
-    pf = lambda d: perfil.get((d["cep"], _num(d["numero"])))
-    com_nome = [d for d in cands.values() if d.get("cnae_origem", "principal") == "principal" and d["cnae"] in CNAE_TIPO]
-    nome_ind = [d for d in com_nome if individual(d)]
-    sem_emp = [d for d in sem_nome.values() if not individual(d)]
-    return {"universo_5611": contagem.get("universo_5611", 0),
-            "sem_nome": len(sem_nome), "sem_nome_mei_ou_individual": len(sem_nome) - len(sem_emp), "sem_nome_empresa": len(sem_emp),
-            "potencial_sem_nome_empresa_com_comida_no_ibge": sum(1 for d in sem_emp if (pf(d) or {}).get("comida")),
-            "com_nome": len(com_nome), "com_nome_mei_ou_individual": len(nome_ind),
-            "potencial_mei_endereco_so_comercial": sum(1 for d in nome_ind if pf(d) and not pf(d)["domicilio"]),
-            "mei_com_domicilio_no_endereco": sum(1 for d in nome_ind if pf(d) and pf(d)["domicilio"]),
-            "mei_sem_endereco_no_ibge": sum(1 for d in nome_ind if not pf(d))}
 
 
 def montar_registros(cands: dict, exato: dict, centro: dict, incluir_individuais: bool = False):

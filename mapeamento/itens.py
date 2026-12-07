@@ -1,3 +1,4 @@
+import json
 import os
 import re
 from collections import Counter, defaultdict
@@ -58,6 +59,11 @@ def contexto(dados: str) -> dict:
     c["em_duplicidade"] = {x for p in pares if p["tipo"] in ("duplicado_confirmado", "possivel_duplicado") for x in (p["a"], p["b"])}
     atu = execucao.ler(dados, "app_atualizacoes", []) or []
     c["app"] = atu[0] if atu else None
+    pe = os.path.join(dados, "estado", "resumo.json")        # demais municípios do estado (bot da Receita): só contagens
+    try:
+        c["estado"] = json.load(open(pe, encoding="utf-8")) if os.path.exists(pe) else None
+    except ValueError:
+        c["estado"] = None
     # OMNIDATA (arquivos em data/omnidata/; ausentes = ainda não rodou)
     from omnidata import arquivos as omni
     c["fusoes"] = (omni.ler(dados, "fusoes.json", {}) or {}).get("fusoes", {})
@@ -105,6 +111,10 @@ def _ent(l, c):
     return c["fusoes"].get(r, r)
 
 
+def _categoria(c, cat):
+    return sum(1 for l in c["lugares"] if (l.get("extra") or {}).get("categoria") == cat and (l.get("extra") or {}).get("ativo") is not False)
+
+
 def _cep_valido(l, c):
     return len(re.sub(r"\D", "", l.get("cep") or "")) == 8
 
@@ -117,7 +127,15 @@ def itens_por_bot() -> dict:
         "osm": [Item("endereco", "Endereço", "osm", lambda l, c: _tem(l, "endereco")), Item("telefone", "Telefone", "osm", lambda l, c: _tem(l, "telefone")), Item("site", "Site", "osm", lambda l, c: _tem(l, "site")),
                 Item("horario", "Horário", "osm", lambda l, c: _tem(l, "horario")), Item("culinaria", "Culinária", "osm", lambda l, c: _tem(l, "culinaria"))],
         "receita": [Item("endereco", "Endereço", "receita", lambda l, c: _tem(l, "endereco")), Item("cep", "CEP", "receita", _cep_valido), Item("bairro", "Bairro", "receita", lambda l, c: _tem(l, "bairro")),
-                    Item("coord", "Coordenada precisa", "receita", _coord_precisa, nota="A Receita só traz coordenada aproximada (pelo CEP)")],
+                    Item("coord", "Coordenada precisa", "receita", _coord_precisa, nota="A Receita só traz coordenada aproximada (pelo CEP)"),
+                    Item("mei_comercial", "MEI em endereço comercial (capital)", "custom", contagem=lambda c: (_categoria(c, "mei_endereco_comercial"), None),
+                         nota="Só quando o IBGE registra um estabelecimento no endereço e nenhuma moradia"),
+                    Item("sem_nome", "Empresa sem nome fantasia (capital)", "custom", contagem=lambda c: (_categoria(c, "empresa_sem_nome"), None),
+                         nota="Nome tirado da descrição do IBGE no endereço ou \"sem nome comercial registrado\"; a razão social nunca é usada"),
+                    Item("censo", "Vistos pelo Censo IBGE 2022 (capital)", "custom", contagem=lambda c: (sum(1 for l in c["lugares"] if l["fonte"] == "ibge"), None),
+                         nota="Inclui comércio informal anotado pelo recenseador em 2022; confiança menor, fora do app"),
+                    Item("estado", "Demais municípios do estado", "custom", contagem=lambda c: ((c["estado"] or {}).get("total", 0), None),
+                         nota="Receita + Censo IBGE fora da capital (data/estado/); contados no painel, fora do banco do app")],
         "sites": [Item("site", "Com site publicado", "lugares", lambda l, c: _tem(l, "site"), chave="site")],
         "google": [Item("nota", "Com nota e avaliações do Google", "lugares", lambda l, c: False, coletado=False, nota="Aguardando a chave do Google Places")],
         "enderecos": [Item("rua", "Rua", "lugares", lambda l, c: _tem(l, "endereco"), chave="rua"), Item("numero", "Número da casa", "lugares", lambda l, c: bool(re.search(r"\d", l.get("endereco") or ""))),

@@ -21,10 +21,13 @@ def faixa(score: int, config=CONFIG) -> str:
     return next(nome for corte, nome in config["faixas"] if score >= corte)
 
 
+INDEPENDENTES = ("receita", "osm", "google", "ibge")    # ibge: Censo 2022, o recenseador viu o lugar (independente da Receita e do OSM)
+
+
 def familias(l, imagens=(), redes=(), cardapios=(), fontes_extras=()) -> set:
     """Famílias de evidência INDEPENDENTES. Site, redes e cardápio publicados pelo próprio lugar são uma só ('oficial')."""
-    f = {l["fonte"]} if l.get("fonte") in ("receita", "osm", "google") else set()
-    f.update(x for x in fontes_extras if x in ("receita", "osm", "google"))
+    f = {l["fonte"]} if l.get("fonte") in INDEPENDENTES else set()
+    f.update(x for x in fontes_extras if x in INDEPENDENTES)
     if l.get("fonte") == "sites":
         f.add("oficial")
     if (l.get("site") or "").strip() or any(r.get("origem") == "site" for r in redes) or any(c.get("origem") == "link_site" for c in cardapios) or any(i.get("fonte") == "site" for i in imagens):

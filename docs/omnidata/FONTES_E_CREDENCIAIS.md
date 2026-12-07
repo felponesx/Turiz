@@ -25,6 +25,7 @@ chave configurada, ela volta a rodar e só complementa.
 |---|---|---|---|---|
 | `receita_cnpj` | cadastral | receita | — | dados abertos |
 | `ibge_cnefe` | geográfica | receita | — | dados abertos |
+| `ibge_censo_estabelecimentos` | cadastral | receita | — | dados abertos (Censo 2022; confiança 0,55) |
 | `osm_overpass` | geográfica | geo_scanner | — | API pública (ODbL, com atribuição) |
 | `nominatim` | geográfica | enderecos | — | 1 requisição/s, política de uso da OSMF |
 | `geosampa` | geográfica | cobertura | — | dados abertos da Prefeitura |

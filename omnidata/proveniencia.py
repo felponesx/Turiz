@@ -9,8 +9,9 @@ from revisao.texto import dominio, nome_chave, normalizar_nome, so_digitos
 
 CAMPOS = ("nome", "endereco", "bairro", "cep", "telefone", "site", "horario", "tipo", "culinaria")
 RANK = {"confirmado": 3, "verificado": 2, "observado": 1}
-METODO = {"osm": "api_overpass", "receita": "dados_abertos_cnpj_cnefe", "sites": "jsonld_site_oficial", "google": "api_google_places"}
-FONTE_REGISTRO = {"osm": "osm_overpass", "receita": "receita_cnpj", "sites": "sites_oficiais", "google": "google_places"}
+METODO = {"osm": "api_overpass", "receita": "dados_abertos_cnpj_cnefe", "ibge": "censo_2022_cnefe", "sites": "jsonld_site_oficial", "google": "api_google_places"}
+FONTE_REGISTRO = {"osm": "osm_overpass", "receita": "receita_cnpj", "ibge": "ibge_censo_estabelecimentos", "sites": "sites_oficiais", "google": "google_places"}
+URL_CNEFE = "https://www.ibge.gov.br/estatisticas/sociais/populacao/38734-cadastro-nacional-de-enderecos-para-fins-estatisticos.html"
 
 
 def normalizar(campo, v) -> str:
@@ -35,6 +36,8 @@ def url_fonte(l: dict) -> str:
         return f"https://www.openstreetmap.org/{l['fonte_id']}"
     if l["fonte"] == "receita":
         return "https://dados.gov.br/dados/conjuntos-dados/cadastro-nacional-da-pessoa-juridica---cnpj"
+    if l["fonte"] == "ibge":
+        return URL_CNEFE
     return l.get("site") or ""
 
 

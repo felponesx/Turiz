@@ -77,7 +77,7 @@ class Motor:
             fontes.atualizar_de_bots(estado, registro, sb)
             if not (sb.get("receita") or {}).get("historico"):          # Receita ainda sem status publicado: usa o resumo que o bot gravou
                 e = fontes.execucao_do_resumo_receita(os.path.join(d, "receita_resumo.md"))
-                for fid in ("receita_cnpj", "ibge_cnefe") if e else ():
+                for fid in ("receita_cnpj", "ibge_cnefe", "ibge_censo_estabelecimentos") if e else ():
                     fontes.registrar_execucao(estado, fid, e["inicio"], e["fim"], "ok", e["encontrados"], mensagem=e["mensagem"], origem="arquivo:receita_resumo",
                                               sem_contagem=e["sem_contagem"])
             arquivos.gravar(d, "fontes_estado.json", estado)

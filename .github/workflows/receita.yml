@@ -8,7 +8,7 @@ on:
         description: "Números dos arquivos Estabelecimentos/Empresas (0-9). Teste rápido: 1"
         default: "0,1,2,3,4,5,6,7,8,9"
       gravar_dados:
-        description: "Gravar data/lugares_receita.json.gz? (false = só o resumo, para testes)"
+        description: "Gravar os registros (capital e estado)? (false = só o resumo e as contagens, para testes)"
         default: "true"
 permissions:
   contents: write
@@ -21,7 +21,7 @@ jobs:
     env:
       TURIZ_STATUS_PUBLICAR: "1"            # painel de bots: publica o progresso no branch bot-status
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-    timeout-minutes: 300
+    timeout-minutes: 360                    # estado inteiro (capital + 644 municípios) e duas passagens no CNEFE
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -33,9 +33,12 @@ jobs:
         if: always()
         run: |
           arquivos="data/receita_resumo.md"
-          [ -f data/receita_funil.json ] && arquivos="$arquivos data/receita_funil.json"     # só contagens do universo oficial
+          # só contagens (universo oficial e totais por município): sempre
+          for f in data/receita_funil.json data/estado/resumo.json; do [ -f "$f" ] && arquivos="$arquivos $f"; done
           if [ "${{ inputs.gravar_dados || 'true' }}" != "true" ]; then
-            printf '\n> Execução só de medição (gravar_dados=false): data/lugares_receita.json.gz não foi alterado.\n' >> data/receita_resumo.md
+            printf '\n> Execução só de medição (gravar_dados=false): os arquivos de registros (capital e estado) não foram alterados.\n' >> data/receita_resumo.md
+          else
+            for f in data/lugares_receita.json.gz data/lugares_ibge.json.gz data/estado/lugares_receita.json.gz data/estado/lugares_ibge.json.gz \
+                     data/omnidata/receita_situacao.json.gz; do [ -f "$f" ] && arquivos="$arquivos $f"; done
           fi
-          if [ "${{ inputs.gravar_dados || 'true' }}" = "true" ]; then arquivos="$arquivos data/lugares_receita.json.gz"; [ -f data/omnidata/receita_situacao.json.gz ] && arquivos="$arquivos data/omnidata/receita_situacao.json.gz"; fi
           scripts/commitar_dados.sh "dados: receita+ibge $(date -u +%F)" $arquivos

@@ -7,6 +7,9 @@ import build_api_data as B
 import build_api_eventos as EV
 from embutir import data_uri
 
+LIMITE = 15 * 1024 * 1024 - 256 * 1024          # o mesmo limite de scripts/atualizar_app_turiz.py, com folga
+NOVAS = {"mei_endereco_comercial", "empresa_sem_nome"}
+
 def bloco(html, nome, ident, payload):
     blob = json.dumps(payload, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     novo = f'<!--{nome}--><script type="application/json" id="{ident}">{blob}</script><!--/{nome}-->'
@@ -23,10 +26,15 @@ def main(pasta, dst):
     pf = f"{pasta}/omnidata/fusoes.json"
     fusoes = json.load(open(pf, encoding="utf-8")).get("fusoes", {}) if os.path.exists(pf) else {}
     fundidos = {}
+    rows2 = []        # inclusões de 07/12/2026 (MEI em endereço comercial, empresa sem nome fantasia com nome do IBGE): entram até o limite de tamanho
     def add(r, src):
         nome = (r.get("nome") or "").strip()
+        ex = r.get("extra") or {}
         if not nome or "@" in nome or r.get("lat") is None: return
-        if (r.get("extra") or {}).get("ativo") is False: return      # encerrado/ausente da base ativa da Receita: guardado, mas não exibido
+        if ex.get("ativo") is False: return      # encerrado/ausente da base ativa da Receita: guardado, mas não exibido
+        # Censo IBGE 2022 e nomes que só dizem o tipo ("Bar (sem nome comercial registrado)") ficam no banco e no painel, não no app:
+        # o app só identifica OSM e Receita, e um nome genérico não ajuda a achar o lugar
+        if r["fonte"] == "ibge" or ex.get("sem_nome_comercial") or ex.get("nome_generico"): return
         k = (r["fonte"], r["fonte_id"])
         if k in vistos: return
         vistos.add(k)
@@ -36,7 +44,7 @@ def main(pasta, dst):
             return
         rid = ("r" + r["fonte_id"]) if r["fonte"] == "receita" else r["id"]
         rec_ = r["fonte"] == "receita"
-        rows.append([rid, 1 if r["tipo"] == "bar" else 0, nome, (r.get("culinaria") or "") if rec_ else B.cuisine(r.get("culinaria")), round(r["lat"], 5), round(r["lon"], 5),
+        (rows2 if ex.get("categoria") in NOVAS else rows).append([rid, 1 if r["tipo"] == "bar" else 0, nome, (r.get("culinaria") or "") if rec_ else B.cuisine(r.get("culinaria")), round(r["lat"], 5), round(r["lon"], 5),
                      (r.get("endereco") or "").strip(), (r.get("bairro") or "").strip(), "" if rec_ else B.hours(r.get("horario")), "" if rec_ else B.tel(r.get("telefone")),
                      "" if rec_ else B.site(r.get("site")), 1 if rec_ else 0, 1 if (rec_ and (r.get("extra") or {}).get("coordenada_aproximada")) else 0])
         chave[k] = rid
@@ -44,8 +52,9 @@ def main(pasta, dst):
     for r in rec: add(r, 1)         # arquivo gz: só o que ainda não estiver no JSON
     for k, can in fundidos.items():  # fotos/redes/cardápios do duplicado passam a valer para o canônico
         if can in chave: chave[k] = chave[can]
+    rows2.sort(key=lambda x: (x[12], x[2], x[0]))     # coordenada exata primeiro: se faltar espaço, saem os de posição aproximada
     html = open(dst, encoding="utf-8").read()
-    html, n1 = bloco(html, "API-DATA", "api-lugares", rows)
+    html, n1 = bloco(html, "API-DATA", "api-lugares", rows + rows2)
     import base64
     idx = json.load(open(f"{pasta}/fotos/indice.json", encoding="utf-8")) if os.path.exists(f"{pasta}/fotos/indice.json") else {}
     imgs = {}
@@ -85,8 +94,25 @@ def main(pasta, dst):
     html, n5 = bloco(html, "API-FOTOS-EX", "api-fotos-ex", fex)
     print(f"{sum(len(v) for v in fex.values())} fotos ilustrativas em {len(fex)} temas ({n5//1024} KB)")
     open(dst, "w", encoding="utf-8").write(html)
-    print(f"{sum(len(v) for v in card.values())} cardápios em {len(card)} lugares;", f"{len(rows)} lugares ({n1//1024} KB; {len(rec)} da Receita), {sum(len(v) for v in imgs.values())} imagens em {len(imgs)} lugares, {sum(len(v) for v in redes.values())} redes em {len(redes)} lugares")
+    print(f"{sum(len(v) for v in card.values())} cardápios em {len(card)} lugares;", f"{len(rows) + len(rows2)} lugares ({n1//1024} KB; {len(rec)} da Receita; {len(rows2)} das inclusões novas), {sum(len(v) for v in imgs.values())} imagens em {len(imgs)} lugares, {sum(len(v) for v in redes.values())} redes em {len(redes)} lugares")
     EV.main(pasta, dst)
+    caber(dst, rows, rows2)
+
+def caber(dst, rows, rows2, limite=LIMITE):
+    """A página publicada tem limite de tamanho. Se passar, saem as inclusões novas (as de posição aproximada primeiro) até caber;
+    nada do que já estava no app sai. Quantos ficaram de fora é impresso (e aparece no relatório da atualização)."""
+    html = open(dst, encoding="utf-8").read()
+    excesso = len(html.encode("utf-8")) - limite
+    if excesso <= 0 or not rows2:
+        return 0
+    n, corte = len(rows2), 0
+    while n > 0 and corte < excesso:
+        n -= 1
+        corte += len(json.dumps(rows2[n], ensure_ascii=False, separators=(",", ":")).encode("utf-8")) + 1
+    html, _ = bloco(html, "API-DATA", "api-lugares", rows + rows2[:n])
+    open(dst, "w", encoding="utf-8").write(html)
+    print(f"lugares_fora_do_app_por_tamanho={len(rows2) - n}")
+    return len(rows2) - n
 
 if __name__ == "__main__":
     main(sys.argv[1], sys.argv[2])

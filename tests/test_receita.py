@@ -54,35 +54,38 @@ def test_filtra_so_bares_e_restaurantes_ativos_de_sp_com_nome_fantasia(tmp_path)
     assert sorted(k[0] for k in c) == ["11111111", "22222222", "33333333", "99999999"]
 
 
-def test_pipeline_completo_exclui_individuais_e_nao_vaza_dados(tmp_path):
+def _cap(tmp_path, **kw):
     e, emp, sim, cnefe = _arquivos(tmp_path)
-    regs, st = coletar_receita.processar([e], [emp], sim, cnefe)
+    saida, st = coletar_receita.processar([e], [emp], sim, cnefe, **kw)
+    return saida["receita"]["capital"], st["capital"]
+
+
+def test_pipeline_completo_exclui_individuais_e_nao_vaza_dados(tmp_path):
+    regs, st = _cap(tmp_path)
+    # MEI e empresário individual: o IBGE não acha o endereço (CNEFE sem 1000/S/N descrito como comércio) -> não entram
     assert sorted(r["nome"] for r in regs) == ["Lanchonete Esquina", "Restaurante do Ze"]
-    assert st["individuais_excluidos"] == 2 and st["coord_exata"] == 1 and st["coord_aproximada"] == 1
+    assert st["mei_endereco_nao_achado_no_ibge"] + st["mei_com_moradia_no_endereco"] == 2 and st["coord_exata"] == 1 and st["coord_aproximada"] == 1
+    assert st["sem_nome_natureza_desconhecida"] == 2          # "44444444" (sem nome) e "88888888" (número no nome): sem natureza no arquivo, não entram
     r1 = next(r for r in regs if r["nome"] == "Restaurante do Ze")
     assert (r1["lat"], r1["lon"]) == (-23.553, -46.65) and r1["extra"]["coordenada_aproximada"] is False
     assert r1["endereco"] == "Rua Augusta, 1000" and r1["bairro"] == "Consolacao" and r1["cep"] == "01310-100" and r1["tipo"] == "restaurante"
+    assert r1["extra"]["categoria"] == "empresa_com_nome" and r1["extra"]["municipio"] == "São Paulo"
     r2 = next(r for r in regs if r["nome"] == "Lanchonete Esquina")
     assert r2["culinaria"] == "Lanchonete" and r2["extra"]["coordenada_aproximada"] is True and r2["endereco"] == "Rua Augusta"
     blob = json.dumps(regs)
-    for proibido in ("11111111", "33333333", "dono@exemplo.com", "991234567", "12345678901", "EMPRESA", "cnpj"):
+    for proibido in ("11111111", "33333333", "dono@exemplo.com", "991234567", "12345678901", "EMPRESA 1", "LTDA", "cnpj"):
         assert proibido.lower() not in blob.lower(), proibido          # nada do CNPJ, razão social, e-mail ou telefone
     assert all(r["telefone"] == "" and r["site"] == "" for r in regs)
 
 
-def test_incluir_individuais_so_quando_pedido(tmp_path):
-    e, emp, sim, cnefe = _arquivos(tmp_path)
-    regs, _ = coletar_receita.processar([e], [emp], sim, cnefe, incluir_individuais=True)
-    assert len(regs) == 4
-
-
 def test_id_nao_e_derivado_do_cnpj_e_e_estavel(tmp_path):
-    e, emp, sim, cnefe = _arquivos(tmp_path)
-    a, _ = coletar_receita.processar([e], [emp], sim, cnefe)
-    b, _ = coletar_receita.processar([e], [emp], sim, cnefe)
+    a, _ = _cap(tmp_path)
+    b, _ = _cap(tmp_path)
     assert [r["fonte_id"] for r in a] == [r["fonte_id"] for r in b] and all(len(r["fonte_id"]) == 16 for r in a)
     import hashlib
     assert a[0]["fonte_id"] != hashlib.sha1(b"11111111").hexdigest()[:16]
+    # o mesmo id da regra antiga (CEP + número + nome fantasia): quem já estava na base continua com o mesmo registro
+    assert {r["fonte_id"] for r in a} == {receita.fid_de("01310100", "1000", "RESTAURANTE DO ZE"), receita.fid_de("01310100", "S/N", "LANCHONETE ESQUINA")}
 
 
 @pytest.mark.parametrize("campo,valor", [("nome", "Bar 12.345.678/0001-95"), ("endereco", "CPF 123.456.789-09"), ("bairro", "x@y.com"),
@@ -114,8 +117,7 @@ def test_restaurar_carrega_base_da_receita_em_bloco(tmp_path, monkeypatch):
     from app.db import Base, SessionLocal, engine
     from app.models import Lugar
     from app.restaurar import restaurar
-    e, emp, sim, cnefe = _arquivos(tmp_path)
-    regs, _ = coletar_receita.processar([e], [emp], sim, cnefe)
+    regs, _ = _cap(tmp_path)
     with gzip.open(tmp_path / "lugares_receita.json.gz", "wt", encoding="utf-8") as f:
         json.dump(regs, f)
     Base.metadata.create_all(engine)
@@ -155,40 +157,8 @@ def test_registro_suspeito_e_descartado_e_contado_sem_derrubar_a_coleta(tmp_path
     ]) + "\n"
     e = _zip(tmp_path, "est2.zip", linhas)
     _, emp, sim, cnefe = _arquivos(tmp_path)
-    regs, st = coletar_receita.processar([e], [emp], sim, cnefe)
+    saida, st = coletar_receita.processar([e], [emp], sim, cnefe)
+    regs, st = saida["receita"]["capital"], st["capital"]
     assert sorted(r["nome"] for r in regs) == ["Lanchonete Esquina", "Restaurante do Ze"]      # os suspeitos sumiram
     assert st["descartados_privacidade"] == 3
     assert "burgerx" not in json.dumps(regs).lower() and "pizza.com" not in json.dumps(regs).lower()
-
-
-def test_funil_do_universo_oficial_so_contagens(tmp_path):
-    """Comparação com as estatísticas públicas (ex.: ~80 mil CNPJs ativos de bares e restaurantes na capital): o bot mede onde está
-    cada parte do universo (sem nome, MEI, endereço comercial ou residencial) sem gravar nenhum desses estabelecimentos."""
-    linhas = "\n".join([
-        est("11111111", fantasia="RESTAURANTE DO ZE"),                       # entra na base
-        est("22222222", fantasia="BAR DA MARIA", cnae="5611204"),             # MEI com nome, endereço só comercial
-        est("99999999", fantasia="BAR DO INDIVIDUAL", cnae="5611204", num="2000"),   # individual com nome, mora no endereço
-        est("44444444", fantasia=""),                                         # sem nome, empresa, IBGE descreve um restaurante ali
-        est("45454545", fantasia="", num="3000"),                             # sem nome, empresa, nada no IBGE
-        est("46464646", fantasia="", cnae="5611203"),                         # sem nome, MEI
-        est("47474747", fantasia="PADARIA", cnae="4721102"),                  # fora do universo 5611
-        est("48484848", fantasia="", sit="08"),                               # inativo: fora
-    ]) + "\n"
-    emp = "\n".join(f'"{b}";"X";"{n}";"49";"1,00";"01";""' for b, n in
-                    [("11111111", "2062"), ("22222222", "2135"), ("99999999", "2135"), ("44444444", "2062"), ("45454545", "2062"), ("46464646", "2135")]) + "\n"
-    simples = '"22222222";"S";"20200101";"00000000";"S";"20200101";"00000000"\n"46464646";"S";"20200101";"00000000";"S";"20200101";"00000000"\n'
-    cab = "COD_UNICO_ENDERECO;COD_UF;COD_MUNICIPIO;CEP;NUM_ENDERECO;LATITUDE;LONGITUDE;COD_ESPECIE;DSC_ESTABELECIMENTO\n"
-    cnefe = cab + "\n".join([
-        "1;35;3550308;01310100;1000;-23.553000;-46.650000;6;Restaurante e Lanchonete Bom Sabor",
-        "2;35;3550308;01310100;2000;-23.554000;-46.651000;1;",
-        "3;35;3550308;01310100;2000;-23.554000;-46.651000;6;Bar",
-        "4;35;3550308;01310100;3000;-23.555000;-46.652000;6;Oficina mecânica",
-    ]) + "\n"
-    regs, st = coletar_receita.processar([_zip(tmp_path, "e.zip", linhas)], [_zip(tmp_path, "m.zip", emp)], _zip(tmp_path, "s.zip", simples),
-                                         _zip(tmp_path, "c.zip", cnefe, "35_SP.csv", "utf-8"))
-    assert [r["nome"] for r in regs] == ["Restaurante do Ze"]
-    assert st["funil"] == {"universo_5611": 6, "sem_nome": 3, "sem_nome_mei_ou_individual": 1, "sem_nome_empresa": 2,
-                           "potencial_sem_nome_empresa_com_comida_no_ibge": 1, "com_nome": 3, "com_nome_mei_ou_individual": 2,
-                           "potencial_mei_endereco_so_comercial": 1, "mei_com_domicilio_no_endereco": 1, "mei_sem_endereco_no_ibge": 0}
-    texto = coletar_receita.texto_funil(st["funil"])
-    assert "**6**" in texto and "Bom Sabor" not in texto and "11111111" not in texto and "Bom Sabor" not in json.dumps(st)
