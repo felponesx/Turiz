@@ -8,6 +8,7 @@ na base). Item que não casa com nada vira CANDIDATO (lugar talvez ainda não ca
   python -m omnidata.wikidata"""
 import argparse
 import sys
+import time
 from datetime import datetime, timezone
 from difflib import SequenceMatcher
 
@@ -115,7 +116,7 @@ def casar(itens: list[dict], lugares: list[dict], max_dist=250) -> tuple[dict, l
     return casados, sobra
 
 
-def executar(dados="data", cliente=None, agora=None, desligadas: set | None = None) -> dict:
+def executar(dados="data", cliente=None, agora=None, desligadas: set | None = None, espera=20) -> dict:
     if FONTE in (desligadas or set()):
         log.registrar(FONTE, "fonte desligada no painel")
         return {"pausada": True}
@@ -130,7 +131,11 @@ def executar(dados="data", cliente=None, agora=None, desligadas: set | None = No
     linhas, erros = [], []
     for nome, q in CONSULTAS.items():
         try:
-            r = cli.get_api(ENDPOINT, params={"query": q, "format": "json"}, dominios=["query.wikidata.org"])
+            for tentativa in range(2):      # o serviço público às vezes estoura o tempo (504) ou pede calma (429): uma nova tentativa
+                r = cli.get_api(ENDPOINT, params={"query": q, "format": "json"}, dominios=["query.wikidata.org"])
+                if r.status_code not in (429, 500, 502, 503, 504) or tentativa:
+                    break
+                time.sleep(espera)
             if r.status_code != 200:
                 raise httpx.HTTPError(f"HTTP {r.status_code}")
             linhas += (r.json().get("results") or {}).get("bindings") or []

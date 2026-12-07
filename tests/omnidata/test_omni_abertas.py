@@ -193,7 +193,9 @@ def test_wikidata_junta_linhas_e_so_liga_com_nome_e_distancia(tmp_path):
 def test_wikidata_fora_do_ar_registra_falha_sem_apagar_nada(tmp_path):
     d = _dados(tmp_path, [L_CORDA])
     arquivos.gravar(d, "wikidata.json", {"casados": {"Q9": "receita:r1"}})
-    r = wd.executar(d, cliente=CliApi({}, status=503), agora=AGORA)
+    cli = CliApi({}, status=503)
+    r = wd.executar(d, cliente=cli, agora=AGORA, espera=0)
+    assert len(cli.pedidos) == 4                                    # 503: uma nova tentativa por consulta, não mais
     assert "HTTP 503" in r["erro"] and arquivos.ler(d, "wikidata.json")["casados"] == {"Q9": "receita:r1"}
     assert arquivos.ler(d, "fontes_estado.json")["wikidata"]["execucoes"][-1]["status"] == "falha"
 
