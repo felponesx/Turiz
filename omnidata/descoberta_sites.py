@@ -152,6 +152,36 @@ def prova_local(lugar: dict, html: str, lugs_jsonld: list) -> str:
     return ""
 
 
+ESTACIONADO_HOSTS = ("expireddomains.com", "sedo.com", "dan.com", "afternic.com", "hugedomains.com", "bodis.com", "parkingcrew.net", "domainmarket.com",
+                     "undeveloped.com", "sav.com", "porkbun.com", "namecheap.com", "godaddy.com", "registro.br")
+ESTACIONADO_TEXTO = re.compile(r"(this domain (is|may be) for sale|buy this domain|domain (is )?parked|dom[ií]nio (est[aá] )?[aà] venda|este dom[ií]nio pode estar [aà] venda|"
+                               r"compre este dom[ií]nio|dom[ií]nio expirado|domain has expired|parked free)", re.I)
+
+
+def estacionado(url_final: str, html: str) -> bool:
+    """Domínio à venda/expirado/estacionado: não é site de ninguém."""
+    h = (urlparse(url_final).hostname or "").lower()
+    if any(h == d or h.endswith("." + d) for d in ESTACIONADO_HOSTS):
+        return True
+    return bool(ESTACIONADO_TEXTO.search(texto_visivel(html[:200_000])[:20_000]))
+
+
+DDD = re.compile(r"(?<!\d)\(?\s*(?:\+?55\s*)?\(?([1-9]\d)\)?\s*9?\d{4}[\s.-]?\d{4}(?!\d)")
+CEP_TXT = re.compile(r"(?<!\d)(\d{2})\.?(\d{3})-(\d{3})(?!\d)")
+
+
+def presenca_sp(url_final: str, html: str) -> tuple[bool, bool, bool]:
+    """-> (brasileiro, em_sao_paulo, so_fora). Para o site de REDE: sem sinal de São Paulo não liga às unidades daqui;
+    se só aparecem DDD/CEP de outro lugar, é outro negócio com o mesmo nome."""
+    texto = sem_acento(texto_visivel(html)).lower()[:300_000]
+    ddds = {m.group(1) for m in DDD.finditer(texto)} | {t[1:3] for t in telefones_publicados(html)}
+    ceps = {int(m.group(1)) for m in CEP_TXT.finditer(texto)}
+    sp = "sao paulo" in texto or "11" in ddds or any(1 <= c <= 9 for c in ceps)
+    fora = bool(ddds or ceps) and not ("11" in ddds or any(1 <= c <= 9 for c in ceps))
+    br = (urlparse(url_final).hostname or "").endswith(".br") or "brasil" in texto or bool(ddds or ceps)
+    return br, sp, fora
+
+
 def links_internos(html: str, url: str, maximo=2) -> list[str]:
     host = urlparse(url).hostname
     out = []
@@ -224,6 +254,13 @@ def avaliar(lugar: dict, url: str, cliente, rede: bool = False) -> dict:
     if agregador(final):
         return {"status": "nao_e", "evidencia": f"redireciona para {urlparse(final).hostname}"}
     html = r.text
+    if estacionado(final, html):
+        return {"status": "nao_e", "evidencia": "domínio estacionado, expirado ou à venda"}
+    dono = (urlparse(url).hostname or "").removeprefix("www.")
+    h_final = (urlparse(final).hostname or "").removeprefix("www.")
+    destino = final if not (h_final == dono or h_final.endswith("." + dono)) else ""
+    # o endereço que o lugar controla é o domínio dele; para onde ele aponta (cardápio, construtor de site) fica registrado à parte
+    url_site = f"https://{urlparse(url).hostname}/" if destino else final
     lugs, _ = extrair(html, final, "restaurante")
     nome = prova_nome(lugar, html, lugs)
     if not nome:
@@ -241,11 +278,16 @@ def avaliar(lugar: dict, url: str, cliente, rede: bool = False) -> dict:
                 if local:
                     pagina_prova = extra
                     break
-    base = {"url": final, "prova_nome": nome, "prova_local": local, "pagina_prova": pagina_prova}
+    base = {"url": url_site, "prova_nome": nome, "prova_local": local, "pagina_prova": pagina_prova} | ({"destino": destino} if destino else {})
     if local:
         return base | {"status": "oficial", "evidencia": f"nome ({nome}) + {local} na página"} | extrair_dados(lugar, html, final)
+    br, sp, fora = presenca_sp(final, html)
+    if fora and not sp:
+        return {"status": "nao_e", "evidencia": "mesmo nome, mas o site só traz DDD/CEP de outra região"}
     if rede and nome == "forte":
-        return base | {"status": "rede", "evidencia": "site da rede: nome da rede no título/JSON-LD"} | extrair_dados(lugar, html, final)
+        if br and sp:
+            return base | {"status": "rede", "evidencia": "site da rede: nome no título/JSON-LD e presença em São Paulo"} | extrair_dados(lugar, html, final)
+        return base | {"status": "provavel", "evidencia": "site com o nome da rede, mas sem sinal de São Paulo/Brasil"}
     if nome == "forte":
         return base | {"status": "provavel", "evidencia": "nome no título, mas sem CEP, telefone ou endereço que confirme a unidade"}
     return {"status": "nao_e", "evidencia": "nome só no texto, sem prova de local"}
@@ -257,6 +299,9 @@ def _prioridade(l: dict, osm_primeiro=True) -> tuple:
     peso_tipo = {"restaurante": 0, "bar": 1}.get(l.get("tipo"), 2)
     dist = [t for t in nome_chave(l["nome"]).split() if t not in TIPOS]
     return (0 if (osm_primeiro and l.get("fonte") == "osm") else 1, peso_tipo, -len(" ".join(dist)), l["fonte_id"])
+
+
+REGRAS_VERSAO = 2   # 2 (07/12/2026): rede exige presença em SP; homônimo de outra região e domínio estacionado são recusados
 
 
 def escolher_alvos(lugares, estado: dict, fusoes: dict, agora, retentar_dias: int, reverificar_dias: int, maximo: int) -> list[dict]:
@@ -278,7 +323,9 @@ def escolher_alvos(lugares, estado: dict, fusoes: dict, agora, retentar_dias: in
         except ValueError:
             quando = None
         oficial = ant.get("status") in ("oficial", "rede")
-        if quando and quando > (lim_rever if oficial else lim_tentar):
+        dns_incerto = ant.get("status") in ("sem_dominio", "nao_encontrado") and ant.get("dns_completo") is not True
+        regra_velha = ant.get("status") in ("oficial", "rede", "provavel") and int(ant.get("regras") or 1) < REGRAS_VERSAO   # decidido por regra antiga: refaz
+        if quando and quando > (lim_rever if oficial else lim_tentar) and not dns_incerto and not regra_velha:
             continue
         if not oficial and not candidatos(l["nome"], l.get("tipo", "")):
             continue
@@ -338,7 +385,9 @@ def executar(dados="data", agora=None, maximo=None, desligadas: set | None = Non
                 saida.append((ref, dict(vistos_rede[chave], verificado_em=iso, nome=l["nome"])))
                 continue
             vivos = [d for d in cands.get(ref, []) if existe.get(d)]
-            reg = {"status": "sem_dominio", "evidencia": f"{len(cands.get(ref, []))} domínios candidatos, {len(vivos)} existem", "verificado_em": iso, "nome": l["nome"]}
+            dns_completo = all(d in existe for d in cands.get(ref, []))
+            reg = {"status": "sem_dominio", "evidencia": f"{len(cands.get(ref, []))} domínios candidatos, {len(vivos)} existem", "verificado_em": iso, "nome": l["nome"],
+                   "dns_completo": dns_completo}
             tentativas = []
             for d in vivos[:dc.get("max_visitas_por_lugar", 3)]:
                 if orcamento["paginas"] <= 0 or relogio() > prazo:
@@ -356,7 +405,11 @@ def executar(dados="data", agora=None, maximo=None, desligadas: set | None = Non
                         break
                 elif reg["status"] == "sem_dominio":
                     reg = {"status": "nao_encontrado", "evidencia": a["evidencia"], "verificado_em": iso, "nome": l["nome"]}
+            if not dns_completo and reg["status"] in ("sem_dominio", "nao_encontrado"):
+                reg = {"status": "adiado", "evidencia": "parte dos domínios não respondeu ao DNS a tempo; tenta de novo na próxima", "nome": l["nome"]}
             reg["tentativas"] = tentativas
+            reg["dns_completo"] = dns_completo
+            reg["regras"] = REGRAS_VERSAO
             if e_rede and reg.get("status") == "rede":
                 vistos_rede[chave] = reg
             saida.append((ref, reg))
@@ -374,9 +427,17 @@ def executar(dados="data", agora=None, maximo=None, desligadas: set | None = Non
          "minutos": round((relogio() - inicio) / 60, 1), "adiados": sum(1 for _, reg in resultados if reg.get("status") == "adiado"), "paginas_visitadas": dc.get("max_paginas", 1200) - orcamento["paginas"],
          "oficiais": 0, "redes": 0, "provaveis": 0, "campos_extraidos": 0, "eventos": 0, "redes_sociais": 0}
     obs = {(o["ref"], o["campo"], o["fonte"]): o for o in arquivos.ler(dados, "observacoes.json.gz", [])}
+    c["observacoes_retiradas"] = 0
     for ref, reg in resultados:
         if reg.get("status") == "adiado":
             continue
+        ant = estado.get(ref) or {}
+        velhas = [k for k, o in obs.items() if k[0] == ref and o["fonte"] == "sites" and str(o.get("metodo", "")).startswith("descoberta_")]
+        for k in velhas:                     # o que a descoberta afirmou antes sai e só volta se a nova visita confirmar de novo
+            del obs[k]
+        if velhas and reg["status"] not in ("oficial", "rede"):
+            c["observacoes_retiradas"] += len(velhas)
+            log.registrar(FONTE, "observação retirada", "aviso", ref=ref, antes=ant.get("status"), agora=reg["status"], motivo=reg.get("evidencia", "")[:100])
         estado[ref] = reg
         if reg["status"] in ("oficial", "rede"):
             c["oficiais" if reg["status"] == "oficial" else "redes"] += 1

@@ -21,10 +21,10 @@ descoberta_sites:         # sites oficiais achados pelo nome (sem chave de API)
   max_visitas_por_lugar: 3
   max_paginas: 1200        # teto de páginas visitadas por execução
   trabalhadores: 12        # visitas em paralelo (cada uma num domínio diferente)
-  trabalhadores_dns: 48
+  trabalhadores_dns: 96
   timeout_s: 8             # site que não responde em 8 s não segura a fila
   max_minutos: 15          # orçamento de tempo por execução (o que sobrar fica para a próxima)
-  max_minutos_dns: 4
+  max_minutos_dns: 8
   retentar_dias: 120       # lugar sem site achado: tenta de novo depois disso
   reverificar_dias: 30     # site oficial achado: confere de novo depois disso
 social:

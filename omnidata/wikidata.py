@@ -26,7 +26,7 @@ MODELO = """SELECT ?item ?nome ?coord ?site ?tel ?insta ?fb ?tiktok ?yt ?inicio 
        (GROUP_CONCAT(DISTINCT ?premioNome; separator="|") AS ?premios) WHERE {
   VALUES ?classe { %s }
   %s
-  ?item wdt:P31/wdt:P279* ?classe .
+  ?item %s ?classe .
   ?item rdfs:label ?nome . FILTER(LANG(?nome) IN ("pt-br", "pt", "en", "mul"))
   OPTIONAL { ?item wdt:P625 ?coord }
   OPTIONAL { ?item wdt:P856 ?site }
@@ -43,9 +43,11 @@ MODELO = """SELECT ?item ?nome ?coord ?site ?tel ?insta ?fb ?tiktok ?yt ?inicio 
 } GROUP BY ?item ?nome ?coord ?site ?tel ?insta ?fb ?tiktok ?yt ?inicio ?fim ?end ?cep ?classe"""
 _VALORES = " ".join(f"wd:{q}" for q in CLASSES)
 CONSULTAS = {   # duas consultas simples em vez de uma pesada: se uma estourar o tempo do serviço, a outra ainda vale
-    "municipio": MODELO % (_VALORES, "?item wdt:P131+ wd:Q174 ."),
+    # por município: classe direta (P31), porque subir a árvore de classes E a de localização juntas estoura o tempo do serviço
+    "municipio": MODELO % (_VALORES, "?item wdt:P131+ wd:Q174 .", "wdt:P31"),
+    # por raio: o serviço geográfico já reduz o conjunto, então dá para aceitar subclasses (pizzaria, churrascaria...)
     "raio_35km": MODELO % (_VALORES, 'SERVICE wikibase:around { ?item wdt:P625 ?c0 . bd:serviceParam wikibase:center "Point(-46.6333 -23.5505)"^^geo:wktLiteral ; '
-                                     'bd:serviceParam wikibase:radius "35" . }'),
+                                     'bd:serviceParam wikibase:radius "35" . }', "wdt:P31/wdt:P279*"),
 }
 
 
@@ -157,7 +159,7 @@ def executar(dados="data", cliente=None, agora=None, desligadas: set | None = No
     novos = len(set(casados) - set(ant.get("casados") or {}))
     res = {"itens": len(itens), "casados": len(casados), "candidatos": len(sobra), "com_site": sum(1 for it in itens if it["site"]),
            "com_redes": sum(1 for it in itens if it["redes"]), "premiados": sum(1 for it in itens if it["premios"]), "fechados": sum(1 for it in itens if it["fim"]),
-           "campos": campos}
+           "campos": campos, "consultas_ok": len(CONSULTAS) - len(erros), "consultas_com_falha": erros}
     arquivos.gravar(dados, "wikidata.json", {"gerado_em": iso, "resumo": res, "casados": casados, "itens": sorted(itens, key=lambda i: i["qid"]),
                                              "licenca": "CC0 (Wikidata)"})
     fontes.registrar_execucao(estado, FONTE, iso, datetime.now(timezone.utc).isoformat(timespec="seconds"), "parcial" if erros else "ok", len(itens), novos, campos,
@@ -178,6 +180,8 @@ def main(argv=None):
         rep.contar(captados=r.get("itens", 0), novos=r.get("casados", 0))
         if r.get("erro"):
             rep.aviso(f"Consulta ao Wikidata falhou: {r['erro']}")
+        for e in r.get("consultas_com_falha") or []:
+            rep.aviso(f"Wikidata, consulta parcial: {e}")
         print(r)
     log.gravar(a.dados)
     return 0

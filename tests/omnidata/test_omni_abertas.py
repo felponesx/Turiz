@@ -38,6 +38,8 @@ class Cli:
         p = self.paginas.get(url.rstrip("/"))
         if p is None:
             raise Bloqueado("não resolveu o host: gaierror")
+        if isinstance(p, tuple):                    # (html, url final depois de redirecionar)
+            return Resp(p[0], p[1])
         return Resp(p, url)
 
     def fechar(self):
@@ -89,7 +91,7 @@ def test_site_so_e_oficial_com_nome_e_prova_de_local():
     # homônimo em outra cidade: nome confere, local não (nem na página de contato) -> não vira site do lugar
     cli2 = Cli({"https://senzalarestaurante.com.br": HOMONIMO, "https://senzalarestaurante.com.br/contato": CONTATO_RJ})
     b = ds.avaliar(L_OUTRO, "https://senzalarestaurante.com.br/", cli2)
-    assert b["status"] == "provavel" and "campos" not in b and cli2.pedidos[-1].endswith("/contato")
+    assert b["status"] == "nao_e" and "outra região" in b["evidencia"] and cli2.pedidos[-1].endswith("/contato")   # só CEP do Rio na página
     c = ds.avaliar(L_CORDA, "https://corda.com.br/", Cli({"https://corda.com.br": OUTRO_NEGOCIO}))
     assert c["status"] == "nao_e"
 
@@ -108,10 +110,10 @@ def test_descoberta_grava_site_e_campos_com_proveniencia(tmp_path):
     cli = Cli({"https://feijaodecorda.com.br": OFICIAL, "https://senzalarestaurante.com.br": HOMONIMO, "https://senzalarestaurante.com.br/contato": CONTATO_RJ})
     r = ds.executar(d, agora=AGORA, fabrica_cliente=lambda: cli, resolver=resolver_de({"feijaodecorda.com.br", "senzalarestaurante.com.br"}))
     assert r["alvos"] == 2                                       # o que já tem site e o de nome genérico ficam de fora
-    assert r["oficiais"] == 1 and r["provaveis"] == 1 and r["dominios_existentes"] == 2
+    assert r["oficiais"] == 1 and r["provaveis"] == 0 and r["dominios_existentes"] == 2
     est = arquivos.ler(d, "sites_descobertos.json")["lugares"]
     assert est["receita:r1"]["status"] == "oficial" and est["receita:r1"]["url"].startswith("https://feijaodecorda.com.br")
-    assert est["receita:r2"]["status"] == "provavel"
+    assert est["receita:r2"]["status"] == "nao_encontrado"                   # homônimo do Rio recusado
     obs = {(o["ref"], o["campo"]): o for o in arquivos.ler(d, "observacoes.json.gz")}
     assert obs[("receita:r1", "site")]["metodo"] == "descoberta_oficial" and obs[("receita:r1", "telefone")]["valor_original"] == "(11) 3333-4444"
     assert not any(ref == "receita:r2" for ref, _ in obs)        # provável não vira dado
@@ -125,7 +127,7 @@ def test_site_da_rede_vale_para_as_unidades(tmp_path):
     unidades = [{"id": i, "fonte": "receita", "fonte_id": f"u{i}", "nome": "Sukiya Tatuape" if i == 9 else "Sukiya", "tipo": "restaurante", "endereco": f"Rua Y, {i}",
                  "cep": "", "site": "", "lat": -23.5 + i / 1000, "lon": -46.6} for i in range(1, 6)]
     d = _dados(tmp_path, unidades)
-    rede = "<html><head><title>Sukiya | Gyudon</title></head><body><h1>Sukiya</h1>Encontre a loja mais perto</body></html>"
+    rede = "<html><head><title>Sukiya | Gyudon</title></head><body><h1>Sukiya</h1>Encontre a loja mais perto: lojas em São Paulo e no Brasil</body></html>"
     cli = Cli({"https://sukiya.com.br": rede})
     r = ds.executar(d, agora=AGORA, fabrica_cliente=lambda: cli, resolver=resolver_de({"sukiya.com.br"}))
     est = arquivos.ler(d, "sites_descobertos.json")["lugares"]
@@ -337,3 +339,73 @@ def test_eventos_dos_sites_oficiais_viram_feed_do_coletor(tmp_path):
     out = list(REGISTRO["feed_json"]().coletar(c))
     assert len(out) == 1 and out[0].titulo == "Forró de quinta" and out[0].local.nome == "Restaurante Feijão de Corda" and out[0].local.cidade == "São Paulo"
     assert out[0].inicio.day == 10 and out[0].gratuito is True and out[0].organizador.nome == "Restaurante Feijão de Corda"
+
+
+
+def test_rede_exige_sinal_de_sao_paulo_e_rejeita_homonimo_de_outra_regiao(tmp_path):
+    """Casos reais da execução de 07/12: 'Dona Maria' ligado a um site de Fortaleza (DDD 85); 'California Lanchonete' a california.com;
+    um domínio expirado à venda; e um domínio próprio que aponta para a página de cardápio numa plataforma."""
+    def unidades(nome, n=2):
+        return [{"id": i, "fonte": "receita", "fonte_id": f"{nome[:3]}{i}", "nome": nome, "tipo": "restaurante", "endereco": f"Rua Y, {i}", "cep": "", "site": "",
+                 "lat": -23.5, "lon": -46.6} for i in range(n)]
+    lug = unidades("Dona Maria") + unidades("California Lanchonete") + unidades("Madreperola")
+    lug.append({"id": 99, "fonte": "osm", "fonte_id": "n/99", "nome": "Lenharetto", "tipo": "restaurante", "endereco": "", "cep": "01310-100", "site": "", "lat": -23.5, "lon": -46.6})
+    d = _dados(tmp_path, lug)
+    cli = Cli({"https://donamaria.com.br": "<html><title>Dona Maria</title><body>Fortaleza - CE. Ligue (85) 3266-6247, CEP 60150-160</body></html>",
+               "https://californialanchonete.com.br": ("<html><title>California Lanchonete</title><body>Best burgers in LA</body></html>", "https://www.california.com/"),
+               "https://madreperola.com.br": ("<html><title>madreperola.com.br</title><body>Buy this domain</body></html>", "https://expireddomains.com/domain/madreperola"),
+               "https://lenharetto.com.br": ("<html><title>Lenharetto</title><body>Pizzaria Lenharetto - CEP 01310-100</body></html>",
+                                             "https://deliverydireto.com.br/lenharetto/lenharetto?dd=menu")})
+    ds.executar(d, agora=AGORA, fabrica_cliente=lambda: cli,
+                resolver=resolver_de({"donamaria.com.br", "californialanchonete.com.br", "madreperola.com.br", "lenharetto.com.br"}))
+    est = arquivos.ler(d, "sites_descobertos.json")["lugares"]
+    st = {v["nome"]: v["status"] for v in est.values()}
+    assert st["Dona Maria"] == "nao_encontrado" and st["Madreperola"] == "nao_encontrado"
+    assert st["California Lanchonete"] == "provavel"
+    lenh = est["osm:n/99"]
+    assert lenh["status"] == "oficial" and lenh["url"] == "https://lenharetto.com.br/" and lenh["destino"].startswith("https://deliverydireto.com.br/")
+    obs = {(o["ref"], o["campo"]): o for o in arquivos.ler(d, "observacoes.json.gz")}
+    assert obs[("osm:n/99", "site")]["valor_original"] == "https://lenharetto.com.br/"
+    assert not any(ref.startswith("receita:Don") or ref.startswith("receita:Cal") for ref, _ in obs)
+
+
+def test_dns_que_nao_respondeu_a_tempo_vira_adiado_e_nao_sem_dominio(tmp_path):
+    d = _dados(tmp_path, [L_CORDA])
+    import threading
+    trava = threading.Event()
+
+    def resolver_lento(host, porta, proto=0):
+        trava.wait(5)                                   # DNS "travado": não responde dentro do prazo
+        raise OSError("gaierror")
+    from omnidata import config
+    cfg = config.carregar()
+    cfg["descoberta_sites"]["max_minutos_dns"] = 0.0001
+    import unittest.mock as um
+    with um.patch.object(config, "carregar", return_value=cfg):
+        r = ds.executar(d, agora=AGORA, fabrica_cliente=lambda: Cli({}), resolver=resolver_lento)
+    trava.set()
+    assert r["dns_sem_resposta"] > 0 and r["adiados"] == 1
+    assert "receita:r1" not in arquivos.ler(d, "sites_descobertos.json")["lugares"]
+    # "sem domínio" antigo, sem a marca de DNS completo, volta para a fila mesmo dentro dos 120 dias
+    lugares, est = [L_CORDA], {"receita:r1": {"status": "sem_dominio", "verificado_em": AGORA.isoformat()}}
+    assert len(ds.escolher_alvos(lugares, est, {}, AGORA, 120, 30, 10)) == 1
+    est["receita:r1"]["dns_completo"] = True
+    assert ds.escolher_alvos(lugares, est, {}, AGORA, 120, 30, 10) == []
+
+
+def test_regra_nova_refaz_decisao_antiga_e_retira_o_que_deixou_de_valer(tmp_path):
+    lug = [{"id": i, "fonte": "receita", "fonte_id": f"dm{i}", "nome": "Dona Maria", "tipo": "restaurante", "endereco": "Rua Y, 1", "cep": "", "site": "",
+            "lat": -23.5, "lon": -46.6} for i in range(2)]
+    d = _dados(tmp_path, lug)
+    antigo = {"status": "rede", "url": "https://donamaria.com.br/", "verificado_em": AGORA.isoformat(), "nome": "Dona Maria"}      # sem "regras": versão 1
+    arquivos.gravar(d, "sites_descobertos.json", {"lugares": {"receita:dm0": antigo, "receita:dm1": dict(antigo)}})
+    arquivos.gravar(d, "observacoes.json.gz", [{"ref": f"receita:dm{i}", "campo": "site", "valor_original": "https://donamaria.com.br/", "fonte": "sites",
+                                                "metodo": "descoberta_rede", "confianca": 0.7, "status": "verificado", "coletado_em": "2026-12-07"} for i in range(2)]
+                   + [{"ref": "receita:dm0", "campo": "telefone", "valor_original": "(11) 3333-0000", "fonte": "sites", "metodo": "jsonld_site_oficial",
+                       "confianca": 0.85, "status": "verificado", "coletado_em": "2026-12-01"}], gz=True)
+    cli = Cli({"https://donamaria.com.br": "<html><title>Dona Maria</title><body>Fortaleza - CE. Ligue (85) 3266-6247</body></html>"})
+    r = ds.executar(d, agora=AGORA, fabrica_cliente=lambda: cli, resolver=resolver_de({"donamaria.com.br"}))
+    assert r["alvos"] == 2 and r["observacoes_retiradas"] == 2
+    obs = arquivos.ler(d, "observacoes.json.gz")
+    assert [(o["ref"], o["campo"], o["metodo"]) for o in obs] == [("receita:dm0", "telefone", "jsonld_site_oficial")]    # o que não é da descoberta fica
+    assert {v["status"] for v in arquivos.ler(d, "sites_descobertos.json")["lugares"].values()} == {"nao_encontrado"}
