@@ -1,3 +1,58 @@
 # Gerado por `python -m omnidata.editorial --sondar`. Só feeds que responderam com itens válidos e permitidos pelo robots.txt.
-editorial: []
-noticias: []
+editorial:
+- veiculo: Veja São Paulo
+  url: https://vejasp.abril.com.br/feed/
+  filtrar: true
+  verificado_em: '2026-12-07'
+  itens_na_sondagem: 100
+- veiculo: Folha — Comida
+  url: https://feeds.folha.uol.com.br/comida/rss091.xml
+  filtrar: false
+  verificado_em: '2026-12-07'
+  itens_na_sondagem: 100
+- veiculo: Estadão — Paladar
+  url: https://www.estadao.com.br/arc/outboundfeeds/feeds/rss/sections/paladar/
+  filtrar: false
+  verificado_em: '2026-12-07'
+  itens_na_sondagem: 20
+- veiculo: Prazeres da Mesa
+  url: https://prazeresdamesa.com.br/feed/
+  filtrar: false
+  verificado_em: '2026-12-07'
+  itens_na_sondagem: 10
+- veiculo: Revista Menu
+  url: https://revistamenu.com.br/feed/
+  filtrar: false
+  verificado_em: '2026-12-07'
+  itens_na_sondagem: 10
+- veiculo: Gastrolândia
+  url: https://gastrolandia.com.br/feed/
+  filtrar: false
+  verificado_em: '2026-12-07'
+  itens_na_sondagem: 15
+noticias:
+- veiculo: g1 São Paulo
+  url: https://g1.globo.com/rss/g1/sp/sao-paulo/
+  filtrar: true
+  verificado_em: '2026-12-07'
+  itens_na_sondagem: 100
+- veiculo: Folha — Cotidiano
+  url: https://feeds.folha.uol.com.br/cotidiano/rss091.xml
+  filtrar: true
+  verificado_em: '2026-12-07'
+  itens_na_sondagem: 100
+- veiculo: Agência SP (Governo do Estado)
+  url: https://agenciasp.sp.gov.br/feed/
+  filtrar: true
+  verificado_em: '2026-12-07'
+  itens_na_sondagem: 10
+- veiculo: Veja São Paulo
+  url: https://vejasp.abril.com.br/feed/
+  filtrar: true
+  verificado_em: '2026-12-07'
+  itens_na_sondagem: 100
+- veiculo: Estadão — São Paulo
+  url: https://www.estadao.com.br/arc/outboundfeeds/feeds/rss/sections/sao-paulo/
+  filtrar: true
+  verificado_em: '2026-12-07'
+  itens_na_sondagem: 20
