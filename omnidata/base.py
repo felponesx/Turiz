@@ -29,6 +29,8 @@ def montar(escolhidos: dict, social: dict, wikidata: dict, mencoes: list, qualid
         if v.get("situacao", "ok") != "ok":
             continue
         for x in v.get("lugares") or []:
+            if x.get("status") == "exibido":            # só exibido no site, não é sobre o lugar
+                continue
             e = alvo(x["ref"])
             if e is not None:
                 e["videos"] = e.get("videos", 0) + 1

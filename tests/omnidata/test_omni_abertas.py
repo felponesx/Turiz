@@ -447,3 +447,17 @@ def test_base_consolidada_um_registro_por_estabelecimento_com_origem():
     assert e["redes"][0][0] == "instagram" and e["videos"] == 1 and e["wikidata"] == "Q1" and e["premios"] == ["Bib Gourmand"] and e["qualidade"] == 80
     assert b["entidades"]["osm:n/2"]["mencoes"] == 1
     assert b["resumo"]["cobertura"]["site"] == 1 and b["resumo"]["sem_chave"]["site"] == 1 and b["resumo"]["por_fonte"]["site"] == {"sites": 1}
+
+
+
+def test_video_que_o_site_so_exibe_nao_conta_como_sobre_o_lugar(tmp_path):
+    """07/12: o site do Spazio Laboratorio embutia 'Company Directors - Good Board Meetings' (canal de terceiros) e o vídeo foi ligado ao lugar."""
+    from omnidata import social
+    lug = {"id": 1, "fonte": "osm", "fonte_id": "n/1", "nome": "Spazio Laboratorio", "tipo": "restaurante", "lat": -23.5, "lon": -46.6}
+    d = _dados(tmp_path, [lug])
+    arquivos.gravar(d, "sites_descobertos.json", {"lugares": {"osm:n/1": {"status": "oficial", "url": "https://spaziolaboratorio.com.br/", "videos": ["AAAAAAAAAA1", "BBBBBBBBBB2"]}}})
+    cli = CliOembed({"AAAAAAAAAA1": (200, {"title": "Company Directors - Good Board Meetings", "author_name": "WhosWhoBusinessTV"}),
+                     "BBBBBBBBBB2": (200, {"title": "Um dia na cozinha", "author_name": "Spazio Laboratorio"})})
+    videos, c = social.youtube_sem_chave(cli, d, [], [lug], {}, AGORA)
+    v = {x["id"]: x["lugares"][0]["status"] for x in videos}
+    assert v == {"AAAAAAAAAA1": "exibido", "BBBBBBBBBB2": "confirmado"} and c["so_exibidos"] == 1

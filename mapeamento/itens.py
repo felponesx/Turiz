@@ -72,7 +72,7 @@ def contexto(dados: str) -> dict:
     c["contato_descoberto"] = {r for r, v in desc.items() if v.get("status") == "oficial" and (v.get("campos") or {}).get("telefone")}
     soc = omni.ler(dados, "social.json", {}) or {}
     c["com_perfil"] = {r["ref"] for r in soc.get("referencias", [])}
-    c["em_video"] = {x["ref"] for v in soc.get("videos", []) if v.get("situacao", "ok") == "ok" for x in v.get("lugares", [])}
+    c["em_video"] = {x["ref"] for v in soc.get("videos", []) if v.get("situacao", "ok") == "ok" for x in v.get("lugares", []) if x.get("status", "provavel") != "exibido"}
     c["videos"] = len(soc.get("videos", []))
     pend = set()
     for r in ((omni.ler(dados, "entidades.json.gz", {}) or {}).get("relacoes") or {}).values():

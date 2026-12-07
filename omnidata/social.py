@@ -17,12 +17,15 @@ from datetime import datetime, timedelta, timezone
 
 import httpx
 
+from revisao.texto import PALAVRAS_GENERICAS, nome_chave
+
 from . import arquivos, config, fontes, log
 from .rede import Bloqueado, cliente_padrao
 
 GRAPH = "https://graph.facebook.com/v27.0"
 YT = "https://www.googleapis.com/youtube/v3/search"
 OEMBED = "https://www.youtube.com/oembed"
+ORIGENS_SITE = ("site_oficial", "site_descoberto", "site_da_rede")   # matéria com 1 lugar já entra só como "provável"
 
 
 def links_publicados(dados, lugares, fusoes) -> list[dict]:
@@ -198,7 +201,15 @@ def youtube_sem_chave(cli, dados, videos_ant: list[dict], lugares, fusoes, agora
             if not a["ambiguo"] and a["refs"][0] not in lig:
                 lig[a["refs"][0]] = {"ref": a["refs"][0], "origem": "titulo_do_video", "status": "provavel", "fonte_url": reg["link"]}
                 c["ligados_pelo_titulo"] += 1
-        reg["lugares"] = [x | {"nome": nomes.get(x["ref"], idx.nome.get(x["ref"], ""))} for x in sorted(lig.values(), key=lambda x: (x["status"] != "confirmado", x["ref"]))][:5]
+        sobre = nome_chave(f"{reg.get('titulo', '')} {reg.get('canal', '')}")
+        for ref, x in list(lig.items()):
+            # vídeo que o site só EXIBE (playlist, vídeo de terceiros) não é "sobre" o lugar: exige o nome no título ou no canal
+            toks = [t for t in nome_chave(nomes.get(ref, idx.nome.get(ref, ""))).split() if len(t) >= 4 and t not in PALAVRAS_GENERICAS]
+            if x["origem"] in ORIGENS_SITE and not any(f" {t} " in f" {sobre} " for t in toks):
+                lig[ref] = dict(x, status="exibido", relacao="exibido no site; o vídeo não traz o nome do lugar no título nem no canal")
+                c["so_exibidos"] = c.get("so_exibidos", 0) + 1
+        ordem = {"confirmado": 0, "provavel": 1, "exibido": 2}
+        reg["lugares"] = [x | {"nome": nomes.get(x["ref"], idx.nome.get(x["ref"], ""))} for x in sorted(lig.values(), key=lambda x: (ordem.get(x["status"], 3), x["ref"]))][:5]
         reg["fontes"] = p["fontes"][:5]
         reg["data"] = p.get("data") or reg.get("data")
     return sorted(por_id.values(), key=lambda v: (v.get("descoberto_em") or v.get("data") or "", v["id"])), c
@@ -290,7 +301,7 @@ def executar(dados="data", cliente=None, agora=None, env=os.environ, desligadas:
         por_rede[r["rede"]] = por_rede.get(r["rede"], 0) + 1
     ativos = [v for v in videos if v.get("situacao", "ok") == "ok"]
     arquivos.gravar(dados, "social.json", {"gerado_em": iso, "resumo": {"referencias": len(refs), "por_rede": por_rede, "videos": len(ativos),
-                                                                        "videos_com_lugar": sum(1 for v in ativos if v.get("lugares")),
+                                                                        "videos_com_lugar": sum(1 for v in ativos if any(x.get("status") in ("confirmado", "provavel") for x in v.get("lugares") or [])),
                                                                         "videos_indisponiveis": len(videos) - len(ativos), "instagram_perfis": len(ig)},
                                            "referencias": refs, "videos": videos, "instagram": ig})
     arquivos.gravar(dados, "fontes_estado.json", estado)
