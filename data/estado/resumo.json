@@ -1,0 +1,3848 @@
+{
+ "mes": "2026-11",
+ "gerado_em": "2026-12-07T17:51:10+00:00",
+ "municipios": 640,
+ "total": 205770,
+ "por_municipio": {
+  "São Paulo": {
+   "total": 75262,
+   "receita": 56399,
+   "ibge": 18863,
+   "sem_nome": 10821
+  },
+  "Guarulhos": {
+   "total": 6630,
+   "receita": 3805,
+   "ibge": 2825,
+   "sem_nome": 567
+  },
+  "Campinas": {
+   "total": 5926,
+   "receita": 4398,
+   "ibge": 1528,
+   "sem_nome": 832
+  },
+  "Ribeirão Preto": {
+   "total": 4014,
+   "receita": 2611,
+   "ibge": 1403,
+   "sem_nome": 574
+  },
+  "Santo André": {
+   "total": 3492,
+   "receita": 2518,
+   "ibge": 974,
+   "sem_nome": 412
+  },
+  "São Bernardo do Campo": {
+   "total": 3375,
+   "receita": 2297,
+   "ibge": 1078,
+   "sem_nome": 454
+  },
+  "Sorocaba": {
+   "total": 3360,
+   "receita": 2460,
+   "ibge": 900,
+   "sem_nome": 399
+  },
+  "Osasco": {
+   "total": 3218,
+   "receita": 2283,
+   "ibge": 935,
+   "sem_nome": 382
+  },
+  "São José dos Campos": {
+   "total": 3035,
+   "receita": 2268,
+   "ibge": 767,
+   "sem_nome": 414
+  },
+  "São José do Rio Preto": {
+   "total": 2549,
+   "receita": 1913,
+   "ibge": 636,
+   "sem_nome": 484
+  },
+  "Santos": {
+   "total": 2495,
+   "receita": 1908,
+   "ibge": 587,
+   "sem_nome": 445
+  },
+  "Piracicaba": {
+   "total": 2218,
+   "receita": 1496,
+   "ibge": 722,
+   "sem_nome": 316
+  },
+  "Jundiaí": {
+   "total": 2128,
+   "receita": 1645,
+   "ibge": 483,
+   "sem_nome": 282
+  },
+  "Mogi das Cruzes": {
+   "total": 1750,
+   "receita": 1288,
+   "ibge": 462,
+   "sem_nome": 226
+  },
+  "Diadema": {
+   "total": 1747,
+   "receita": 980,
+   "ibge": 767,
+   "sem_nome": 145
+  },
+  "Praia Grande": {
+   "total": 1733,
+   "receita": 1181,
+   "ibge": 552,
+   "sem_nome": 206
+  },
+  "Franca": {
+   "total": 1687,
+   "receita": 977,
+   "ibge": 710,
+   "sem_nome": 204
+  },
+  "Bauru": {
+   "total": 1617,
+   "receita": 988,
+   "ibge": 629,
+   "sem_nome": 292
+  },
+  "Barueri": {
+   "total": 1582,
+   "receita": 1327,
+   "ibge": 255,
+   "sem_nome": 199
+  },
+  "Indaiatuba": {
+   "total": 1500,
+   "receita": 1054,
+   "ibge": 446,
+   "sem_nome": 186
+  },
+  "Americana": {
+   "total": 1375,
+   "receita": 952,
+   "ibge": 423,
+   "sem_nome": 230
+  },
+  "Taubaté": {
+   "total": 1371,
+   "receita": 975,
+   "ibge": 396,
+   "sem_nome": 150
+  },
+  "São Caetano do Sul": {
+   "total": 1336,
+   "receita": 1050,
+   "ibge": 286,
+   "sem_nome": 232
+  },
+  "Carapicuíba": {
+   "total": 1326,
+   "receita": 843,
+   "ibge": 483,
+   "sem_nome": 110
+  },
+  "Limeira": {
+   "total": 1318,
+   "receita": 899,
+   "ibge": 419,
+   "sem_nome": 134
+  },
+  "São Carlos": {
+   "total": 1285,
+   "receita": 923,
+   "ibge": 362,
+   "sem_nome": 159
+  },
+  "Suzano": {
+   "total": 1274,
+   "receita": 825,
+   "ibge": 449,
+   "sem_nome": 107
+  },
+  "Guarujá": {
+   "total": 1231,
+   "receita": 861,
+   "ibge": 370,
+   "sem_nome": 126
+  },
+  "Cotia": {
+   "total": 1187,
+   "receita": 935,
+   "ibge": 252,
+   "sem_nome": 143
+  },
+  "Araraquara": {
+   "total": 1163,
+   "receita": 762,
+   "ibge": 401,
+   "sem_nome": 209
+  },
+  "São Vicente": {
+   "total": 1140,
+   "receita": 710,
+   "ibge": 430,
+   "sem_nome": 114
+  },
+  "Mauá": {
+   "total": 1053,
+   "receita": 729,
+   "ibge": 324,
+   "sem_nome": 100
+  },
+  "Atibaia": {
+   "total": 1025,
+   "receita": 793,
+   "ibge": 232,
+   "sem_nome": 157
+  },
+  "Sumaré": {
+   "total": 1024,
+   "receita": 616,
+   "ibge": 408,
+   "sem_nome": 89
+  },
+  "Araçatuba": {
+   "total": 981,
+   "receita": 643,
+   "ibge": 338,
+   "sem_nome": 148
+  },
+  "Marília": {
+   "total": 976,
+   "receita": 686,
+   "ibge": 290,
+   "sem_nome": 138
+  },
+  "Taboão da Serra": {
+   "total": 967,
+   "receita": 682,
+   "ibge": 285,
+   "sem_nome": 97
+  },
+  "Itaquaquecetuba": {
+   "total": 961,
+   "receita": 607,
+   "ibge": 354,
+   "sem_nome": 84
+  },
+  "Presidente Prudente": {
+   "total": 942,
+   "receita": 709,
+   "ibge": 233,
+   "sem_nome": 106
+  },
+  "Jacareí": {
+   "total": 920,
+   "receita": 639,
+   "ibge": 281,
+   "sem_nome": 106
+  },
+  "Hortolândia": {
+   "total": 898,
+   "receita": 631,
+   "ibge": 267,
+   "sem_nome": 58
+  },
+  "Rio Claro": {
+   "total": 846,
+   "receita": 568,
+   "ibge": 278,
+   "sem_nome": 101
+  },
+  "Embu das Artes": {
+   "total": 834,
+   "receita": 512,
+   "ibge": 322,
+   "sem_nome": 65
+  },
+  "Caraguatatuba": {
+   "total": 821,
+   "receita": 659,
+   "ibge": 162,
+   "sem_nome": 69
+  },
+  "Itu": {
+   "total": 793,
+   "receita": 543,
+   "ibge": 250,
+   "sem_nome": 105
+  },
+  "São Sebastião": {
+   "total": 766,
+   "receita": 651,
+   "ibge": 115,
+   "sem_nome": 82
+  },
+  "Bragança Paulista": {
+   "total": 748,
+   "receita": 546,
+   "ibge": 202,
+   "sem_nome": 130
+  },
+  "Santa Bárbara d'Oeste": {
+   "total": 740,
+   "receita": 460,
+   "ibge": 280,
+   "sem_nome": 68
+  },
+  "Ubatuba": {
+   "total": 719,
+   "receita": 522,
+   "ibge": 197,
+   "sem_nome": 93
+  },
+  "Mogi Guaçu": {
+   "total": 702,
+   "receita": 458,
+   "ibge": 244,
+   "sem_nome": 80
+  },
+  "Itapevi": {
+   "total": 672,
+   "receita": 388,
+   "ibge": 284,
+   "sem_nome": 56
+  },
+  "Sertãozinho": {
+   "total": 632,
+   "receita": 383,
+   "ibge": 249,
+   "sem_nome": 47
+  },
+  "Botucatu": {
+   "total": 629,
+   "receita": 461,
+   "ibge": 168,
+   "sem_nome": 99
+  },
+  "Barretos": {
+   "total": 624,
+   "receita": 414,
+   "ibge": 210,
+   "sem_nome": 51
+  },
+  "Valinhos": {
+   "total": 622,
+   "receita": 502,
+   "ibge": 120,
+   "sem_nome": 76
+  },
+  "Itapetininga": {
+   "total": 607,
+   "receita": 437,
+   "ibge": 170,
+   "sem_nome": 67
+  },
+  "Jaú": {
+   "total": 591,
+   "receita": 335,
+   "ibge": 256,
+   "sem_nome": 44
+  },
+  "Catanduva": {
+   "total": 583,
+   "receita": 398,
+   "ibge": 185,
+   "sem_nome": 67
+  },
+  "Salto": {
+   "total": 554,
+   "receita": 361,
+   "ibge": 193,
+   "sem_nome": 54
+  },
+  "Pindamonhangaba": {
+   "total": 551,
+   "receita": 337,
+   "ibge": 214,
+   "sem_nome": 59
+  },
+  "Santana de Parnaíba": {
+   "total": 539,
+   "receita": 394,
+   "ibge": 145,
+   "sem_nome": 59
+  },
+  "Birigui": {
+   "total": 509,
+   "receita": 269,
+   "ibge": 240,
+   "sem_nome": 53
+  },
+  "Itatiba": {
+   "total": 507,
+   "receita": 353,
+   "ibge": 154,
+   "sem_nome": 59
+  },
+  "Assis": {
+   "total": 498,
+   "receita": 330,
+   "ibge": 168,
+   "sem_nome": 71
+  },
+  "Ferraz de Vasconcelos": {
+   "total": 486,
+   "receita": 275,
+   "ibge": 211,
+   "sem_nome": 32
+  },
+  "Tatuí": {
+   "total": 478,
+   "receita": 343,
+   "ibge": 135,
+   "sem_nome": 65
+  },
+  "Ourinhos": {
+   "total": 476,
+   "receita": 280,
+   "ibge": 196,
+   "sem_nome": 62
+  },
+  "Itapecerica da Serra": {
+   "total": 475,
+   "receita": 299,
+   "ibge": 176,
+   "sem_nome": 36
+  },
+  "Araras": {
+   "total": 471,
+   "receita": 306,
+   "ibge": 165,
+   "sem_nome": 96
+  },
+  "Guaratinguetá": {
+   "total": 470,
+   "receita": 333,
+   "ibge": 137,
+   "sem_nome": 52
+  },
+  "São Roque": {
+   "total": 460,
+   "receita": 371,
+   "ibge": 89,
+   "sem_nome": 65
+  },
+  "Poá": {
+   "total": 450,
+   "receita": 288,
+   "ibge": 162,
+   "sem_nome": 29
+  },
+  "Paulínia": {
+   "total": 446,
+   "receita": 346,
+   "ibge": 100,
+   "sem_nome": 42
+  },
+  "Votuporanga": {
+   "total": 439,
+   "receita": 292,
+   "ibge": 147,
+   "sem_nome": 45
+  },
+  "Votorantim": {
+   "total": 416,
+   "receita": 324,
+   "ibge": 92,
+   "sem_nome": 39
+  },
+  "Fernandópolis": {
+   "total": 415,
+   "receita": 232,
+   "ibge": 183,
+   "sem_nome": 45
+  },
+  "Vinhedo": {
+   "total": 412,
+   "receita": 304,
+   "ibge": 108,
+   "sem_nome": 57
+  },
+  "Francisco Morato": {
+   "total": 409,
+   "receita": 251,
+   "ibge": 158,
+   "sem_nome": 33
+  },
+  "Bertioga": {
+   "total": 398,
+   "receita": 280,
+   "ibge": 118,
+   "sem_nome": 46
+  },
+  "Mogi Mirim": {
+   "total": 393,
+   "receita": 312,
+   "ibge": 81,
+   "sem_nome": 52
+  },
+  "Franco da Rocha": {
+   "total": 390,
+   "receita": 261,
+   "ibge": 129,
+   "sem_nome": 36
+  },
+  "Cajamar": {
+   "total": 385,
+   "receita": 269,
+   "ibge": 116,
+   "sem_nome": 34
+  },
+  "Cubatão": {
+   "total": 378,
+   "receita": 227,
+   "ibge": 151,
+   "sem_nome": 40
+  },
+  "Peruíbe": {
+   "total": 374,
+   "receita": 199,
+   "ibge": 175,
+   "sem_nome": 34
+  },
+  "São João da Boa Vista": {
+   "total": 365,
+   "receita": 242,
+   "ibge": 123,
+   "sem_nome": 53
+  },
+  "Leme": {
+   "total": 365,
+   "receita": 234,
+   "ibge": 131,
+   "sem_nome": 50
+  },
+  "Mairiporã": {
+   "total": 357,
+   "receita": 230,
+   "ibge": 127,
+   "sem_nome": 43
+  },
+  "Jandira": {
+   "total": 357,
+   "receita": 233,
+   "ibge": 124,
+   "sem_nome": 25
+  },
+  "Olímpia": {
+   "total": 353,
+   "receita": 251,
+   "ibge": 102,
+   "sem_nome": 47
+  },
+  "Itapeva": {
+   "total": 348,
+   "receita": 248,
+   "ibge": 100,
+   "sem_nome": 32
+  },
+  "Avaré": {
+   "total": 348,
+   "receita": 255,
+   "ibge": 93,
+   "sem_nome": 23
+  },
+  "Ribeirão Pires": {
+   "total": 345,
+   "receita": 234,
+   "ibge": 111,
+   "sem_nome": 40
+  },
+  "Caçapava": {
+   "total": 342,
+   "receita": 217,
+   "ibge": 125,
+   "sem_nome": 41
+  },
+  "Bebedouro": {
+   "total": 339,
+   "receita": 230,
+   "ibge": 109,
+   "sem_nome": 29
+  },
+  "Arujá": {
+   "total": 337,
+   "receita": 218,
+   "ibge": 119,
+   "sem_nome": 50
+  },
+  "Lins": {
+   "total": 317,
+   "receita": 218,
+   "ibge": 99,
+   "sem_nome": 47
+  },
+  "Nova Odessa": {
+   "total": 310,
+   "receita": 181,
+   "ibge": 129,
+   "sem_nome": 41
+  },
+  "Boituva": {
+   "total": 308,
+   "receita": 220,
+   "ibge": 88,
+   "sem_nome": 48
+  },
+  "Aparecida": {
+   "total": 308,
+   "receita": 176,
+   "ibge": 132,
+   "sem_nome": 23
+  },
+  "Lorena": {
+   "total": 307,
+   "receita": 194,
+   "ibge": 113,
+   "sem_nome": 24
+  },
+  "Pirassununga": {
+   "total": 300,
+   "receita": 194,
+   "ibge": 106,
+   "sem_nome": 43
+  },
+  "Lençóis Paulista": {
+   "total": 300,
+   "receita": 195,
+   "ibge": 105,
+   "sem_nome": 31
+  },
+  "Matão": {
+   "total": 298,
+   "receita": 190,
+   "ibge": 108,
+   "sem_nome": 35
+  },
+  "Jaboticabal": {
+   "total": 298,
+   "receita": 209,
+   "ibge": 89,
+   "sem_nome": 42
+  },
+  "Penápolis": {
+   "total": 296,
+   "receita": 173,
+   "ibge": 123,
+   "sem_nome": 25
+  },
+  "Caieiras": {
+   "total": 293,
+   "receita": 211,
+   "ibge": 82,
+   "sem_nome": 31
+  },
+  "Várzea Paulista": {
+   "total": 292,
+   "receita": 207,
+   "ibge": 85,
+   "sem_nome": 28
+  },
+  "Amparo": {
+   "total": 291,
+   "receita": 207,
+   "ibge": 84,
+   "sem_nome": 48
+  },
+  "Campos do Jordão": {
+   "total": 283,
+   "receita": 222,
+   "ibge": 61,
+   "sem_nome": 28
+  },
+  "Cruzeiro": {
+   "total": 277,
+   "receita": 165,
+   "ibge": 112,
+   "sem_nome": 25
+  },
+  "Mococa": {
+   "total": 274,
+   "receita": 168,
+   "ibge": 106,
+   "sem_nome": 35
+  },
+  "Jaguariúna": {
+   "total": 267,
+   "receita": 197,
+   "ibge": 70,
+   "sem_nome": 34
+  },
+  "Mirassol": {
+   "total": 264,
+   "receita": 158,
+   "ibge": 106,
+   "sem_nome": 49
+  },
+  "Itapira": {
+   "total": 263,
+   "receita": 205,
+   "ibge": 58,
+   "sem_nome": 28
+  },
+  "Tupã": {
+   "total": 262,
+   "receita": 164,
+   "ibge": 98,
+   "sem_nome": 33
+  },
+  "Embu-Guaçu": {
+   "total": 260,
+   "receita": 154,
+   "ibge": 106,
+   "sem_nome": 16
+  },
+  "Cosmópolis": {
+   "total": 253,
+   "receita": 113,
+   "ibge": 140,
+   "sem_nome": 21
+  },
+  "Jales": {
+   "total": 250,
+   "receita": 182,
+   "ibge": 68,
+   "sem_nome": 23
+  },
+  "Ibitinga": {
+   "total": 241,
+   "receita": 111,
+   "ibge": 130,
+   "sem_nome": 11
+  },
+  "Ilhabela": {
+   "total": 238,
+   "receita": 193,
+   "ibge": 45,
+   "sem_nome": 15
+  },
+  "Andradina": {
+   "total": 229,
+   "receita": 167,
+   "ibge": 62,
+   "sem_nome": 25
+  },
+  "Itupeva": {
+   "total": 222,
+   "receita": 146,
+   "ibge": 76,
+   "sem_nome": 23
+  },
+  "Capivari": {
+   "total": 219,
+   "receita": 101,
+   "ibge": 118,
+   "sem_nome": 24
+  },
+  "Campo Limpo Paulista": {
+   "total": 209,
+   "receita": 125,
+   "ibge": 84,
+   "sem_nome": 21
+  },
+  "Porto Ferreira": {
+   "total": 202,
+   "receita": 120,
+   "ibge": 82,
+   "sem_nome": 17
+  },
+  "Artur Nogueira": {
+   "total": 199,
+   "receita": 136,
+   "ibge": 63,
+   "sem_nome": 22
+  },
+  "Batatais": {
+   "total": 187,
+   "receita": 106,
+   "ibge": 81,
+   "sem_nome": 15
+  },
+  "Vargem Grande Paulista": {
+   "total": 183,
+   "receita": 127,
+   "ibge": 56,
+   "sem_nome": 10
+  },
+  "Santa Cruz do Rio Pardo": {
+   "total": 181,
+   "receita": 107,
+   "ibge": 74,
+   "sem_nome": 12
+  },
+  "Dracena": {
+   "total": 180,
+   "receita": 77,
+   "ibge": 103,
+   "sem_nome": 6
+  },
+  "Monte Mor": {
+   "total": 179,
+   "receita": 106,
+   "ibge": 73,
+   "sem_nome": 14
+  },
+  "Cabreúva": {
+   "total": 174,
+   "receita": 84,
+   "ibge": 90,
+   "sem_nome": 11
+  },
+  "Porto Feliz": {
+   "total": 170,
+   "receita": 70,
+   "ibge": 100,
+   "sem_nome": 9
+  },
+  "Itanhaém": {
+   "total": 166,
+   "receita": 150,
+   "ibge": 16,
+   "sem_nome": 14
+  },
+  "Barra Bonita": {
+   "total": 166,
+   "receita": 83,
+   "ibge": 83,
+   "sem_nome": 11
+  },
+  "Taquaritinga": {
+   "total": 165,
+   "receita": 86,
+   "ibge": 79,
+   "sem_nome": 9
+  },
+  "Adamantina": {
+   "total": 160,
+   "receita": 99,
+   "ibge": 61,
+   "sem_nome": 8
+  },
+  "Pederneiras": {
+   "total": 160,
+   "receita": 65,
+   "ibge": 95,
+   "sem_nome": 13
+  },
+  "Registro": {
+   "total": 157,
+   "receita": 156,
+   "ibge": 1,
+   "sem_nome": 11
+  },
+  "Itararé": {
+   "total": 157,
+   "receita": 111,
+   "ibge": 46,
+   "sem_nome": 9
+  },
+  "Paraguaçu Paulista": {
+   "total": 155,
+   "receita": 79,
+   "ibge": 76,
+   "sem_nome": 10
+  },
+  "Novo Horizonte": {
+   "total": 154,
+   "receita": 60,
+   "ibge": 94,
+   "sem_nome": 21
+  },
+  "Garça": {
+   "total": 154,
+   "receita": 57,
+   "ibge": 97,
+   "sem_nome": 7
+  },
+  "Louveira": {
+   "total": 148,
+   "receita": 96,
+   "ibge": 52,
+   "sem_nome": 16
+  },
+  "Holambra": {
+   "total": 146,
+   "receita": 126,
+   "ibge": 20,
+   "sem_nome": 9
+  },
+  "Guararema": {
+   "total": 145,
+   "receita": 140,
+   "ibge": 5,
+   "sem_nome": 4
+  },
+  "São Pedro": {
+   "total": 145,
+   "receita": 82,
+   "ibge": 63,
+   "sem_nome": 5
+  },
+  "Santa Isabel": {
+   "total": 137,
+   "receita": 136,
+   "ibge": 1,
+   "sem_nome": 15
+  },
+  "Pedreira": {
+   "total": 136,
+   "receita": 85,
+   "ibge": 51,
+   "sem_nome": 9
+  },
+  "Tremembé": {
+   "total": 131,
+   "receita": 58,
+   "ibge": 73,
+   "sem_nome": 9
+  },
+  "Capão Bonito": {
+   "total": 130,
+   "receita": 82,
+   "ibge": 48,
+   "sem_nome": 6
+  },
+  "Cerquilho": {
+   "total": 128,
+   "receita": 83,
+   "ibge": 45,
+   "sem_nome": 17
+  },
+  "Mongaguá": {
+   "total": 126,
+   "receita": 106,
+   "ibge": 20,
+   "sem_nome": 14
+  },
+  "Dois Córregos": {
+   "total": 126,
+   "receita": 44,
+   "ibge": 82,
+   "sem_nome": 4
+  },
+  "Agudos": {
+   "total": 126,
+   "receita": 66,
+   "ibge": 60,
+   "sem_nome": 9
+  },
+  "Jarinu": {
+   "total": 125,
+   "receita": 83,
+   "ibge": 42,
+   "sem_nome": 11
+  },
+  "Presidente Venceslau": {
+   "total": 122,
+   "receita": 36,
+   "ibge": 86,
+   "sem_nome": 7
+  },
+  "Cândido Mota": {
+   "total": 120,
+   "receita": 54,
+   "ibge": 66,
+   "sem_nome": 6
+  },
+  "Brotas": {
+   "total": 117,
+   "receita": 66,
+   "ibge": 51,
+   "sem_nome": 4
+  },
+  "Santa Cruz das Palmeiras": {
+   "total": 115,
+   "receita": 53,
+   "ibge": 62,
+   "sem_nome": 6
+  },
+  "Piraju": {
+   "total": 114,
+   "receita": 61,
+   "ibge": 53,
+   "sem_nome": 8
+  },
+  "Socorro": {
+   "total": 108,
+   "receita": 105,
+   "ibge": 3,
+   "sem_nome": 12
+  },
+  "São Manuel": {
+   "total": 106,
+   "receita": 46,
+   "ibge": 60,
+   "sem_nome": 4
+  },
+  "Ibiúna": {
+   "total": 105,
+   "receita": 101,
+   "ibge": 4,
+   "sem_nome": 5
+  },
+  "Rancharia": {
+   "total": 102,
+   "receita": 40,
+   "ibge": 62,
+   "sem_nome": 2
+  },
+  "Monte Alto": {
+   "total": 101,
+   "receita": 92,
+   "ibge": 9,
+   "sem_nome": 7
+  },
+  "Cravinhos": {
+   "total": 100,
+   "receita": 95,
+   "ibge": 5,
+   "sem_nome": 11
+  },
+  "Serra Negra": {
+   "total": 99,
+   "receita": 96,
+   "ibge": 3,
+   "sem_nome": 14
+  },
+  "Ilha Solteira": {
+   "total": 98,
+   "receita": 69,
+   "ibge": 29,
+   "sem_nome": 10
+  },
+  "Bariri": {
+   "total": 95,
+   "receita": 40,
+   "ibge": 55,
+   "sem_nome": 6
+  },
+  "Itaí": {
+   "total": 93,
+   "receita": 49,
+   "ibge": 44,
+   "sem_nome": 8
+  },
+  "Guariba": {
+   "total": 92,
+   "receita": 37,
+   "ibge": 55,
+   "sem_nome": 1
+  },
+  "Morro Agudo": {
+   "total": 92,
+   "receita": 20,
+   "ibge": 72,
+   "sem_nome": 2
+  },
+  "Américo Brasiliense": {
+   "total": 90,
+   "receita": 46,
+   "ibge": 44,
+   "sem_nome": 12
+  },
+  "Iracemápolis": {
+   "total": 85,
+   "receita": 29,
+   "ibge": 56,
+   "sem_nome": 3
+  },
+  "Santo Antônio de Posse": {
+   "total": 85,
+   "receita": 52,
+   "ibge": 33,
+   "sem_nome": 7
+  },
+  "Cordeirópolis": {
+   "total": 85,
+   "receita": 41,
+   "ibge": 44,
+   "sem_nome": 10
+  },
+  "Mairinque": {
+   "total": 84,
+   "receita": 73,
+   "ibge": 11,
+   "sem_nome": 9
+  },
+  "Aguaí": {
+   "total": 84,
+   "receita": 34,
+   "ibge": 50,
+   "sem_nome": 2
+  },
+  "São Joaquim da Barra": {
+   "total": 83,
+   "receita": 72,
+   "ibge": 11,
+   "sem_nome": 2
+  },
+  "Pereira Barreto": {
+   "total": 81,
+   "receita": 39,
+   "ibge": 42,
+   "sem_nome": 5
+  },
+  "Taquarituba": {
+   "total": 81,
+   "receita": 50,
+   "ibge": 31,
+   "sem_nome": 3
+  },
+  "Santo Antônio do Pinhal": {
+   "total": 80,
+   "receita": 78,
+   "ibge": 2,
+   "sem_nome": 2
+  },
+  "Pirajuí": {
+   "total": 79,
+   "receita": 42,
+   "ibge": 37,
+   "sem_nome": 2
+  },
+  "Rio das Pedras": {
+   "total": 79,
+   "receita": 39,
+   "ibge": 40,
+   "sem_nome": 7
+  },
+  "Palmital": {
+   "total": 77,
+   "receita": 36,
+   "ibge": 41,
+   "sem_nome": 4
+  },
+  "Ibaté": {
+   "total": 77,
+   "receita": 29,
+   "ibge": 48,
+   "sem_nome": 1
+  },
+  "Iguape": {
+   "total": 77,
+   "receita": 74,
+   "ibge": 3,
+   "sem_nome": 5
+  },
+  "Piedade": {
+   "total": 76,
+   "receita": 75,
+   "ibge": 1,
+   "sem_nome": 12
+  },
+  "Piracaia": {
+   "total": 75,
+   "receita": 72,
+   "ibge": 3,
+   "sem_nome": 9
+  },
+  "Cerqueira César": {
+   "total": 73,
+   "receita": 54,
+   "ibge": 19,
+   "sem_nome": 4
+  },
+  "Santa Fé do Sul": {
+   "total": 71,
+   "receita": 69,
+   "ibge": 2,
+   "sem_nome": 6
+  },
+  "Pompéia": {
+   "total": 69,
+   "receita": 32,
+   "ibge": 37,
+   "sem_nome": 4
+  },
+  "Araçoiaba da Serra": {
+   "total": 69,
+   "receita": 67,
+   "ibge": 2,
+   "sem_nome": 3
+  },
+  "Juquitiba": {
+   "total": 68,
+   "receita": 65,
+   "ibge": 3,
+   "sem_nome": 4
+  },
+  "Cunha": {
+   "total": 67,
+   "receita": 65,
+   "ibge": 2,
+   "sem_nome": 3
+  },
+  "Igarapava": {
+   "total": 66,
+   "receita": 59,
+   "ibge": 7,
+   "sem_nome": 0
+  },
+  "São José do Rio Pardo": {
+   "total": 66,
+   "receita": 64,
+   "ibge": 2,
+   "sem_nome": 6
+  },
+  "Presidente Epitácio": {
+   "total": 65,
+   "receita": 61,
+   "ibge": 4,
+   "sem_nome": 9
+  },
+  "Ilha Comprida": {
+   "total": 63,
+   "receita": 55,
+   "ibge": 8,
+   "sem_nome": 0
+  },
+  "Jardinópolis": {
+   "total": 63,
+   "receita": 58,
+   "ibge": 5,
+   "sem_nome": 3
+  },
+  "Serrana": {
+   "total": 62,
+   "receita": 58,
+   "ibge": 4,
+   "sem_nome": 6
+  },
+  "Santa Gertrudes": {
+   "total": 62,
+   "receita": 32,
+   "ibge": 30,
+   "sem_nome": 6
+  },
+  "Conchal": {
+   "total": 62,
+   "receita": 22,
+   "ibge": 40,
+   "sem_nome": 7
+  },
+  "Tietê": {
+   "total": 62,
+   "receita": 59,
+   "ibge": 3,
+   "sem_nome": 11
+  },
+  "Igaraçu do Tietê": {
+   "total": 61,
+   "receita": 24,
+   "ibge": 37,
+   "sem_nome": 1
+  },
+  "Orlândia": {
+   "total": 61,
+   "receita": 60,
+   "ibge": 1,
+   "sem_nome": 4
+  },
+  "Cachoeira Paulista": {
+   "total": 61,
+   "receita": 55,
+   "ibge": 6,
+   "sem_nome": 5
+  },
+  "Águas de Lindóia": {
+   "total": 60,
+   "receita": 54,
+   "ibge": 6,
+   "sem_nome": 3
+  },
+  "Descalvado": {
+   "total": 60,
+   "receita": 58,
+   "ibge": 2,
+   "sem_nome": 3
+  },
+  "Itápolis": {
+   "total": 60,
+   "receita": 44,
+   "ibge": 16,
+   "sem_nome": 3
+  },
+  "Altinópolis": {
+   "total": 60,
+   "receita": 29,
+   "ibge": 31,
+   "sem_nome": 1
+  },
+  "Guaíra": {
+   "total": 59,
+   "receita": 58,
+   "ibge": 1,
+   "sem_nome": 6
+  },
+  "Pitangueiras": {
+   "total": 57,
+   "receita": 53,
+   "ibge": 4,
+   "sem_nome": 4
+  },
+  "José Bonifácio": {
+   "total": 56,
+   "receita": 50,
+   "ibge": 6,
+   "sem_nome": 3
+  },
+  "Itatinga": {
+   "total": 56,
+   "receita": 36,
+   "ibge": 20,
+   "sem_nome": 1
+  },
+  "Charqueada": {
+   "total": 56,
+   "receita": 22,
+   "ibge": 34,
+   "sem_nome": 4
+  },
+  "Bady Bassitt": {
+   "total": 55,
+   "receita": 52,
+   "ibge": 3,
+   "sem_nome": 5
+  },
+  "Ribeirão Bonito": {
+   "total": 55,
+   "receita": 23,
+   "ibge": 32,
+   "sem_nome": 3
+  },
+  "Espírito Santo do Pinhal": {
+   "total": 54,
+   "receita": 53,
+   "ibge": 1,
+   "sem_nome": 11
+  },
+  "Miracatu": {
+   "total": 54,
+   "receita": 54,
+   "ibge": 0,
+   "sem_nome": 7
+  },
+  "Engenheiro Coelho": {
+   "total": 54,
+   "receita": 37,
+   "ibge": 17,
+   "sem_nome": 6
+  },
+  "Araçariguama": {
+   "total": 52,
+   "receita": 45,
+   "ibge": 7,
+   "sem_nome": 3
+  },
+  "Rio Grande da Serra": {
+   "total": 52,
+   "receita": 46,
+   "ibge": 6,
+   "sem_nome": 5
+  },
+  "São Bento do Sapucaí": {
+   "total": 52,
+   "receita": 48,
+   "ibge": 4,
+   "sem_nome": 2
+  },
+  "Cajati": {
+   "total": 51,
+   "receita": 51,
+   "ibge": 0,
+   "sem_nome": 1
+  },
+  "Ibirá": {
+   "total": 51,
+   "receita": 26,
+   "ibge": 25,
+   "sem_nome": 3
+  },
+  "Cafelândia": {
+   "total": 50,
+   "receita": 20,
+   "ibge": 30,
+   "sem_nome": 1
+  },
+  "Maracaí": {
+   "total": 50,
+   "receita": 18,
+   "ibge": 32,
+   "sem_nome": 1
+  },
+  "Paranapanema": {
+   "total": 49,
+   "receita": 28,
+   "ibge": 21,
+   "sem_nome": 3
+  },
+  "Iperó": {
+   "total": 49,
+   "receita": 45,
+   "ibge": 4,
+   "sem_nome": 2
+  },
+  "Laranjal Paulista": {
+   "total": 49,
+   "receita": 45,
+   "ibge": 4,
+   "sem_nome": 0
+  },
+  "Urupês": {
+   "total": 48,
+   "receita": 25,
+   "ibge": 23,
+   "sem_nome": 7
+  },
+  "Fartura": {
+   "total": 48,
+   "receita": 26,
+   "ibge": 22,
+   "sem_nome": 1
+  },
+  "Águas de São Pedro": {
+   "total": 48,
+   "receita": 35,
+   "ibge": 13,
+   "sem_nome": 6
+  },
+  "Duartina": {
+   "total": 48,
+   "receita": 18,
+   "ibge": 30,
+   "sem_nome": 1
+  },
+  "Ituverava": {
+   "total": 47,
+   "receita": 37,
+   "ibge": 10,
+   "sem_nome": 3
+  },
+  "Teodoro Sampaio": {
+   "total": 46,
+   "receita": 33,
+   "ibge": 13,
+   "sem_nome": 2
+  },
+  "Vargem Grande do Sul": {
+   "total": 45,
+   "receita": 41,
+   "ibge": 4,
+   "sem_nome": 5
+  },
+  "Guapiaçu": {
+   "total": 44,
+   "receita": 42,
+   "ibge": 2,
+   "sem_nome": 2
+  },
+  "Pariquera-Açu": {
+   "total": 44,
+   "receita": 42,
+   "ibge": 2,
+   "sem_nome": 2
+  },
+  "São Luiz do Paraitinga": {
+   "total": 44,
+   "receita": 43,
+   "ibge": 1,
+   "sem_nome": 1
+  },
+  "São Miguel Arcanjo": {
+   "total": 44,
+   "receita": 43,
+   "ibge": 1,
+   "sem_nome": 1
+  },
+  "Monte Azul Paulista": {
+   "total": 43,
+   "receita": 42,
+   "ibge": 1,
+   "sem_nome": 0
+  },
+  "Macatuba": {
+   "total": 43,
+   "receita": 19,
+   "ibge": 24,
+   "sem_nome": 3
+  },
+  "Luís Antônio": {
+   "total": 42,
+   "receita": 21,
+   "ibge": 21,
+   "sem_nome": 1
+  },
+  "Nazaré Paulista": {
+   "total": 42,
+   "receita": 37,
+   "ibge": 5,
+   "sem_nome": 3
+  },
+  "Tabapuã": {
+   "total": 42,
+   "receita": 9,
+   "ibge": 33,
+   "sem_nome": 2
+  },
+  "Piratininga": {
+   "total": 41,
+   "receita": 33,
+   "ibge": 8,
+   "sem_nome": 6
+  },
+  "Pirapora do Bom Jesus": {
+   "total": 41,
+   "receita": 41,
+   "ibge": 0,
+   "sem_nome": 4
+  },
+  "Quatá": {
+   "total": 40,
+   "receita": 14,
+   "ibge": 26,
+   "sem_nome": 1
+  },
+  "Potim": {
+   "total": 39,
+   "receita": 14,
+   "ibge": 25,
+   "sem_nome": 0
+  },
+  "Patrocínio Paulista": {
+   "total": 39,
+   "receita": 16,
+   "ibge": 23,
+   "sem_nome": 3
+  },
+  "Ariranha": {
+   "total": 39,
+   "receita": 18,
+   "ibge": 21,
+   "sem_nome": 4
+  },
+  "Igaratá": {
+   "total": 38,
+   "receita": 38,
+   "ibge": 0,
+   "sem_nome": 1
+  },
+  "Taguaí": {
+   "total": 38,
+   "receita": 21,
+   "ibge": 17,
+   "sem_nome": 2
+  },
+  "Biritiba Mirim": {
+   "total": 37,
+   "receita": 35,
+   "ibge": 2,
+   "sem_nome": 0
+  },
+  "Monte Aprazível": {
+   "total": 37,
+   "receita": 37,
+   "ibge": 0,
+   "sem_nome": 1
+  },
+  "São Lourenço da Serra": {
+   "total": 37,
+   "receita": 33,
+   "ibge": 4,
+   "sem_nome": 2
+  },
+  "Uchoa": {
+   "total": 36,
+   "receita": 19,
+   "ibge": 17,
+   "sem_nome": 2
+  },
+  "Pradópolis": {
+   "total": 36,
+   "receita": 36,
+   "ibge": 0,
+   "sem_nome": 1
+  },
+  "Lucélia": {
+   "total": 36,
+   "receita": 26,
+   "ibge": 10,
+   "sem_nome": 1
+  },
+  "Roseira": {
+   "total": 36,
+   "receita": 23,
+   "ibge": 13,
+   "sem_nome": 4
+  },
+  "Manduri": {
+   "total": 36,
+   "receita": 13,
+   "ibge": 23,
+   "sem_nome": 0
+  },
+  "Bernardino de Campos": {
+   "total": 36,
+   "receita": 14,
+   "ibge": 22,
+   "sem_nome": 2
+  },
+  "Bocaina": {
+   "total": 36,
+   "receita": 9,
+   "ibge": 27,
+   "sem_nome": 2
+  },
+  "Jacupiranga": {
+   "total": 35,
+   "receita": 33,
+   "ibge": 2,
+   "sem_nome": 1
+  },
+  "Pilar do Sul": {
+   "total": 35,
+   "receita": 32,
+   "ibge": 3,
+   "sem_nome": 0
+  },
+  "Paraibuna": {
+   "total": 35,
+   "receita": 34,
+   "ibge": 1,
+   "sem_nome": 2
+  },
+  "Tabatinga": {
+   "total": 35,
+   "receita": 15,
+   "ibge": 20,
+   "sem_nome": 0
+  },
+  "Tarumã": {
+   "total": 35,
+   "receita": 10,
+   "ibge": 25,
+   "sem_nome": 2
+  },
+  "Areiópolis": {
+   "total": 35,
+   "receita": 10,
+   "ibge": 25,
+   "sem_nome": 0
+  },
+  "Bom Jesus dos Perdões": {
+   "total": 34,
+   "receita": 33,
+   "ibge": 1,
+   "sem_nome": 4
+  },
+  "Itariri": {
+   "total": 34,
+   "receita": 30,
+   "ibge": 4,
+   "sem_nome": 1
+  },
+  "Barrinha": {
+   "total": 34,
+   "receita": 31,
+   "ibge": 3,
+   "sem_nome": 0
+  },
+  "Juquiá": {
+   "total": 34,
+   "receita": 32,
+   "ibge": 2,
+   "sem_nome": 3
+  },
+  "Itapuí": {
+   "total": 34,
+   "receita": 13,
+   "ibge": 21,
+   "sem_nome": 0
+  },
+  "Pirangi": {
+   "total": 34,
+   "receita": 17,
+   "ibge": 17,
+   "sem_nome": 3
+  },
+  "Cajuru": {
+   "total": 34,
+   "receita": 31,
+   "ibge": 3,
+   "sem_nome": 1
+  },
+  "Mineiros do Tietê": {
+   "total": 34,
+   "receita": 16,
+   "ibge": 18,
+   "sem_nome": 2
+  },
+  "Salesópolis": {
+   "total": 33,
+   "receita": 28,
+   "ibge": 5,
+   "sem_nome": 1
+  },
+  "Cesário Lange": {
+   "total": 33,
+   "receita": 26,
+   "ibge": 7,
+   "sem_nome": 3
+  },
+  "Joanópolis": {
+   "total": 33,
+   "receita": 33,
+   "ibge": 0,
+   "sem_nome": 3
+  },
+  "Getulina": {
+   "total": 33,
+   "receita": 2,
+   "ibge": 31,
+   "sem_nome": 1
+  },
+  "Chavantes": {
+   "total": 32,
+   "receita": 18,
+   "ibge": 14,
+   "sem_nome": 0
+  },
+  "Palmares Paulista": {
+   "total": 32,
+   "receita": 13,
+   "ibge": 19,
+   "sem_nome": 1
+  },
+  "Cananéia": {
+   "total": 32,
+   "receita": 31,
+   "ibge": 1,
+   "sem_nome": 1
+  },
+  "Pirapozinho": {
+   "total": 32,
+   "receita": 27,
+   "ibge": 5,
+   "sem_nome": 1
+  },
+  "Rosana": {
+   "total": 32,
+   "receita": 24,
+   "ibge": 8,
+   "sem_nome": 0
+  },
+  "Buri": {
+   "total": 31,
+   "receita": 25,
+   "ibge": 6,
+   "sem_nome": 0
+  },
+  "Salto Grande": {
+   "total": 31,
+   "receita": 18,
+   "ibge": 13,
+   "sem_nome": 3
+  },
+  "Guará": {
+   "total": 31,
+   "receita": 23,
+   "ibge": 8,
+   "sem_nome": 1
+  },
+  "Junqueirópolis": {
+   "total": 31,
+   "receita": 26,
+   "ibge": 5,
+   "sem_nome": 0
+  },
+  "Osvaldo Cruz": {
+   "total": 31,
+   "receita": 28,
+   "ibge": 3,
+   "sem_nome": 0
+  },
+  "Tambaú": {
+   "total": 31,
+   "receita": 28,
+   "ibge": 3,
+   "sem_nome": 0
+  },
+  "Guaiçara": {
+   "total": 31,
+   "receita": 11,
+   "ibge": 20,
+   "sem_nome": 1
+  },
+  "Viradouro": {
+   "total": 30,
+   "receita": 28,
+   "ibge": 2,
+   "sem_nome": 1
+  },
+  "Casa Branca": {
+   "total": 30,
+   "receita": 26,
+   "ibge": 4,
+   "sem_nome": 2
+  },
+  "Torrinha": {
+   "total": 30,
+   "receita": 12,
+   "ibge": 18,
+   "sem_nome": 1
+  },
+  "Palmeira d'Oeste": {
+   "total": 29,
+   "receita": 16,
+   "ibge": 13,
+   "sem_nome": 2
+  },
+  "Auriflama": {
+   "total": 29,
+   "receita": 22,
+   "ibge": 7,
+   "sem_nome": 0
+  },
+  "Alumínio": {
+   "total": 29,
+   "receita": 23,
+   "ibge": 6,
+   "sem_nome": 1
+  },
+  "Iacanga": {
+   "total": 29,
+   "receita": 20,
+   "ibge": 9,
+   "sem_nome": 3
+  },
+  "Colina": {
+   "total": 29,
+   "receita": 29,
+   "ibge": 0,
+   "sem_nome": 0
+  },
+  "Santa Rita do Passa Quatro": {
+   "total": 29,
+   "receita": 27,
+   "ibge": 2,
+   "sem_nome": 2
+  },
+  "Salto de Pirapora": {
+   "total": 29,
+   "receita": 24,
+   "ibge": 5,
+   "sem_nome": 0
+  },
+  "Brodowski": {
+   "total": 28,
+   "receita": 26,
+   "ibge": 2,
+   "sem_nome": 1
+  },
+  "Santa Branca": {
+   "total": 28,
+   "receita": 27,
+   "ibge": 1,
+   "sem_nome": 0
+  },
+  "Águas de Santa Bárbara": {
+   "total": 28,
+   "receita": 17,
+   "ibge": 11,
+   "sem_nome": 0
+  },
+  "Miguelópolis": {
+   "total": 28,
+   "receita": 23,
+   "ibge": 5,
+   "sem_nome": 1
+  },
+  "Regente Feijó": {
+   "total": 28,
+   "receita": 27,
+   "ibge": 1,
+   "sem_nome": 2
+  },
+  "Vera Cruz": {
+   "total": 28,
+   "receita": 8,
+   "ibge": 20,
+   "sem_nome": 0
+  },
+  "Capela do Alto": {
+   "total": 28,
+   "receita": 28,
+   "ibge": 0,
+   "sem_nome": 0
+  },
+  "Cedral": {
+   "total": 28,
+   "receita": 26,
+   "ibge": 2,
+   "sem_nome": 1
+  },
+  "Sales": {
+   "total": 28,
+   "receita": 16,
+   "ibge": 12,
+   "sem_nome": 2
+  },
+  "Santa Rosa de Viterbo": {
+   "total": 28,
+   "receita": 25,
+   "ibge": 3,
+   "sem_nome": 4
+  },
+  "Pontal": {
+   "total": 27,
+   "receita": 24,
+   "ibge": 3,
+   "sem_nome": 2
+  },
+  "Santa Adélia": {
+   "total": 27,
+   "receita": 26,
+   "ibge": 1,
+   "sem_nome": 3
+  },
+  "Ibirarema": {
+   "total": 27,
+   "receita": 12,
+   "ibge": 15,
+   "sem_nome": 0
+  },
+  "Neves Paulista": {
+   "total": 27,
+   "receita": 15,
+   "ibge": 12,
+   "sem_nome": 1
+  },
+  "Nova Granada": {
+   "total": 27,
+   "receita": 24,
+   "ibge": 3,
+   "sem_nome": 2
+  },
+  "Saltinho": {
+   "total": 27,
+   "receita": 13,
+   "ibge": 14,
+   "sem_nome": 0
+  },
+  "Lagoinha": {
+   "total": 27,
+   "receita": 19,
+   "ibge": 8,
+   "sem_nome": 1
+  },
+  "Aramina": {
+   "total": 26,
+   "receita": 12,
+   "ibge": 14,
+   "sem_nome": 2
+  },
+  "Boracéia": {
+   "total": 26,
+   "receita": 15,
+   "ibge": 11,
+   "sem_nome": 2
+  },
+  "Mirandópolis": {
+   "total": 26,
+   "receita": 25,
+   "ibge": 1,
+   "sem_nome": 2
+  },
+  "Guararapes": {
+   "total": 26,
+   "receita": 24,
+   "ibge": 2,
+   "sem_nome": 3
+  },
+  "Santa Cruz da Conceição": {
+   "total": 26,
+   "receita": 12,
+   "ibge": 14,
+   "sem_nome": 5
+  },
+  "Ipaussu": {
+   "total": 26,
+   "receita": 10,
+   "ibge": 16,
+   "sem_nome": 2
+  },
+  "Apiaí": {
+   "total": 25,
+   "receita": 21,
+   "ibge": 4,
+   "sem_nome": 0
+  },
+  "Valentim Gentil": {
+   "total": 25,
+   "receita": 21,
+   "ibge": 4,
+   "sem_nome": 2
+  },
+  "Pardinho": {
+   "total": 25,
+   "receita": 21,
+   "ibge": 4,
+   "sem_nome": 3
+  },
+  "Promissão": {
+   "total": 25,
+   "receita": 23,
+   "ibge": 2,
+   "sem_nome": 0
+  },
+  "Divinolândia": {
+   "total": 25,
+   "receita": 23,
+   "ibge": 2,
+   "sem_nome": 1
+  },
+  "São Simão": {
+   "total": 25,
+   "receita": 23,
+   "ibge": 2,
+   "sem_nome": 4
+  },
+  "Potirendaba": {
+   "total": 25,
+   "receita": 22,
+   "ibge": 3,
+   "sem_nome": 1
+  },
+  "Bálsamo": {
+   "total": 25,
+   "receita": 23,
+   "ibge": 2,
+   "sem_nome": 2
+  },
+  "Rifaina": {
+   "total": 25,
+   "receita": 23,
+   "ibge": 2,
+   "sem_nome": 1
+  },
+  "Iepê": {
+   "total": 25,
+   "receita": 17,
+   "ibge": 8,
+   "sem_nome": 1
+  },
+  "Sete Barras": {
+   "total": 25,
+   "receita": 24,
+   "ibge": 1,
+   "sem_nome": 1
+  },
+  "Tupi Paulista": {
+   "total": 24,
+   "receita": 18,
+   "ibge": 6,
+   "sem_nome": 1
+  },
+  "Bastos": {
+   "total": 24,
+   "receita": 19,
+   "ibge": 5,
+   "sem_nome": 0
+  },
+  "Tanabi": {
+   "total": 23,
+   "receita": 21,
+   "ibge": 2,
+   "sem_nome": 1
+  },
+  "Ribeirão do Sul": {
+   "total": 23,
+   "receita": 12,
+   "ibge": 11,
+   "sem_nome": 2
+  },
+  "Cristais Paulista": {
+   "total": 23,
+   "receita": 11,
+   "ibge": 12,
+   "sem_nome": 0
+  },
+  "Buritama": {
+   "total": 23,
+   "receita": 23,
+   "ibge": 0,
+   "sem_nome": 0
+  },
+  "Valparaíso": {
+   "total": 22,
+   "receita": 22,
+   "ibge": 0,
+   "sem_nome": 1
+  },
+  "Gália": {
+   "total": 22,
+   "receita": 6,
+   "ibge": 16,
+   "sem_nome": 0
+  },
+  "Itajobi": {
+   "total": 22,
+   "receita": 20,
+   "ibge": 2,
+   "sem_nome": 1
+  },
+  "Catiguá": {
+   "total": 22,
+   "receita": 6,
+   "ibge": 16,
+   "sem_nome": 1
+  },
+  "Campos Novos Paulista": {
+   "total": 22,
+   "receita": 10,
+   "ibge": 12,
+   "sem_nome": 3
+  },
+  "Arealva": {
+   "total": 22,
+   "receita": 10,
+   "ibge": 12,
+   "sem_nome": 0
+  },
+  "Álvares Machado": {
+   "total": 21,
+   "receita": 21,
+   "ibge": 0,
+   "sem_nome": 3
+  },
+  "Ubirajara": {
+   "total": 20,
+   "receita": 7,
+   "ibge": 13,
+   "sem_nome": 1
+  },
+  "Monte Alegre do Sul": {
+   "total": 20,
+   "receita": 19,
+   "ibge": 1,
+   "sem_nome": 4
+  },
+  "São Pedro do Turvo": {
+   "total": 20,
+   "receita": 11,
+   "ibge": 9,
+   "sem_nome": 0
+  },
+  "Elias Fausto": {
+   "total": 20,
+   "receita": 18,
+   "ibge": 2,
+   "sem_nome": 2
+  },
+  "Santo Antônio da Alegria": {
+   "total": 20,
+   "receita": 18,
+   "ibge": 2,
+   "sem_nome": 1
+  },
+  "Angatuba": {
+   "total": 20,
+   "receita": 19,
+   "ibge": 1,
+   "sem_nome": 1
+  },
+  "Monteiro Lobato": {
+   "total": 20,
+   "receita": 19,
+   "ibge": 1,
+   "sem_nome": 3
+  },
+  "Dourado": {
+   "total": 20,
+   "receita": 13,
+   "ibge": 7,
+   "sem_nome": 1
+  },
+  "Morungaba": {
+   "total": 20,
+   "receita": 18,
+   "ibge": 2,
+   "sem_nome": 2
+  },
+  "Santo Anastácio": {
+   "total": 20,
+   "receita": 17,
+   "ibge": 3,
+   "sem_nome": 0
+  },
+  "Eldorado": {
+   "total": 20,
+   "receita": 20,
+   "ibge": 0,
+   "sem_nome": 0
+  },
+  "São Sebastião da Grama": {
+   "total": 19,
+   "receita": 18,
+   "ibge": 1,
+   "sem_nome": 0
+  },
+  "Vargem": {
+   "total": 19,
+   "receita": 17,
+   "ibge": 2,
+   "sem_nome": 0
+  },
+  "Itirapina": {
+   "total": 19,
+   "receita": 17,
+   "ibge": 2,
+   "sem_nome": 1
+  },
+  "Lindóia": {
+   "total": 19,
+   "receita": 16,
+   "ibge": 3,
+   "sem_nome": 0
+  },
+  "Guaraci": {
+   "total": 19,
+   "receita": 16,
+   "ibge": 3,
+   "sem_nome": 1
+  },
+  "Borborema": {
+   "total": 19,
+   "receita": 18,
+   "ibge": 1,
+   "sem_nome": 2
+  },
+  "Panorama": {
+   "total": 19,
+   "receita": 15,
+   "ibge": 4,
+   "sem_nome": 0
+  },
+  "Paulo de Faria": {
+   "total": 19,
+   "receita": 12,
+   "ibge": 7,
+   "sem_nome": 1
+  },
+  "Rincão": {
+   "total": 19,
+   "receita": 4,
+   "ibge": 15,
+   "sem_nome": 0
+  },
+  "Cabrália Paulista": {
+   "total": 19,
+   "receita": 5,
+   "ibge": 14,
+   "sem_nome": 0
+  },
+  "Conchas": {
+   "total": 18,
+   "receita": 15,
+   "ibge": 3,
+   "sem_nome": 5
+  },
+  "Ouroeste": {
+   "total": 18,
+   "receita": 14,
+   "ibge": 4,
+   "sem_nome": 0
+  },
+  "Reginópolis": {
+   "total": 18,
+   "receita": 2,
+   "ibge": 16,
+   "sem_nome": 0
+  },
+  "Guaimbê": {
+   "total": 18,
+   "receita": 4,
+   "ibge": 14,
+   "sem_nome": 0
+  },
+  "Itaberá": {
+   "total": 17,
+   "receita": 17,
+   "ibge": 0,
+   "sem_nome": 1
+  },
+  "Pedregulho": {
+   "total": 17,
+   "receita": 17,
+   "ibge": 0,
+   "sem_nome": 3
+  },
+  "Urânia": {
+   "total": 17,
+   "receita": 12,
+   "ibge": 5,
+   "sem_nome": 1
+  },
+  "Dumont": {
+   "total": 17,
+   "receita": 14,
+   "ibge": 3,
+   "sem_nome": 2
+  },
+  "Guarantã": {
+   "total": 17,
+   "receita": 10,
+   "ibge": 7,
+   "sem_nome": 0
+  },
+  "Paraíso": {
+   "total": 17,
+   "receita": 10,
+   "ibge": 7,
+   "sem_nome": 0
+  },
+  "Caconde": {
+   "total": 17,
+   "receita": 16,
+   "ibge": 1,
+   "sem_nome": 0
+  },
+  "Analândia": {
+   "total": 17,
+   "receita": 17,
+   "ibge": 0,
+   "sem_nome": 1
+  },
+  "Orindiúva": {
+   "total": 17,
+   "receita": 11,
+   "ibge": 6,
+   "sem_nome": 0
+  },
+  "Cardoso": {
+   "total": 17,
+   "receita": 11,
+   "ibge": 6,
+   "sem_nome": 0
+  },
+  "Estiva Gerbi": {
+   "total": 17,
+   "receita": 9,
+   "ibge": 8,
+   "sem_nome": 0
+  },
+  "Echaporã": {
+   "total": 17,
+   "receita": 5,
+   "ibge": 12,
+   "sem_nome": 0
+  },
+  "Novais": {
+   "total": 17,
+   "receita": 3,
+   "ibge": 14,
+   "sem_nome": 0
+  },
+  "Porangaba": {
+   "total": 16,
+   "receita": 15,
+   "ibge": 1,
+   "sem_nome": 3
+  },
+  "São José da Bela Vista": {
+   "total": 16,
+   "receita": 5,
+   "ibge": 11,
+   "sem_nome": 0
+  },
+  "Boa Esperança do Sul": {
+   "total": 16,
+   "receita": 15,
+   "ibge": 1,
+   "sem_nome": 0
+  },
+  "Tejupá": {
+   "total": 16,
+   "receita": 5,
+   "ibge": 11,
+   "sem_nome": 2
+  },
+  "Riolândia": {
+   "total": 16,
+   "receita": 5,
+   "ibge": 11,
+   "sem_nome": 0
+  },
+  "Ipuã": {
+   "total": 16,
+   "receita": 14,
+   "ibge": 2,
+   "sem_nome": 0
+  },
+  "Cajobi": {
+   "total": 16,
+   "receita": 13,
+   "ibge": 3,
+   "sem_nome": 0
+  },
+  "Martinópolis": {
+   "total": 16,
+   "receita": 13,
+   "ibge": 3,
+   "sem_nome": 0
+  },
+  "Júlio Mesquita": {
+   "total": 15,
+   "receita": 4,
+   "ibge": 11,
+   "sem_nome": 2
+  },
+  "Presidente Bernardes": {
+   "total": 15,
+   "receita": 14,
+   "ibge": 1,
+   "sem_nome": 0
+  },
+  "Pedrinhas Paulista": {
+   "total": 15,
+   "receita": 6,
+   "ibge": 9,
+   "sem_nome": 1
+  },
+  "Cosmorama": {
+   "total": 15,
+   "receita": 9,
+   "ibge": 6,
+   "sem_nome": 0
+  },
+  "Santa Maria da Serra": {
+   "total": 15,
+   "receita": 8,
+   "ibge": 7,
+   "sem_nome": 1
+  },
+  "Pacaembu": {
+   "total": 15,
+   "receita": 10,
+   "ibge": 5,
+   "sem_nome": 0
+  },
+  "Pinhalzinho": {
+   "total": 15,
+   "receita": 14,
+   "ibge": 1,
+   "sem_nome": 1
+  },
+  "Avaí": {
+   "total": 15,
+   "receita": 5,
+   "ibge": 10,
+   "sem_nome": 0
+  },
+  "Castilho": {
+   "total": 15,
+   "receita": 13,
+   "ibge": 2,
+   "sem_nome": 0
+  },
+  "Pindorama": {
+   "total": 15,
+   "receita": 9,
+   "ibge": 6,
+   "sem_nome": 1
+  },
+  "João Ramalho": {
+   "total": 15,
+   "receita": 4,
+   "ibge": 11,
+   "sem_nome": 0
+  },
+  "Mirante do Paranapanema": {
+   "total": 14,
+   "receita": 10,
+   "ibge": 4,
+   "sem_nome": 1
+  },
+  "Bananal": {
+   "total": 14,
+   "receita": 12,
+   "ibge": 2,
+   "sem_nome": 1
+  },
+  "Nhandeara": {
+   "total": 14,
+   "receita": 11,
+   "ibge": 3,
+   "sem_nome": 1
+  },
+  "Pedro de Toledo": {
+   "total": 14,
+   "receita": 13,
+   "ibge": 1,
+   "sem_nome": 1
+  },
+  "Sarapuí": {
+   "total": 14,
+   "receita": 10,
+   "ibge": 4,
+   "sem_nome": 0
+  },
+  "Dobrada": {
+   "total": 14,
+   "receita": 11,
+   "ibge": 3,
+   "sem_nome": 0
+  },
+  "Sales Oliveira": {
+   "total": 13,
+   "receita": 10,
+   "ibge": 3,
+   "sem_nome": 1
+  },
+  "Parapuã": {
+   "total": 13,
+   "receita": 10,
+   "ibge": 3,
+   "sem_nome": 1
+  },
+  "Itaporanga": {
+   "total": 13,
+   "receita": 10,
+   "ibge": 3,
+   "sem_nome": 0
+  },
+  "Ipeúna": {
+   "total": 13,
+   "receita": 8,
+   "ibge": 5,
+   "sem_nome": 0
+  },
+  "Oriente": {
+   "total": 13,
+   "receita": 6,
+   "ibge": 7,
+   "sem_nome": 2
+  },
+  "Águas da Prata": {
+   "total": 13,
+   "receita": 12,
+   "ibge": 1,
+   "sem_nome": 1
+  },
+  "Itaju": {
+   "total": 13,
+   "receita": 4,
+   "ibge": 9,
+   "sem_nome": 1
+  },
+  "Iacri": {
+   "total": 13,
+   "receita": 6,
+   "ibge": 7,
+   "sem_nome": 0
+  },
+  "Mirassolândia": {
+   "total": 13,
+   "receita": 2,
+   "ibge": 11,
+   "sem_nome": 0
+  },
+  "Itirapuã": {
+   "total": 13,
+   "receita": 6,
+   "ibge": 7,
+   "sem_nome": 1
+  },
+  "Ocauçu": {
+   "total": 13,
+   "receita": 7,
+   "ibge": 6,
+   "sem_nome": 2
+  },
+  "Icém": {
+   "total": 12,
+   "receita": 12,
+   "ibge": 0,
+   "sem_nome": 1
+  },
+  "Vista Alegre do Alto": {
+   "total": 12,
+   "receita": 12,
+   "ibge": 0,
+   "sem_nome": 0
+  },
+  "Natividade da Serra": {
+   "total": 12,
+   "receita": 12,
+   "ibge": 0,
+   "sem_nome": 1
+  },
+  "Pongaí": {
+   "total": 12,
+   "receita": 9,
+   "ibge": 3,
+   "sem_nome": 1
+  },
+  "Barra do Chapéu": {
+   "total": 12,
+   "receita": 5,
+   "ibge": 7,
+   "sem_nome": 0
+  },
+  "Rinópolis": {
+   "total": 12,
+   "receita": 9,
+   "ibge": 3,
+   "sem_nome": 1
+  },
+  "Meridiano": {
+   "total": 12,
+   "receita": 10,
+   "ibge": 2,
+   "sem_nome": 1
+  },
+  "Ribeirão Branco": {
+   "total": 12,
+   "receita": 6,
+   "ibge": 6,
+   "sem_nome": 0
+  },
+  "Arandu": {
+   "total": 12,
+   "receita": 6,
+   "ibge": 6,
+   "sem_nome": 0
+  },
+  "Bofete": {
+   "total": 12,
+   "receita": 9,
+   "ibge": 3,
+   "sem_nome": 0
+  },
+  "Irapuru": {
+   "total": 12,
+   "receita": 9,
+   "ibge": 3,
+   "sem_nome": 0
+  },
+  "Presidente Alves": {
+   "total": 12,
+   "receita": 3,
+   "ibge": 9,
+   "sem_nome": 0
+  },
+  "Ipiguá": {
+   "total": 12,
+   "receita": 11,
+   "ibge": 1,
+   "sem_nome": 1
+  },
+  "Restinga": {
+   "total": 12,
+   "receita": 9,
+   "ibge": 3,
+   "sem_nome": 0
+  },
+  "Nuporanga": {
+   "total": 12,
+   "receita": 12,
+   "ibge": 0,
+   "sem_nome": 0
+  },
+  "Cruzália": {
+   "total": 12,
+   "receita": 5,
+   "ibge": 7,
+   "sem_nome": 0
+  },
+  "Pereiras": {
+   "total": 12,
+   "receita": 10,
+   "ibge": 2,
+   "sem_nome": 0
+  },
+  "Poloni": {
+   "total": 12,
+   "receita": 2,
+   "ibge": 10,
+   "sem_nome": 1
+  },
+  "Pratânia": {
+   "total": 11,
+   "receita": 6,
+   "ibge": 5,
+   "sem_nome": 0
+  },
+  "Guareí": {
+   "total": 11,
+   "receita": 11,
+   "ibge": 0,
+   "sem_nome": 0
+  },
+  "Iporanga": {
+   "total": 11,
+   "receita": 10,
+   "ibge": 1,
+   "sem_nome": 0
+  },
+  "Nantes": {
+   "total": 11,
+   "receita": 8,
+   "ibge": 3,
+   "sem_nome": 1
+  },
+  "Elisiário": {
+   "total": 11,
+   "receita": 5,
+   "ibge": 6,
+   "sem_nome": 1
+  },
+  "Barra do Turvo": {
+   "total": 11,
+   "receita": 11,
+   "ibge": 0,
+   "sem_nome": 0
+  },
+  "Itobi": {
+   "total": 11,
+   "receita": 9,
+   "ibge": 2,
+   "sem_nome": 1
+  },
+  "Guapiara": {
+   "total": 11,
+   "receita": 5,
+   "ibge": 6,
+   "sem_nome": 0
+  },
+  "Anhembi": {
+   "total": 11,
+   "receita": 7,
+   "ibge": 4,
+   "sem_nome": 0
+  },
+  "Avanhandava": {
+   "total": 11,
+   "receita": 7,
+   "ibge": 4,
+   "sem_nome": 0
+  },
+  "General Salgado": {
+   "total": 11,
+   "receita": 8,
+   "ibge": 3,
+   "sem_nome": 0
+  },
+  "Fernando Prestes": {
+   "total": 11,
+   "receita": 9,
+   "ibge": 2,
+   "sem_nome": 0
+  },
+  "Severínia": {
+   "total": 11,
+   "receita": 9,
+   "ibge": 2,
+   "sem_nome": 1
+  },
+  "Colômbia": {
+   "total": 11,
+   "receita": 10,
+   "ibge": 1,
+   "sem_nome": 0
+  },
+  "Nova Luzitânia": {
+   "total": 11,
+   "receita": 3,
+   "ibge": 8,
+   "sem_nome": 0
+  },
+  "Santa Lúcia": {
+   "total": 11,
+   "receita": 5,
+   "ibge": 6,
+   "sem_nome": 0
+  },
+  "Sarutaiá": {
+   "total": 11,
+   "receita": 2,
+   "ibge": 9,
+   "sem_nome": 0
+  },
+  "Vitória Brasil": {
+   "total": 11,
+   "receita": 3,
+   "ibge": 8,
+   "sem_nome": 1
+  },
+  "Lavrinhas": {
+   "total": 10,
+   "receita": 10,
+   "ibge": 0,
+   "sem_nome": 1
+  },
+  "Timburi": {
+   "total": 10,
+   "receita": 4,
+   "ibge": 6,
+   "sem_nome": 0
+  },
+  "Guatapará": {
+   "total": 10,
+   "receita": 9,
+   "ibge": 1,
+   "sem_nome": 0
+  },
+  "Bilac": {
+   "total": 10,
+   "receita": 9,
+   "ibge": 1,
+   "sem_nome": 1
+  },
+  "Estrela d'Oeste": {
+   "total": 10,
+   "receita": 7,
+   "ibge": 3,
+   "sem_nome": 0
+  },
+  "Rubinéia": {
+   "total": 10,
+   "receita": 7,
+   "ibge": 3,
+   "sem_nome": 0
+  },
+  "Santo Antônio do Jardim": {
+   "total": 10,
+   "receita": 9,
+   "ibge": 1,
+   "sem_nome": 1
+  },
+  "Rafard": {
+   "total": 10,
+   "receita": 9,
+   "ibge": 1,
+   "sem_nome": 1
+  },
+  "Óleo": {
+   "total": 10,
+   "receita": 2,
+   "ibge": 8,
+   "sem_nome": 0
+  },
+  "Alambari": {
+   "total": 10,
+   "receita": 9,
+   "ibge": 1,
+   "sem_nome": 0
+  },
+  "Onda Verde": {
+   "total": 10,
+   "receita": 10,
+   "ibge": 0,
+   "sem_nome": 1
+  },
+  "Nova Independência": {
+   "total": 10,
+   "receita": 8,
+   "ibge": 2,
+   "sem_nome": 0
+  },
+  "Jaci": {
+   "total": 10,
+   "receita": 9,
+   "ibge": 1,
+   "sem_nome": 1
+  },
+  "Taiúva": {
+   "total": 10,
+   "receita": 10,
+   "ibge": 0,
+   "sem_nome": 0
+  },
+  "Pedra Bela": {
+   "total": 10,
+   "receita": 10,
+   "ibge": 0,
+   "sem_nome": 2
+  },
+  "Queluz": {
+   "total": 10,
+   "receita": 10,
+   "ibge": 0,
+   "sem_nome": 0
+  },
+  "Silveiras": {
+   "total": 10,
+   "receita": 7,
+   "ibge": 3,
+   "sem_nome": 0
+  },
+  "Sud Mennucci": {
+   "total": 10,
+   "receita": 9,
+   "ibge": 1,
+   "sem_nome": 2
+  },
+  "Irapuã": {
+   "total": 9,
+   "receita": 8,
+   "ibge": 1,
+   "sem_nome": 0
+  },
+  "Espírito Santo do Turvo": {
+   "total": 9,
+   "receita": 4,
+   "ibge": 5,
+   "sem_nome": 0
+  },
+  "Guzolândia": {
+   "total": 9,
+   "receita": 4,
+   "ibge": 5,
+   "sem_nome": 0
+  },
+  "Bom Sucesso de Itararé": {
+   "total": 9,
+   "receita": 7,
+   "ibge": 2,
+   "sem_nome": 0
+  },
+  "Areias": {
+   "total": 9,
+   "receita": 7,
+   "ibge": 2,
+   "sem_nome": 1
+  },
+  "Santa Albertina": {
+   "total": 9,
+   "receita": 7,
+   "ibge": 2,
+   "sem_nome": 1
+  },
+  "Nova Aliança": {
+   "total": 9,
+   "receita": 8,
+   "ibge": 1,
+   "sem_nome": 0
+  },
+  "Iaras": {
+   "total": 9,
+   "receita": 6,
+   "ibge": 3,
+   "sem_nome": 1
+  },
+  "Jaborandi": {
+   "total": 9,
+   "receita": 2,
+   "ibge": 7,
+   "sem_nome": 0
+  },
+  "Populina": {
+   "total": 9,
+   "receita": 7,
+   "ibge": 2,
+   "sem_nome": 0
+  },
+  "Pontes Gestal": {
+   "total": 9,
+   "receita": 2,
+   "ibge": 7,
+   "sem_nome": 0
+  },
+  "Palestina": {
+   "total": 9,
+   "receita": 9,
+   "ibge": 0,
+   "sem_nome": 0
+  },
+  "Campina do Monte Alegre": {
+   "total": 9,
+   "receita": 5,
+   "ibge": 4,
+   "sem_nome": 1
+  },
+  "Sandovalina": {
+   "total": 9,
+   "receita": 6,
+   "ibge": 3,
+   "sem_nome": 0
+  },
+  "Mariápolis": {
+   "total": 9,
+   "receita": 4,
+   "ibge": 5,
+   "sem_nome": 1
+  },
+  "Marinópolis": {
+   "total": 9,
+   "receita": 2,
+   "ibge": 7,
+   "sem_nome": 0
+  },
+  "Sabino": {
+   "total": 9,
+   "receita": 1,
+   "ibge": 8,
+   "sem_nome": 0
+  },
+  "Paranapuã": {
+   "total": 8,
+   "receita": 6,
+   "ibge": 2,
+   "sem_nome": 0
+  },
+  "Tapiraí": {
+   "total": 8,
+   "receita": 8,
+   "ibge": 0,
+   "sem_nome": 1
+  },
+  "Alto Alegre": {
+   "total": 8,
+   "receita": 4,
+   "ibge": 4,
+   "sem_nome": 0
+  },
+  "Quadra": {
+   "total": 8,
+   "receita": 8,
+   "ibge": 0,
+   "sem_nome": 1
+  },
+  "Piquete": {
+   "total": 8,
+   "receita": 7,
+   "ibge": 1,
+   "sem_nome": 0
+  },
+  "Altair": {
+   "total": 8,
+   "receita": 4,
+   "ibge": 4,
+   "sem_nome": 0
+  },
+  "Santa Clara d'Oeste": {
+   "total": 8,
+   "receita": 8,
+   "ibge": 0,
+   "sem_nome": 1
+  },
+  "Flórida Paulista": {
+   "total": 8,
+   "receita": 6,
+   "ibge": 2,
+   "sem_nome": 0
+  },
+  "Aparecida d'Oeste": {
+   "total": 8,
+   "receita": 6,
+   "ibge": 2,
+   "sem_nome": 0
+  },
+  "Barbosa": {
+   "total": 8,
+   "receita": 6,
+   "ibge": 2,
+   "sem_nome": 1
+  },
+  "Paulicéia": {
+   "total": 8,
+   "receita": 6,
+   "ibge": 2,
+   "sem_nome": 0
+  },
+  "Motuca": {
+   "total": 8,
+   "receita": 8,
+   "ibge": 0,
+   "sem_nome": 0
+  },
+  "Embaúba": {
+   "total": 8,
+   "receita": 2,
+   "ibge": 6,
+   "sem_nome": 0
+  },
+  "Jambeiro": {
+   "total": 8,
+   "receita": 7,
+   "ibge": 1,
+   "sem_nome": 1
+  },
+  "Mira Estrela": {
+   "total": 8,
+   "receita": 8,
+   "ibge": 0,
+   "sem_nome": 0
+  },
+  "Marapoama": {
+   "total": 8,
+   "receita": 4,
+   "ibge": 4,
+   "sem_nome": 1
+  },
+  "Taciba": {
+   "total": 8,
+   "receita": 8,
+   "ibge": 0,
+   "sem_nome": 0
+  },
+  "Nova Europa": {
+   "total": 8,
+   "receita": 5,
+   "ibge": 3,
+   "sem_nome": 0
+  },
+  "Taiaçu": {
+   "total": 8,
+   "receita": 7,
+   "ibge": 1,
+   "sem_nome": 0
+  },
+  "União Paulista": {
+   "total": 8,
+   "receita": 2,
+   "ibge": 6,
+   "sem_nome": 0
+  },
+  "Jeriquara": {
+   "total": 8,
+   "receita": 5,
+   "ibge": 3,
+   "sem_nome": 0
+  },
+  "Canitar": {
+   "total": 8,
+   "receita": 5,
+   "ibge": 3,
+   "sem_nome": 1
+  },
+  "Santo Antônio do Aracanguá": {
+   "total": 8,
+   "receita": 6,
+   "ibge": 2,
+   "sem_nome": 3
+  },
+  "Ribeirão Corrente": {
+   "total": 8,
+   "receita": 2,
+   "ibge": 6,
+   "sem_nome": 0
+  },
+  "Santa Mercedes": {
+   "total": 8,
+   "receita": 5,
+   "ibge": 3,
+   "sem_nome": 0
+  },
+  "Corumbataí": {
+   "total": 8,
+   "receita": 7,
+   "ibge": 1,
+   "sem_nome": 2
+  },
+  "Planalto": {
+   "total": 7,
+   "receita": 6,
+   "ibge": 1,
+   "sem_nome": 0
+  },
+  "Macaubal": {
+   "total": 7,
+   "receita": 2,
+   "ibge": 5,
+   "sem_nome": 0
+  },
+  "Terra Roxa": {
+   "total": 7,
+   "receita": 6,
+   "ibge": 1,
+   "sem_nome": 0
+  },
+  "Três Fronteiras": {
+   "total": 7,
+   "receita": 7,
+   "ibge": 0,
+   "sem_nome": 0
+  },
+  "Suzanápolis": {
+   "total": 7,
+   "receita": 3,
+   "ibge": 4,
+   "sem_nome": 0
+  },
+  "Tarabai": {
+   "total": 7,
+   "receita": 5,
+   "ibge": 2,
+   "sem_nome": 0
+  },
+  "Serra Azul": {
+   "total": 7,
+   "receita": 4,
+   "ibge": 3,
+   "sem_nome": 0
+  },
+  "Indiana": {
+   "total": 7,
+   "receita": 3,
+   "ibge": 4,
+   "sem_nome": 0
+  },
+  "Tapiratiba": {
+   "total": 7,
+   "receita": 6,
+   "ibge": 1,
+   "sem_nome": 0
+  },
+  "Taquarivaí": {
+   "total": 7,
+   "receita": 6,
+   "ibge": 1,
+   "sem_nome": 1
+  },
+  "Guaraçaí": {
+   "total": 7,
+   "receita": 6,
+   "ibge": 1,
+   "sem_nome": 0
+  },
+  "Mendonça": {
+   "total": 7,
+   "receita": 6,
+   "ibge": 1,
+   "sem_nome": 1
+  },
+  "Ribeirão Grande": {
+   "total": 7,
+   "receita": 3,
+   "ibge": 4,
+   "sem_nome": 0
+  },
+  "Sagres": {
+   "total": 7,
+   "receita": 5,
+   "ibge": 2,
+   "sem_nome": 1
+  },
+  "Caiabu": {
+   "total": 7,
+   "receita": 2,
+   "ibge": 5,
+   "sem_nome": 0
+  },
+  "Lupércio": {
+   "total": 7,
+   "receita": 1,
+   "ibge": 6,
+   "sem_nome": 0
+  },
+  "Coronel Macedo": {
+   "total": 7,
+   "receita": 3,
+   "ibge": 4,
+   "sem_nome": 0
+  },
+  "Ubarana": {
+   "total": 7,
+   "receita": 3,
+   "ibge": 4,
+   "sem_nome": 1
+  },
+  "Borebi": {
+   "total": 7,
+   "receita": 2,
+   "ibge": 5,
+   "sem_nome": 0
+  },
+  "Queiroz": {
+   "total": 7,
+   "receita": 3,
+   "ibge": 4,
+   "sem_nome": 0
+  },
+  "Dirce Reis": {
+   "total": 7,
+   "receita": 2,
+   "ibge": 5,
+   "sem_nome": 0
+  },
+  "Inúbia Paulista": {
+   "total": 6,
+   "receita": 2,
+   "ibge": 4,
+   "sem_nome": 0
+  },
+  "Itapura": {
+   "total": 6,
+   "receita": 6,
+   "ibge": 0,
+   "sem_nome": 0
+  },
+  "Paulistânia": {
+   "total": 6,
+   "receita": 4,
+   "ibge": 2,
+   "sem_nome": 0
+  },
+  "Nipoã": {
+   "total": 6,
+   "receita": 5,
+   "ibge": 1,
+   "sem_nome": 0
+  },
+  "Guarani d'Oeste": {
+   "total": 6,
+   "receita": 4,
+   "ibge": 2,
+   "sem_nome": 0
+  },
+  "Alvinlândia": {
+   "total": 6,
+   "receita": 2,
+   "ibge": 4,
+   "sem_nome": 0
+  },
+  "Santópolis do Aguapeí": {
+   "total": 6,
+   "receita": 3,
+   "ibge": 3,
+   "sem_nome": 0
+  },
+  "Clementina": {
+   "total": 6,
+   "receita": 4,
+   "ibge": 2,
+   "sem_nome": 0
+  },
+  "São José do Barreiro": {
+   "total": 6,
+   "receita": 5,
+   "ibge": 1,
+   "sem_nome": 0
+  },
+  "Buritizal": {
+   "total": 6,
+   "receita": 5,
+   "ibge": 1,
+   "sem_nome": 0
+  },
+  "Cássia dos Coqueiros": {
+   "total": 6,
+   "receita": 4,
+   "ibge": 2,
+   "sem_nome": 1
+  },
+  "Tuiuti": {
+   "total": 6,
+   "receita": 6,
+   "ibge": 0,
+   "sem_nome": 0
+  },
+  "Lucianópolis": {
+   "total": 6,
+   "receita": 1,
+   "ibge": 5,
+   "sem_nome": 0
+  },
+  "Macedônia": {
+   "total": 6,
+   "receita": 5,
+   "ibge": 1,
+   "sem_nome": 0
+  },
+  "Magda": {
+   "total": 6,
+   "receita": 4,
+   "ibge": 2,
+   "sem_nome": 0
+  },
+  "Euclides da Cunha Paulista": {
+   "total": 6,
+   "receita": 2,
+   "ibge": 4,
+   "sem_nome": 0
+  },
+  "Turiúba": {
+   "total": 6,
+   "receita": 4,
+   "ibge": 2,
+   "sem_nome": 0
+  },
+  "Oscar Bressane": {
+   "total": 6,
+   "receita": 1,
+   "ibge": 5,
+   "sem_nome": 0
+  },
+  "Indiaporã": {
+   "total": 6,
+   "receita": 3,
+   "ibge": 3,
+   "sem_nome": 0
+  },
+  "Florínea": {
+   "total": 6,
+   "receita": 1,
+   "ibge": 5,
+   "sem_nome": 0
+  },
+  "Lutécia": {
+   "total": 6,
+   "receita": 1,
+   "ibge": 5,
+   "sem_nome": 0
+  },
+  "Bento de Abreu": {
+   "total": 5,
+   "receita": 5,
+   "ibge": 0,
+   "sem_nome": 0
+  },
+  "Ribeira": {
+   "total": 5,
+   "receita": 3,
+   "ibge": 2,
+   "sem_nome": 0
+  },
+  "Sebastianópolis do Sul": {
+   "total": 5,
+   "receita": 3,
+   "ibge": 2,
+   "sem_nome": 0
+  },
+  "Nova Guataporanga": {
+   "total": 5,
+   "receita": 4,
+   "ibge": 1,
+   "sem_nome": 0
+  },
+  "Santa Rita d'Oeste": {
+   "total": 5,
+   "receita": 4,
+   "ibge": 1,
+   "sem_nome": 1
+  },
+  "Santo Expedito": {
+   "total": 5,
+   "receita": 2,
+   "ibge": 3,
+   "sem_nome": 0
+  },
+  "Coroados": {
+   "total": 5,
+   "receita": 5,
+   "ibge": 0,
+   "sem_nome": 0
+  },
+  "Santa Ernestina": {
+   "total": 5,
+   "receita": 5,
+   "ibge": 0,
+   "sem_nome": 0
+  },
+  "Ouro Verde": {
+   "total": 5,
+   "receita": 2,
+   "ibge": 3,
+   "sem_nome": 0
+  },
+  "Platina": {
+   "total": 5,
+   "receita": 1,
+   "ibge": 4,
+   "sem_nome": 0
+  },
+  "Quintana": {
+   "total": 5,
+   "receita": 4,
+   "ibge": 1,
+   "sem_nome": 0
+  },
+  "Monte Castelo": {
+   "total": 5,
+   "receita": 4,
+   "ibge": 1,
+   "sem_nome": 0
+  },
+  "Adolfo": {
+   "total": 5,
+   "receita": 5,
+   "ibge": 0,
+   "sem_nome": 1
+  },
+  "Santana da Ponte Pensa": {
+   "total": 5,
+   "receita": 2,
+   "ibge": 3,
+   "sem_nome": 0
+  },
+  "Nova Campina": {
+   "total": 5,
+   "receita": 3,
+   "ibge": 2,
+   "sem_nome": 0
+  },
+  "Nova Canaã Paulista": {
+   "total": 5,
+   "receita": 2,
+   "ibge": 3,
+   "sem_nome": 0
+  },
+  "Anhumas": {
+   "total": 5,
+   "receita": 4,
+   "ibge": 1,
+   "sem_nome": 1
+  },
+  "Alfredo Marcondes": {
+   "total": 5,
+   "receita": 4,
+   "ibge": 1,
+   "sem_nome": 1
+  },
+  "Murutinga do Sul": {
+   "total": 5,
+   "receita": 3,
+   "ibge": 2,
+   "sem_nome": 0
+  },
+  "Álvaro de Carvalho": {
+   "total": 5,
+   "receita": 0,
+   "ibge": 5,
+   "sem_nome": 0
+  },
+  "Parisi": {
+   "total": 4,
+   "receita": 3,
+   "ibge": 1,
+   "sem_nome": 0
+  },
+  "Piquerobi": {
+   "total": 4,
+   "receita": 3,
+   "ibge": 1,
+   "sem_nome": 0
+  },
+  "Riversul": {
+   "total": 4,
+   "receita": 2,
+   "ibge": 2,
+   "sem_nome": 0
+  },
+  "Américo de Campos": {
+   "total": 4,
+   "receita": 4,
+   "ibge": 0,
+   "sem_nome": 0
+  },
+  "Narandiba": {
+   "total": 4,
+   "receita": 3,
+   "ibge": 1,
+   "sem_nome": 1
+  },
+  "Piacatu": {
+   "total": 4,
+   "receita": 3,
+   "ibge": 1,
+   "sem_nome": 0
+  },
+  "Floreal": {
+   "total": 4,
+   "receita": 4,
+   "ibge": 0,
+   "sem_nome": 1
+  },
+  "Fernão": {
+   "total": 4,
+   "receita": 1,
+   "ibge": 3,
+   "sem_nome": 0
+  },
+  "Canas": {
+   "total": 4,
+   "receita": 4,
+   "ibge": 0,
+   "sem_nome": 1
+  },
+  "Glicério": {
+   "total": 4,
+   "receita": 3,
+   "ibge": 1,
+   "sem_nome": 0
+  },
+  "Balbinos": {
+   "total": 4,
+   "receita": 2,
+   "ibge": 2,
+   "sem_nome": 0
+  },
+  "Mesópolis": {
+   "total": 4,
+   "receita": 1,
+   "ibge": 3,
+   "sem_nome": 0
+  },
+  "Santa Cruz da Esperança": {
+   "total": 4,
+   "receita": 3,
+   "ibge": 1,
+   "sem_nome": 1
+  },
+  "Gavião Peixoto": {
+   "total": 4,
+   "receita": 3,
+   "ibge": 1,
+   "sem_nome": 0
+  },
+  "Salmourão": {
+   "total": 4,
+   "receita": 2,
+   "ibge": 2,
+   "sem_nome": 1
+  },
+  "Arapeí": {
+   "total": 3,
+   "receita": 3,
+   "ibge": 0,
+   "sem_nome": 0
+  },
+  "Emilianópolis": {
+   "total": 3,
+   "receita": 2,
+   "ibge": 1,
+   "sem_nome": 0
+  },
+  "Santa Salete": {
+   "total": 3,
+   "receita": 2,
+   "ibge": 1,
+   "sem_nome": 0
+  },
+  "Pontalinda": {
+   "total": 3,
+   "receita": 3,
+   "ibge": 0,
+   "sem_nome": 0
+  },
+  "Marabá Paulista": {
+   "total": 3,
+   "receita": 1,
+   "ibge": 2,
+   "sem_nome": 0
+  },
+  "Borá": {
+   "total": 3,
+   "receita": 2,
+   "ibge": 1,
+   "sem_nome": 0
+  },
+  "Torre de Pedra": {
+   "total": 3,
+   "receita": 2,
+   "ibge": 1,
+   "sem_nome": 0
+  },
+  "Redenção da Serra": {
+   "total": 3,
+   "receita": 3,
+   "ibge": 0,
+   "sem_nome": 0
+  },
+  "Braúna": {
+   "total": 3,
+   "receita": 2,
+   "ibge": 1,
+   "sem_nome": 0
+  },
+  "Lavínia": {
+   "total": 3,
+   "receita": 1,
+   "ibge": 2,
+   "sem_nome": 0
+  },
+  "Brejo Alegre": {
+   "total": 3,
+   "receita": 1,
+   "ibge": 2,
+   "sem_nome": 0
+  },
+  "Herculândia": {
+   "total": 3,
+   "receita": 2,
+   "ibge": 1,
+   "sem_nome": 0
+  },
+  "Gabriel Monteiro": {
+   "total": 3,
+   "receita": 2,
+   "ibge": 1,
+   "sem_nome": 0
+  },
+  "Trabiju": {
+   "total": 3,
+   "receita": 3,
+   "ibge": 0,
+   "sem_nome": 0
+  },
+  "Caiuá": {
+   "total": 3,
+   "receita": 2,
+   "ibge": 1,
+   "sem_nome": 0
+  },
+  "São João de Iracema": {
+   "total": 3,
+   "receita": 3,
+   "ibge": 0,
+   "sem_nome": 0
+  },
+  "Luiziânia": {
+   "total": 3,
+   "receita": 1,
+   "ibge": 2,
+   "sem_nome": 0
+  },
+  "Dolcinópolis": {
+   "total": 3,
+   "receita": 1,
+   "ibge": 2,
+   "sem_nome": 0
+  },
+  "Jumirim": {
+   "total": 3,
+   "receita": 3,
+   "ibge": 0,
+   "sem_nome": 1
+  },
+  "Pedranópolis": {
+   "total": 3,
+   "receita": 1,
+   "ibge": 2,
+   "sem_nome": 0
+  },
+  "Estrela do Norte": {
+   "total": 3,
+   "receita": 1,
+   "ibge": 2,
+   "sem_nome": 0
+  },
+  "Pracinha": {
+   "total": 3,
+   "receita": 2,
+   "ibge": 1,
+   "sem_nome": 1
+  },
+  "São Francisco": {
+   "total": 3,
+   "receita": 0,
+   "ibge": 3,
+   "sem_nome": 0
+  },
+  "Uru": {
+   "total": 2,
+   "receita": 2,
+   "ibge": 0,
+   "sem_nome": 0
+  },
+  "Taquaral": {
+   "total": 2,
+   "receita": 1,
+   "ibge": 1,
+   "sem_nome": 0
+  },
+  "Turmalina": {
+   "total": 2,
+   "receita": 1,
+   "ibge": 1,
+   "sem_nome": 0
+  },
+  "Cândido Rodrigues": {
+   "total": 2,
+   "receita": 1,
+   "ibge": 1,
+   "sem_nome": 0
+  },
+  "Rubiácea": {
+   "total": 2,
+   "receita": 1,
+   "ibge": 1,
+   "sem_nome": 0
+  },
+  "Álvares Florence": {
+   "total": 2,
+   "receita": 1,
+   "ibge": 1,
+   "sem_nome": 0
+  },
+  "Gastão Vidigal": {
+   "total": 2,
+   "receita": 0,
+   "ibge": 2,
+   "sem_nome": 0
+  },
+  "Mombuca": {
+   "total": 2,
+   "receita": 0,
+   "ibge": 2,
+   "sem_nome": 0
+  },
+  "Barão de Antonina": {
+   "total": 2,
+   "receita": 0,
+   "ibge": 2,
+   "sem_nome": 0
+  },
+  "São João do Pau d'Alho": {
+   "total": 2,
+   "receita": 0,
+   "ibge": 2,
+   "sem_nome": 0
+  },
+  "Monções": {
+   "total": 1,
+   "receita": 1,
+   "ibge": 0,
+   "sem_nome": 0
+  },
+  "Itaoca": {
+   "total": 1,
+   "receita": 1,
+   "ibge": 0,
+   "sem_nome": 0
+  },
+  "São João das Duas Pontes": {
+   "total": 1,
+   "receita": 0,
+   "ibge": 1,
+   "sem_nome": 0
+  },
+  "Arco-Íris": {
+   "total": 1,
+   "receita": 0,
+   "ibge": 1,
+   "sem_nome": 0
+  },
+  "Aspásia": {
+   "total": 1,
+   "receita": 0,
+   "ibge": 1,
+   "sem_nome": 0
+  },
+  "Lourdes": {
+   "total": 1,
+   "receita": 0,
+   "ibge": 1,
+   "sem_nome": 0
+  }
+ }
+}

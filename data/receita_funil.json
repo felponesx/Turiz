@@ -1,0 +1,80 @@
+{
+ "mes": "2026-11",
+ "gerado_em": "2026-12-07T17:51:10+00:00",
+ "contagens": {
+  "capital": {
+   "empresa_com_nome": 39882,
+   "mei_endereco_comercial": 2755,
+   "empresa_sem_nome": 13762,
+   "empresa_sem_nome_com_nome_do_ibge": 3185,
+   "mei_com_moradia_no_endereco": 1537,
+   "mei_endereco_nao_achado_no_ibge": 4252,
+   "mei_sem_nome": 111196,
+   "sem_nome_natureza_desconhecida": 0,
+   "sem_nome_endereco_residencial": 2636,
+   "sem_coordenada": 3692,
+   "coord_exata": 39678,
+   "coord_aproximada": 16721,
+   "descartados_privacidade": 12,
+   "repetidos": 2644,
+   "ibge_listados": 18863,
+   "ibge_nome_generico": 9191,
+   "ibge_ja_na_receita": 19702,
+   "ibge_endereco_com_moradia": 25709,
+   "ibge_ja_no_osm": 486,
+   "ibge_descartados_privacidade": 1,
+   "ativos_5611": 80010,
+   "ativos_5611_sem_nome": 55315,
+   "ativos_outros_cnaes": 83923,
+   "ativos_outros_cnaes_sem_nome": 75735,
+   "ibge_comida_descrita": 68724
+  },
+  "estado": {
+   "empresa_com_nome": 62676,
+   "mei_endereco_comercial": 7547,
+   "empresa_sem_nome": 19001,
+   "empresa_sem_nome_com_nome_do_ibge": 4442,
+   "mei_com_moradia_no_endereco": 6488,
+   "mei_endereco_nao_achado_no_ibge": 13659,
+   "mei_sem_nome": 308791,
+   "sem_nome_natureza_desconhecida": 0,
+   "sem_nome_endereco_residencial": 3673,
+   "sem_coordenada": 10377,
+   "coord_exata": 59942,
+   "coord_aproximada": 29282,
+   "descartados_privacidade": 18,
+   "repetidos": 2992,
+   "ibge_listados": 41284,
+   "ibge_nome_generico": 15103,
+   "ibge_ja_na_receita": 49161,
+   "ibge_endereco_com_moradia": 60205,
+   "ibge_ja_no_osm": 0,
+   "ibge_descartados_privacidade": 4,
+   "ativos_outros_cnaes": 192532,
+   "ativos_outros_cnaes_sem_nome": 176925,
+   "ativos_5611": 207236,
+   "ativos_5611_sem_nome": 159830,
+   "ibge_comida_descrita": 173527
+  }
+ },
+ "incremental": {
+  "capital": {
+   "novos": 37233,
+   "atualizados": 107,
+   "inalterados": 19059,
+   "ausentes": 0,
+   "encerrados": 0,
+   "reativados": 0,
+   "por_situacao": {}
+  },
+  "estado": {
+   "novos": 89224,
+   "atualizados": 0,
+   "inalterados": 0,
+   "ausentes": 0,
+   "encerrados": 0,
+   "reativados": 0,
+   "por_situacao": {}
+  }
+ }
+}
