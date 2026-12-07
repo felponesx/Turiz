@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-07T08:35:07+00:00",
+ "gerado_em": "2026-12-07T11:16:05+00:00",
  "timezone": "America/Sao_Paulo",
  "bots": [
   {
@@ -988,6 +988,56 @@
    }
   },
   {
+   "id": "wikidata",
+   "entradas": {
+    "etapa": "wikidata"
+   },
+   "nome": "Wikidata",
+   "fonte": "Wikidata (dados abertos CC0, sem chave)",
+   "grupo": "Enriquecimento",
+   "icone": "globe",
+   "descricao": "Consulta o Wikidata por bares, restaurantes e cafés de São Paulo com site, telefone, perfis, prêmios e data de fechamento; só liga a um lugar com nome compatível a até 250 m.",
+   "workflow": "omnidata.yml",
+   "agenda": "diário",
+   "requer": [],
+   "config": {
+    "ativo": true,
+    "gerenciado": false,
+    "prioridade": "normal",
+    "agenda": {
+     "tipo": "manual"
+    },
+    "depende_de": [],
+    "max_tentativas": 3,
+    "limites": {
+     "max_minutos": 180,
+     "lote": null
+    },
+    "parametros": {},
+    "regiao": null,
+    "categorias": [],
+    "reprocessar": "ignorar_existentes",
+    "regras_revisao": {}
+   },
+   "agenda_texto": "Só manual",
+   "proxima_execucao": null,
+   "ativas": 0,
+   "estatisticas": {
+    "execucoes": 0,
+    "sucessos": 0,
+    "falhas": 0,
+    "duracao_media_s": null,
+    "contagens": {
+     "captados": 0,
+     "novos": 0,
+     "atualizados": 0,
+     "duplicados": 0,
+     "rejeitados": 0
+    },
+    "ultima": null
+   }
+  },
+  {
    "id": "social",
    "entradas": {
     "etapa": "social"
@@ -996,7 +1046,7 @@
    "fonte": "Perfis publicados + APIs oficiais",
    "grupo": "Enriquecimento",
    "icone": "share",
-   "descricao": "Junta os perfis que os lugares publicaram. YouTube e Instagram (Graph API) só rodam com chave/autorização oficial; Facebook e TikTok aguardam aprovação. Sem raspagem.",
+   "descricao": "Junta os perfis que os lugares publicaram (site oficial, OSM, Wikidata) e os vídeos do YouTube que o site oficial ou a imprensa publicaram, completados pelo oEmbed público, sem chave. Busca do YouTube e Instagram Graph são opcionais (com chave); Facebook e TikTok aguardam aprovação. Sem raspagem.",
    "workflow": "omnidata.yml",
    "agenda": "diário",
    "requer": [],
