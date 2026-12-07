@@ -79,6 +79,16 @@ def test_indice_sem_falso_positivo_de_palavra_comum():
     assert nomes_achados("Soffio Pizzeria faz collab com chef libanês") == ["Soffio Pizzeria"]
     assert nomes_achados("Show no Cine Joia com convidados") == ["Cine Joia"]
     assert nomes_achados("O Bar da Madalena reabre") == ["Bar da Madalena"]
+    # segunda execução real: o texto citava outro nome, mais longo, ou um trecho de avenida
+    ls2 = ls + [{"id": 20, "fonte": "osm", "fonte_id": "n/20", "nome": "Bar do Luiz", "endereco": ""},
+                {"id": 21, "fonte": "osm", "fonte_id": "n/21", "nome": "Dona do Pedaço", "endereco": ""},
+                {"id": 22, "fonte": "osm", "fonte_id": "n/22", "nome": "Faria Lima", "endereco": ""},
+                {"id": 23, "fonte": "osm", "fonte_id": "n/23", "nome": "Padaria X", "endereco": "Avenida Brigadeiro Faria Lima, 100"}]
+    idx = editorial.Indice(ls2, {}, 8)
+    assert nomes_achados("Herdeiro do Bar do Luiz Fernandes é concierge de boteco") == []
+    assert nomes_achados("Quem é o ator de ‘A Dona do Pedaço’ que virou médico") == []
+    assert nomes_achados("Ladurée abre loja na Faria Lima") == []
+    assert nomes_achados("Bar do Luiz completa 50 anos") == ["Bar do Luiz"]
 
 
 def test_rede_com_varias_unidades_e_ambigua():

@@ -89,7 +89,7 @@ TIPOS = PALAVRAS_GENERICAS | {"pizzeria", "cervejaria", "hamburgueria", "choperi
                               "gastronomia", "culinaria", "sabor", "sabores", "comida", "comidas", "grill", "burger", "pizza", "pizzas", "temakeria",
                               "creperia", "pastelaria", "mercado", "loja", "food", "foods", "pub", "lounge", "cafes", "doces", "salgados", "bebidas",
                               "eireli", "ltda", "me", "sa", "self", "service", "buffet", "espetinho", "petiscaria", "marmitaria", "padarias"}
-METODO_MENCAO = "nome_completo_com_maiusculas"
+METODO_MENCAO = "nome_completo_com_maiusculas_v2"
 
 
 LOGRADOURO = re.compile(r"^(?:rua|r|avenida|av|alameda|al|praca|pca|estrada|estr|travessa|tv|largo|viaduto|ponte|rodovia|via|parque|ladeira|marginal)\s+")
@@ -107,12 +107,19 @@ def _ruas(lugares) -> set[tuple[str, ...]]:
     return out
 
 
-def _tokens(texto: str) -> list[tuple[str, bool]]:
-    """(palavra normalizada, começa com maiúscula ou dígito no texto original) — alinhadas com normalizar_nome."""
-    out = []
-    for tok in re.findall(r"[^\W_]+(?:['’][^\W_]+)?", texto or ""):
-        for p in normalizar_nome(tok).split():
-            out.append((p, tok[:1].isupper() or tok[:1].isdigit()))
+FIM_DE_FRASE = re.compile(r"[.!?:;\n|•–—-]")
+
+
+def _tokens(texto: str) -> list[tuple[str, bool, bool]]:
+    """(palavra normalizada, começa com maiúscula/dígito no original, começa frase) — alinhadas com normalizar_nome."""
+    out, fim = [], 0
+    texto = texto or ""
+    for m in re.finditer(r"[^\W_]+(?:['’][^\W_]+)?", texto):
+        tok = m.group(0)
+        inicio_frase = not out or bool(FIM_DE_FRASE.search(texto[fim:m.start()]))
+        for k, p in enumerate(normalizar_nome(tok).split()):
+            out.append((p, tok[:1].isupper() or tok[:1].isdigit(), inicio_frase and k == 0))
+        fim = m.end()
     return out
 
 
@@ -131,7 +138,7 @@ class Indice:
         self.por_chave = defaultdict(set)
         self.nome = {}
         self.chave_rede = {}
-        ruas = _ruas(lugares)
+        ruas = {r[-k:] for r in _ruas(lugares) for k in range(1, len(r) + 1)}     # nomes de rua e seus finais ("faria lima")
         for l in lugares:
             n = normalizar_nome(l.get("nome"))
             ps = n.split()
@@ -139,7 +146,7 @@ class Indice:
             tem_tipo = any(p in TIPOS for p in ps)
             if (len(ps) < 2 or len(n.replace(" ", "")) < min_letras or n in COMUNS or n in geo or not distintivas
                     or (len(distintivas) == 1 and (not tem_tipo or len(distintivas[0]) < 4))
-                    or (not tem_tipo and tuple(distintivas) in ruas)):        # "Nações Unidas": nome de rua/avenida, não de lugar
+                    or (not tem_tipo and tuple(distintivas) in ruas)):        # "Nações Unidas", "Faria Lima": nome de rua/avenida, não de lugar
                 continue
             ref = f"{l['fonte']}:{l['fonte_id']}"
             ref = fusoes.get(ref, ref)
@@ -150,7 +157,7 @@ class Indice:
 
     def achar(self, texto: str) -> list[dict]:
         toks = _tokens(texto)
-        t = [p for p, _ in toks]
+        t = [p for p, _, _ in toks]
         achados, usados = [], set()
         for n in range(min(self.max_n, 8), 1, -1):
             for i in range(len(t) - n + 1):
@@ -162,6 +169,10 @@ class Indice:
                     continue
                 if not all(toks[j][1] for j in range(i, i + n) if t[j] not in LIGACAO and t[j] not in TIPOS):
                     continue                     # "novos sabores", "presentes": palavra comum no meio da frase, não nome próprio
+                depois = toks[i + n] if i + n < len(toks) else None
+                antes = toks[i - 1] if i > 0 else None
+                if (depois and depois[1] and not depois[2]) or (antes and antes[1] and not toks[i][2] and not (antes[2] and antes[0] in LIGACAO)):
+                    continue                     # "Bar do Luiz Fernandes", "‘A Dona do Pedaço’": o nome no texto é outro, mais longo
                 usados.update(range(i, i + n))
                 if any(a["chave"] == k for a in achados):
                     continue
