@@ -12,6 +12,7 @@ import json
 import os
 import re
 import sys
+import tempfile
 import threading
 import time
 from datetime import datetime, timezone
@@ -230,8 +231,16 @@ class Reporter:
         d = self.como_dict()
         try:
             os.makedirs(self.pasta, exist_ok=True)
-            with open(os.path.join(self.pasta, f"{self.id}.json"), "w", encoding="utf-8") as f:
-                json.dump(d, f, ensure_ascii=False, indent=1)
+            # escrita atômica: a thread de batimento e a principal gravam o mesmo arquivo; quem lê nunca pega o JSON pela metade
+            fd, tmp = tempfile.mkstemp(dir=self.pasta, prefix=f".{self.id}.", suffix=".tmp")
+            try:
+                with os.fdopen(fd, "w", encoding="utf-8") as f:
+                    json.dump(d, f, ensure_ascii=False, indent=1)
+                os.replace(tmp, os.path.join(self.pasta, f"{self.id}.json"))
+            except BaseException:
+                with contextlib.suppress(OSError):
+                    os.remove(tmp)
+                raise
         except OSError:
             pass
         if self.pub and (forcar or self._rel() - self._ultimo_push >= self.intervalo):
