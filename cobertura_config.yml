@@ -66,6 +66,8 @@ geo_scanner:          # Fase 6. Filtros do OpenStreetMap por categoria (só cate
   max_falhas_seguidas: 3          # para tudo se o Overpass não responde
   backoff_sem_novidade_max: 3     # sem lugares novos: o intervalo dobra a cada busca vazia, até 2^3
   minimo_horas_entre_buscas: 1    # nem em execução manual repete antes disso
+  quadricula_graus: 0.02          # OMNIDATA: distrito dividido em quadrículas de ~2,2 km (o Overpass público dá timeout em consultas grandes)
+  pausa_quadricula_s: 2           # espera entre quadrículas da mesma busca
   filtros:
     padaria: ['["shop"="bakery"]']
     doceria: ['["shop"~"^(confectionery|pastry|chocolate)$"]']

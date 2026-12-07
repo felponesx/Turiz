@@ -1,0 +1,39 @@
+# Configuração central do OMNIDATA. Pesos, limites e intervalos ficam aqui (mudar não exige mexer no código).
+qualidade:                 # score de qualidade 0–100 por estabelecimento; os pesos somam 100 (há teste)
+  pesos: {completude: 15, confiabilidade: 20, atualidade: 10, consistencia: 15, geografica: 15, cadastral: 10, fonte: 5, identidade: 10}
+  atualidade_dias: {recente: 90, aceitavel: 365}
+entidades:                 # resolução de entidades: limiares de correspondência (0–1)
+  confirmada: 0.90
+  provavel: 0.70
+  incerta: 0.45
+  max_distancia_m: 250
+editorial:
+  janela_recencia_dias: 180
+  min_letras_nome: 8       # nomes curtos ou genéricos geram falso positivo: só casa nome com 8+ letras e 2+ palavras
+  trecho_max: 200          # nunca copiamos o artigo: só um trecho curto ao redor da menção, com link para o original
+enriquecimento:
+  max_sites_por_execucao: 60
+  intervalo_dias: 30       # site sem mudança é revisitado depois disso; com mudança recente, na metade
+  pausa_s: 2
+social:
+  max_buscas_youtube: 8    # search.list custa 100 unidades de cota; a cota gratuita diária é 10.000
+  max_perfis_instagram: 25   # business_discovery: limite da Meta é 200 chamadas/hora por usuário
+  termos_youtube: ["restaurante são paulo", "bar são paulo", "onde comer em são paulo", "gastronomia são paulo", "boteco são paulo", "novo restaurante são paulo", "festival gastronômico são paulo", "melhores restaurantes são paulo"]
+rede:
+  timeout_s: 20
+  max_bytes: 3000000
+  max_redirecionamentos: 3
+  intervalo_por_host_s: 1.5
+  user_agent: "TurizBot/1.0 (+https://github.com/felponesx/Turiz)"
+monitoramento:             # horas esperadas entre execuções bem-sucedidas de cada bot (alerta se passar do dobro)
+  intervalo_horas: {osm: 168, sites: 168, enderecos: 168, imagens: 168, instagram: 168, cardapios: 168, fotos: 168, receita: 744, eventos: 6,
+                    revisor: 24, deduplicador: 24, location_check: 24, cobertura: 24, geo_scanner: 24, mapeamento: 24, omnidata: 24,
+                    editorial: 12, enriquecimento: 24, social: 24}
+  falhas_seguidas_alerta: 3
+  queda_resultado: 0.3     # captura abaixo de 30% da mediana recente vira alerta
+ia:
+  provedor_padrao: regras  # regras | claude | openai | local  (regras não precisa de chave nem custo)
+  modelo_claude: claude-opus-5-5
+  esforco_claude: low      # extração simples: esforço baixo
+  max_chamadas_por_execucao: 40   # teto de chamadas pagas de IA por execução (evita custo inesperado)
+  modelo_openai: ""        # informe o modelo do provedor compatível com OpenAI (ou TURIZ_IA_MODELO_OPENAI); vazio = aguardando configuração

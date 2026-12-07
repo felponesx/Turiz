@@ -1,0 +1,23 @@
+# Feeds CANDIDATOS. Nenhum é usado antes de passar pela sondagem (python -m omnidata.editorial --sondar), que confere
+# robots.txt, resposta HTTP e se o XML é um feed válido com itens. Os aprovados vão para feeds_verificados.yml.
+# `filtrar: true` = feed geral (só entram itens com termos de gastronomia); false = feed já é de gastronomia.
+editorial:
+  - {veiculo: "Veja São Paulo — Comer & Beber", url: "https://vejasp.abril.com.br/comida-bebida/feed/", filtrar: false}
+  - {veiculo: "Veja São Paulo", url: "https://vejasp.abril.com.br/feed/", filtrar: true}
+  - {veiculo: "Folha — Comida", url: "https://feeds.folha.uol.com.br/comida/rss091.xml", filtrar: false}
+  - {veiculo: "Folha — Guia Folha", url: "https://feeds.folha.uol.com.br/guia/rss091.xml", filtrar: true}
+  - {veiculo: "Estadão — Paladar", url: "https://www.estadao.com.br/arc/outboundfeeds/feeds/rss/sections/paladar/", filtrar: false}
+  - {veiculo: "Estadão — Paladar (antigo)", url: "https://paladar.estadao.com.br/feed/", filtrar: false}
+  - {veiculo: "Prazeres da Mesa", url: "https://prazeresdamesa.com.br/feed/", filtrar: false}
+  - {veiculo: "Revista Menu", url: "https://revistamenu.com.br/feed/", filtrar: false}
+  - {veiculo: "CNN Brasil — Viagem & Gastronomia", url: "https://www.cnnbrasil.com.br/viagemegastronomia/feed/", filtrar: false}
+  - {veiculo: "Exame Casual", url: "https://exame.com/casual/feed/", filtrar: true}
+  - {veiculo: "Gastrolândia", url: "https://gastrolandia.com.br/feed/", filtrar: false}
+  - {veiculo: "Casa e Comida", url: "https://casaecomida.com.br/feed/", filtrar: false}
+noticias:
+  - {veiculo: "g1 São Paulo", url: "https://g1.globo.com/rss/g1/sp/sao-paulo/", filtrar: true}
+  - {veiculo: "Folha — Cotidiano", url: "https://feeds.folha.uol.com.br/cotidiano/rss091.xml", filtrar: true}
+  - {veiculo: "Agência SP (Governo do Estado)", url: "https://agenciasp.sp.gov.br/feed/", filtrar: true}
+  - {veiculo: "Veja São Paulo", url: "https://vejasp.abril.com.br/feed/", filtrar: true}
+  - {veiculo: "Estadão — São Paulo", url: "https://www.estadao.com.br/arc/outboundfeeds/feeds/rss/sections/sao-paulo/", filtrar: true}
+  - {veiculo: "CNN Brasil", url: "https://www.cnnbrasil.com.br/feed/", filtrar: true}

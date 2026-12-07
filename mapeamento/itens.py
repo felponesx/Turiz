@@ -58,6 +58,23 @@ def contexto(dados: str) -> dict:
     c["em_duplicidade"] = {x for p in pares if p["tipo"] in ("duplicado_confirmado", "possivel_duplicado") for x in (p["a"], p["b"])}
     atu = execucao.ler(dados, "app_atualizacoes", []) or []
     c["app"] = atu[0] if atu else None
+    # OMNIDATA (arquivos em data/omnidata/; ausentes = ainda não rodou)
+    from omnidata import arquivos as omni
+    c["fusoes"] = (omni.ler(dados, "fusoes.json", {}) or {}).get("fusoes", {})
+    c["qualidade"] = (omni.ler(dados, "qualidade.json.gz", {}) or {}).get("lugares", {})
+    c["mencionados"] = {m["ref"] for m in omni.ler(dados, "mencoes.json.gz", []) or []}
+    enr = (omni.ler(dados, "enriquecimento.json", {}) or {}).get("sites", {})
+    c["site_oficial"] = {r for r, v in enr.items() if v.get("status") == "oficial"}
+    c["site_com_dados"] = {r for r, v in enr.items() if v.get("campos")}
+    soc = omni.ler(dados, "social.json", {}) or {}
+    c["com_perfil"] = {r["ref"] for r in soc.get("referencias", [])}
+    c["em_video"] = {x["ref"] for v in soc.get("videos", []) for x in v.get("lugares", [])}
+    c["videos"] = len(soc.get("videos", []))
+    pend = set()
+    for r in ((omni.ler(dados, "entidades.json.gz", {}) or {}).get("relacoes") or {}).values():
+        if r["estado"] == "pendente":
+            pend.update((r["a"], r["b"]))
+    c["entidade_pendente"] = pend
     pasta = os.path.join(dados, "fotos")
     c["fotos_baixadas"] = {f.rsplit(".", 1)[0] for f in os.listdir(pasta)} if os.path.isdir(pasta) else set()
     ex = os.path.join(dados, "fotos_exemplo")
@@ -73,6 +90,15 @@ def _cfg():
 
 def _coord_precisa(l, c):
     return isinstance(l.get("lat"), (int, float)) and not (l.get("extra") or {}).get("coordenada_aproximada")
+
+
+def _ref(l):
+    return f"{l['fonte']}:{l['fonte_id']}"
+
+
+def _ent(l, c):
+    r = _ref(l)
+    return c["fusoes"].get(r, r)
 
 
 def _cep_valido(l, c):
@@ -114,6 +140,15 @@ def itens_por_bot() -> dict:
         "geo_scanner": [Item("distritos", "Distritos pesquisados", "distritos", lambda m, c: bool(m.get("last_search_at"))),
                         Item("categorias", "Categorias com busca feita", "custom", contagem=lambda c: (len({b["category"] for b in c["buscas"] if b.get("status") == "concluida"}), c["filtros_geo"])),
                         Item("validadas", "Descobertas validadas", "custom", contagem=lambda c: (sum(1 for d in c["descobertas"] if d.get("publicavel")), len(c["descobertas"])), nota="Descobertas aguardam validação do Revisor")],
+        "omnidata": [Item("qualidade", "Qualidade 60 ou mais (0–100)", "lugares", lambda l, c: (c["qualidade"].get(_ent(l, c)) or [0])[0] >= 60),
+                     Item("identidade", "Sem duplicidade pendente de decisão", "lugares", lambda l, c: _ref(l) not in c["entidade_pendente"]),
+                     Item("fundidos", "Registros unidos a outro (fusão confirmada)", "lugares", lambda l, c: _ref(l) in c["fusoes"], nota="Fusões podem ser desfeitas no painel")],
+        "editorial": [Item("mencionado", "Citado por guia ou jornal", "lugares", lambda l, c: _ent(l, c) in c["mencionados"], nota="Só feeds públicos verificados; nada de nota inventada")],
+        "enriquecimento": [Item("oficial", "Site oficial verificado", "lugares_com_site", lambda l, c: _ref(l) in c["site_oficial"]),
+                           Item("dados", "Com dados extraídos do site oficial", "lugares_com_site", lambda l, c: _ref(l) in c["site_com_dados"])],
+        "social": [Item("perfil", "Com perfil publicado pelo próprio lugar", "lugares", lambda l, c: _ent(l, c) in c["com_perfil"]),
+                   Item("video", "Citado em vídeo do YouTube", "lugares", lambda l, c: _ent(l, c) in c["em_video"],
+                        nota="Depende da YOUTUBE_API_KEY (API oficial); sem a chave fica em 0")],
         "turiz_app": [Item("lugares", "Lugares enviados ao app", "custom", contagem=lambda c: ((c["app"] or {}).get("totais", {}).get("lugares", 0), len(c["lugares"]))),
                       Item("eventos", "Eventos enviados ao app", "custom", contagem=lambda c: ((c["app"] or {}).get("totais", {}).get("eventos", 0), len(c["eventos"])))],
     }
@@ -124,6 +159,8 @@ def _pop(item, c):
         return c["lugares"]
     if item.pop in ("osm", "receita"):
         return [l for l in c["lugares"] if l["fonte"] == item.pop]
+    if item.pop == "lugares_com_site":
+        return [l for l in c["lugares"] if str(l.get("site") or "").strip()]
     if item.pop == "lugares_com_imagem":
         return [l for l in c["lugares"] if c["img_por_lugar"].get(l["id"])]
     if item.pop == "eventos":

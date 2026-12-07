@@ -31,7 +31,10 @@ def mesclar_config(cfg: dict | None, registro: list[dict]) -> dict:
     for b in registro:
         antigo = bots.get(b["id"], {})
         bots[b["id"]] = {**config_bot_padrao(b), **antigo, "limites": {**config_bot_padrao(b)["limites"], **antigo.get("limites", {})}}
-    return {"global": g, "bots": bots}
+    out = {"global": g, "bots": bots}
+    if isinstance(cfg.get("fontes"), dict):            # fontes ligadas/desligadas no painel (OMNIDATA)
+        out["fontes"] = cfg["fontes"]
+    return out
 
 
 def workflows_de_dados(registro) -> set[str]:

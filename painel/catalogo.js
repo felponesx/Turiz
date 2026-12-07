@@ -28,7 +28,7 @@ window.CATALOGO_BOTS = {
    "id": "cnpj",
    "nome": "CNPJ",
    "camada": "captacao",
-   "funcao": "Identifica empresas ativas (CNAE 5611) por dados abertos",
+   "funcao": "Identifica empresas ativas (CNAE 5611, extras de alimentação e CNAE secundário) e encerramentos, por dados abertos",
    "estado": "parcial",
    "bot_atual": [
     "receita"
@@ -215,27 +215,33 @@ window.CATALOGO_BOTS = {
    "nome": "Tendências",
    "camada": "inteligencia",
    "funcao": "Detecta novidades e tendências",
-   "estado": "planejado",
-   "bot_atual": [],
+   "estado": "parcial",
+   "bot_atual": [
+    "editorial"
+   ],
    "tarefa": "detectar_tendencia",
    "depende": [
     "historico"
    ],
-   "saida": "sinal"
+   "saida": "sinal",
+   "restricao": "Só sinais de notícias classificadas (inauguração, fechamento, tendência...); sem modelo estatístico de tendência"
   },
   {
    "id": "relevancia",
    "nome": "Relevância",
    "camada": "inteligencia",
    "funcao": "Calcula a importância para o TURIZ",
-   "estado": "planejado",
-   "bot_atual": [],
+   "estado": "parcial",
+   "bot_atual": [
+    "editorial"
+   ],
    "tarefa": "pontuar_relevancia",
    "depende": [
     "confiabilidade",
     "classificador"
    ],
-   "saida": "pontuacao"
+   "saida": "pontuacao",
+   "restricao": "Hoje são contagens editoriais (menções, veículos, prêmios), não uma nota"
   },
   {
    "id": "deduplicador",
@@ -244,7 +250,8 @@ window.CATALOGO_BOTS = {
    "funcao": "Evita estabelecimentos repetidos",
    "estado": "existente",
    "bot_atual": [
-    "deduplicador"
+    "deduplicador",
+    "omnidata"
    ],
    "tarefa": "identificar_duplicidade",
    "depende": [],
@@ -255,9 +262,10 @@ window.CATALOGO_BOTS = {
    "nome": "Auditor",
    "camada": "qualidade",
    "funcao": "Confere informações e fontes",
-   "estado": "parcial",
+   "estado": "existente",
    "bot_atual": [
-    "revisor"
+    "revisor",
+    "omnidata"
    ],
    "tarefa": "validar_registro",
    "depende": [],
@@ -270,7 +278,8 @@ window.CATALOGO_BOTS = {
    "funcao": "Confirma dados (endereço, coordenadas, existência)",
    "estado": "parcial",
    "bot_atual": [
-    "location_check"
+    "location_check",
+    "enriquecimento"
    ],
    "tarefa": "validar_registro",
    "depende": [],
@@ -294,8 +303,11 @@ window.CATALOGO_BOTS = {
    "nome": "Monitor",
    "camada": "qualidade",
    "funcao": "Detecta alterações em registros já conhecidos",
-   "estado": "planejado",
-   "bot_atual": [],
+   "estado": "existente",
+   "bot_atual": [
+    "omnidata",
+    "enriquecimento"
+   ],
    "tarefa": "monitorar_mudancas",
    "depende": [
     "historico"
@@ -309,7 +321,8 @@ window.CATALOGO_BOTS = {
    "funcao": "Calcula a confiança dos registros (0–100)",
    "estado": "existente",
    "bot_atual": [
-    "revisor"
+    "revisor",
+    "omnidata"
    ],
    "tarefa": "pontuar_confiabilidade",
    "depende": [
@@ -326,7 +339,9 @@ window.CATALOGO_BOTS = {
    "bot_atual": [
     "osm",
     "sites",
-    "instagram"
+    "instagram",
+    "enriquecimento",
+    "social"
    ],
    "tarefa": "enriquecer",
    "depende": [
@@ -356,7 +371,8 @@ window.CATALOGO_BOTS = {
    "funcao": "Funcionamento",
    "estado": "parcial",
    "bot_atual": [
-    "osm"
+    "osm",
+    "enriquecimento"
    ],
    "tarefa": "enriquecer",
    "depende": [],
@@ -506,8 +522,10 @@ window.CATALOGO_BOTS = {
    "nome": "Histórico",
    "camada": "distribuicao",
    "funcao": "Registra as mudanças (campo, valor antigo e novo, fonte)",
-   "estado": "planejado",
-   "bot_atual": [],
+   "estado": "existente",
+   "bot_atual": [
+    "omnidata"
+   ],
    "tarefa": "registrar_mudanca",
    "depende": [],
    "saida": "mudanca"
@@ -526,7 +544,7 @@ window.CATALOGO_BOTS = {
     "confiabilidade"
    ],
    "saida": "publicacao",
-   "restricao": "Ainda não filtra pela nota da Revisão (Fase 9)"
+   "restricao": "Já esconde encerrados da Receita e duplicados com fusão confirmada; ainda não filtra pela nota da Revisão"
   }
  ],
  "motores": [
@@ -535,14 +553,14 @@ window.CATALOGO_BOTS = {
    "nome": "Motor de reconhecimento",
    "funcao": "Identifica estabelecimentos, imagens, pratos e categorias",
    "estado": "parcial",
-   "base_atual": "cobertura/categorias.py (regras) + revisao/dedup.py"
+   "base_atual": "cobertura/categorias.py (regras) + revisao/dedup.py + omnidata/entidades.py"
   },
   {
    "id": "extracao",
    "nome": "Motor de extração",
    "funcao": "Transforma páginas, PDFs e cardápios em dados estruturados",
    "estado": "parcial",
-   "base_atual": "app/sources/sites.py, cardapios.py (JSON-LD, links, PDF)"
+   "base_atual": "app/sources/sites.py, cardapios.py (JSON-LD, links, PDF) + omnidata/ia (regras, Claude, compatível OpenAI, validados por esquema)"
   },
   {
    "id": "geolocalizacao",
@@ -562,8 +580,8 @@ window.CATALOGO_BOTS = {
    "id": "aprendizado",
    "nome": "Motor de aprendizado",
    "funcao": "Registra resultados, erros e correções para treinar modelos",
-   "estado": "planejado",
-   "base_atual": "contratos/ (resultados padronizados) + decisões humanas de revisão"
+   "estado": "parcial",
+   "base_atual": "contratos/ (resultados padronizados) + decisões humanas de revisão gravadas (control/decisoes.json)"
   }
  ]
 };

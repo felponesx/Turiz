@@ -19,12 +19,21 @@ def main(pasta, dst):
     osm = json.load(open(f"{pasta}/lugares.json", encoding="utf-8"))
     rec = json.load(gzip.open(f"{pasta}/lugares_receita.json.gz", "rt", encoding="utf-8")) if os.path.exists(f"{pasta}/lugares_receita.json.gz") else []
     rows, chave, vistos = [], {}, set()
+    # OMNIDATA: duplicados com fusão CONFIRMADA (ou aprovada pelo revisor) não aparecem duas vezes; fusão desfeita volta a mostrar os dois
+    pf = f"{pasta}/omnidata/fusoes.json"
+    fusoes = json.load(open(pf, encoding="utf-8")).get("fusoes", {}) if os.path.exists(pf) else {}
+    fundidos = {}
     def add(r, src):
         nome = (r.get("nome") or "").strip()
         if not nome or "@" in nome or r.get("lat") is None: return
+        if (r.get("extra") or {}).get("ativo") is False: return      # encerrado/ausente da base ativa da Receita: guardado, mas não exibido
         k = (r["fonte"], r["fonte_id"])
         if k in vistos: return
         vistos.add(k)
+        can = fusoes.get(f"{r['fonte']}:{r['fonte_id']}")
+        if can:
+            fundidos[k] = tuple(can.split(":", 1))
+            return
         rid = ("r" + r["fonte_id"]) if r["fonte"] == "receita" else r["id"]
         rec_ = r["fonte"] == "receita"
         rows.append([rid, 1 if r["tipo"] == "bar" else 0, nome, (r.get("culinaria") or "") if rec_ else B.cuisine(r.get("culinaria")), round(r["lat"], 5), round(r["lon"], 5),
@@ -33,6 +42,8 @@ def main(pasta, dst):
         chave[k] = rid
     for r in osm: add(r, 0)         # lugares.json já traz OSM + Receita (sem CNPJ)
     for r in rec: add(r, 1)         # arquivo gz: só o que ainda não estiver no JSON
+    for k, can in fundidos.items():  # fotos/redes/cardápios do duplicado passam a valer para o canônico
+        if can in chave: chave[k] = chave[can]
     html = open(dst, encoding="utf-8").read()
     html, n1 = bloco(html, "API-DATA", "api-lugares", rows)
     import base64

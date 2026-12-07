@@ -266,6 +266,78 @@ window.BOTS_REGISTRY = {
    ]
   },
   {
+   "id": "omnidata",
+   "entradas": {
+    "etapa": "motor"
+   },
+   "nome": "OMNIDATA (inteligência de dados)",
+   "fonte": "Base do Turiz + todas as fontes",
+   "grupo": "Inteligência",
+   "icone": "check",
+   "descricao": "Registro de fontes, resolução de entidades (com desfazer), proveniência por campo, score de qualidade 0–100, detecção de mudanças, alertas e insights com evidência. Não altera os lugares.",
+   "workflow": "omnidata.yml",
+   "agenda": "diário, depois da revisão",
+   "requer": [],
+   "saidas": [
+    "data/omnidata/resumo.json",
+    "data/omnidata/entidades.json.gz",
+    "data/omnidata/qualidade.json.gz"
+   ]
+  },
+  {
+   "id": "editorial",
+   "entradas": {
+    "etapa": "editorial"
+   },
+   "nome": "Editorial e notícias",
+   "fonte": "Feeds RSS públicos (Veja SP, Folha, Estadão...)",
+   "grupo": "Inteligência",
+   "icone": "globe",
+   "descricao": "Lê feeds públicos de guias e portais, liga menções a lugares da base (só título, link, data e trecho curto) e classifica notícias: inauguração, fechamento, novo chef, prêmio...",
+   "workflow": "omnidata.yml",
+   "agenda": "a cada 12 horas",
+   "requer": [],
+   "saidas": [
+    "data/omnidata/mencoes.json.gz",
+    "data/omnidata/noticias.json"
+   ]
+  },
+  {
+   "id": "enriquecimento",
+   "entradas": {
+    "etapa": "enriquecimento"
+   },
+   "nome": "Sites oficiais",
+   "fonte": "Site publicado pelo próprio lugar",
+   "grupo": "Enriquecimento",
+   "icone": "globe",
+   "descricao": "Visita o site que o lugar publicou (robots.txt respeitado), confirma se é oficial e extrai telefone, endereço e horário do JSON-LD; avisa quando o site muda.",
+   "workflow": "omnidata.yml",
+   "agenda": "diário",
+   "requer": [],
+   "saidas": [
+    "data/omnidata/enriquecimento.json",
+    "data/omnidata/observacoes.json.gz"
+   ]
+  },
+  {
+   "id": "social",
+   "entradas": {
+    "etapa": "social"
+   },
+   "nome": "Inteligência social",
+   "fonte": "Perfis publicados + APIs oficiais",
+   "grupo": "Enriquecimento",
+   "icone": "share",
+   "descricao": "Junta os perfis que os lugares publicaram. YouTube e Instagram (Graph API) só rodam com chave/autorização oficial; Facebook e TikTok aguardam aprovação. Sem raspagem.",
+   "workflow": "omnidata.yml",
+   "agenda": "diário",
+   "requer": [],
+   "saidas": [
+    "data/omnidata/social.json"
+   ]
+  },
+  {
    "id": "eventos",
    "entradas": {
     "forcar": "true"

@@ -7,17 +7,20 @@ import json
 import os
 import re
 import sys
-import urllib.request
+
+import httpx
 
 REPO = "felponesx/Turiz"
+OMNI_PAINEL = ("resumo.json", "fontes.json", "alertas.json", "insights.json", "revisao_entidades.json", "entidades.json.gz", "editorial.json", "noticias.json",
+               "social.json", "proveniencia.json.gz", "mudancas.json.gz", "entidades_historico.json.gz", "enriquecimento.json", "log.jsonl")
 RAW = f"https://raw.githubusercontent.com/{REPO}"
 
 
 def baixar(branch, caminho):
     try:
-        with urllib.request.urlopen(urllib.request.Request(f"{RAW}/{branch}/{caminho}", headers={"User-Agent": "turiz-artefato"}), timeout=60) as r:
-            return r.read()
-    except Exception:  # noqa: BLE001
+        r = httpx.get(f"{RAW}/{branch}/{caminho}", headers={"User-Agent": "turiz-artefato"}, timeout=60)     # URL fixa https do GitHub
+        return r.content if r.status_code == 200 else None
+    except httpx.HTTPError:
         return None
 
 
@@ -30,7 +33,7 @@ def main(saida):
         raw = baixar("bot-status", f"status/{b['id']}.json")
         if raw:
             open(f"{saida}/d/{b['id']}.json", "wb").write(raw); n += 1
-    for nome in ("bots", "fila", "resumo", "config"):
+    for nome in ("bots", "fila", "resumo", "config", "decisoes"):
         raw = baixar("bot-control", f"control/{nome}.json")
         if raw:
             open(f"{saida}/c/{nome}.json", "wb").write(raw)
@@ -41,6 +44,11 @@ def main(saida):
         p = f"data/{nome}.json.gz"
         if os.path.exists(p):
             open(f"{saida}/d/{nome}.json", "wb").write(gzip.open(p, "rb").read())
+    for nome in OMNI_PAINEL:                     # OMNIDATA: só os arquivos que o painel lê (prefixo evita colidir com status de bot de mesmo nome)
+        p = f"data/omnidata/{nome}"
+        if os.path.exists(p):
+            raw = gzip.open(p, "rb").read() if nome.endswith(".gz") else open(p, "rb").read()
+            open(f"{saida}/d/omnidata_{nome.removesuffix('.gz')}", "wb").write(raw)
     js = open("painel/app.js", encoding="utf-8").read()
     js = js.replace('const PARAMS = new URLSearchParams(location.search);', 'const PARAMS = new URLSearchParams("base=d/&ctl=c/");\nconst SOMENTE_LEITURA = true;\nlet HASH_ATUAL = "#/";\nconst navegar = (h) => { HASH_ATUAL = h; window.scrollTo(0, 0); desenhar(); };', 1)
     js = re.sub(r'location\.hash = ([^;]+?);', r'navegar(\1);', js)

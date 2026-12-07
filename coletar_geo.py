@@ -19,7 +19,16 @@ def main():
     ap.add_argument("--distrito", default=None)
     ap.add_argument("--categoria", default=None)
     ap.add_argument("--max-minutos", type=float, default=60)
+    ap.add_argument("--perto", default=None, help="busca por proximidade: lat,lon,raio_m (ex.: -23.56,-46.69,800)")
     a = ap.parse_args()
+    if a.perto:
+        lat, lon, raio = (float(x) for x in a.perto.split(","))
+        with bot("geo_scanner") as rep:
+            res = scanner.executar_perto(DADOS, config("cobertura_config.yml"), lambda q: osm._post(q, tentativas=3, timeout=150), lat, lon, raio,
+                                         categoria=a.categoria or None, rep=rep)
+            rep.definir(descobertas_criadas=res["descobertas_criadas"], falhas=res["falhas"])
+            print(res)
+        return
     with bot("geo_scanner") as rep:
         rep.progresso(0, 0, atual="Escolhendo distritos e categorias pela fila de prioridades")
         res = scanner.executar(DADOS, config("cobertura_config.yml"), lambda q: osm._post(q, tentativas=3, timeout=150), max_tarefas=a.max_tarefas,

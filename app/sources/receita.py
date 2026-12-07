@@ -27,6 +27,10 @@ MUNICIPIO_SP_RFB = "7107"          # código da Receita para São Paulo
 MUNICIPIO_SP_IBGE = "3550308"      # código do IBGE para São Paulo
 CNAE_TIPO = {"5611201": ("restaurante", ""), "5611203": ("restaurante", "Lanchonete"),
              "5611202": ("bar", ""), "5611204": ("bar", ""), "5611205": ("bar", "")}
+# CNAEs adicionais de alimentação fora do lar (OMNIDATA). Entram com o CNAE gravado em `extra`, para o painel separar.
+CNAE_EXTRA = {"5612100": ("restaurante", "Comida de rua"), "4721102": ("restaurante", "Padaria"), "1091102": ("restaurante", "Padaria"),
+              "1053800": ("restaurante", "Sorveteria"), "5620104": ("restaurante", "Marmitaria")}
+SITUACAO = {"01": "nula", "02": "ativa", "03": "suspensa", "04": "inapta", "08": "baixada"}
 INDIVIDUAIS = {"2135"}             # natureza jurídica: Empresário (Individual)
 _MINUSCULAS = {"de", "da", "do", "das", "dos", "e", "em", "a", "o", "na", "no", "para"}
 
@@ -70,6 +74,51 @@ def filtrar_estabelecimentos(caminho_zip: str) -> dict:
         achados[(c[0], c[1])] = {"fantasia": fantasia, "cnae": c[11], "inicio": c[10][:4], "tipo_log": c[13], "logradouro": c[14],
                                  "numero": c[15], "bairro": c[17], "cep": c[18]}
     return achados
+
+
+def filtrar_completo(caminho_zip: str, cnaes: dict | None = None, secundarios: bool = True) -> tuple[dict, dict]:
+    """Versão ampliada: CNAE principal OU secundário (se `secundarios`) dentro de `cnaes`, e também os INATIVOS
+    (suspensa, inapta, baixada) para marcar encerramentos. Devolve (ativos, inativos), ambos {(basico, ordem): dados} só em memória."""
+    cnaes = cnaes or CNAE_TIPO
+    ativos, inativos = {}, {}
+    alvo = f';"SP";"{MUNICIPIO_SP_RFB}";'.encode()
+    for linha in _linhas_zip(caminho_zip):
+        if alvo not in linha:
+            continue
+        c = _campos(linha)
+        if len(c) < 20 or c[19] != "SP" or c[20] != MUNICIPIO_SP_RFB:
+            continue
+        cnae, origem = (c[11], "principal") if c[11] in cnaes else (None, None)
+        if cnae is None and secundarios:
+            cnae = next((x for x in (c[12] or "").split(",") if x.strip() in cnaes), None)
+            cnae, origem = (cnae.strip(), "secundario") if cnae else (None, None)
+        if cnae is None:
+            continue
+        fantasia = c[4].strip()
+        if not fantasia or re.search(r"\d{9,}", fantasia):
+            continue
+        base = {"fantasia": fantasia, "cnae": cnae, "cnae_origem": origem, "inicio": c[10][:4], "tipo_log": c[13], "logradouro": c[14],
+                "numero": c[15], "bairro": c[17], "cep": c[18]}
+        if c[5] == "02":
+            ativos[(c[0], c[1])] = base
+        elif c[5] in ("03", "04", "08"):
+            inativos[(c[0], c[1])] = base | {"situacao": SITUACAO[c[5]], "desde": f"{c[6][:4]}-{c[6][4:6]}" if len(c[6]) >= 6 else ""}
+    return ativos, inativos
+
+
+def fid_de(cep: str, numero: str, fantasia: str) -> str:
+    """Identificador público do registro: derivado de CEP + número + nome (dados de endereço), NUNCA do CNPJ."""
+    return hashlib.sha1(f"{cep}|{_num(numero)}|{titulo(fantasia).lower()}".encode(), usedforsecurity=False).hexdigest()[:16]
+
+
+def situacoes_de_encerrados(inativos: dict, fids_conhecidos: set) -> dict:
+    """Para cada registro JÁ NA BASE que aparece como suspenso/inapto/baixado: {fid: {situacao, desde}}. Nada é apagado."""
+    out = {}
+    for d in inativos.values():
+        f = fid_de(d["cep"], d["numero"], d["fantasia"])
+        if f in fids_conhecidos:
+            out[f] = {"situacao": d["situacao"], "desde": d["desde"]}
+    return out
 
 
 def anexar_natureza(caminho_zip: str, cands: dict) -> None:
@@ -146,15 +195,17 @@ def montar_registros(cands: dict, exato: dict, centro: dict, incluir_individuais
         nome = titulo(d["fantasia"])
         rua = " ".join(x for x in (titulo(d["tipo_log"]), titulo(d["logradouro"])) if x)
         endereco = f"{rua}, {d['numero'].strip()}" if d["numero"].strip() and d["numero"].strip().upper() not in ("S/N", "SN") else rua
-        fid = hashlib.sha1(f"{cep}|{n}|{nome.lower()}".encode(), usedforsecurity=False).hexdigest()[:16]   # derivado de dados públicos do endereço, NÃO do CNPJ
+        fid = fid_de(cep, d["numero"], d["fantasia"])   # derivado de dados públicos do endereço, NÃO do CNPJ
         if fid in vistos:
             continue
         vistos.add(fid)
-        tipo, cul = CNAE_TIPO[d["cnae"]]
+        tipo, cul = CNAE_TIPO.get(d["cnae"]) or CNAE_EXTRA[d["cnae"]]
         reg = {"fonte": "receita", "fonte_id": fid, "tipo": tipo, "nome": nome, "culinaria": cul, "lat": round(ll[0], 6), "lon": round(ll[1], 6),
                "endereco": endereco, "bairro": titulo(d["bairro"]), "cep": cep_fmt(cep), "telefone": "", "site": "", "horario": "",
                "extra": {"cnae": d["cnae"], "inicio_atividade": d["inicio"], "coordenada_aproximada": aprox,
                          "origem": "Receita Federal (dados abertos) + IBGE CNEFE"}}
+        if d.get("cnae_origem") == "secundario":
+            reg["extra"]["cnae_origem"] = "secundario"
         if tem_dado_pessoal(reg):   # nome/endereço com '@', documento etc.: descarta o registro (e conta) em vez de derrubar a coleta
             st["descartados_privacidade"] += 1
             continue

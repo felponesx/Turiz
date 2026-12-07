@@ -141,7 +141,8 @@ def test_execucao_completa_historico_idempotencia_e_lugares_intactos(tmp_path):
     assert m["last_search_at"] is not None
 
 
-def test_falha_do_overpass_e_registrada_sem_derrubar_e_para_apos_falhas_seguidas(tmp_path):
+def test_falha_do_overpass_e_registrada_sem_derrubar_e_para_apos_falhas_seguidas(tmp_path, monkeypatch):
+    monkeypatch.setitem(CFG["geo_scanner"], "quadricula_graus", 5.0)      # distrito inteiro numa consulta: uma falha = busca falha
     d = montar(tmp_path)
     chamadas = []
 
@@ -200,3 +201,30 @@ def test_alvo_manual_usa_toda_lacuna_do_distrito_mesmo_fora_das_400_maiores(tmp_
     r = rodar_geo(d, post_ok([]), distrito="1", max_tarefas=2)
     assert r["tarefas"] == 2 and r["feitas"] == 2
     assert rodar_geo(d, post_ok([]), max_tarefas=2)["tarefas"] == 0                       # sem alvo manual, a fila pública vazia não gera busca
+
+
+def test_quadriculas_dividem_a_caixa_e_falha_parcial_nao_perde_a_busca(tmp_path, monkeypatch):
+    qs = scanner.quadriculas((-23.60, -46.70, -23.55, -46.64), 0.02)
+    assert len(qs) == 9 and qs[0][0] == -23.60 and abs(qs[-1][2] - -23.55) < 1e-9          # 3×3, cobrindo a caixa inteira
+    assert scanner.quadriculas((-23.60, -46.70, -23.59, -46.69), 0.02) == [(-23.60, -46.70, -23.59, -46.69)]
+    monkeypatch.setitem(CFG["geo_scanner"], "quadricula_graus", 0.005)
+    d = montar(tmp_path)
+    n = {"c": 0}
+
+    def post(q):
+        n["c"] += 1
+        if n["c"] == 1:
+            raise RuntimeError("504")
+        return {"elements": [el(20, "Padaria Z", -23.52, -46.62, shop="bakery")]}   # o mesmo elemento em várias quadrículas conta uma vez
+    r = rodar_geo(d, post, max_tarefas=1)
+    assert r["feitas"] == 1 and r["falhas"] == 0 and r["encontrados"] <= 1
+    b = execucao.ler(str(d), "coverage_history")["buscas"][-1]
+    assert b["status"] == "parcial" and b["metadata"]["quadriculas_falhas"] == 1
+
+
+def test_busca_por_proximidade_valida_entrada():
+    for lat, lon, raio in ((0, 0, 500), (-23.5, -46.6, 50), (-23.5, -46.6, 99999)):
+        with pytest.raises(ValueError):
+            scanner.executar_perto("data", CFG, lambda q: {"elements": []}, lat, lon, raio)
+    s, w, n, e = scanner.caixa_perto(-23.56, -46.69, 1000)
+    assert abs((n - s) * 111_320 - 2000) < 5

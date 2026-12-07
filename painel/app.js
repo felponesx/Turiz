@@ -624,6 +624,10 @@ const SVG_BOT = {
   geo_scanner: '<circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.2"/><path d="M12 12l5.5-5.5M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3"/>',
   mapeamento: '<path d="M12 3l9 4.8-9 4.8-9-4.8z"/><path d="M3 12.3l9 4.8 9-4.8M3 16.8l9 4.8 9-4.8"/>',
   turiz_app: '<rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M10.5 18.5h3"/><path d="M10 8.5h4M10 11.5h4"/>',
+  omnidata: '<circle cx="12" cy="12" r="3"/><circle cx="12" cy="3.8" r="1.6"/><circle cx="19.1" cy="16.1" r="1.6"/><circle cx="4.9" cy="16.1" r="1.6"/><path d="M12 5.4V9M17.7 15.3l-3.1-1.8M6.3 15.3l3.1-1.8"/>',
+  editorial: '<path d="M5 4.5h11.5v15H6.5A1.5 1.5 0 0 1 5 18z"/><path d="M16.5 8H19v10a1.5 1.5 0 0 1-3 0M8 8.5h5.5M8 11.5h5.5M8 14.5h3.5"/>',
+  enriquecimento: '<circle cx="11" cy="11" r="7"/><path d="M4 11h14M11 4c2.2 2 2.2 12 0 14M11 4c-2.2 2-2.2 12 0 14"/><path d="M16.2 16.2l4.3 4.3"/>',
+  social: '<rect x="3.5" y="5" width="11" height="8" rx="2"/><path d="M6.5 13v3l3-3"/><rect x="11" y="10" width="9.5" height="7" rx="2"/><path d="M17.5 17v2.5l-2.5-2.5"/>',
   todos: '<path d="M4 6h16M4 12h16M4 18h10"/>',
 };
 function iconeBot(id, estado) {
@@ -669,6 +673,7 @@ function telaGeral() {
   const atencao = [...problemas.map((b) => [b, "terminou com erro ou ficou sem sinal", "err"]), ...espera.map((b) => [b, (ST[b.id] && ST[b.id].mensagem) || "aguardando uma chave ou ajuste", "warn"])];
   raiz.append(secao("Atenção", atencao.length ? h("div", { class: "lista" }, atencao.map(([b, msg, tom]) => h("a", { href: "#/chat/" + b.id }, h("span", {}, h("b", { text: b.nome }), h("small", { style: "display:block", text: msg })), chip(tom === "err" ? "Erro" : "Aguardando", tom))))
     : h("div", { class: "vazio", text: "Tudo certo: nenhum bot com erro ou esperando algo seu." })));
+  raiz.append(cartaoOmniInicio());
   if (base) {
     const falta = [...base.itens].filter((i) => i.pct != null).sort((a, b) => a.pct - b.pct).slice(0, 5);
     raiz.append(secao("O que mais falta mapear", h("div", {}, falta.map((i) => h("a", { class: "falta-linha", href: "#/chat/" + i.bot }, h("div", { class: "topo-i", style: "display:flex;justify-content:space-between;gap:10px" }, h("b", { text: i.nome }), h("b", { text: pctTxt(i.pct) })), h("div", { class: "barra", style: "height:5px" }, h("i", { style: `width:${Math.max(1.5, i.pct)}%;background:var(--acc)` })), h("small", { text: `${num(i.n)} de ${num(i.total)} · bot ${meta(i.bot).nome}` })))), h("p", { class: "dica", text: "Os itens com menor cobertura entre os que os bots já coletam." })));
@@ -747,8 +752,8 @@ function telaChatBot(id) {
 }
 
 /* ---------- Base: o que o Turiz já sabe ---------- */
-const SUB_BASE = [["base", "Mapeamento"], ["cobertura", "Cobertura"], ["descobertas", "Descobertas"], ["revisao", "Revisão"]];
-const subnavBase = (ativa) => h("nav", { class: "subnav", "aria-label": "Base do Turiz" }, SUB_BASE.map(([k, t]) => h("a", { href: k === "base" ? "#/base" : "#/" + k, "aria-current": k === ativa ? "page" : "false", text: t })));
+const SUB_BASE = [["base", "Mapeamento"], ["omnidata", "OMNIDATA"], ["cobertura", "Cobertura"], ["descobertas", "Descobertas"], ["revisao", "Revisão"]];
+const subnavBase = (ativa) => h("nav", { class: "subnav", "aria-label": "Base do Turiz" }, SUB_BASE.map(([k, t]) => h("a", { href: k === "base" ? "#/base" : k === "omnidata" ? "#/omnidata/visao" : "#/" + k, "aria-current": k === ativa ? "page" : "false", text: t })));
 function telaBase() {
   const raiz = h("div", {}), d = MAPE.dados;
   if (!d) return raiz.append(h("div", { class: "aviso-caixa", text: "O mapeamento ainda não foi gerado. Abra Bots → Mapeamento de itens → Executar." })) || raiz;
@@ -762,13 +767,367 @@ function telaBase() {
   return raiz;
 }
 
+/* ---------- TURIZ OMNIDATA: central de inteligência. Lê data/omnidata/* (gravado pelos bots OMNIDATA a partir dos dados reais);
+   toda ação (rodar, ligar/desligar fonte, aprovar/rejeitar/desfazer fusão, corrigir campo) vai ao Core, que valida e registra. ---------- */
+const OMNI = { carregado: false, carregando: false, erro: null, resumo: null, fontes: null, alertas: null, insights: null, decisoes: null, extra: {} };
+const SUB_OMNI = [["visao", "Visão geral"], ["fontes", "Central de fontes"], ["bots", "Central de bots"], ["restaurantes", "Descoberta de restaurantes"], ["eventos", "Descoberta de eventos"],
+  ["editorial", "Inteligência editorial"], ["social", "Inteligência social"], ["qualidade", "Qualidade de dados"], ["cobertura", "Cobertura geográfica"], ["insights", "Insights"],
+  ["historico", "Histórico"], ["logs", "Logs"], ["config", "Configurações"]];
+const BOTS_OMNI = ["omnidata", "editorial", "enriquecimento", "social"];
+const BOTS_CAPTACAO = ["receita", "osm", "geo_scanner", "sites", "instagram", "eventos", "deduplicador", "cobertura"];
+const OMNI_VER = { filtroFonte: null, tipoNoticia: null, revisao: 15, fusoes: 10, conflitos: 15, noticias: 20, mencoes: 15, social: 20, logs: 80, hist: 30 };
+const FST_COR = { ok: "ok", com_falha: "err", atrasada: "warn", sem_resultados: "warn", aguardando_credencial: "warn", aguardando_autorizacao: "warn", aguardando_hospedagem: "run", desativada: "", nunca_executada: "" };
+const NIVEL_ENT = { confirmada: "Confirmada", provavel: "Provável", incerta: "Incerta", distinta: "Distinta" };
+const TIPO_NOT = { inauguracao: "Inauguração", fechamento: "Fechamento", mudanca_endereco: "Mudança de endereço", novo_chef: "Novo chef", novo_prato: "Novo prato", evento: "Evento",
+  premiacao: "Premiação", expansao: "Expansão", mudanca_cardapio: "Mudança de cardápio", tendencia: "Tendência", outro: "Outro" };
+const DIM_ROT = { completude: "Completude", confiabilidade: "Confiabilidade", atualidade: "Atualidade", consistencia: "Consistência", geografica: "Precisão geográfica", cadastral: "Validação cadastral", fonte: "Diversidade de fontes", identidade: "Identidade (sem duplicado)" };
+const CAMPO_ROT = { nome: "Nome", endereco: "Endereço", bairro: "Bairro", cep: "CEP", telefone: "Telefone", site: "Site", horario: "Horário", tipo: "Tipo", culinaria: "Culinária", coordenada: "Coordenada" };
+
+async function lerOmni(nome) {
+  const base = PARAMS.get("base"), init = { cache: "no-store" }, caminho = "data/omnidata/" + nome; let url;
+  if (base) url = base + "omnidata_" + nome.replace(/\.gz$/, "");
+  else if (cfg.token) { url = `https://api.github.com/repos/${cfg.repo}/contents/${caminho}?ref=${cfg.dados}`; init.headers = { Authorization: `Bearer ${cfg.token}`, Accept: "application/vnd.github.raw+json" }; }
+  else url = `https://raw.githubusercontent.com/${cfg.repo}/${cfg.dados}/${caminho}?t=${Date.now()}`;
+  const r = await fetch(url, init);
+  if (r.status === 404) return null;
+  if (!r.ok) throw new Error("HTTP " + r.status);
+  if (nome.endsWith(".gz") && !base) {
+    if (typeof DecompressionStream === "undefined") throw new Error("Este navegador não abre arquivos .gz");
+    return new Response(r.body.pipeThrough(new DecompressionStream("gzip"))).json();
+  }
+  return nome.endsWith(".jsonl") ? r.text() : r.json();
+}
+async function carregarOmni(forcar) {
+  if (OMNI.carregando || (OMNI.carregado && !forcar)) return; OMNI.carregando = true;
+  try {
+    const [resumo, fontes, alertas, insights] = await Promise.all(["resumo.json", "fontes.json", "alertas.json", "insights.json"].map((n) => lerOmni(n)));
+    Object.assign(OMNI, { resumo, fontes, alertas, insights, carregado: true, erro: null });
+    if (forcar) OMNI.extra = {};
+  } catch (e) { OMNI.erro = String(e.message || e); }
+  try { OMNI.decisoes = await lerJson(cfg.ctl, "control/decisoes.json", PARAMS.get("ctl")); } catch { /* ainda sem decisões */ }
+  OMNI.carregando = false; desenhar();
+}
+function omniArq(nome) {                      // carrega sob demanda; undefined = carregando, null = ainda não gerado
+  if (Object.prototype.hasOwnProperty.call(OMNI.extra, nome)) return OMNI.extra[nome];
+  OMNI.extra[nome] = undefined;
+  lerOmni(nome).then((x) => { OMNI.extra[nome] = x; }, (e) => { OMNI.extra[nome] = { __erro: String(e.message || e) }; }).then(() => desenhar());
+  return undefined;
+}
+const omniEspera = (x, falta) => x === undefined ? h("div", { class: "vazio", text: "Carregando…" }) : x === null ? h("div", { class: "aviso-caixa", text: falta }) : x.__erro ? h("div", { class: "aviso-caixa", text: "Não consegui carregar: " + x.__erro }) : null;
+const virgula = (v) => v == null ? "—" : String(v).replace(".", ",");
+const linkExt = (url, txt) => seguro(url) ? h("a", { href: seguro(url), target: "_blank", rel: "noopener noreferrer", text: txt }) : h("span", { text: txt });
+function barrasObj(obj, rot = {}, maximo = null, fmt = num) {
+  const ent = Object.entries(obj || {}).filter(([, v]) => v != null); if (!ent.length) return h("div", { class: "vazio", text: "Sem dados." });
+  const max = maximo || Math.max(1, ...ent.map(([, v]) => v));
+  return h("div", { class: "barras-dia" }, ent.sort((a, b) => b[1] - a[1]).map(([k, v]) => h("div", {}, h("span", { text: rot[k] || bonito(k) }), h("i", { style: `width:${Math.max(2, Math.min(100, (v / max) * 100))}%` }), h("b", { style: "color:var(--ink)", text: fmt(v) }))));
+}
+const maisBtn = (chave, total, passo = 15) => OMNI_VER[chave] < total ? h("div", { class: "acoes" }, h("button", { class: "btn peq", onclick: () => { OMNI_VER[chave] += passo; desenhar(); } }, `Mostrar mais (${num(total - OMNI_VER[chave])} restantes)`)) : null;
+const subnavOmni = (ativa) => h("nav", { class: "subnav", "aria-label": "Seções do OMNIDATA" }, SUB_OMNI.map(([k, t]) => h("a", { href: "#/omnidata/" + k, "aria-current": k === ativa ? "page" : "false", text: t })));
+const fonteOverride = (id) => ((CTL.config && CTL.config.fontes) || {})[id] || null;
+const decisoesLista = () => ((OMNI.decisoes && OMNI.decisoes.decisoes) || []);
+function decisaoPendente(a, b) {           // decisão já enviada ao Core e ainda não aplicada pelo motor
+  const geradoEm = (OMNI.resumo && OMNI.resumo.gerado_em) || "";
+  return decisoesLista().filter((d) => ((d.a === a && d.b === b) || (d.a === b && d.b === a)) && (d.quando || "") > geradoEm).pop() || null;
+}
+function botaoExecutar(id, rotulo) {
+  const g = global(), c = conf(id);
+  return h("button", { class: "btn prim peq", disabled: g.pausado || c.ativo === false, onclick: () => comando({ acao: "enfileirar", bot: id, prioridade: "alta" }) }, icone("play"), rotulo || "Executar agora");
+}
+
+function omniVisao() {
+  const r = OMNI.resumo, raiz = h("div", {});
+  if (!r) return raiz.append(h("div", { class: "aviso-caixa" }, h("b", { text: "O OMNIDATA ainda não rodou" }), "Nenhum número aparece antes de uma execução real."), h("div", { class: "acoes" }, botaoExecutar("omnidata", "Executar OMNIDATA agora"))) || raiz;
+  const f = r.fontes || {}, q = r.qualidade || {}, e = r.entidades || {}, p = r.proveniencia || {};
+  raiz.append(h("div", { class: "kpis g4" },
+    kpi("Estabelecimentos únicos", r.estabelecimentos, `${num(r.lugares_registros)} registros antes de unir duplicados`),
+    kpi("Qualidade média", virgula(q.media), "de 100"),
+    kpi("Fontes funcionando", `${num(f.ok || 0)} de ${num(r.fontes_total)}`, `${num((f.aguardando_credencial || 0) + (f.aguardando_autorizacao || 0))} aguardando chave ou autorização`),
+    kpi("Alertas ativos", r.alertas_ativos),
+    kpi("Duplicados para revisar", e.pendentes_revisao, `${num(e.fusoes_ativas)} já unidos`),
+    kpi("Campos com fontes discordando", p.conflitos_para_revisao),
+    kpi("Menções editoriais", r.editorial), kpi("Notícias classificadas", r.noticias),
+    kpi("Perfis sociais ligados", r.social), kpi("Insights", r.insights)));
+  const ativos = Object.values((OMNI.alertas && OMNI.alertas.alertas) || {}).filter((a) => a.estado === "ativo");
+  const ordem = { critico: 0, aviso: 1, info: 2 };
+  raiz.append(secao("Alertas ativos", ativos.length ? h("div", { class: "lista" }, ativos.sort((a, b) => (ordem[a.nivel] ?? 3) - (ordem[b.nivel] ?? 3)).map((a) =>
+    h("div", { style: "display:block" }, h("div", { class: "linha-chips", style: "margin:0 0 4px" }, chip(a.nivel === "critico" ? "Crítico" : a.nivel === "aviso" ? "Aviso" : "Info", a.nivel === "critico" ? "err" : a.nivel === "aviso" ? "warn" : "")),
+      h("span", { text: a.texto }), h("small", { style: "display:block", text: `desde ${dh(a.primeiro_em)} · ${num(a.ocorrencias)} ${a.ocorrencias === 1 ? "vez" : "vezes"}` })))) : h("div", { class: "vazio", text: "Nenhum alerta ativo." })));
+  const et = Object.entries(r.etapas || {});
+  if (et.length) raiz.append(secao("Etapas da última execução", h("div", { class: "lista" }, et.map(([k, v]) => h("div", {}, h("span", {}, bonito(k), v.erro ? h("small", { style: "display:block", text: v.erro }) : null), chip(v.ok ? `ok · ${virgula(v.duracao_s)}s` : "falhou", v.ok ? "ok" : "err"))))));
+  raiz.append(h("div", { class: "acoes" }, botaoExecutar("omnidata", "Executar OMNIDATA agora"), h("button", { class: "btn peq", onclick: () => carregarOmni(true) }, icone("refresh"), "Recarregar números")));
+  raiz.append(h("p", { class: "dica", text: `Números da última execução real, em ${dh(r.gerado_em)} (${r.versao}). O OMNIDATA não inventa dado: o que não foi coletado aparece como zero ou como fonte aguardando.` }));
+  return raiz;
+}
+
+function omniFontes() {
+  const d = OMNI.fontes, raiz = h("div", {});
+  if (!d) return raiz.append(h("div", { class: "aviso-caixa", text: "O registro de fontes ainda não foi gerado. Rode o OMNIDATA." })) || raiz;
+  const cont = {}; d.fontes.forEach((f) => { cont[f.status] = (cont[f.status] || 0) + 1; });
+  raiz.append(h("div", { class: "filtros" }, [[null, `Todas (${d.fontes.length})`], ...Object.entries(cont).map(([s, n]) => [s, `${(d.fontes.find((f) => f.status === s) || {}).status_rotulo || s} (${n})`])].map(([s, t]) =>
+    h("button", { "aria-pressed": String(OMNI_VER.filtroFonte === s), onclick: () => { OMNI_VER.filtroFonte = s; desenhar(); } }, t))));
+  const lista = d.fontes.filter((f) => !OMNI_VER.filtroFonte || f.status === OMNI_VER.filtroFonte);
+  raiz.append(h("div", {}, lista.map((f) => {
+    const ov = fonteOverride(f.id), ligada = ov ? ov.ativo !== false : f.status !== "desativada", t = f.totais || {};
+    return h("details", { class: "item" },
+      h("summary", {}, h("div", { class: "topo-i" }, h("span", { class: "nome", text: f.nome }), chip(f.status_rotulo, FST_COR[f.status] || "")),
+        h("div", { class: "contagem" }, h("span", { text: `${bonito(f.categoria)} · confiabilidade ${Math.round((f.confiabilidade || 0) * 100)}%` }), h("span", { text: f.ultima_execucao ? quando(f.ultima_execucao) : "nunca rodou" }))),
+      h("div", { class: "miolo" },
+        h("p", { class: "nota", text: f.motivo }),
+        h("div", { class: "minis" }, h("span", {}, "Execuções ", h("b", { text: num(t.execucoes) })), h("span", {}, "Encontrados ", h("b", { text: num(t.encontrados) })), h("span", {}, "Novos ", h("b", { text: num(t.novos) })), h("span", {}, "Erros ", h("b", { text: num(t.erros) }))),
+        h("p", { class: "nota", text: `Método: ${f.metodo || "—"}. Frequência: a cada ${num(f.frequencia_horas)} h. Próxima: ${f.proxima_execucao ? dh(f.proxima_execucao) : "—"}. Bot: ${f.bot || "—"}.` }),
+        f.credenciais_faltando && f.credenciais_faltando.length ? h("p", { class: "nota", text: "Falta configurar (secret do GitHub): " + f.credenciais_faltando.join(", ") }) : null,
+        f.termos ? h("p", { class: "nota", text: "Termos: " + f.termos }) : null,
+        f.url ? h("p", { class: "nota" }, linkExt(f.url, f.url)) : null,
+        (f.historico || []).length ? h("div", { class: "lista" }, f.historico.slice().reverse().map((x) => h("div", {}, h("span", {}, dh(x.inicio), h("small", { style: "display:block", text: `${x.mensagem || ""} · ${num(x.encontrados)} encontrados, ${num(x.novos)} novos, ${num(x.erros)} erros` })), chip(x.status, x.status === "ok" ? "ok" : x.status === "falha" ? "err" : "warn")))) : null,
+        ov ? h("p", { class: "nota", text: `No painel: ${ov.ativo ? "ligada" : "desligada"} em ${dh(ov.alterado_em)}${(ov.alterado_em || "") > (d.gerado_em || "") ? " (vale na próxima execução)" : ""}.` }) : null,
+        h("div", { class: "acoes" }, h("button", { class: "btn peq", onclick: () => comando({ acao: "config_fonte", fonte: f.id, campos: { ativo: !ligada } }, { confirmar: ligada ? `Desligar a fonte "${f.nome}"? Os bots param de usá-la até você ligar de novo.` : null }) }, icone(ligada ? "pause" : "play"), ligada ? "Desligar fonte" : "Ligar fonte"))));
+  })));
+  raiz.append(h("p", { class: "dica", text: `Gerado em ${dh(d.gerado_em)}. "Aguardando autorização" e "Aguardando chave" não são falhas: a fonte só começa quando a chave ou a aprovação oficial existir. Nenhuma fonte aparece como funcionando sem execução real.` }));
+  return raiz;
+}
+
+function omniBots() {
+  const raiz = h("div", {});
+  const linha = (id) => {
+    const s = ST[id], e = efetivo(s), c = conf(id), m = meta(id);
+    return h("div", { style: "display:block" },
+      h("div", { class: "topo-i", style: "display:flex;justify-content:space-between;gap:10px;align-items:center" }, h("a", { href: "#/bot/" + id, class: "com-icone", style: "text-decoration:none;color:var(--ink)" }, iconeBot(id, e), h("b", { text: m.nome })), chip(ROTULO[e] || e, e === "erro" ? "err" : e === "rodando" ? "run" : e.startsWith("aguardando") ? "warn" : e === "concluido" ? "ok" : "")),
+      h("small", { style: "display:block;margin-top:4px", text: `${s && s.mensagem ? s.mensagem + " · " : ""}última atualização ${quando(s && s.atualizado_em)}${c.agenda && c.agenda.tipo !== "manual" ? " · agendado" : ""}${c.ativo === false ? " · DESLIGADO" : ""}` }),
+      e === "rodando" && s ? barra(s.percentual || 0) : null,
+      h("div", { class: "acoes", style: "margin-top:8px" }, m.workflow ? botaoExecutar(id, "Executar") : null,
+        h("button", { class: "btn peq", onclick: () => comando({ acao: "config_bot", bot: id, campos: { ativo: c.ativo === false } }, { confirmar: c.ativo === false ? null : "Desligar este bot? Ele não inicia mais (nem pelo horário) até você ligar de novo." }) }, icone(c.ativo === false ? "play" : "pause"), c.ativo === false ? "Retomar" : "Pausar"),
+        h("a", { class: "btn peq", href: "#/bot/" + id }, "Agendar e detalhes")));
+  };
+  raiz.append(secao("Bots do OMNIDATA", h("div", { class: "lista" }, BOTS_OMNI.filter((id) => REG.bots.some((b) => b.id === id)).map(linha))));
+  raiz.append(secao("Bots de captação que alimentam o OMNIDATA", h("div", { class: "lista" }, BOTS_CAPTACAO.filter((id) => REG.bots.some((b) => b.id === id)).map(linha))));
+  raiz.append(h("p", { class: "dica", text: "Executar coloca uma tarefa na fila do Core (com repetição automática e dead-letter). Pausar desliga o bot até você retomar. Horários fixos ficam em Agendar e detalhes." }));
+  return raiz;
+}
+
+function cartaoPar(p, acoes) {
+  const s = p.sinais || {}, pend = decisaoPendente(p.a, p.b);
+  return h("div", { style: "display:block" },
+    h("div", { class: "linha-chips", style: "margin:0 0 6px" }, chip(NIVEL_ENT[p.nivel] || p.nivel, p.nivel === "confirmada" ? "ok" : p.nivel === "provavel" ? "ouro" : p.nivel === "incerta" ? "warn" : ""), chip(`${Math.round((p.score || 0) * 100)}%`), pend ? chip("decisão enviada: " + bonito(pend.acao), "run") : null),
+    h("b", { text: p.nome_a || p.a }), h("small", { style: "display:block", text: `${p.a}` }), h("b", { style: "display:block;margin-top:4px", text: p.nome_b || p.b }), h("small", { style: "display:block", text: `${p.b}` }),
+    h("small", { style: "display:block;margin-top:4px", text: `${p.motivo || ""}${s.distancia_m != null ? ` · ${num(s.distancia_m)} m` : ""}${s.nome != null ? ` · nome ${Math.round(s.nome * 100)}%` : ""}${s.telefone ? " · mesmo telefone" : ""}${s.site ? " · mesmo site" : ""}` }),
+    h("div", { class: "acoes", style: "margin-top:8px" }, acoes));
+}
+function omniRestaurantes() {
+  const r = OMNI.resumo, raiz = h("div", {});
+  if (!r) return raiz.append(h("div", { class: "aviso-caixa", text: "O OMNIDATA ainda não rodou." })) || raiz;
+  const e = r.entidades || {}, p = r.proveniencia || {};
+  raiz.append(h("div", { class: "kpis g4" }, kpi("Registros captados", r.lugares_registros), kpi("Estabelecimentos únicos", r.estabelecimentos), kpi("Unidos (fusões ativas)", e.fusoes_ativas, `${num(e.fundidas_automaticamente)} automáticas · ${num(e.aprovadas_revisor)} aprovadas por você`), kpi("Aguardando decisão", e.pendentes_revisao), kpi("Com mais de uma fonte", p.entidades_multifonte), kpi("Desfeitas / rejeitadas", (e.desfeitas || 0) + (e.rejeitadas || 0))));
+  raiz.append(secao("Observações por fonte", barrasObj(p.por_fonte, { osm: "OpenStreetMap", receita: "Receita Federal", sites: "Sites oficiais", google: "Google Places", painel: "Correção no painel" })));
+  const fs = ((OMNI.fontes && OMNI.fontes.fontes) || []).filter((f) => ["cadastral", "geografica", "site_oficial"].includes(f.categoria));
+  if (fs.length) raiz.append(secao("Fontes de descoberta", h("div", { class: "lista" }, fs.map((f) => h("div", {}, h("span", {}, f.nome, h("small", { style: "display:block", text: f.motivo })), chip(f.status_rotulo, FST_COR[f.status] || ""))))));
+  const rv = omniArq("revisao_entidades.json");
+  const esp = omniEspera(rv, "A fila de revisão ainda não foi gerada.");
+  if (esp) raiz.append(secao("Possíveis duplicados para revisar", esp));
+  else {
+    const pend = rv.pendentes || [];
+    raiz.append(secao("Possíveis duplicados para revisar", pend.length ? h("div", { class: "lista" }, pend.slice(0, OMNI_VER.revisao).map((p) => cartaoPar(p, [
+      h("button", { class: "btn prim peq", onclick: () => comando({ acao: "decisao_revisao", tipo: "aprovar_fusao", a: p.a, b: p.b }, { confirmar: `Unir "${p.nome_a}" e "${p.nome_b}" como o mesmo estabelecimento? Dá para desfazer depois.` }) }, icone("check"), "É o mesmo lugar"),
+      h("button", { class: "btn peq", onclick: () => comando({ acao: "decisao_revisao", tipo: "marcar_distintos", a: p.a, b: p.b }) }, "São lugares diferentes")]))) : h("div", { class: "vazio", text: "Nenhum par aguardando decisão." }),
+    maisBtn("revisao", pend.length), h("p", { class: "dica", text: `Mostrando os ${num(Math.min(pend.length, OMNI_VER.revisao))} pares de maior pontuação (de ${num(r.entidades.pendentes_revisao)}). Nada de baixa confiança é unido sozinho; a decisão vale na próxima execução do OMNIDATA.` })));
+  }
+  const ent = omniArq("entidades.json.gz");
+  const esp2 = omniEspera(ent, "As fusões ainda não foram geradas.");
+  if (esp2) raiz.append(secao("Fusões ativas", esp2));
+  else {
+    const fus = Object.values(ent.relacoes || {}).filter((x) => x.estado === "fundida").sort((a, b) => (b.score || 0) - (a.score || 0));
+    raiz.append(secao("Fusões ativas", fus.length ? h("div", { class: "lista" }, fus.slice(0, OMNI_VER.fusoes).map((p) => cartaoPar(p, [
+      h("button", { class: "btn peq", onclick: () => comando({ acao: "decisao_revisao", tipo: "desfazer_fusao", a: p.a, b: p.b }, { confirmar: "Desfazer esta fusão? Os dois registros voltam a aparecer separados." }) }, "Desfazer fusão")]))) : h("div", { class: "vazio", text: "Nenhuma fusão ativa." }),
+    maisBtn("fusoes", fus.length, 10), h("p", { class: "dica", text: "União automática só quando a deduplicação confirmou e a pontuação passou de 90%. Toda fusão pode ser desfeita." })));
+  }
+  return raiz;
+}
+
+function omniEventos() {
+  const r = OMNI.resumo, raiz = h("div", {}), ev = (r && r.eventos) || null;
+  if (!ev) raiz.append(h("div", { class: "aviso-caixa", text: "Os números de eventos aparecem depois da próxima execução do OMNIDATA." }));
+  else {
+    raiz.append(h("div", { class: "kpis g4" }, kpi("Eventos no sistema", ev.total), kpi("Agendados", (ev.por_status || {}).agendado || 0), kpi("Encerrados (histórico)", (ev.por_status || {}).encerrado || 0), kpi("Notícias sobre eventos", ev.noticias_de_evento)));
+    raiz.append(secao("Eventos por fonte", barrasObj(ev.por_fonte)));
+  }
+  const fs = ((OMNI.fontes && OMNI.fontes.fontes) || []).filter((f) => f.categoria === "eventos");
+  if (fs.length) raiz.append(secao("Fontes de eventos", h("div", { class: "lista" }, fs.map((f) => h("div", {}, h("span", {}, f.nome, h("small", { style: "display:block", text: f.motivo })), chip(f.status_rotulo, FST_COR[f.status] || ""))))));
+  const n = omniArq("noticias.json"), evn = n && !n.__erro ? (n.itens || []).filter((x) => x.tipo === "evento").reverse() : [];
+  raiz.append(secao("Eventos citados em notícias", omniEspera(n, "Nenhuma notícia coletada ainda (o bot Editorial ainda não rodou com feeds verificados).") || (evn.length ? h("div", { class: "lista" }, evn.slice(0, 20).map(itemNoticia)) : h("div", { class: "vazio", text: "Nenhuma notícia classificada como evento." }))));
+  raiz.append(h("div", { class: "acoes" }, botaoExecutar("eventos", "Captar eventos agora"), h("a", { class: "btn peq", href: "#/eventos" }, "Fontes e eventos captados")));
+  return raiz;
+}
+
+function itemNoticia(x) {
+  return h("div", { style: "display:block" }, h("div", { class: "linha-chips", style: "margin:0 0 4px" }, chip(TIPO_NOT[x.tipo] || bonito(x.tipo || "outro"), "ouro"), chip(x.veiculo || "")),
+    linkExt(x.link, x.titulo), h("small", { style: "display:block", text: `${dh(x.data)}${x.lugares && x.lugares.length ? " · " + x.lugares.map((l) => l.nome).join(", ") : ""} · classificado por ${x.classificado_por || "—"} (${Math.round((x.confianca || 0) * 100)}%)` }));
+}
+function omniEditorial() {
+  const raiz = h("div", {}), ed = omniArq("editorial.json"), n = omniArq("noticias.json");
+  const fs = ((OMNI.fontes && OMNI.fontes.fontes) || []).filter((f) => ["editorial", "noticias"].includes(f.categoria));
+  if (fs.length) raiz.append(secao("Fontes editoriais", h("div", { class: "lista" }, fs.map((f) => h("div", {}, h("span", {}, f.nome, h("small", { style: "display:block", text: `${f.motivo}${f.feeds != null ? ` · ${f.feeds} feeds no registro` : ""}` })), chip(f.status_rotulo, FST_COR[f.status] || ""))))));
+  const esp = omniEspera(ed, "O bot Editorial ainda não gerou resultados. Ele só lê feeds que passaram na sondagem (robots.txt e formato válidos).");
+  if (esp) raiz.append(secao("Menções a estabelecimentos", esp));
+  else {
+    const c = ed.resumo || {}, ind = Object.entries(ed.indicadores || {}).map(([ref, o]) => ({ ref, ...o })).sort((a, b) => b.diversidade - a.diversidade || b.mencoes - a.mencoes);
+    raiz.append(h("div", { class: "kpis g4" }, kpi("Feeds editoriais ok", (c.editorial || {}).feeds_ok || 0, `${num((c.editorial || {}).feeds_falha || 0)} com falha`), kpi("Feeds de notícias ok", (c.noticias || {}).feeds_ok || 0, `${num((c.noticias || {}).feeds_falha || 0)} com falha`), kpi("Lugares citados", ind.length), kpi("Menções novas (última)", (c.editorial || {}).novos || 0)));
+    raiz.append(secao("Mais citados pela imprensa", ind.length ? h("div", { class: "lista" }, ind.slice(0, OMNI_VER.mencoes).map((o) => h("div", { style: "display:block" }, h("b", { text: o.nome || o.ref }),
+      h("div", { class: "minis" }, h("span", {}, "Menções ", h("b", { text: num(o.mencoes) })), h("span", {}, "Veículos ", h("b", { text: num(o.diversidade) })), h("span", {}, "Recentes ", h("b", { text: num(o.recentes) })), o.premiacoes ? h("span", {}, "Prêmios ", h("b", { text: num(o.premiacoes) })) : null, h("span", {}, "Última ", h("b", { text: dh(o.ultima) }))),
+      h("div", { style: "margin-top:6px;font-size:.82rem" }, (o.links || []).map((l) => h("div", {}, linkExt(l.url, `${l.veiculo}: ${l.titulo}`))))))) : h("div", { class: "vazio", text: "Nenhum estabelecimento citado ainda." }), maisBtn("mencoes", ind.length),
+      h("p", { class: "dica", text: "São contagens com link para a matéria original, não nota nem ranking. O Turiz guarda só um trecho curto ao redor da menção; o artigo nunca é copiado." })));
+  }
+  const esp2 = omniEspera(n, "Nenhuma notícia coletada ainda.");
+  if (esp2) raiz.append(secao("Notícias", esp2));
+  else {
+    const itens = (n.itens || []).slice().reverse(), cont = {}; itens.forEach((x) => { cont[x.tipo] = (cont[x.tipo] || 0) + 1; });
+    raiz.append(secao("Notícias", h("div", { class: "filtros" }, [[null, `Todas (${itens.length})`], ...Object.entries(cont).map(([t, q]) => [t, `${TIPO_NOT[t] || t} (${q})`])].map(([t, txt]) => h("button", { "aria-pressed": String(OMNI_VER.tipoNoticia === t), onclick: () => { OMNI_VER.tipoNoticia = t; desenhar(); } }, txt))),
+      (() => { const f = itens.filter((x) => !OMNI_VER.tipoNoticia || x.tipo === OMNI_VER.tipoNoticia); return f.length ? h("div", {}, h("div", { class: "lista" }, f.slice(0, OMNI_VER.noticias).map(itemNoticia)), maisBtn("noticias", f.length, 20)) : h("div", { class: "vazio", text: "Nenhuma notícia neste filtro." }); })()));
+  }
+  raiz.append(h("div", { class: "acoes" }, botaoExecutar("editorial", "Ler feeds agora")));
+  return raiz;
+}
+
+function omniSocial() {
+  const raiz = h("div", {}), s = omniArq("social.json");
+  const fs = ((OMNI.fontes && OMNI.fontes.fontes) || []).filter((f) => f.categoria === "social");
+  if (fs.length) raiz.append(secao("Fontes sociais (só APIs oficiais e links publicados)", h("div", { class: "lista" }, fs.map((f) => h("div", {}, h("span", {}, f.nome, h("small", { style: "display:block", text: f.motivo })), chip(f.status_rotulo, FST_COR[f.status] || ""))))));
+  const esp = omniEspera(s, "O bot Social ainda não rodou.");
+  if (esp) return raiz.append(esp), raiz;
+  const r = s.resumo || {};
+  raiz.append(h("div", { class: "kpis g4" }, kpi("Perfis ligados a lugares", r.referencias), kpi("Instagram", (r.por_rede || {}).instagram || 0), kpi("Facebook", (r.por_rede || {}).facebook || 0), kpi("Vídeos no YouTube", r.videos), kpi("Perfis lidos pela API do Instagram", r.instagram_perfis)));
+  const refs = s.referencias || [];
+  raiz.append(secao("Perfis publicados pelos próprios lugares", refs.length ? h("div", { class: "lista" }, refs.slice(0, OMNI_VER.social).map((x) => h("div", {}, h("span", {}, linkExt(x.url, `@${x.usuario}`), h("small", { style: "display:block", text: `${bonito(x.rede)} · ${x.ref} · origem: ${bonito(x.origem || "")}` })), chip(x.status === "verificado" ? "Verificado" : "Provável", x.status === "verificado" ? "ok" : "")))) : h("div", { class: "vazio", text: "Nenhum perfil ligado ainda." }), maisBtn("social", refs.length, 20)));
+  const v = s.videos || [];
+  if (v.length) raiz.append(secao("Vídeos recentes (YouTube Data API)", h("div", { class: "lista" }, v.slice(0, 15).map((x) => h("div", { style: "display:block" }, linkExt(x.link, x.titulo), h("small", { style: "display:block", text: `${x.canal || ""} · ${dh(x.data)}${x.lugares && x.lugares.length ? " · cita " + x.lugares.map((l) => l.nome).join(", ") : ""}` }))))));
+  raiz.append(h("div", { class: "acoes" }, botaoExecutar("social", "Atualizar social agora")));
+  raiz.append(h("p", { class: "dica", text: `Gerado em ${dh(s.gerado_em)}. Sem raspagem: só links que o próprio lugar publicou (site, OpenStreetMap) e APIs oficiais quando houver chave e autorização.` }));
+  return raiz;
+}
+
+function omniQualidade() {
+  const r = OMNI.resumo, raiz = h("div", {});
+  if (!r) return raiz.append(h("div", { class: "aviso-caixa", text: "O OMNIDATA ainda não rodou." })) || raiz;
+  const q = r.qualidade || {}, p = r.proveniencia || {};
+  raiz.append(h("div", { class: "kpis g4" }, kpi("Score médio", virgula(q.media), "de 100"), kpi("Avaliados", q.avaliados), kpi("Observações rastreadas", p.observacoes, "cada campo com fonte, data e confiança"), kpi("Conflitos entre fontes", p.conflitos_para_revisao), kpi("Corrigidos por você", p.confirmados_manualmente)));
+  raiz.append(secao("Faixas de qualidade", barrasObj(q.distribuicao, { excelente: "Excelente (80–100)", boa: "Boa (60–79)", regular: "Regular (40–59)", fraca: "Fraca (0–39)" })));
+  raiz.append(secao("Média por dimensão (0–100)", barrasObj(q.media_por_dimensao, DIM_ROT, 100, virgula)));
+  raiz.append(secao("Campos que mais faltam", barrasObj(q.campos_faltando, CAMPO_ROT)));
+  const en = r.enriquecimento;
+  if (en) raiz.append(secao("Sites oficiais verificados", h("div", { class: "kpis g4" }, kpi("Sites conhecidos", en.sites_conhecidos), kpi("Verificados", en.verificados), kpi("Confirmados como oficiais", en.oficiais), kpi("Agregadores (não oficiais)", en.agregadores))));
+  const pv = omniArq("proveniencia.json.gz");
+  const esp = omniEspera(pv, "A proveniência ainda não foi gerada.");
+  if (esp) raiz.append(secao("Fontes discordando", esp));
+  else {
+    const cf = (pv.conflitos || []).filter((c) => c.precisa_revisao);
+    raiz.append(secao("Fontes discordando", cf.length ? h("div", { class: "lista" }, cf.slice(0, OMNI_VER.conflitos).map((c) => {
+      const nome = (((pv.entidades || {})[c.ref] || {}).nome || {}).valor || c.ref;
+      return h("div", { style: "display:block" }, h("b", { text: `${nome} · ${CAMPO_ROT[c.campo] || c.campo}` }), h("small", { style: "display:block", text: c.motivo }),
+        h("div", { style: "margin-top:6px" }, (c.valores || []).map((v) => h("div", { style: "display:flex;justify-content:space-between;gap:10px;align-items:center;padding:4px 0" },
+          h("span", {}, String(Array.isArray(v.valor) ? v.valor.join(", ") : v.valor), h("small", { style: "display:block", text: `${v.fonte} · confiança ${Math.round((v.confianca || 0) * 100)}%${v.valor === c.escolhido ? " · em uso" : ""}` })),
+          v.valor === c.escolhido || Array.isArray(v.valor) ? null : h("button", { class: "btn peq", onclick: () => comando({ acao: "decisao_revisao", tipo: "corrigir_campo", ref: c.ref, campo: c.campo, valor: String(v.valor) }, { confirmar: `Usar "${v.valor}" como ${CAMPO_ROT[c.campo] || c.campo} de ${nome}?` }) }, "Usar este")))),
+        c.campo !== "coordenada" ? h("div", { class: "acoes", style: "margin-top:4px" }, h("button", { class: "btn peq", onclick: () => { const val = window.prompt(`Valor correto de ${CAMPO_ROT[c.campo] || c.campo} para ${nome}:`, c.escolhido || ""); if (val && val.trim()) comando({ acao: "decisao_revisao", tipo: "corrigir_campo", ref: c.ref, campo: c.campo, valor: val.trim() }); } }, "Corrigir à mão")) : null);
+    })) : h("div", { class: "vazio", text: "Nenhum conflito entre fontes." }), maisBtn("conflitos", cf.length),
+    h("p", { class: "dica", text: "Um valor confirmado nunca é trocado em silêncio por outro de menor confiança: quando as fontes discordam, o caso aparece aqui. A correção vale na próxima execução e fica no histórico." })));
+  }
+  return raiz;
+}
+
+function omniCobertura() {
+  const raiz = h("div", {});
+  if (!COB.carregado) { carregarCobertura(); return raiz.append(h("div", { class: COB.erro ? "aviso-caixa" : "vazio", text: COB.erro ? (COB.erro === "nao-gerado" ? "A análise de cobertura ainda não foi gerada." : "Não consegui carregar: " + COB.erro) : "Carregando…" })) || raiz; }
+  const r = COB.resumo, ms = (COB.metricas && COB.metricas.metricas) || [];
+  const cadastrados = ms.reduce((s, m) => s + (m.total_places || 0), 0), estimados = ms.reduce((s, m) => s + (m.expected_places || 0), 0);
+  raiz.append(h("div", { class: "kpis g4" }, kpi("Lugares cadastrados", r.lugares_total, "contagem real da base"), kpi("Estimativa de lugares", estimados, `meta de ${virgula(r.meta_densidade_por_km2)}/km² — é estimativa, não contagem`), kpi("Distritos mapeados", r.distritos_mapeados), kpi("Distritos já pesquisados", r.distritos_pesquisados), kpi("Score médio de cobertura", virgula(r.score_medio), "de 100"), kpi("Com distrito por coordenada", r.lugares_com_distrito)));
+  raiz.append(secao("Lugares cadastrados por zona", barrasObj(Object.fromEntries(Object.entries(r.por_zona || {}).map(([z, v]) => [z, v.lugares])))));
+  const piores = ms.slice().sort((a, b) => (a.coverage_score || 0) - (b.coverage_score || 0)).slice(0, 8);
+  raiz.append(secao("Distritos com menor cobertura", h("div", { class: "lista" }, piores.map((m) => { const b = bCob(m.neighborhood_id || m.id) || {};
+    return h("a", { href: "#/cobertura/" + (m.neighborhood_id || m.id) }, h("span", {}, h("b", { text: b.name || m.id }), h("small", { style: "display:block", text: `${num(m.total_places)} cadastrados · estimativa ${num(m.expected_places)}` })), h("b", { text: num(m.coverage_score) })); }))));
+  raiz.append(h("div", { class: "acoes" }, botaoExecutar("geo_scanner", "Buscar lugares no mapa"), h("a", { class: "btn peq", href: "#/cobertura" }, "Mapa e todos os distritos")));
+  raiz.append(h("p", { class: "dica", text: `${num(cadastrados)} lugares contados nos distritos. A estimativa usa a meta de densidade por km² e serve só para apontar lacunas; ela nunca entra como dado.` }));
+  return raiz;
+}
+
+function omniInsights() {
+  const d = OMNI.insights, raiz = h("div", {});
+  if (!d) return raiz.append(h("div", { class: "aviso-caixa", text: "Ainda não há insights. Eles aparecem depois de uma execução do OMNIDATA." })) || raiz;
+  const ordem = { alta: 0, media: 1, baixa: 2 };
+  const lista = (d.insights || []).slice().sort((a, b) => (ordem[a.prioridade] ?? 3) - (ordem[b.prioridade] ?? 3));
+  if (!lista.length) return raiz.append(h("div", { class: "vazio", text: "Nenhum insight com evidência suficiente nesta execução." })) || raiz;
+  raiz.append(h("div", {}, lista.map((i) => h("details", { class: "item", open: true },
+    h("summary", {}, h("div", { class: "topo-i" }, h("span", { class: "nome", text: i.titulo }), chip(i.prioridade === "alta" ? "Prioridade alta" : i.prioridade === "media" ? "Média" : "Baixa", i.prioridade === "alta" ? "ouro" : "")), h("div", { class: "contagem" }, h("span", { text: bonito(i.tipo || "") }), h("span", { text: dh(i.gerado_em) }))),
+    h("div", { class: "miolo" }, h("p", { class: "nota", style: "color:var(--ink)", text: i.texto }), /estimativa/i.test(i.titulo || "") ? h("p", { class: "nota", text: "Contém estimativa (não é contagem)." }) : null,
+      (i.evidencias || []).length ? h("div", { class: "lista" }, i.evidencias.map((ev) => h("div", {}, h("span", {}, ev.rotulo, ev.arquivo ? h("small", { style: "display:block", text: "fonte: " + ev.arquivo }) : null), ev.url ? linkExt(ev.url, String(ev.valor)) : h("b", { text: String(ev.valor) })))) : null)))));
+  raiz.append(h("p", { class: "dica", text: `Gerado em ${dh(d.gerado_em)}. Cada insight traz a evidência (arquivo ou link) de onde saiu o número.` }));
+  return raiz;
+}
+
+function omniHistorico() {
+  const raiz = h("div", {}), mu = omniArq("mudancas.json.gz"), eh = omniArq("entidades_historico.json.gz"), en = omniArq("enriquecimento.json");
+  const dec = decisoesLista().slice().reverse();
+  raiz.append(secao("Decisões do revisor", dec.length ? h("div", { class: "lista" }, dec.slice(0, 30).map((d) => h("div", {}, h("span", {}, bonito(d.acao), h("small", { style: "display:block", text: d.ref ? `${d.ref} · ${CAMPO_ROT[d.campo] || d.campo}: ${d.valor}` : `${d.a} + ${d.b}` })), h("small", { text: dh(d.quando) })))) : h("div", { class: "vazio", text: "Nenhuma decisão enviada pelo painel ainda." })));
+  const esp = omniEspera(mu, "Ainda sem histórico de mudanças.");
+  if (esp) raiz.append(secao("Mudanças nos lugares", esp));
+  else {
+    const u = mu.ultima || {}, evs = (mu.eventos || []).slice().reverse();
+    raiz.append(secao("Mudanças nos lugares", u.linha_de_base ? h("p", { class: "dica", text: `A primeira execução (${dh(u.quando)}) gravou a linha de base de ${num(u.registros)} registros; mudanças aparecem a partir da próxima.` }) :
+      h("div", { class: "kpis g4" }, kpi("Novos", u.novos), kpi("Alterados", u.alterados), kpi("Não encontrados", u.nao_encontrados, "não some: fica marcado")),
+      evs.length ? h("div", { class: "lista" }, evs.slice(0, OMNI_VER.hist).map((x) => h("div", {}, h("span", {}, `${x.nome || x.ref}: ${bonito(x.tipo || "")}`, h("small", { style: "display:block", text: x.campos ? Object.entries(x.campos).map(([k, v]) => `${CAMPO_ROT[k] || k}: ${v.antes ?? "—"} → ${v.depois ?? "—"}`).join(" · ") : x.ref })), h("small", { text: dh(x.quando) })))) : null, evs.length ? maisBtn("hist", evs.length, 30) : null));
+  }
+  const esp2 = omniEspera(eh, "Ainda sem histórico de fusões.");
+  raiz.append(secao("Histórico de fusões", esp2 || h("div", { class: "lista" }, eh.slice().reverse().slice(0, 30).map((x) => h("div", {}, h("span", {}, `${x.de ? bonito(x.de) + " → " : ""}${bonito(x.para || "")}`, h("small", { style: "display:block", text: `${x.par} · ${NIVEL_ENT[x.nivel] || x.nivel} ${Math.round((x.score || 0) * 100)}% · ${x.origem}` })), h("small", { text: dh(x.quando) }))))));
+  if (en && !en.__erro && (en.mudancas || []).length) raiz.append(secao("Mudanças em sites oficiais", h("div", { class: "lista" }, en.mudancas.slice().reverse().slice(0, 20).map((m) => h("div", {}, h("span", {}, m.nome, h("small", { style: "display:block", text: Object.keys(m.campos || {}).map((k) => CAMPO_ROT[k] || k).join(", ") })), h("small", { text: dh(m.quando) }))))));
+  return raiz;
+}
+
+function omniLogs() {
+  const raiz = h("div", {}), t = omniArq("log.jsonl");
+  const esp = omniEspera(t, "Ainda sem log do OMNIDATA.");
+  if (esp) return raiz.append(esp), raiz;
+  const linhas = String(t).split("\n").filter(Boolean).map((l) => { try { return JSON.parse(l); } catch { return null; } }).filter(Boolean).reverse();
+  raiz.append(h("div", { class: "lista" }, linhas.slice(0, OMNI_VER.logs).map((l) => { const extra = Object.entries(l).filter(([k]) => !["quando", "nivel", "modulo", "evento"].includes(k)).map(([k, v]) => `${k}=${typeof v === "object" ? JSON.stringify(v) : v}`).join(" · ");
+    return h("div", { style: "display:block" }, h("div", { class: "linha-chips", style: "margin:0 0 4px" }, chip(l.modulo || "omnidata"), l.nivel !== "info" ? chip(l.nivel, l.nivel === "erro" ? "err" : "warn") : null), h("span", { text: l.evento }), h("small", { style: "display:block", text: `${dh(l.quando)}${extra ? " · " + extra : ""}` })); })), maisBtn("logs", linhas.length, 80));
+  raiz.append(h("p", { class: "dica", text: "Registro estruturado das execuções (sem chaves nem dado pessoal). O log completo de cada execução também fica no GitHub Actions." }));
+  return raiz;
+}
+
+function omniConfig() {
+  const r = OMNI.resumo, raiz = h("div", {}), c = r && r.config;
+  if (!c) return raiz.append(h("div", { class: "aviso-caixa", text: "A configuração aparece depois da próxima execução do OMNIDATA." })) || raiz;
+  const linhas = (o, rot = {}, suf = "") => h("div", { class: "lista" }, Object.entries(o || {}).filter(([, v]) => typeof v !== "object" || v === null).map(([k, v]) => h("div", {}, h("span", { text: rot[k] || bonito(k) }), h("b", { text: `${typeof v === "number" ? virgula(v) : String(v)}${suf}` }))));
+  raiz.append(secao("Pesos do score de qualidade (somam 100)", linhas((c.qualidade || {}).pesos, DIM_ROT)));
+  raiz.append(secao("Limiares da resolução de entidades", linhas(c.entidades, { confirmada: "Confirmada (une se a deduplicação também confirmou)", provavel: "Provável (vai para revisão)", incerta: "Incerta (vai para revisão)", max_distancia_m: "Distância máxima (m)" })));
+  raiz.append(secao("Inteligência artificial", h("div", { class: "lista" }, h("div", {}, h("span", { text: "Provedor em uso" }), h("b", { text: r.ia_provedor || "regras" })), h("div", {}, h("span", { text: "Modelo Claude" }), h("b", { text: (c.ia || {}).modelo_claude || "—" })), h("div", {}, h("span", { text: "Teto de chamadas pagas por execução" }), h("b", { text: num((c.ia || {}).max_chamadas_por_execucao) }))),
+    h("p", { class: "dica", text: "Sem chave configurada, a classificação usa regras locais (sem custo). Todo conteúdo externo vai para a IA delimitado como dado, nunca como instrução, e a resposta é validada por esquema." })));
+  raiz.append(secao("Editorial", linhas(c.editorial)), secao("Sites oficiais", linhas(c.enriquecimento)), secao("Social", linhas(c.social)));
+  raiz.append(secao("Monitoramento (horas esperadas entre execuções)", linhas((c.monitoramento || {}).intervalo_horas, Object.fromEntries(REG.bots.map((b) => [b.id, b.nome])), " h")));
+  raiz.append(h("p", { class: "dica", text: "Ligar e desligar fontes: Central de fontes. Horários dos bots: Central de bots. Pesos e limites: arquivo omnidata/config.yml (mudança registrada no Git)." }));
+  return raiz;
+}
+
+function telaOmni(sub) {
+  const raiz = h("div", {});
+  if (!OMNI.carregado) { carregarOmni(); return raiz.append(h("div", { class: OMNI.erro ? "aviso-caixa" : "vazio", text: OMNI.erro ? "Não consegui carregar: " + OMNI.erro : "Carregando o OMNIDATA…" })) || raiz; }
+  const telas = { visao: omniVisao, fontes: omniFontes, bots: omniBots, restaurantes: omniRestaurantes, eventos: omniEventos, editorial: omniEditorial, social: omniSocial, qualidade: omniQualidade, cobertura: omniCobertura, insights: omniInsights, historico: omniHistorico, logs: omniLogs, config: omniConfig };
+  const k = telas[sub] ? sub : "visao", nome = (SUB_OMNI.find(([x]) => x === k) || [])[1];
+  if (k !== "visao") raiz.append(h("h2", { style: "font-size:1.05rem;font-weight:650;margin:0 0 12px", text: nome }));
+  raiz.append(telas[k]());
+  return raiz;
+}
+function cartaoOmniInicio() {
+  const r = OMNI.resumo;
+  if (!OMNI.carregado) carregarOmni();
+  return secao("TURIZ OMNIDATA", h("a", { href: "#/omnidata/visao", class: "lista", style: "display:block;text-decoration:none;color:var(--ink)" },
+    r ? h("div", { class: "kpis g4" }, kpi("Estabelecimentos únicos", r.estabelecimentos), kpi("Qualidade média", virgula((r.qualidade || {}).media), "de 100"), kpi("Para revisar", ((r.entidades || {}).pendentes_revisao || 0) + ((r.proveniencia || {}).conflitos_para_revisao || 0)), kpi("Alertas", r.alertas_ativos))
+      : h("div", { class: "vazio", text: OMNI.carregado ? "Ainda não rodou." : "Carregando…" })),
+    h("div", { class: "acoes" }, h("a", { class: "btn peq", href: "#/omnidata/visao" }, "Abrir a central de inteligência", icone("next"))));
+}
+
 /* ---------- Sistema ---------- */
 function telaMais() {
   const g = global(), item = (href, t, sub) => h("a", { href }, h("span", {}, t, sub ? h("small", { text: sub }) : null), icone("next"));
   const acao = (t, sub, fn) => h("button", { onclick: fn }, h("span", {}, t, h("small", { text: sub })), icone("next"));
   return h("div", { class: "menu-mais" },
     h("div", { class: "grupo", text: "Operação" }), item("#/fila", "Fila de tarefas", "Tarefas em espera, em andamento e dead-letter"), item("#/agenda-bots", "Agendamento dos bots", "Horários e dependências de cada bot"), item("#/historico", "Histórico", "Execuções recentes de todos os bots"), item("#/logs", "Logs", "Registro detalhado por bot"),
-    h("div", { class: "grupo", text: "Sistema" }), item("#/arquitetura", "Arquitetura", `${CAT.bots.length} bots em ${Object.keys(CAT.camadas).length} camadas e ${CAT.motores.length} motores`), item("#/atualizacao", "Atualização do app", ATU.lista[0] ? `Versão ${ATU.lista[0].versao} · ${dh(ATU.lista[0].quando)}` : "O que já foi enviado ao app Turiz"), item("#/fontes", "Fontes", "Sites de eventos e fontes de dados"), item("#/custos", "Custos e consumo", "Tempo de execução e limites medidos"), item("#/dados", "Banco de dados", "Arquivos de dados do sistema"),
+    h("div", { class: "grupo", text: "Sistema" }), item("#/arquitetura", "Arquitetura", `${CAT.bots.length} bots em ${Object.keys(CAT.camadas).length} camadas e ${CAT.motores.length} motores`), item("#/atualizacao", "Atualização do app", ATU.lista[0] ? `Versão ${ATU.lista[0].versao} · ${dh(ATU.lista[0].quando)}` : "O que já foi enviado ao app Turiz"), item("#/omnidata/visao", "TURIZ OMNIDATA", "Fontes, duplicados, qualidade, imprensa e insights"), item("#/omnidata/fontes", "Central de fontes", "Status, histórico e ligar/desligar cada fonte"), item("#/fontes", "Fontes", "Sites de eventos e fontes de dados"), item("#/custos", "Custos e consumo", "Tempo de execução e limites medidos"), item("#/dados", "Banco de dados", "Arquivos de dados do sistema"),
     h("div", { class: "grupo", text: "Controles" }),
     g.pausado ? acao("Retomar automações", "A pausa geral está ligada", () => comando({ acao: "retomar_tudo" })) : acao("Pausar tudo", "Nenhum bot novo inicia até retomar", () => comando({ acao: "pausar_tudo" }, { confirmar: "Pausar TODOS os bots? Os que estão rodando terminam; nenhum novo inicia." })),
     acao("Executar todos os bots", "Em sequência; leva horas", () => comando({ acao: "executar_todos" }, { confirmar: "Executar todos os bots ativos, em sequência? Isso leva horas." })),
@@ -966,8 +1325,9 @@ const PAGINAS = {
   agenda: ["Calendário", "Eventos, feriados e movimento esperado"], base: ["Base", "O que o Turiz já sabe sobre os lugares"], cobertura: ["Base", "O que o Turiz já sabe sobre os lugares"], descobertas: ["Base", "O que o Turiz já sabe sobre os lugares"], revisao: ["Base", "O que o Turiz já sabe sobre os lugares"],
   mais: ["Sistema", "Operação, controles e preferências"], fila: ["Fila de tarefas", "Tarefas em espera, em andamento e dead-letter"], "agenda-bots": ["Agendamento dos bots", "Horários em Brasília e dependências"], historico: ["Histórico", "Execuções recentes"], logs: ["Logs", "Registro detalhado por bot"],
   fontes: ["Fontes", "Sites de eventos e fontes de dados"], custos: ["Custos e consumo", "O que foi medido de verdade"], dados: ["Banco de dados", "Arquivos de dados do sistema"], eventos: ["Eventos", "Fontes e eventos captados"], ajustes: ["Configurações", "Conexão e regras gerais"],
-  atualizacao: ["Atualização do app", "O que já foi enviado ao app Turiz"], arquitetura: ["Arquitetura", "Descobrir. Validar. Recomendar."] };
-const ABA = { geral: "geral", bots: "bots", chat: "bots", bot: "bots", logs: "bots", agenda: "agenda", base: "base", cobertura: "base", descobertas: "base", revisao: "base" };
+  atualizacao: ["Atualização do app", "O que já foi enviado ao app Turiz"], arquitetura: ["Arquitetura", "Descobrir. Validar. Recomendar."],
+  omnidata: ["TURIZ OMNIDATA", "Inteligência de dados: fontes, qualidade, duplicados, imprensa e insights"] };
+const ABA = { geral: "geral", bots: "bots", chat: "bots", bot: "bots", logs: "bots", agenda: "agenda", base: "base", cobertura: "base", descobertas: "base", revisao: "base", omnidata: "base" };
 const SEM_CABECALHO = (r) => (r.tela === "chat" && r.id) || r.tela === "bot" || (r.tela === "cobertura" && r.id) || r.tela === "em-breve";
 function desenhar() {
   const r = rota();
@@ -975,14 +1335,17 @@ function desenhar() {
   const caixa = document.getElementById("log-caixa"), colado = caixa && caixa.scrollTop + caixa.clientHeight >= caixa.scrollHeight - 8, y = window.scrollY;
   ChatEstado.colado = window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 140;
   const telas = { base: telaBase, chat: telaBots, "agenda-bots": telaAgendaBots, arquitetura: telaArquitetura, atualizacao: telaAtualizacao, descobertas: telaDescobertas, cobertura: telaCobertura, revisao: telaRevisao, geral: telaGeral, bots: telaBots, agenda: telaAgenda, fila: telaFila, mais: telaMais, dados: telaDados, eventos: telaEventos, historico: telaHistorico, fontes: telaFontes, custos: telaCustos, ajustes: telaAjustes };
-  const tela = r.tela === "bot" ? detalheBot(r.id) : r.tela === "logs" ? telaLogs(r.id) : r.tela === "em-breve" ? telaEmBreve(r.id) : r.tela === "cobertura" && r.id ? detalheCobertura(r.id) : r.tela === "chat" && r.id ? telaChatBot(r.id) : (telas[r.tela] || telaGeral)();
+  const tela = r.tela === "bot" ? detalheBot(r.id) : r.tela === "logs" ? telaLogs(r.id) : r.tela === "em-breve" ? telaEmBreve(r.id) : r.tela === "cobertura" && r.id ? detalheCobertura(r.id) : r.tela === "chat" && r.id ? telaChatBot(r.id) : r.tela === "omnidata" ? telaOmni(r.id) : (telas[r.tela] || telaGeral)();
   const topo = [];
   if (!SEM_CABECALHO(r)) {
     const [t, sub] = PAGINAS[r.tela] || ["", ""];
     if (t) topo.push(h("div", { class: "pg" }, h("h1", { text: t }), sub ? h("p", { text: sub }) : null));
     if (["base", "cobertura", "descobertas", "revisao"].includes(r.tela)) topo.push(subnavBase(r.tela));
+    if (r.tela === "omnidata") topo.push(subnavOmni(r.id || "visao"));
   }
   $main.replaceChildren(...topo, tela);
+  const sn = $main.querySelector(".subnav"), at = sn && sn.querySelector('a[aria-current="page"]');
+  if (at) sn.scrollLeft = Math.max(0, at.offsetLeft - sn.offsetLeft - (sn.clientWidth - at.clientWidth) / 2);
   const nova = document.getElementById("log-caixa"); if (nova && colado !== false) nova.scrollTop = nova.scrollHeight;
   const fim = document.getElementById("chat-fim");
   if (fim) { if (ChatEstado.id !== r.id || ChatEstado.colado) fim.scrollIntoView({ block: "end" }); else window.scrollTo(0, y); ChatEstado.id = r.id; }

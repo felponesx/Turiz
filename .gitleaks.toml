@@ -4,9 +4,13 @@ useDefault = true
 
 [allowlist]
 description = "Valores públicos conhecidos"
+regexTarget = "line"
 regexes = [
   # Token do compartilhamento público de dados abertos da Receita Federal (publicado pelo próprio órgão para download anônimo).
   '''YggdBLfdninEJX9''',
+  # URL pública de foto hospedada no Firebase Storage pelo SITE DO PRÓPRIO estabelecimento: o "token" é o de download público
+  # que o dono publicou na página dele (não é credencial do Turiz). Só vale para linhas com essa URL de imagem.
+  '''https://firebasestorage\.googleapis\.com/v0/b/[A-Za-z0-9._-]+/o/[^"\s]+alt=media&token=[0-9a-f-]{36}''',
 ]
 paths = [
   '''tests/.*''',          # chaves falsas de teste

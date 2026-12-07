@@ -28,6 +28,43 @@ def bbox_distrito(d, folga=0.0005):
     return (y0 - folga, x0 - folga, y1 + folga, x1 + folga)       # sul, oeste, norte, leste
 
 
+def quadriculas(bbox, passo=0.02):
+    """Divide a caixa (sul, oeste, norte, leste) em quadrículas de no máximo `passo` graus (~2,2 km): consultas menores não estouram
+    o tempo do Overpass público. Distrito pequeno = uma quadrícula só."""
+    s, w, n, e = bbox
+    ny, nx = max(1, -(-round((n - s) * 1e6) // round(passo * 1e6))), max(1, -(-round((e - w) * 1e6) // round(passo * 1e6)))
+    dy, dx = (n - s) / ny, (e - w) / nx
+    return [(s + i * dy, w + j * dx, s + (i + 1) * dy, w + (j + 1) * dx) for i in range(ny) for j in range(nx)]
+
+
+def caixa_perto(lat, lon, raio_m):
+    import math
+    dlat = raio_m / 111_320
+    dlon = raio_m / (111_320 * max(0.1, math.cos(math.radians(lat))))
+    return (lat - dlat, lon - dlon, lat + dlat, lon + dlon)
+
+
+def consultar_quadriculado(post, bbox, filtros, passo, dormir=time.sleep, pausa=1.0, timeout=90):
+    """Consulta quadrícula por quadrícula e junta os elementos (sem repetir). Devolve (elementos, quadrículas_ok, falhas)."""
+    elementos, vistos, ok, falhas = [], set(), 0, []
+    qs = quadriculas(bbox, passo)
+    for i, q in enumerate(qs):
+        try:
+            for el in post(consulta(q, filtros, timeout)).get("elements", []):
+                k = (el.get("type"), el.get("id"))
+                if k not in vistos:
+                    vistos.add(k)
+                    elementos.append(el)
+            ok += 1
+        except Exception as exc:  # noqa: BLE001 - uma quadrícula ruim não derruba as outras
+            falhas.append(f"{type(exc).__name__}: {str(exc)[:80]}")
+        if i < len(qs) - 1:
+            dormir(pausa)
+    if qs and not ok:
+        raise RuntimeError(f"todas as {len(qs)} quadrículas falharam ({falhas[0] if falhas else ''})")
+    return elementos, ok, falhas
+
+
 def indice_lugares(lugares):
     celulas = defaultdict(list)
     for l in lugares:
@@ -185,11 +222,12 @@ def executar(dados, cfg, post, agora=None, max_tarefas=None, distrito=None, cate
         termo = " | ".join(filtros[cat])
         busca = {"neighborhood_id": d["codigo"], "category": cat, "scanner": "geo", "source": "osm_overpass", "search_started_at": ini.isoformat(timespec="seconds")}
         try:
-            resp = post(consulta(bbox_distrito(d), filtros[cat]))
-            cont, achados = processar_resposta(resp.get("elements", []), d, cat, existentes, celulas, rede, ini.isoformat(timespec="seconds"), termo)
+            elementos, q_ok, q_falhas = consultar_quadriculado(post, bbox_distrito(d), filtros[cat], gs.get("quadricula_graus", 0.02), dormir, gs.get("pausa_quadricula_s", 2))
+            cont, achados = processar_resposta(elementos, d, cat, existentes, celulas, rede, ini.isoformat(timespec="seconds"), termo)
             fim = ini + timedelta(seconds=max(0, relogio() - inicio))
             execucao.registrar_busca(hist, **busca, search_completed_at=fim.isoformat(timespec="seconds"), results_found=cont["encontrados"], new_places=cont["novos"], duplicates=cont["duplicados"] + cont["existentes"],
-                                     rejected=cont["fora_do_distrito"] + cont["sem_nome"], pending_review=cont["novos"] + cont["possiveis"], status="concluida", metadata={"possiveis_duplicados": cont["possiveis"], "existentes": cont["existentes"], "filtros": filtros[cat]})
+                                     rejected=cont["fora_do_distrito"] + cont["sem_nome"], pending_review=cont["novos"] + cont["possiveis"], status="concluida" if not q_falhas else "parcial", metadata={"possiveis_duplicados": cont["possiveis"], "existentes": cont["existentes"], "filtros": filtros[cat],
+                                     "quadriculas_ok": q_ok, "quadriculas_falhas": len(q_falhas)})
             novos_total += achados
             seguidas = 0
             total["feitas"] += 1
@@ -215,4 +253,56 @@ def executar(dados, cfg, post, agora=None, max_tarefas=None, distrito=None, cate
     execucao.gravar(dados, "coverage_history", {"snapshots": hist.get("snapshots", []), "buscas": hist["buscas"][-2000:]})
     total["descobertas_criadas"] = criados
     total["descobertas_total"] = len(lista)
+    return total
+
+
+def executar_perto(dados, cfg, post, lat, lon, raio_m, categoria=None, agora=None, rep=None, dormir=time.sleep):
+    """Busca por PROXIMIDADE: todas as categorias com filtro (ou uma) num raio em volta de um ponto. Cada achado é atribuído ao
+    distrito oficial que contém o ponto; o que cair fora do município é descartado. Grava só descobertas (nunca lugares.json)."""
+    if not (-24.1 <= lat <= -23.3 and -47.0 <= lon <= -46.3):
+        raise ValueError("ponto fora da região de São Paulo")
+    if not 100 <= raio_m <= 3000:
+        raise ValueError("raio deve estar entre 100 e 3000 metros")
+    agora = agora or datetime.now(timezone.utc)
+    iso = agora.isoformat(timespec="seconds")
+    gs = cfg["geo_scanner"]
+    _DEFS.clear(); _DEFS.update(cfg["categorias"])
+    filtros = gs["filtros"]
+    cats = [categoria] if categoria else list(filtros)
+    if categoria and categoria not in filtros:
+        raise ValueError("categoria sem filtro do OpenStreetMap")
+    g = geo.carregar(f"{dados}/geo/distritos_sp.json.gz")
+    lugares = execucao.ler(dados, "lugares", [])
+    existentes = {l["fonte_id"]: l["id"] for l in lugares if l.get("fonte") == "osm"}
+    celulas = indice_lugares(lugares)
+    marcas = {}
+    for l in lugares:
+        marcas[dedup.nome_chave(l["nome"])] = marcas.get(dedup.nome_chave(l["nome"]), 0) + 1
+    rede = {k for k, v in marcas.items() if v >= dedup.MIN_UNIDADES_FRANQUIA and k}
+    caixa = caixa_perto(lat, lon, raio_m)
+    total = {"categorias": len(cats), "encontrados": 0, "novos": 0, "possiveis": 0, "existentes": 0, "duplicados": 0, "fora": 0, "falhas": 0}
+    novos = []
+    for i, cat in enumerate(cats):
+        if rep:
+            rep.progresso(i, len(cats), atual=f"Perto de ({lat:.4f}, {lon:.4f}) · {cat}")
+        try:
+            elementos, _, _ = consultar_quadriculado(post, caixa, filtros[cat], gs.get("quadricula_graus", 0.02), dormir, gs.get("pausa_quadricula_s", 2))
+        except Exception:  # noqa: BLE001
+            total["falhas"] += 1
+            continue
+        for d in g["distritos"]:
+            x0, y0, x1, y1 = d["bbox"]
+            if x1 < caixa[1] or x0 > caixa[3] or y1 < caixa[0] or y0 > caixa[2]:
+                continue
+            cont, achados = processar_resposta(elementos, d, cat, existentes, celulas, rede, iso, " | ".join(filtros[cat]))
+            for k in ("encontrados", "novos", "possiveis", "existentes", "duplicados"):
+                total[k] += cont[k]
+            for a in achados:
+                a["termo"] = f"perto:{lat:.4f},{lon:.4f},{int(raio_m)}m"
+            novos += achados
+        dormir(gs["pausa_s"])
+    descobertas = execucao.ler(dados, "descobertas", {}) or {"descobertas": []}
+    lista, criados = mesclar(descobertas["descobertas"], novos)
+    execucao.gravar(dados, "descobertas", {"descobertas": lista})
+    total["descobertas_criadas"] = criados
     return total

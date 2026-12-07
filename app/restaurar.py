@@ -40,4 +40,8 @@ def restaurar(pasta="data"):
                 saida["lugares_receita"] = {"novos": len(regs), "atualizados": 0}
             else:
                 saida["lugares_receita"] = upsert(db, Lugar, regs)
+        # OMNIDATA (fontes, proveniência, entidades, editorial, social, qualidade, alertas): tabelas derivadas, recarregadas inteiras
+        if os.path.isdir(os.path.join(pasta, "omnidata")):
+            from omnidata import banco
+            saida["omnidata"] = banco.carregar(db, pasta)
     return saida

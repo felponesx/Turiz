@@ -1,0 +1,274 @@
+# TURIZ OMNIDATA — Source Registry (registro central de fontes).
+# Cada fonte tem id único, categoria, tipo, URL oficial, método de coleta, condições de uso, frequência, credenciais e autorização.
+# O ESTADO (última execução, contagens, erros, histórico) é calculado a partir das execuções reais e gravado em data/omnidata/fontes_estado.json.
+# Uma fonte sem a credencial ou a autorização necessária fica "aguardando"; nunca é mostrada como funcionando.
+# autorizacao: nao_requer | autorizada | aguardando_autorizacao | bloqueada
+fontes:
+  # ---------------- cadastral ----------------
+  - id: receita_cnpj
+    nome: Receita Federal — CNPJ (dados abertos)
+    categoria: cadastral
+    tipo: dados_abertos
+    url: https://arquivos.receitafederal.gov.br/
+    metodo: arquivos mensais oficiais (streaming, sem descompactar em disco)
+    termos: Dados abertos do governo federal. CNPJ, razão social, CPF e sócios nunca são gravados (repositório público, LGPD).
+    frequencia_horas: 744
+    autorizacao: nao_requer
+    bot: receita
+    confiabilidade: 0.9
+  - id: ibge_cnefe
+    nome: IBGE — CNEFE 2022 (endereços e coordenadas)
+    categoria: geografica
+    tipo: dados_abertos
+    url: https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/
+    metodo: arquivo oficial por UF
+    termos: Dados abertos do IBGE.
+    frequencia_horas: 744
+    autorizacao: nao_requer
+    bot: receita
+    confiabilidade: 0.85
+  # ---------------- geográfica ----------------
+  - id: osm_overpass
+    nome: OpenStreetMap (Overpass API)
+    categoria: geografica
+    tipo: api_publica
+    url: https://overpass-api.de/
+    metodo: consultas por região, distrito e quadrícula, com pausa entre consultas
+    termos: ODbL — atribuição "© colaboradores do OpenStreetMap"; uso moderado do servidor público.
+    frequencia_horas: 24
+    autorizacao: nao_requer
+    bot: geo_scanner
+    bots_extras: [osm]
+    confiabilidade: 0.75
+  - id: nominatim
+    nome: Nominatim (geocodificação reversa OSM)
+    categoria: geografica
+    tipo: api_publica
+    url: https://nominatim.openstreetmap.org/
+    metodo: 1 requisição por segundo, só para completar bairro/CEP
+    termos: Política de uso do Nominatim (1 req/s, identificação do cliente).
+    frequencia_horas: 168
+    autorizacao: nao_requer
+    bot: enderecos
+    confiabilidade: 0.7
+  - id: geosampa
+    nome: GeoSampa — distritos oficiais (Prefeitura de São Paulo)
+    categoria: geografica
+    tipo: wfs_oficial
+    url: https://geosampa.prefeitura.sp.gov.br/
+    metodo: WFS público, baixado quando a Prefeitura atualiza
+    termos: Dados abertos da Prefeitura de São Paulo.
+    frequencia_horas: 8760
+    autorizacao: nao_requer
+    bot: cobertura
+    confiabilidade: 0.95
+  # ---------------- sites oficiais ----------------
+  - id: sites_oficiais
+    nome: Sites oficiais dos estabelecimentos
+    categoria: site_oficial
+    tipo: html_jsonld
+    url: ""
+    metodo: JSON-LD/schema.org e metadados da própria página; robots.txt respeitado
+    termos: Só dados factuais publicados pelo próprio estabelecimento; nada atrás de login.
+    frequencia_horas: 24
+    autorizacao: nao_requer
+    bot: enriquecimento
+    bots_extras: [sites, cardapios, imagens, instagram]
+    confiabilidade: 0.9
+  - id: google_places
+    nome: Google Places API
+    categoria: cadastral
+    tipo: api_oficial
+    url: https://developers.google.com/maps/documentation/places
+    metodo: API oficial (busca de lugares)
+    termos: Políticas do Google Maps Platform (armazenamento limitado, atribuição obrigatória); dados não são usados para treinar modelos.
+    frequencia_horas: 168
+    credenciais: [GOOGLE_PLACES_API_KEY]
+    autorizacao: autorizada
+    bot: google
+    confiabilidade: 0.85
+  - id: wikimedia_commons
+    nome: Wikimedia Commons (imagens livres)
+    categoria: imagens
+    tipo: api_publica
+    url: https://commons.wikimedia.org/
+    metodo: API pública, licença e autor guardados
+    termos: Licenças livres (CC); atribuição obrigatória.
+    frequencia_horas: 168
+    autorizacao: nao_requer
+    bot: imagens
+    bots_extras: [fotos_exemplo]
+    confiabilidade: 0.8
+  # ---------------- eventos ----------------
+  - id: eventos_cadastrados
+    nome: Fontes de eventos (fontes_eventos.yml)
+    categoria: eventos
+    tipo: conectores
+    url: ""
+    metodo: Ticketmaster (API), JSON-LD de sites autorizados, feeds; cada fonte com intervalo e saúde próprios
+    termos: Cada fonte tem autorização própria registrada em fontes_eventos.yml; o Turiz não vende ingresso e redireciona para o canal oficial.
+    frequencia_horas: 6
+    autorizacao: autorizada
+    bot: eventos
+    confiabilidade: 0.8
+  - id: ticketmaster
+    nome: Ticketmaster Discovery API
+    categoria: eventos
+    tipo: api_oficial
+    url: https://developer.ticketmaster.com/
+    metodo: API oficial
+    termos: Termos da Ticketmaster Discovery API.
+    frequencia_horas: 6
+    credenciais: [TICKETMASTER_API_KEY]
+    autorizacao: autorizada
+    bot: eventos
+    confiabilidade: 0.85
+  # ---------------- editorial e notícias (feeds RSS públicos; lista verificada pela sondagem) ----------------
+  - id: editorial
+    nome: Guias e críticos gastronômicos (feeds)
+    categoria: editorial
+    tipo: rss
+    url: ""
+    metodo: feeds RSS/Atom públicos; guardamos título, link, data e um trecho curto (nunca o artigo)
+    termos: Uso dos feeds públicos para referência com link ao original; robots.txt respeitado.
+    frequencia_horas: 24
+    autorizacao: nao_requer
+    bot: editorial
+    confiabilidade: 0.6
+    feeds: []            # preenchido por omnidata/feeds_verificados.yml (só feeds que responderam na sondagem)
+  - id: noticias
+    nome: Notícias (feeds)
+    categoria: noticias
+    tipo: rss
+    url: ""
+    metodo: feeds RSS/Atom públicos de portais; classificação por regras (inauguração, fechamento, prêmio...)
+    termos: Título, link, data e trecho curto; nunca o texto completo.
+    frequencia_horas: 12
+    autorizacao: nao_requer
+    bot: editorial
+    confiabilidade: 0.55
+    feeds: []
+  # ---------------- redes sociais (só acesso oficial ou links publicados) ----------------
+  - id: links_publicados
+    nome: Perfis publicados pelo próprio estabelecimento
+    categoria: social
+    tipo: links
+    url: ""
+    metodo: links de redes no site oficial e nas tags do OSM
+    termos: Só o link público divulgado pelo próprio lugar; sem raspagem de rede social.
+    frequencia_horas: 168
+    autorizacao: nao_requer
+    bot: instagram
+    confiabilidade: 0.7
+  - id: instagram_graph
+    nome: Instagram Graph API (Business Discovery)
+    categoria: social
+    tipo: api_oficial
+    url: https://developers.facebook.com/docs/instagram-platform
+    metodo: business_discovery de contas profissionais (seguidores, publicações recentes)
+    termos: Requer app Meta, conta profissional do Turiz e permissões instagram_basic, instagram_manage_insights, pages_read_engagement.
+    frequencia_horas: 168
+    credenciais: [INSTAGRAM_GRAPH_TOKEN, INSTAGRAM_IG_USER_ID]
+    autorizacao: aguardando_autorizacao
+    bot: social
+    confiabilidade: 0.75
+  - id: youtube_data
+    nome: YouTube Data API v3
+    categoria: social
+    tipo: api_oficial
+    url: https://developers.google.com/youtube/v3
+    metodo: search.list (vídeos públicos sobre gastronomia em SP)
+    termos: Termos da YouTube API Services; cota diária gratuita de 10.000 unidades (busca = 100).
+    frequencia_horas: 24
+    credenciais: [YOUTUBE_API_KEY]
+    autorizacao: autorizada
+    bot: social
+    confiabilidade: 0.5
+  - id: facebook_pages
+    implementado: false     # sem aprovação/contrato não há API utilizável; não simulamos esta integração
+    nome: Facebook (Graph API de Páginas)
+    categoria: social
+    tipo: api_oficial
+    url: https://developers.facebook.com/docs/graph-api
+    metodo: busca de páginas exige recurso aprovado pela Meta
+    termos: Page Public Content Access exige revisão do app pela Meta.
+    frequencia_horas: 168
+    credenciais: [FACEBOOK_GRAPH_TOKEN]
+    autorizacao: aguardando_autorizacao
+    bot: social
+    confiabilidade: 0.6
+  - id: tiktok_research
+    implementado: false     # sem aprovação/contrato não há API utilizável; não simulamos esta integração
+    nome: TikTok Research API
+    categoria: social
+    tipo: api_oficial
+    url: https://developers.tiktok.com/products/research-api/
+    metodo: acesso só para pesquisa aprovada pelo TikTok
+    termos: Programa de pesquisa do TikTok; não há acesso comercial aberto.
+    frequencia_horas: 168
+    credenciais: [TIKTOK_CLIENT_KEY, TIKTOK_CLIENT_SECRET]
+    autorizacao: aguardando_autorizacao
+    bot: social
+    confiabilidade: 0.5
+  - id: provedor_social_licenciado
+    implementado: false     # sem aprovação/contrato não há API utilizável; não simulamos esta integração
+    nome: Provedor licenciado de inteligência social
+    categoria: social
+    tipo: api_licenciada
+    url: ""
+    metodo: integração via contrato (a escolher)
+    termos: Exige contrato e custo; nada é contratado sem autorização do dono.
+    frequencia_horas: 24
+    credenciais: [TURIZ_SOCIAL_PROVEDOR_URL, TURIZ_SOCIAL_PROVEDOR_TOKEN]
+    autorizacao: aguardando_autorizacao
+    bot: social
+    confiabilidade: 0.6
+  # ---------------- comunidade ----------------
+  - id: indicacoes_usuarios
+    nome: Indicações dos usuários
+    categoria: comunitaria
+    tipo: api_turiz
+    url: ""
+    metodo: POST /sugestoes na API do Turiz (com antispam), validação e revisão
+    termos: Indicação nunca é publicada sem validação; nada de dado pessoal de quem indica no repositório.
+    frequencia_horas: 24
+    autorizacao: nao_requer
+    requer_hospedagem: true
+    bot: omnidata
+    confiabilidade: 0.4
+  # ---------------- IA ----------------
+  - id: ia_regras
+    nome: Extração por regras (sem IA externa)
+    categoria: ia
+    tipo: local
+    url: ""
+    metodo: JSON-LD, microdados, expressões regulares e dicionários
+    termos: Sem custo, sem envio de dados a terceiros.
+    frequencia_horas: 24
+    autorizacao: nao_requer
+    bot: omnidata
+    confiabilidade: 0.7
+  - id: ia_claude
+    nome: Claude (Anthropic API)
+    categoria: ia
+    tipo: api_oficial
+    url: https://platform.claude.com/
+    metodo: extração estruturada validada por schema
+    termos: Uso pago por token; só é ativado com chave e autorização de custo do dono.
+    frequencia_horas: 24
+    credenciais: [ANTHROPIC_API_KEY]
+    autorizacao: autorizada
+    bot: omnidata
+    confiabilidade: 0.8
+  - id: ia_openai
+    nome: Provedor compatível com OpenAI (OpenAI ou modelo aberto)
+    categoria: ia
+    tipo: api_oficial
+    url: ""
+    metodo: endpoint de chat compatível, validado por schema
+    termos: Uso pago (OpenAI) ou servidor próprio (modelo aberto); ativado só com configuração.
+    frequencia_horas: 24
+    credenciais: [TURIZ_IA_OPENAI_URL, TURIZ_IA_OPENAI_KEY, TURIZ_IA_MODELO_OPENAI]
+    autorizacao: autorizada
+    bot: omnidata
+    confiabilidade: 0.75

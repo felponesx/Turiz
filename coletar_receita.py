@@ -31,6 +31,60 @@ def ultima_pasta(cliente=None) -> str:
     return pastas[-1]
 
 
+def _fids_anteriores(caminho) -> set:
+    if not os.path.exists(caminho):
+        return set()
+    with gzip.open(caminho, "rt", encoding="utf-8") as f:
+        return {r["fonte_id"] for r in json.load(f)}
+
+
+CAMPOS_COMPARADOS = ("nome", "tipo", "culinaria", "endereco", "bairro", "cep", "lat", "lon")
+
+
+def incremental(novos: list, caminho_anterior: str, encerrados: dict, mes: str):
+    """Compara com a coleta anterior. Registros que sumiram da base ATIVA não são apagados: ficam com extra.ativo=False e,
+    se a Receita informa, a situação (suspensa/inapta/baixada) e desde quando. O app não mostra registros inativos."""
+    ant = []
+    if os.path.exists(caminho_anterior):
+        with gzip.open(caminho_anterior, "rt", encoding="utf-8") as f:
+            ant = json.load(f)
+    por_fid = {r["fonte_id"]: r for r in ant}
+    st = {"novos": 0, "atualizados": 0, "inalterados": 0, "ausentes": 0, "encerrados": 0, "reativados": 0}
+    vistos = set()
+    out = []
+    for r in novos:
+        vistos.add(r["fonte_id"])
+        a = por_fid.get(r["fonte_id"])
+        if a is None:
+            st["novos"] += 1
+        elif any(a.get(c) != r.get(c) for c in CAMPOS_COMPARADOS):
+            st["atualizados"] += 1
+        else:
+            st["inalterados"] += 1
+        if a is not None and (a.get("extra") or {}).get("ativo") is False:
+            st["reativados"] += 1
+        out.append(r)
+    itens = {}
+    for fid, a in por_fid.items():
+        if fid in vistos:
+            continue
+        st["ausentes"] += 1
+        a = dict(a, extra=dict(a.get("extra") or {}))
+        a["extra"]["ativo"] = False
+        sit = encerrados.get(fid)
+        a["extra"]["situacao_receita"] = sit["situacao"] if sit else "nao_encontrado_na_base_ativa"
+        if sit:
+            a["extra"]["situacao_desde"] = sit["desde"]
+            st["encerrados"] += 1
+        a["extra"].setdefault("inativo_desde_coleta", mes)
+        itens[fid] = {"situacao": a["extra"]["situacao_receita"], "desde": a["extra"].get("situacao_desde", ""), "coleta": a["extra"]["inativo_desde_coleta"]}
+        out.append(a)
+    por_sit = {}
+    for v in itens.values():
+        por_sit[v["situacao"]] = por_sit.get(v["situacao"], 0) + 1
+    return out, {"mes": mes, "resumo": st | {"por_situacao": por_sit}, "itens": itens}
+
+
 def processar(est_zips, emp_zips, simples_zip, cnefe_zip, incluir_individuais=False):
     """Núcleo sem rede (testável): zips locais -> (registros, estatísticas). O CNPJ não sai desta função."""
     cands = {}
@@ -52,6 +106,8 @@ def main():
     ap.add_argument("--mes", help="pasta da Receita, ex.: 2026-10 (padrão: a mais recente)")
     ap.add_argument("--arquivos", default="0,1,2,3,4,5,6,7,8,9", help="números dos arquivos Estabelecimentos/Empresas (padrão: todos)")
     ap.add_argument("--incluir-individuais", action="store_true", help="NÃO recomendado: inclui MEI e empresário individual")
+    ap.add_argument("--sem-secundario", action="store_true", help="só CNAE principal (comportamento antigo)")
+    ap.add_argument("--sem-extras", action="store_true", help="só os CNAEs 5611 (sem padaria, sorveteria, comida de rua, marmitaria)")
     a = ap.parse_args()
     with bot("receita") as rep:
         _executar(a, rep)
@@ -75,11 +131,14 @@ def _executar(a, rep):
             mb = receita.baixar(url, dest, auth) / 1e6
             print(f"  baixado {nome}: {mb:.0f} MB")
             return dest
-        est = []
+        est, inativos = [], {}
+        cnaes = receita.CNAE_TIPO if getattr(a, "sem_extras", False) else {**receita.CNAE_TIPO, **receita.CNAE_EXTRA}
         for n in nums:  # um por vez, apagando em seguida (disco do runner é limitado)
             rep.progresso(feitos, passos, atual=f"Baixando e filtrando Estabelecimentos{n}", etapa="Estabelecimentos")
             z = pegar(f"{receita.RECEITA}/{mes}/Estabelecimentos{n}.zip", f"est{n}.zip", auth)
-            est.append(receita.filtrar_estabelecimentos(z))
+            at, ina = receita.filtrar_completo(z, cnaes, secundarios=not getattr(a, "sem_secundario", False))
+            est.append(at)
+            inativos.update(ina)
             os.remove(z)
             print(f"  Estabelecimentos{n}: {len(est[-1])} bares/restaurantes ativos em SP com nome fantasia")
             rep.contar(candidatos=len(est[-1]))
@@ -105,14 +164,20 @@ def _executar(a, rep):
         os.remove(z)
         passo("Coordenadas do IBGE concluídas")
         regs, st = receita.montar_registros(cands, exato, centro, a.incluir_individuais)
+    regs, inc = incremental(regs, "data/lugares_receita.json.gz", receita.situacoes_de_encerrados(inativos, _fids_anteriores("data/lugares_receita.json.gz")), mes)
     receita.validar_privacidade(regs)
     with gzip.open("data/lugares_receita.json.gz", "wt", encoding="utf-8") as f:
         json.dump(regs, f, ensure_ascii=False, separators=(",", ":"))
+    from omnidata import arquivos
+    arquivos.gravar("data", "receita_situacao.json.gz", inc, gz=True)
     resumo = (f"# Resumo da coleta Receita + IBGE\n\nGerado em {datetime.now(timezone.utc):%Y-%m-%d %H:%M} (UTC), pasta da Receita **{mes}**.\n\n"
               f"- Estabelecimentos candidatos (bar/restaurante/lanchonete ativos em São Paulo, com nome fantasia): {st['candidatos']}\n"
               f"- {'Incluídos MEI/individuais (modo de teste)' if a.incluir_individuais else SEM_INDIVIDUAIS_AVISO} Excluídos: {st['individuais_excluidos']}\n"
               f"- Sem coordenada (descartados): {st['sem_coordenada']}\n- Descartados pela trava de privacidade (nome/endereço com '@', documento etc.): {st['descartados_privacidade']}\n- Coordenada exata (CEP + número): {st['coord_exata']}\n"
               f"- Coordenada aproximada (centro do CEP): {st['coord_aproximada']}\n- **Registros gravados: {len(regs)}**\n\n"
+              f"- Incremental: {inc['resumo']['novos']} novos, {inc['resumo']['atualizados']} atualizados, {inc['resumo']['inalterados']} inalterados, "
+              f"{inc['resumo']['ausentes']} ausentes da base ativa (mantidos e marcados, nunca apagados); encerrados na Receita: {inc['resumo']['encerrados']}\n"
+              f"- Vindos de CNAE secundário: {sum(1 for r in regs if (r.get('extra') or {}).get('cnae_origem') == 'secundario')}\n\n"
               "Não são gravados: CNPJ, razão social, telefone, e-mail, sócios. A trava de privacidade passou.\n")
     open("data/receita_resumo.md", "w", encoding="utf-8").write(resumo)
     print(resumo)

@@ -1,5 +1,5 @@
 from datetime import datetime, timezone
-from sqlalchemy import Boolean, String, Float, DateTime, Text, UniqueConstraint, JSON
+from sqlalchemy import Boolean, String, Float, DateTime, Index, Text, UniqueConstraint, JSON
 from sqlalchemy.orm import Mapped, mapped_column
 from .db import Base
 
@@ -11,7 +11,7 @@ def agora():
 class Lugar(Base):
     """Restaurante ou bar."""
     __tablename__ = "lugares"
-    __table_args__ = (UniqueConstraint("fonte", "fonte_id"),)
+    __table_args__ = (UniqueConstraint("fonte", "fonte_id"), Index("ix_lugares_lat_lon", "lat", "lon"))
 
     id: Mapped[int] = mapped_column(primary_key=True)
     fonte: Mapped[str] = mapped_column(String(30), index=True)
@@ -155,3 +155,4 @@ class Avaliacao(Base):
 
 from .eventos import modelos as _modelos_eventos  # noqa: E402,F401  (registra as tabelas evento_* no metadata)
 from .seguranca import modelos as _modelos_seguranca  # noqa: E402,F401  (registra auditoria, usuarios, sessoes...)
+from omnidata import modelos as _modelos_omnidata  # noqa: E402,F401  (registra as tabelas do OMNIDATA: fontes, observacoes, sugestoes...)

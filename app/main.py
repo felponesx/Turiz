@@ -268,5 +268,7 @@ app.include_router(criar_router(exigir_chave))
 from .cobertura_api import router as cobertura_router
 app.include_router(conta_router)
 app.include_router(cobertura_router)
+from omnidata.api import router as omnidata_router  # noqa: E402
+app.include_router(omnidata_router)
 
 app.mount("/", StaticFiles(directory=os.path.join(os.path.dirname(__file__), "static"), html=True), name="static")

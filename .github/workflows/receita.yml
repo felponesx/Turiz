@@ -33,5 +33,5 @@ jobs:
         if: always()
         run: |
           arquivos="data/receita_resumo.md"
-          if [ "${{ inputs.gravar_dados || 'true' }}" = "true" ]; then arquivos="$arquivos data/lugares_receita.json.gz"; fi
+          if [ "${{ inputs.gravar_dados || 'true' }}" = "true" ]; then arquivos="$arquivos data/lugares_receita.json.gz"; [ -f data/omnidata/receita_situacao.json.gz ] && arquivos="$arquivos data/omnidata/receita_situacao.json.gz"; fi
           scripts/commitar_dados.sh "dados: receita+ibge $(date -u +%F)" $arquivos

@@ -2,7 +2,9 @@
 e este módulo valida tudo (tipos, limites, agendas, nomes de bots) antes de aplicar. Quem pode comandar é quem pode disparar workflows no GitHub.
 
 Ações: enfileirar, executar_todos, cancelar_tarefa, cancelar_execucao, pausar_tarefa, retomar_tarefa, reprocessar, reiniciar_bot, cancelar_fila,
-       config_bot, config_global, pausar_tudo, retomar_tudo, limpar, lote."""
+       config_bot, config_global, pausar_tudo, retomar_tudo, limpar, lote,
+       config_fonte (liga/desliga uma fonte do OMNIDATA), decisao_revisao (aprovar/rejeitar/desfazer fusão, marcar distintos, corrigir campo)."""
+import re
 import json
 from datetime import datetime
 from zoneinfo import ZoneInfo, available_timezones
@@ -11,7 +13,12 @@ from . import agenda, fila as F
 from .modelos import PRIORIDADES, iso, parse
 from .store import atualizar
 
-CFG, FILA = "control/config.json", "control/fila.json"
+CFG, FILA, DECISOES = "control/config.json", "control/fila.json", "control/decisoes.json"
+MAX_DECISOES = 5000
+REF = re.compile(r"^[a-z]{2,20}:[A-Za-z0-9/_.\-]{1,190}$")
+TIPOS_DECISAO = {"aprovar_fusao", "rejeitar_fusao", "desfazer_fusao", "marcar_distintos", "corrigir_campo"}
+CAMPOS_CORRIGIVEIS = {"nome", "endereco", "bairro", "cep", "telefone", "site", "horario", "tipo", "culinaria"}
+DADO_PESSOAL = re.compile(r"[\w.+-]+@[\w-]+\.[\w.-]+|(?<!\d)\d{3}\.?\d{3}\.?\d{3}-?\d{2}(?!\d)|(?<!\d)\d{2}\.?\d{3}\.?\d{3}/?\d{4}-?\d{2}(?!\d)")
 REPROCESSAR = {"ignorar_existentes", "atualizar_existentes", "tudo"}
 LIMITE_JSON = 2048
 
@@ -131,6 +138,43 @@ def aplicar(store, cmd: dict, registro: list[dict], agora: datetime, depth: int 
             return c
         atualizar(store, CFG, fn, lambda: {}, f"core: configuração de {bot}")
         return f"{bot}: configuração salva"
+
+    if acao == "config_fonte":
+        from omnidata.fontes import carregar_registro
+        fid = cmd.get("fonte")
+        _exige(fid in {f["id"] for f in carregar_registro()}, f"fonte desconhecida: {fid!r}")
+        campos = cmd.get("campos")
+        _exige(isinstance(campos, dict) and set(campos) == {"ativo"} and isinstance(campos["ativo"], bool), "campos: {\"ativo\": verdadeiro ou falso}")
+
+        def fn(c):
+            c = _mesclar(c, registro)
+            c.setdefault("fontes", {})[fid] = {"ativo": campos["ativo"], "alterado_em": iso(agora)}
+            return c
+        atualizar(store, CFG, fn, lambda: {}, f"core: fonte {fid}")
+        return f"fonte {fid} {'ligada' if campos['ativo'] else 'desligada'}"
+
+    if acao == "decisao_revisao":
+        tipo = cmd.get("tipo")
+        _exige(tipo in TIPOS_DECISAO, f"tipo: {', '.join(sorted(TIPOS_DECISAO))}")
+        nota = cmd.get("nota", "")
+        _exige(isinstance(nota, str) and len(nota) <= 200 and not DADO_PESSOAL.search(nota), "nota: texto de até 200 caracteres, sem dado pessoal")
+        d = {"acao": tipo, "quando": iso(agora), "por": "painel", "nota": nota}
+        if tipo == "corrigir_campo":
+            ref, campo, valor = cmd.get("ref"), cmd.get("campo"), cmd.get("valor")
+            _exige(isinstance(ref, str) and REF.match(ref), "ref: fonte:id do lugar")
+            _exige(campo in CAMPOS_CORRIGIVEIS, f"campo: {', '.join(sorted(CAMPOS_CORRIGIVEIS))}")
+            _exige(isinstance(valor, str) and 0 < len(valor) <= 300 and not DADO_PESSOAL.search(valor), "valor: texto de 1 a 300 caracteres, sem dado pessoal")
+            d.update(ref=ref, campo=campo, valor=valor.strip())
+        else:
+            a, b = cmd.get("a"), cmd.get("b")
+            _exige(isinstance(a, str) and isinstance(b, str) and REF.match(a) and REF.match(b) and a != b, "a e b: refs (fonte:id) de dois lugares diferentes")
+            d.update(a=a, b=b)
+
+        def fn(x):
+            x["decisoes"] = (x.get("decisoes", []) + [d])[-MAX_DECISOES:]
+            return x
+        atualizar(store, DECISOES, fn, lambda: {"decisoes": []}, f"core: decisão de revisão ({tipo})")
+        return f"decisão registrada ({tipo}); vale a partir da próxima execução do OMNIDATA"
 
     if acao == "enfileirar":
         bot = bot_valido()

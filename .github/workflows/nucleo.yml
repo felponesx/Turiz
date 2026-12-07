@@ -23,7 +23,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
-      - run: pip install httpx
+      - run: pip install httpx pyyaml     # pyyaml: o Core valida ids de fontes do OMNIDATA (omnidata/fontes.yml)
       - name: Ciclo do Core
         env:
           TURIZ_COMANDO: ${{ inputs.comando }}      # via variável de ambiente (nunca interpolado no shell)

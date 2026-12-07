@@ -1,0 +1,64 @@
+name: OMNIDATA (fontes, entidades, proveniência, qualidade, editorial, sites, social)
+on:
+  workflow_dispatch:
+    inputs:
+      etapa:
+        description: "tudo, motor, editorial, enriquecimento, social ou sondar (confere os feeds candidatos)"
+        default: "tudo"
+      encadear:
+        description: "Sem efeito (o OMNIDATA não encadeia outros bots)"
+        default: "false"
+  schedule:
+    - cron: "17 10 * * *"     # diário 07:17 em Brasília, depois da revisão (06:40): tudo
+    - cron: "17 22 * * *"     # 19:17 em Brasília: só editorial/notícias (feeds mudam ao longo do dia)
+permissions:
+  contents: write
+concurrency:
+  group: dados
+  cancel-in-progress: false
+jobs:
+  omnidata:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      TURIZ_STATUS_PUBLICAR: "1"
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      # Credenciais opcionais (Settings > Secrets > Actions). Sem elas a fonte fica "aguardando" — nada é simulado.
+      YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+      INSTAGRAM_GRAPH_TOKEN: ${{ secrets.INSTAGRAM_GRAPH_TOKEN }}
+      INSTAGRAM_IG_USER_ID: ${{ secrets.INSTAGRAM_IG_USER_ID }}
+      FACEBOOK_GRAPH_TOKEN: ${{ secrets.FACEBOOK_GRAPH_TOKEN }}
+      TIKTOK_CLIENT_KEY: ${{ secrets.TIKTOK_CLIENT_KEY }}
+      TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
+      GOOGLE_PLACES_API_KEY: ${{ secrets.GOOGLE_PLACES_API_KEY }}
+      TICKETMASTER_API_KEY: ${{ secrets.TICKETMASTER_API_KEY }}
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      TURIZ_IA_OPENAI_URL: ${{ secrets.TURIZ_IA_OPENAI_URL }}
+      TURIZ_IA_OPENAI_KEY: ${{ secrets.TURIZ_IA_OPENAI_KEY }}
+      TURIZ_IA_MODELO_OPENAI: ${{ vars.TURIZ_IA_MODELO_OPENAI }}
+      TURIZ_IA_PROVEDOR: ${{ vars.TURIZ_IA_PROVEDOR }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -r requirements.txt
+      - name: SDK de IA (só se houver chave da Anthropic)
+        if: env.ANTHROPIC_API_KEY != ''
+        run: pip install -r requirements-ia.txt
+      - name: Executar
+        env:
+          ETAPA: ${{ inputs.etapa || (github.event.schedule == '17 22 * * *' && 'editorial' || 'tudo') }}
+        run: |
+          case "$ETAPA" in tudo|motor|editorial|enriquecimento|social|sondar) ;; *) echo "etapa inválida"; exit 2;; esac
+          set +e
+          falhou=0
+          if [ "$ETAPA" = "sondar" ] || { [ "$ETAPA" = "tudo" ] && [ ! -f omnidata/feeds_verificados.yml ]; }; then python -m omnidata.editorial --sondar || falhou=1; fi
+          if [ "$ETAPA" = "tudo" ] || [ "$ETAPA" = "editorial" ]; then python -m omnidata.editorial --coletar || falhou=1; fi
+          if [ "$ETAPA" = "tudo" ] || [ "$ETAPA" = "enriquecimento" ]; then python -m omnidata.enriquecimento || falhou=1; fi
+          if [ "$ETAPA" = "tudo" ] || [ "$ETAPA" = "social" ]; then python -m omnidata.social || falhou=1; fi
+          if [ "$ETAPA" != "sondar" ]; then python -m omnidata.motor || falhou=1; fi
+          exit $falhou
+      - name: Commitar resultados
+        if: always()
+        run: |
+          scripts/commitar_dados.sh "dados: omnidata $(date -u +%F)" data/omnidata omnidata/feeds_verificados.yml
