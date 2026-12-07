@@ -9,6 +9,17 @@ from embutir import data_uri
 
 LIMITE = 15 * 1024 * 1024 - 256 * 1024          # o mesmo limite de scripts/atualizar_app_turiz.py, com folga
 NOVAS = {"mei_endereco_comercial", "empresa_sem_nome"}
+CNAE_5611 = {"5611201", "5611202", "5611203", "5611204", "5611205"}
+
+def prioridade_nova(ex):
+    """None = registro da base que o app já tinha (empresa com nome, CNAE principal 5611; ou sem categoria). Senão, a fila das
+    inclusões de 07/12/2026, que entram até o limite de tamanho: 0 MEI comercial / sem nome com nome do IBGE (5611), 1 demais CNAEs
+    de alimentação (padaria, sorveteria, comida de rua...), 2 CNAE só secundário (ex.: mercado com lanchonete)."""
+    if ex.get("cnae_origem") == "secundario":
+        return 2
+    if ex.get("cnae") and ex["cnae"] not in CNAE_5611:
+        return 1
+    return 0 if ex.get("categoria") in NOVAS else None
 
 def bloco(html, nome, ident, payload):
     blob = json.dumps(payload, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
@@ -26,7 +37,7 @@ def main(pasta, dst):
     pf = f"{pasta}/omnidata/fusoes.json"
     fusoes = json.load(open(pf, encoding="utf-8")).get("fusoes", {}) if os.path.exists(pf) else {}
     fundidos = {}
-    rows2 = []        # inclusões de 07/12/2026 (MEI em endereço comercial, empresa sem nome fantasia com nome do IBGE): entram até o limite de tamanho
+    rows2 = []        # inclusões de 07/12/2026 (veja prioridade_nova): entram até o limite de tamanho, sem tirar nada do que o app já tinha
     def add(r, src):
         nome = (r.get("nome") or "").strip()
         ex = r.get("extra") or {}
@@ -44,15 +55,20 @@ def main(pasta, dst):
             return
         rid = ("r" + r["fonte_id"]) if r["fonte"] == "receita" else r["id"]
         rec_ = r["fonte"] == "receita"
-        (rows2 if ex.get("categoria") in NOVAS else rows).append([rid, 1 if r["tipo"] == "bar" else 0, nome, (r.get("culinaria") or "") if rec_ else B.cuisine(r.get("culinaria")), round(r["lat"], 5), round(r["lon"], 5),
+        prio = prioridade_nova(ex) if rec_ else None
+        linha = [rid, 1 if r["tipo"] == "bar" else 0, nome, (r.get("culinaria") or "") if rec_ else B.cuisine(r.get("culinaria")), round(r["lat"], 5), round(r["lon"], 5),
                      (r.get("endereco") or "").strip(), (r.get("bairro") or "").strip(), "" if rec_ else B.hours(r.get("horario")), "" if rec_ else B.tel(r.get("telefone")),
-                     "" if rec_ else B.site(r.get("site")), 1 if rec_ else 0, 1 if (rec_ and (r.get("extra") or {}).get("coordenada_aproximada")) else 0])
+                     "" if rec_ else B.site(r.get("site")), 1 if rec_ else 0, 1 if (rec_ and (r.get("extra") or {}).get("coordenada_aproximada")) else 0]
+        if prio is None:
+            rows.append(linha)
+        else:
+            rows2.append((prio, linha))
         chave[k] = rid
     for r in osm: add(r, 0)         # lugares.json já traz OSM + Receita (sem CNPJ)
     for r in rec: add(r, 1)         # arquivo gz: só o que ainda não estiver no JSON
     for k, can in fundidos.items():  # fotos/redes/cardápios do duplicado passam a valer para o canônico
         if can in chave: chave[k] = chave[can]
-    rows2.sort(key=lambda x: (x[12], x[2], x[0]))     # coordenada exata primeiro: se faltar espaço, saem os de posição aproximada
+    rows2 = [x for _, x in sorted(rows2, key=lambda t: (t[0], t[1][12], t[1][2], t[1][0]))]   # se faltar espaço, sai o fim da fila
     html = open(dst, encoding="utf-8").read()
     html, n1 = bloco(html, "API-DATA", "api-lugares", rows + rows2)
     import base64
@@ -99,7 +115,7 @@ def main(pasta, dst):
     caber(dst, rows, rows2)
 
 def caber(dst, rows, rows2, limite=LIMITE):
-    """A página publicada tem limite de tamanho. Se passar, saem as inclusões novas (as de posição aproximada primeiro) até caber;
+    """A página publicada tem limite de tamanho. Se passar, saem as inclusões novas do fim da fila (veja prioridade_nova) até caber;
     nada do que já estava no app sai. Quantos ficaram de fora é impresso (e aparece no relatório da atualização)."""
     html = open(dst, encoding="utf-8").read()
     excesso = len(html.encode("utf-8")) - limite

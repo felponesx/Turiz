@@ -196,7 +196,9 @@ def test_app_recebe_so_nomes_reais_e_respeita_o_limite_de_tamanho(tmp_path):
           {"id": 3, "fonte": "receita", "fonte_id": "a2", "nome": "Bar do Joao", **base, "extra": {"categoria": "mei_endereco_comercial"}},
           {"id": 4, "fonte": "receita", "fonte_id": "a3", "nome": "Cantina da Nona", **base, "extra": {"categoria": "empresa_sem_nome", "coordenada_aproximada": True}},
           {"id": 5, "fonte": "receita", "fonte_id": "a4", "nome": "Bar (sem nome comercial registrado)", **base, "extra": {"categoria": "empresa_sem_nome", "sem_nome_comercial": True}},
-          {"id": 6, "fonte": "ibge", "fonte_id": "i1", "nome": "Bar do Chico", **base, "extra": {"categoria": "ibge_censo_2022"}}]
+          {"id": 6, "fonte": "ibge", "fonte_id": "i1", "nome": "Bar do Chico", **base, "extra": {"categoria": "ibge_censo_2022"}},
+          {"id": 7, "fonte": "receita", "fonte_id": "a5", "nome": "Mercado Bom", **base, "extra": {"categoria": "empresa_com_nome", "cnae": "5611203", "cnae_origem": "secundario"}},
+          {"id": 8, "fonte": "receita", "fonte_id": "a6", "nome": "Padaria Pao", **base, "extra": {"categoria": "empresa_com_nome", "cnae": "4721102"}}]
     (d / "lugares.json").write_text(json.dumps(ls))
     for n in ("imagens", "redes_sociais", "cardapios", "eventos"):
         (d / f"{n}.json").write_text("[]")
@@ -206,7 +208,8 @@ def test_app_recebe_so_nomes_reais_e_respeita_o_limite_de_tamanho(tmp_path):
     html.write_text("<html><!--API-DATA--><!--/API-DATA--></html>")
     build_api_all.main(str(d), str(html))
     nomes = lambda: [r[2] for r in json.loads(re.search(r'id="api-lugares">(.*?)</script>', html.read_text(), re.S).group(1))]
-    assert nomes() == ["Bar OSM", "Bar Antigo", "Bar do Joao", "Cantina da Nona"]      # novas por último, exata antes de aproximada
+    # o que o app já tinha primeiro; depois a fila das inclusões novas: 5611 (exata antes de aproximada), outros CNAEs, CNAE secundário
+    assert nomes() == ["Bar OSM", "Bar Antigo", "Bar do Joao", "Cantina da Nona", "Padaria Pao", "Mercado Bom"]
     # página grande demais: saem só as inclusões novas, a de posição aproximada primeiro
     rows = [["x", 1, "Bar OSM"], ["r", 1, "Bar Antigo"]]
     rows2 = [["r2", 1, "Bar do Joao", "", 0, 0, "", "", "", "", "", 1, 0], ["r3", 1, "Cantina da Nona", "", 0, 0, "", "", "", "", "", 1, 1]]
