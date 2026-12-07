@@ -114,6 +114,20 @@ def test_robots_txt_respeitado_e_5xx_nao_visita():
         c2.get("https://x.com/qualquer")
 
 
+def test_resposta_gzip_robots_e_corpo():
+    """Servidores reais mandam robots.txt e feeds com Content-Encoding: gzip: o corpo deve chegar descomprimido uma vez só."""
+    import gzip as _gz
+
+    def rotas(req):
+        corpo = b"User-agent: *\nDisallow: /privado\n" if req.url.path == "/robots.txt" else "<rss>açaí</rss>".encode()
+        return httpx.Response(200, content=_gz.compress(corpo), headers={"Content-Encoding": "gzip", "Content-Type": "text/xml; charset=utf-8"})
+    c = _cliente(rotas)
+    r = c.get("https://x.com/feed")
+    assert r.text == "<rss>açaí</rss>" and "content-encoding" not in r.headers
+    with pytest.raises(Bloqueado, match="robots"):
+        c.get("https://x.com/privado/a")
+
+
 def test_redirecionamento_para_rede_interna_e_tamanho_maximo():
     def rotas(req):
         if req.url.path == "/robots.txt":

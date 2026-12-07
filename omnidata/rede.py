@@ -105,7 +105,9 @@ class ClienteSeguro:
                     corpo += pedaco
                     if len(corpo) > limite:
                         raise Bloqueado(f"resposta maior que {limite} bytes")
-                return httpx.Response(r.status_code, headers=r.headers, content=corpo, request=r.request)
+                # iter_bytes() já entrega o corpo DEScomprimido: sem tirar Content-Encoding, o httpx tentaria descomprimir de novo
+                cab = [(k, v) for k, v in r.headers.multi_items() if k.lower() not in ("content-encoding", "content-length", "transfer-encoding")]
+                return httpx.Response(r.status_code, headers=cab, content=corpo, request=r.request)
         raise Bloqueado("redirecionamentos demais")
 
     def get(self, url: str, dominios: list[str] | None = None) -> httpx.Response:
