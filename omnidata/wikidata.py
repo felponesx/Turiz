@@ -42,12 +42,11 @@ MODELO = """SELECT ?item ?nome ?coord ?site ?tel ?insta ?fb ?tiktok ?yt ?inicio 
   OPTIONAL { ?item wdt:P166 ?premio . ?premio rdfs:label ?premioNome . FILTER(LANG(?premioNome) IN ("pt-br", "pt", "en")) }
 } GROUP BY ?item ?nome ?coord ?site ?tel ?insta ?fb ?tiktok ?yt ?inicio ?fim ?end ?cep ?classe"""
 _VALORES = " ".join(f"wd:{q}" for q in CLASSES)
-CONSULTAS = {   # duas consultas simples em vez de uma pesada: se uma estourar o tempo do serviço, a outra ainda vale
-    # por município: classe direta (P31), porque subir a árvore de classes E a de localização juntas estoura o tempo do serviço
-    # 07/12: com o otimizador livre ela começava pelo caminho de localização (milhares de itens em SP) e estourava o tempo de leitura;
-    # agora a ordem é fixa: classe primeiro (índice direto), depois a checagem de localização item a item
-    "municipio": MODELO % (_VALORES, 'hint:Query hint:optimizer "None" . ?item wdt:P31 ?classe . ?item wdt:P131/wdt:P131? wd:Q174 .'),
-    # por raio: o serviço geográfico já reduz o conjunto, então dá para aceitar subclasses (pizzaria, churrascaria...)
+CONSULTAS = {
+    # Só a consulta por raio. A por município (P131 = São Paulo) estourou o tempo do serviço público em 3 execuções reais em 07/12/2026
+    # (tempo de leitura, depois HTTP 504, mesmo com ordem fixa) e nunca trouxe item; o raio de 35 km a partir da Sé cobre a cidade
+    # (quase toda) e o casamento exige um lugar da base a até 250 m, então itens fora do município não entram.
+    # O serviço geográfico já reduz o conjunto, então dá para aceitar subclasses (pizzaria, churrascaria...).
     "raio_35km": MODELO % (_VALORES, 'SERVICE wikibase:around { ?item wdt:P625 ?c0 . bd:serviceParam wikibase:center "Point(-46.6333 -23.5505)"^^geo:wktLiteral . '
                                      'bd:serviceParam wikibase:radius "35" . } ?item wdt:P31/wdt:P279* ?classe .'),
 }

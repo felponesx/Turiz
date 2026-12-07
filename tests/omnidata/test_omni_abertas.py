@@ -182,7 +182,7 @@ def test_wikidata_junta_linhas_e_so_liga_com_nome_e_distancia(tmp_path):
     d = _dados(tmp_path, [L_CORDA, L_OUTRO])
     cli = CliApi(SPARQL)
     r = wd.executar(d, cliente=cli, agora=AGORA)
-    assert all(dom == ["query.wikidata.org"] for _, dom in cli.pedidos) and len(cli.pedidos) == 2     # duas consultas simples
+    assert all(dom == ["query.wikidata.org"] for _, dom in cli.pedidos) and len(cli.pedidos) == 1     # só a consulta por raio
     assert r["itens"] == 3 and r["casados"] == 1 and r["candidatos"] == 2 and r["fechados"] == 1
     w = arquivos.ler(d, "wikidata.json")
     assert w["casados"] == {"Q1": "receita:r1"} and w["licenca"].startswith("CC0")
@@ -195,7 +195,7 @@ def test_wikidata_fora_do_ar_registra_falha_sem_apagar_nada(tmp_path):
     arquivos.gravar(d, "wikidata.json", {"casados": {"Q9": "receita:r1"}})
     cli = CliApi({}, status=503)
     r = wd.executar(d, cliente=cli, agora=AGORA, espera=0)
-    assert len(cli.pedidos) == 4                                    # 503: uma nova tentativa por consulta, não mais
+    assert len(cli.pedidos) == 2 * len(wd.CONSULTAS)                # 503: uma nova tentativa por consulta, não mais
     assert "HTTP 503" in r["erro"] and arquivos.ler(d, "wikidata.json")["casados"] == {"Q9": "receita:r1"}
     assert arquivos.ler(d, "fontes_estado.json")["wikidata"]["execucoes"][-1]["status"] == "falha"
 
@@ -430,9 +430,8 @@ def test_consultas_sparql_sem_o_erro_de_sintaxe_da_execucao_real():
     for q in wd.CONSULTAS.values():
         assert not re.search(r";\s*bd:serviceParam", q)
         assert q.count("{") == q.count("}") and "%s" not in q and "?item wdt:P31" in q
-    # a consulta por município estourou o tempo com o otimizador livre: ordem fixa, classe antes da localização
-    m = wd.CONSULTAS["municipio"]
-    assert 'hint:optimizer "None"' in m and m.index("?item wdt:P31 ?classe") < m.index("wdt:P131")
+    # a consulta por município estourou o tempo do serviço em 3 execuções reais (leitura, depois HTTP 504): ficou só a por raio
+    assert list(wd.CONSULTAS) == ["raio_35km"]
 
 
 def test_base_consolidada_um_registro_por_estabelecimento_com_origem():
