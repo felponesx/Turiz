@@ -17,6 +17,7 @@
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 var(--fonte);font-variant-numeric:tabular-nums;padding-bottom:calc(72px + env(safe-area-inset-bottom,0px));overflow-x:hidden}
+#main{overflow-x:clip}
 h1,h2,h3,h4,p{margin:0}
 button{font:inherit;color:inherit;cursor:pointer}
 a{color:var(--ink)}
