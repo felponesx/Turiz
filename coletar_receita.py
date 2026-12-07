@@ -87,18 +87,39 @@ def incremental(novos: list, caminho_anterior: str, encerrados: dict, mes: str):
 
 def processar(est_zips, emp_zips, simples_zip, cnefe_zip, incluir_individuais=False):
     """Núcleo sem rede (testável): zips locais -> (registros, estatísticas). O CNPJ não sai desta função."""
-    cands = {}
+    cands, sem_nome, contagem = {}, {}, {}
     for z in est_zips:
-        cands.update(receita.filtrar_estabelecimentos(z))
-    for z in emp_zips:
-        receita.anexar_natureza(z, cands)
-    if simples_zip:
-        receita.anexar_mei(simples_zip, cands)
-    ceps = {d["cep"] for d in cands.values()}
-    exato, centro = receita.indexar_cnefe(cnefe_zip, ceps)
+        cands.update(receita.filtrar_completo(z, receita.CNAE_TIPO, secundarios=False, funil=contagem, sem_nome=sem_nome)[0])
+    exato, centro, perfil = _anexar_e_localizar(cands, sem_nome, emp_zips, simples_zip, cnefe_zip)
     regs, st = receita.montar_registros(cands, exato, centro, incluir_individuais)
     receita.validar_privacidade(regs)          # trava final: aborta se houver CNPJ/CPF/e-mail
-    return regs, st
+    return regs, st | {"funil": receita.calcular_funil(cands, sem_nome, perfil, contagem)}
+
+
+def _anexar_e_localizar(cands, sem_nome, emp_zips, simples_zip, cnefe_zip):
+    """Natureza jurídica e MEI para os candidatos E para os sem nome (só para o funil); coordenadas do CNEFE e o perfil do endereço."""
+    todos = {**cands, **sem_nome}            # mesmos objetos: anotar em `todos` anota nos dois
+    for z in emp_zips:
+        receita.anexar_natureza(z, todos)
+    if simples_zip:
+        receita.anexar_mei(simples_zip, todos)
+    perfil_de = {(d["cep"], receita._num(d["numero"])) for d in sem_nome.values() if not receita.individual(d)} \
+        | {(d["cep"], receita._num(d["numero"])) for d in cands.values() if receita.individual(d)}
+    perfil = {}
+    exato, centro = receita.indexar_cnefe(cnefe_zip, {d["cep"] for d in todos.values()}, perfil_de, perfil)
+    return exato, centro, perfil
+
+
+def texto_funil(fu: dict) -> str:
+    """Funil em texto (só contagens, nenhum dado de empresa)."""
+    return ("## Universo oficial e por que cada parte fica fora (só contagens)\n\n"
+            f"Ativos em São Paulo com CNAE principal 5611 (restaurantes, lanchonetes e bares): **{fu['universo_5611']}**\n\n"
+            f"- Sem nome fantasia: {fu['sem_nome']} (MEI ou empresário individual: {fu['sem_nome_mei_ou_individual']}; empresas: {fu['sem_nome_empresa']})\n"
+            f"  - empresas sem nome com comércio de comida descrito pelo IBGE (CNEFE 2022) no mesmo endereço: {fu['potencial_sem_nome_empresa_com_comida_no_ibge']}\n"
+            f"- Com nome fantasia: {fu['com_nome']} (MEI ou empresário individual, fora por privacidade: {fu['com_nome_mei_ou_individual']})\n"
+            f"  - MEI/individual em endereço sem nenhum domicílio no CNEFE 2022 (só comercial): {fu['potencial_mei_endereco_so_comercial']}; "
+            f"com domicílio no endereço: {fu['mei_com_domicilio_no_endereco']}; endereço não achado no CNEFE: {fu['mei_sem_endereco_no_ibge']}\n\n"
+            "Os itens \"potencial\" são só medição: nenhum desses estabelecimentos entra na base sem decisão do responsável (LGPD).\n")
 
 
 def main():
@@ -131,12 +152,12 @@ def _executar(a, rep):
             mb = receita.baixar(url, dest, auth) / 1e6
             print(f"  baixado {nome}: {mb:.0f} MB")
             return dest
-        est, inativos = [], {}
+        est, inativos, sem_nome, contagem = [], {}, {}, {}
         cnaes = receita.CNAE_TIPO if getattr(a, "sem_extras", False) else {**receita.CNAE_TIPO, **receita.CNAE_EXTRA}
         for n in nums:  # um por vez, apagando em seguida (disco do runner é limitado)
             rep.progresso(feitos, passos, atual=f"Baixando e filtrando Estabelecimentos{n}", etapa="Estabelecimentos")
             z = pegar(f"{receita.RECEITA}/{mes}/Estabelecimentos{n}.zip", f"est{n}.zip", auth)
-            at, ina = receita.filtrar_completo(z, cnaes, secundarios=not getattr(a, "sem_secundario", False))
+            at, ina = receita.filtrar_completo(z, cnaes, secundarios=not getattr(a, "sem_secundario", False), funil=contagem, sem_nome=sem_nome)
             est.append(at)
             inativos.update(ina)
             os.remove(z)
@@ -147,23 +168,26 @@ def _executar(a, rep):
         for e in est:
             cands.update(e)
         print(f"candidatos: {len(cands)}")
+        todos = {**cands, **sem_nome}        # os sem nome só entram no funil (contagens), nunca na base
         for n in nums:
             rep.progresso(feitos, passos, atual=f"Natureza jurídica (Empresas{n})", etapa="Empresas")
             z = pegar(f"{receita.RECEITA}/{mes}/Empresas{n}.zip", f"emp{n}.zip", auth)
-            receita.anexar_natureza(z, cands)
+            receita.anexar_natureza(z, todos)
             os.remove(z)
             passo(f"Empresas{n} concluído")
         rep.progresso(feitos, passos, atual="Separando MEIs (Simples Nacional)", etapa="Simples")
         z = pegar(f"{receita.RECEITA}/{mes}/Simples.zip", "simples.zip", auth)
-        receita.anexar_mei(z, cands)
+        receita.anexar_mei(z, todos)
         os.remove(z)
         passo("Simples concluído")
         rep.progresso(feitos, passos, atual="Coordenadas do IBGE (CNEFE)", etapa="IBGE")
         z = pegar(receita.CNEFE_SP, "cnefe.zip")
-        exato, centro = receita.indexar_cnefe(z, {d["cep"] for d in cands.values()})
+        exato, centro, perfil = _anexar_e_localizar(cands, sem_nome, [], None, z)
         os.remove(z)
         passo("Coordenadas do IBGE concluídas")
         regs, st = receita.montar_registros(cands, exato, centro, a.incluir_individuais)
+        fu = receita.calcular_funil(cands, sem_nome, perfil, contagem)
+        sem_nome.clear()
     regs, inc = incremental(regs, "data/lugares_receita.json.gz", receita.situacoes_de_encerrados(inativos, _fids_anteriores("data/lugares_receita.json.gz")), mes)
     receita.validar_privacidade(regs)
     with gzip.open("data/lugares_receita.json.gz", "wt", encoding="utf-8") as f:
@@ -178,11 +202,14 @@ def _executar(a, rep):
               f"- Incremental: {inc['resumo']['novos']} novos, {inc['resumo']['atualizados']} atualizados, {inc['resumo']['inalterados']} inalterados, "
               f"{inc['resumo']['ausentes']} ausentes da base ativa (mantidos e marcados, nunca apagados); encerrados na Receita: {inc['resumo']['encerrados']}\n"
               f"- Vindos de CNAE secundário: {sum(1 for r in regs if (r.get('extra') or {}).get('cnae_origem') == 'secundario')}\n\n"
-              "Não são gravados: CNPJ, razão social, telefone, e-mail, sócios. A trava de privacidade passou.\n")
+              "Não são gravados: CNPJ, razão social, telefone, e-mail, sócios. A trava de privacidade passou.\n\n" + texto_funil(fu))
     open("data/receita_resumo.md", "w", encoding="utf-8").write(resumo)
     print(resumo)
     rep.contar(novos=len(regs))
-    rep.total_no_sistema(lugares_receita=len(regs), coordenada_exata=st["coord_exata"], coordenada_aproximada=st["coord_aproximada"])
+    rep.total_no_sistema(lugares_receita=len(regs), coordenada_exata=st["coord_exata"], coordenada_aproximada=st["coord_aproximada"],
+                         universo_receita_5611=fu["universo_5611"])
+    from omnidata import arquivos as _arq
+    _arq.gravar("data", "receita_funil.json", {"mes": mes, "gerado_em": datetime.now(timezone.utc).isoformat(timespec="seconds"), "funil": fu})
 
 
 if __name__ == "__main__":

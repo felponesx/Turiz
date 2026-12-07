@@ -159,3 +159,36 @@ def test_registro_suspeito_e_descartado_e_contado_sem_derrubar_a_coleta(tmp_path
     assert sorted(r["nome"] for r in regs) == ["Lanchonete Esquina", "Restaurante do Ze"]      # os suspeitos sumiram
     assert st["descartados_privacidade"] == 3
     assert "burgerx" not in json.dumps(regs).lower() and "pizza.com" not in json.dumps(regs).lower()
+
+
+def test_funil_do_universo_oficial_so_contagens(tmp_path):
+    """Comparação com as estatísticas públicas (ex.: ~80 mil CNPJs ativos de bares e restaurantes na capital): o bot mede onde está
+    cada parte do universo (sem nome, MEI, endereço comercial ou residencial) sem gravar nenhum desses estabelecimentos."""
+    linhas = "\n".join([
+        est("11111111", fantasia="RESTAURANTE DO ZE"),                       # entra na base
+        est("22222222", fantasia="BAR DA MARIA", cnae="5611204"),             # MEI com nome, endereço só comercial
+        est("99999999", fantasia="BAR DO INDIVIDUAL", cnae="5611204", num="2000"),   # individual com nome, mora no endereço
+        est("44444444", fantasia=""),                                         # sem nome, empresa, IBGE descreve um restaurante ali
+        est("45454545", fantasia="", num="3000"),                             # sem nome, empresa, nada no IBGE
+        est("46464646", fantasia="", cnae="5611203"),                         # sem nome, MEI
+        est("47474747", fantasia="PADARIA", cnae="4721102"),                  # fora do universo 5611
+        est("48484848", fantasia="", sit="08"),                               # inativo: fora
+    ]) + "\n"
+    emp = "\n".join(f'"{b}";"X";"{n}";"49";"1,00";"01";""' for b, n in
+                    [("11111111", "2062"), ("22222222", "2135"), ("99999999", "2135"), ("44444444", "2062"), ("45454545", "2062"), ("46464646", "2135")]) + "\n"
+    simples = '"22222222";"S";"20200101";"00000000";"S";"20200101";"00000000"\n"46464646";"S";"20200101";"00000000";"S";"20200101";"00000000"\n'
+    cab = "COD_UNICO_ENDERECO;COD_UF;COD_MUNICIPIO;CEP;NUM_ENDERECO;LATITUDE;LONGITUDE;COD_ESPECIE;DSC_ESTABELECIMENTO\n"
+    cnefe = cab + "\n".join([
+        "1;35;3550308;01310100;1000;-23.553000;-46.650000;6;Restaurante e Lanchonete Bom Sabor",
+        "2;35;3550308;01310100;2000;-23.554000;-46.651000;1;",
+        "3;35;3550308;01310100;2000;-23.554000;-46.651000;6;Bar",
+        "4;35;3550308;01310100;3000;-23.555000;-46.652000;6;Oficina mecânica",
+    ]) + "\n"
+    regs, st = coletar_receita.processar([_zip(tmp_path, "e.zip", linhas)], [_zip(tmp_path, "m.zip", emp)], _zip(tmp_path, "s.zip", simples),
+                                         _zip(tmp_path, "c.zip", cnefe, "35_SP.csv", "utf-8"))
+    assert [r["nome"] for r in regs] == ["Restaurante do Ze"]
+    assert st["funil"] == {"universo_5611": 6, "sem_nome": 3, "sem_nome_mei_ou_individual": 1, "sem_nome_empresa": 2,
+                           "potencial_sem_nome_empresa_com_comida_no_ibge": 1, "com_nome": 3, "com_nome_mei_ou_individual": 2,
+                           "potencial_mei_endereco_so_comercial": 1, "mei_com_domicilio_no_endereco": 1, "mei_sem_endereco_no_ibge": 0}
+    texto = coletar_receita.texto_funil(st["funil"])
+    assert "**6**" in texto and "Bom Sabor" not in texto and "11111111" not in texto and "Bom Sabor" not in json.dumps(st)

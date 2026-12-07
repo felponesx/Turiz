@@ -33,5 +33,9 @@ jobs:
         if: always()
         run: |
           arquivos="data/receita_resumo.md"
+          [ -f data/receita_funil.json ] && arquivos="$arquivos data/receita_funil.json"     # só contagens do universo oficial
+          if [ "${{ inputs.gravar_dados || 'true' }}" != "true" ]; then
+            printf '\n> Execução só de medição (gravar_dados=false): data/lugares_receita.json.gz não foi alterado.\n' >> data/receita_resumo.md
+          fi
           if [ "${{ inputs.gravar_dados || 'true' }}" = "true" ]; then arquivos="$arquivos data/lugares_receita.json.gz"; [ -f data/omnidata/receita_situacao.json.gz ] && arquivos="$arquivos data/omnidata/receita_situacao.json.gz"; fi
           scripts/commitar_dados.sh "dados: receita+ibge $(date -u +%F)" $arquivos
