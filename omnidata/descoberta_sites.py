@@ -452,6 +452,12 @@ def executar(dados="data", agora=None, maximo=None, desligadas: set | None = Non
             c["redes_sociais"] += len(reg.get("redes") or [])
         elif reg["status"] == "provavel":
             c["provaveis"] += 1
+    # site da rede gravado antes da regra atual (07/12) saía como "verificado": rebaixa para "observado", que é o que ele é
+    c["observacoes_rebaixadas"] = 0
+    for o in obs.values():
+        if o["fonte"] == "sites" and o.get("metodo") == "descoberta_rede" and o.get("status") != "observado":
+            o["status"], o["confianca"] = "observado", min(o.get("confianca", 0.7), 0.7)
+            c["observacoes_rebaixadas"] += 1
     arquivos.gravar(dados, "observacoes.json.gz", sorted(obs.values(), key=lambda o: (o["ref"], o["campo"], o["fonte"])), gz=True)
     tot = {"tentados": len(estado), "oficiais": sum(1 for s in estado.values() if s.get("status") == "oficial"),
            "redes": sum(1 for s in estado.values() if s.get("status") == "rede"), "provaveis": sum(1 for s in estado.values() if s.get("status") == "provavel"),

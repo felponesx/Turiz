@@ -429,7 +429,10 @@ def test_consultas_sparql_sem_o_erro_de_sintaxe_da_execucao_real():
     import re
     for q in wd.CONSULTAS.values():
         assert not re.search(r";\s*bd:serviceParam", q)
-        assert q.count("{") == q.count("}") and "%s" not in q
+        assert q.count("{") == q.count("}") and "%s" not in q and "?item wdt:P31" in q
+    # a consulta por município estourou o tempo com o otimizador livre: ordem fixa, classe antes da localização
+    m = wd.CONSULTAS["municipio"]
+    assert 'hint:optimizer "None"' in m and m.index("?item wdt:P31 ?classe") < m.index("wdt:P131")
 
 
 def test_base_consolidada_um_registro_por_estabelecimento_com_origem():
@@ -461,3 +464,15 @@ def test_video_que_o_site_so_exibe_nao_conta_como_sobre_o_lugar(tmp_path):
     videos, c = social.youtube_sem_chave(cli, d, [], [lug], {}, AGORA)
     v = {x["id"]: x["lugares"][0]["status"] for x in videos}
     assert v == {"AAAAAAAAAA1": "exibido", "BBBBBBBBBB2": "confirmado"} and c["so_exibidos"] == 1
+
+
+
+def test_site_de_rede_gravado_como_verificado_e_rebaixado(tmp_path):
+    """07/12: os 38 sites de rede da 1ª/2ª rodada real ficaram 'verificado' na base; site da rede não é conferido unidade a unidade."""
+    d = _dados(tmp_path, [L_CORDA])
+    arquivos.gravar(d, "observacoes.json.gz", [
+        {"ref": "osm:n/9", "campo": "site", "valor_original": "https://rede.com.br/", "fonte": "sites", "metodo": "descoberta_rede", "status": "verificado", "confianca": 0.85},
+        {"ref": "osm:n/8", "campo": "site", "valor_original": "https://oficial.com.br/", "fonte": "sites", "metodo": "descoberta_oficial", "status": "verificado", "confianca": 0.85}], gz=True)
+    r = ds.executar(d, agora=AGORA, fabrica_cliente=lambda: Cli({}), resolver=resolver_de(set()), maximo=0)
+    st = {o["ref"]: (o["status"], o["confianca"]) for o in arquivos.ler(d, "observacoes.json.gz")}
+    assert st == {"osm:n/9": ("observado", 0.7), "osm:n/8": ("verificado", 0.85)} and r["observacoes_rebaixadas"] == 1
