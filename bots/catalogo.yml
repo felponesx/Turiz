@@ -35,7 +35,7 @@ bots:
   - {id: monitor, nome: "Monitor", camada: qualidade, funcao: "Detecta alterações em registros já conhecidos", estado: existente, bot_atual: [omnidata, enriquecimento], tarefa: monitorar_mudancas, depende: [historico], saida: sinal}
   - {id: confiabilidade, nome: "Confiabilidade", camada: qualidade, funcao: "Calcula a confiança dos registros (0–100)", estado: existente, bot_atual: [revisor, omnidata], tarefa: pontuar_confiabilidade, depende: [deduplicador], saida: pontuacao}
   # ---- 4. Enriquecimento
-  - {id: contatos, nome: "Contatos", camada: enriquecimento, funcao: "Telefone e site comerciais públicos", estado: parcial, bot_atual: [osm, sites, instagram, enriquecimento, descoberta_sites, social], tarefa: enriquecer, depende: [sites], saida: campo, restricao: "Só contato comercial publicado; nada de dado pessoal"}
+  - {id: contatos, nome: "Contatos", camada: enriquecimento, funcao: "Telefone e site comerciais públicos", estado: parcial, bot_atual: [osm, sites, instagram, enriquecimento, descoberta_sites, wikidata, social], tarefa: enriquecer, depende: [sites], saida: campo, restricao: "Só contato comercial publicado; nada de dado pessoal"}
   - {id: precos, nome: "Preços", camada: enriquecimento, funcao: "Faixas de preço", estado: planejado, bot_atual: [], tarefa: enriquecer, depende: [cardapios], saida: campo, restricao: "Nunca inventar preço"}
   - {id: horarios, nome: "Horários", camada: enriquecimento, funcao: "Funcionamento", estado: parcial, bot_atual: [osm, enriquecimento, descoberta_sites], tarefa: enriquecer, depende: [], saida: campo}
   - {id: pratos, nome: "Pratos", camada: enriquecimento, funcao: "Identifica pratos especiais", estado: planejado, bot_atual: [], tarefa: enriquecer, depende: [cardapios], saida: campo}

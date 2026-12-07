@@ -48,6 +48,19 @@ def links_publicados(dados, lugares, fusoes) -> list[dict]:
         for r in s.get("redes") or []:
             k = (fusoes.get(ref, ref), r["rede"], r["usuario"].lower())
             refs[k] = {"ref": k[0], "rede": r["rede"], "usuario": r["usuario"], "url": r["url"], "origem": "site_oficial", "status": "confirmado"}
+    for ref, s in ((arquivos.ler(dados, "sites_descobertos.json", {}) or {}).get("lugares") or {}).items():
+        if s.get("status") not in ("oficial", "rede"):
+            continue
+        for r in s.get("redes") or []:                     # site achado pela busca própria: da unidade (oficial) ou da rede
+            k = (fusoes.get(ref, ref), r["rede"], r["usuario"].lower())
+            refs.setdefault(k, {"ref": k[0], "rede": r["rede"], "usuario": r["usuario"], "url": r["url"], "origem": "site_descoberto" if s["status"] == "oficial" else "site_da_rede",
+                                "status": "confirmado" if s["status"] == "oficial" else "provavel"})
+    wd = arquivos.ler(dados, "wikidata.json", {}) or {}
+    itens = {i["qid"]: i for i in wd.get("itens") or []}
+    for qid, ref in (wd.get("casados") or {}).items():
+        for rede, r in ((itens.get(qid) or {}).get("redes") or {}).items():
+            k = (fusoes.get(ref, ref), rede, r["usuario"].lower())
+            refs.setdefault(k, {"ref": k[0], "rede": rede, "usuario": r["usuario"], "url": r["url"], "origem": "wikidata", "status": "provavel"})
     return sorted(refs.values(), key=lambda x: (x["ref"], x["rede"], x["usuario"].lower()))
 
 

@@ -5,7 +5,8 @@ from datetime import datetime, timezone
 
 import httpx
 
-from omnidata import arquivos, descoberta_sites as ds
+from omnidata import arquivos
+from omnidata import descoberta_sites as ds
 from omnidata.rede import Bloqueado
 
 AGORA = datetime(2026, 12, 7, 12, 0, tzinfo=timezone.utc)
@@ -143,3 +144,98 @@ def test_telefone_so_de_formatos_brasileiros_validos():
     assert ds.telefone_br("+55 (11) 3333-4444") == "(11) 3333-4444" and ds.telefone_br("011 98765-4321") == "(11) 98765-4321"
     assert ds.telefone_br("123") == "" and ds.telefone_br("+1 415 555 0100") == ""
     assert ds.telefones_publicados('<a href="https://wa.me/5511987654321">WhatsApp</a>') == ["(11) 98765-4321"]
+
+
+# ---------- Wikidata ----------
+from omnidata import wikidata as wd
+
+
+def _b(**kw):
+    return {k: {"value": v} for k, v in kw.items()}
+
+
+SPARQL = {"results": {"bindings": [
+    _b(item="http://www.wikidata.org/entity/Q1", nome="Feijão de Corda", coord="Point(-46.6601 -23.5551)", site="https://feijaodecorda.com.br/",
+       tel="+55 11 3333-4444", insta="feijaodecordasp", classe="http://www.wikidata.org/entity/Q11707", premios="Bib Gourmand"),
+    _b(item="http://www.wikidata.org/entity/Q1", nome="Feijao de Corda", classe="http://www.wikidata.org/entity/Q11707"),
+    _b(item="http://www.wikidata.org/entity/Q2", nome="Feijão de Corda", coord="Point(-46.70 -23.60)", classe="http://www.wikidata.org/entity/Q11707"),   # longe: não casa
+    _b(item="http://www.wikidata.org/entity/Q3", nome="Bar Inexistente Na Base", coord="Point(-46.65 -23.55)", classe="http://www.wikidata.org/entity/Q187456",
+       fim="2019-05-01T00:00:00Z")]}}
+
+
+class CliApi:
+    def __init__(self, resposta, status=200):
+        self.resposta, self.status, self.pedidos = resposta, status, []
+
+    def get_api(self, url, params=None, dominios=None):
+        self.pedidos.append((url, dominios))
+        r = httpx.Response(self.status, json=self.resposta, request=httpx.Request("GET", url))
+        return r
+
+
+def test_wikidata_junta_linhas_e_so_liga_com_nome_e_distancia(tmp_path):
+    itens = wd.itens_da_resposta(SPARQL)
+    q1 = next(i for i in itens if i["qid"] == "Q1")
+    assert q1["nomes"] == ["Feijão de Corda", "Feijao de Corda"] and q1["redes"]["instagram"]["usuario"] == "feijaodecordasp" and q1["premios"] == ["Bib Gourmand"]
+    d = _dados(tmp_path, [L_CORDA, L_OUTRO])
+    cli = CliApi(SPARQL)
+    r = wd.executar(d, cliente=cli, agora=AGORA)
+    assert all(dom == ["query.wikidata.org"] for _, dom in cli.pedidos) and len(cli.pedidos) == 2     # duas consultas simples
+    assert r["itens"] == 3 and r["casados"] == 1 and r["candidatos"] == 2 and r["fechados"] == 1
+    w = arquivos.ler(d, "wikidata.json")
+    assert w["casados"] == {"Q1": "receita:r1"} and w["licenca"].startswith("CC0")
+    obs = {(o["ref"], o["campo"]): o for o in arquivos.ler(d, "observacoes.json.gz") if o["fonte"] == "wikidata"}
+    assert obs[("receita:r1", "site")]["url_fonte"] == "https://www.wikidata.org/wiki/Q1" and obs[("receita:r1", "telefone")]["status"] == "observado"
+
+
+def test_wikidata_fora_do_ar_registra_falha_sem_apagar_nada(tmp_path):
+    d = _dados(tmp_path, [L_CORDA])
+    arquivos.gravar(d, "wikidata.json", {"casados": {"Q9": "receita:r1"}})
+    r = wd.executar(d, cliente=CliApi({}, status=503), agora=AGORA)
+    assert "HTTP 503" in r["erro"] and arquivos.ler(d, "wikidata.json")["casados"] == {"Q9": "receita:r1"}
+    assert arquivos.ler(d, "fontes_estado.json")["wikidata"]["execucoes"][-1]["status"] == "falha"
+
+
+def test_perfis_de_sites_achados_e_do_wikidata_entram_com_origem_e_status(tmp_path):
+    from omnidata import social
+    d = _dados(tmp_path, [L_CORDA, L_OUTRO])
+    arquivos.gravar(d, "sites_descobertos.json", {"lugares": {
+        "receita:r1": {"status": "oficial", "redes": [{"rede": "instagram", "usuario": "feijaodecordasp", "url": "https://www.instagram.com/feijaodecordasp/"}]},
+        "receita:r2": {"status": "provavel", "redes": [{"rede": "instagram", "usuario": "senzala_rj", "url": "https://www.instagram.com/senzala_rj/"}]}}})
+    arquivos.gravar(d, "wikidata.json", {"casados": {"Q1": "receita:r1"}, "itens": [{"qid": "Q1", "redes": {
+        "instagram": {"usuario": "FeijaoDeCordaSP", "url": "https://www.instagram.com/FeijaoDeCordaSP/"},
+        "facebook": {"usuario": "feijaodecorda", "url": "https://www.facebook.com/feijaodecorda"}}}]})
+    refs = social.links_publicados(d, [L_CORDA, L_OUTRO], {})
+    assert [(r["rede"], r["origem"], r["status"]) for r in refs] == [("facebook", "wikidata", "provavel"), ("instagram", "site_descoberto", "confirmado")]
+    assert not any(r["usuario"] == "senzala_rj" for r in refs)     # site só "provável" não dá perfil a ninguém
+
+
+def test_cabecalho_com_acento_nao_derruba_cliente():
+    """Execução real de 07/12 caiu: um site mandou cabeçalho HTTP em latin-1 ('Última-...'), e o httpx não aceitava reconstruir a resposta."""
+    import httpx
+
+    from omnidata.rede import ClienteSeguro
+
+    def app(req):
+        if req.url.path == "/robots.txt":
+            return httpx.Response(200, text="User-agent: *\nAllow: /\n")
+        return httpx.Response(200, headers=[(b"content-type", b"text/html"), (b"x-local", "Ú ltimo".encode("latin-1"))], content=b"<html><title>Bar</title></html>")
+
+    cli = ClienteSeguro("TurizBot/1.0", 5, 100_000, 3, 0, resolver=lambda *a, **k: [(2, 1, 6, "", ("93.184.216.34", 443))])
+    cli.http = httpx.Client(transport=httpx.MockTransport(app))
+    r = cli.get("https://exemplo-bar.com.br/")
+    assert r.status_code == 200 and "Bar" in r.text
+
+
+def test_orcamento_de_tempo_adia_sem_gravar_e_pagina_quebrada_nao_derruba(tmp_path):
+    d = _dados(tmp_path, [L_CORDA, L_OUTRO])
+    horas = iter([0.0] + [10_000.0] * 50)                           # o relógio estoura o prazo logo depois do DNS
+    r = ds.executar(d, agora=AGORA, fabrica_cliente=lambda: Cli({}), resolver=resolver_de({"feijaodecorda.com.br"}), relogio=lambda: next(horas))
+    assert r["adiados"] == 1 and r["oficiais"] == 0
+    assert "receita:r1" not in arquivos.ler(d, "sites_descobertos.json")["lugares"]     # adiado = tenta de novo na próxima, sem marcar "não achado"
+
+    class Quebra(Cli):
+        def get(self, url, dominios=None):
+            raise RuntimeError("parser explodiu")
+    r = ds.executar(d, agora=AGORA, fabrica_cliente=lambda: Quebra({}), resolver=resolver_de({"feijaodecorda.com.br"}))
+    assert arquivos.ler(d, "sites_descobertos.json")["lugares"]["receita:r1"]["tentativas"][0]["status"] == "erro"

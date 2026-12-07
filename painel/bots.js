@@ -339,6 +339,24 @@ window.BOTS_REGISTRY = {
    ]
   },
   {
+   "id": "wikidata",
+   "entradas": {
+    "etapa": "wikidata"
+   },
+   "nome": "Wikidata",
+   "fonte": "Wikidata (dados abertos CC0, sem chave)",
+   "grupo": "Enriquecimento",
+   "icone": "globe",
+   "descricao": "Consulta o Wikidata por bares, restaurantes e cafés de São Paulo com site, telefone, perfis, prêmios e data de fechamento; só liga a um lugar com nome compatível a até 250 m.",
+   "workflow": "omnidata.yml",
+   "agenda": "diário",
+   "requer": [],
+   "saidas": [
+    "data/omnidata/wikidata.json",
+    "data/omnidata/observacoes.json.gz"
+   ]
+  },
+  {
    "id": "social",
    "entradas": {
     "etapa": "social"

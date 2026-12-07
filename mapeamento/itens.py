@@ -68,6 +68,7 @@ def contexto(dados: str) -> dict:
     c["site_com_dados"] = {r for r, v in enr.items() if v.get("campos")}
     desc = (omni.ler(dados, "sites_descobertos.json", {}) or {}).get("lugares", {})
     c["site_descoberto"] = {r for r, v in desc.items() if v.get("status") in ("oficial", "rede")}
+    c["no_wikidata"] = set((omni.ler(dados, "wikidata.json", {}) or {}).get("casados", {}).values())
     c["contato_descoberto"] = {r for r, v in desc.items() if v.get("status") == "oficial" and (v.get("campos") or {}).get("telefone")}
     soc = omni.ler(dados, "social.json", {}) or {}
     c["com_perfil"] = {r["ref"] for r in soc.get("referencias", [])}
@@ -152,6 +153,7 @@ def itens_por_bot() -> dict:
         "descoberta_sites": [Item("achado", "Site oficial achado pela busca própria", "lugares", lambda l, c: _ref(l) in c["site_descoberto"],
                                   nota="Sem chave de API: domínio pelo nome + prova de local na página"),
                              Item("telefone", "Telefone tirado do site achado", "lugares", lambda l, c: _ref(l) in c["contato_descoberto"])],
+        "wikidata": [Item("ligado", "Ligado a um item do Wikidata", "lugares", lambda l, c: _ref(l) in c["no_wikidata"], nota="Dados abertos CC0; costuma cobrir os lugares mais conhecidos")],
         "social": [Item("perfil", "Com perfil publicado pelo próprio lugar", "lugares", lambda l, c: _ent(l, c) in c["com_perfil"]),
                    Item("video", "Citado em vídeo do YouTube", "lugares", lambda l, c: _ent(l, c) in c["em_video"],
                         nota="Depende da YOUTUBE_API_KEY (API oficial); sem a chave fica em 0")],

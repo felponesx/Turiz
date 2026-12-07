@@ -106,7 +106,8 @@ class ClienteSeguro:
                     if len(corpo) > limite:
                         raise Bloqueado(f"resposta maior que {limite} bytes")
                 # iter_bytes() já entrega o corpo DEScomprimido: sem tirar Content-Encoding, o httpx tentaria descomprimir de novo
-                cab = [(k, v) for k, v in r.headers.multi_items() if k.lower() not in ("content-encoding", "content-length", "transfer-encoding")]
+                # cabeçalhos em bytes crus: servidor que manda acento num cabeçalho (latin-1) não derruba a coleta
+                cab = [(k, v) for k, v in r.headers.raw if k.lower() not in (b"content-encoding", b"content-length", b"transfer-encoding")]
                 return httpx.Response(r.status_code, headers=cab, content=corpo, request=r.request)
         raise Bloqueado("redirecionamentos demais")
 

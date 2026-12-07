@@ -16,7 +16,8 @@ import html as html_lib
 import re
 import socket
 import sys
-from concurrent.futures import ThreadPoolExecutor
+import time
+from concurrent.futures import ThreadPoolExecutor, wait
 from datetime import datetime, timedelta, timezone
 from urllib.parse import urljoin, urlparse
 
@@ -24,7 +25,15 @@ import httpx
 
 from app.sources.sites import extrair
 from revisao.dedup import franquias
-from revisao.texto import distancia_m, nome_chave, normalizar_nome, numero_do_endereco, rua_do_endereco, sem_acento, so_digitos
+from revisao.texto import (
+    distancia_m,
+    nome_chave,
+    normalizar_nome,
+    numero_do_endereco,
+    rua_do_endereco,
+    sem_acento,
+    so_digitos,
+)
 
 from . import arquivos, config, fontes, log
 from .editorial import LIGACAO, TIPOS
@@ -36,7 +45,7 @@ LOCAIS_FIXOS = {"centro", "jardins", "sp", "sao paulo", "shopping", "unidade", "
 VIAS = {"rua", "r", "avenida", "av", "alameda", "al", "travessa", "tv", "praca", "pca", "estrada", "estr", "rodovia", "largo", "viela", "via", "passagem",
         "doutor", "dr", "professor", "prof", "general", "gen", "brigadeiro", "brig", "coronel", "cel", "senador", "sen", "padre", "pe", "presidente", "pres",
         "engenheiro", "eng", "marechal", "mal", "dom", "santo", "santa", "sao", "nossa", "senhora"}
-PAGINAS_EXTRAS = re.compile(r"contato|contact|localiza|endere|onde|unidade|lojas|sobre|about|fale|reserv|visite|como-chegar", re.I)
+PAGINAS_EXTRAS = re.compile(r"contato|contact|localiza|endere|onde|unidade|lojas|sobre|about|fale|reserv|visite|como-chegar", re.IGNORECASE)
 
 
 # ---------------- candidatos ----------------
@@ -207,7 +216,7 @@ def avaliar(lugar: dict, url: str, cliente, rede: bool = False) -> dict:
         r = cliente.get(url)
     except Bloqueado as exc:
         return {"status": "bloqueado", "evidencia": str(exc)[:100]}
-    except (httpx.HTTPError, OSError, UnicodeDecodeError) as exc:
+    except (httpx.HTTPError, OSError, UnicodeError, ValueError) as exc:     # um site malformado nunca derruba a execução inteira
         return {"status": "erro", "evidencia": type(exc).__name__}
     final = str(r.request.url) if r.request else url
     if r.status_code != 200 or "html" not in r.headers.get("content-type", "html"):
@@ -225,7 +234,7 @@ def avaliar(lugar: dict, url: str, cliente, rede: bool = False) -> dict:
         for extra in links_internos(html, final):
             try:
                 r2 = cliente.get(extra)
-            except (Bloqueado, httpx.HTTPError, OSError, UnicodeDecodeError):
+            except (Bloqueado, httpx.HTTPError, OSError, UnicodeError, ValueError):
                 continue
             if r2.status_code == 200:
                 local = prova_local(lugar, r2.text, extrair(r2.text, extra, "restaurante")[0])
@@ -280,7 +289,7 @@ def escolher_alvos(lugares, estado: dict, fusoes: dict, agora, retentar_dias: in
     return alvos
 
 
-def executar(dados="data", agora=None, maximo=None, desligadas: set | None = None, fabrica_cliente=None, resolver=socket.getaddrinfo) -> dict:
+def executar(dados="data", agora=None, maximo=None, desligadas: set | None = None, fabrica_cliente=None, resolver=socket.getaddrinfo, relogio=time.monotonic) -> dict:
     if FONTE in (desligadas or set()):
         log.registrar(FONTE, "fonte desligada no painel: nada visitado")
         return {"pausada": True, "alvos": 0}
@@ -303,11 +312,18 @@ def executar(dados="data", agora=None, maximo=None, desligadas: set | None = Non
         cands[ref] = [urlparse(ant["url"]).hostname] if ant.get("status") in ("oficial", "rede") and ant.get("url") else \
             candidatos(l["nome"], l.get("tipo", ""), locais, dc.get("max_dominios_por_lugar", 24))
     todos = sorted({d for ds in cands.values() for d in ds if d})
-    with ThreadPoolExecutor(max_workers=dc.get("trabalhadores_dns", 48)) as ex:
-        existe = dict(zip(todos, ex.map(lambda d: resolve(d, resolver), todos)))
+    inicio = relogio()
+    prazo = inicio + 60 * dc.get("max_minutos", 15)          # orçamento de tempo: a execução SEMPRE termina e grava o que achou
+    existe = {}
+    ex = ThreadPoolExecutor(max_workers=dc.get("trabalhadores_dns", 48))
+    futuros = {ex.submit(resolve, d, resolver): d for d in todos}
+    feitos, _ = wait(futuros, timeout=max(1, 60 * dc.get("max_minutos_dns", 4)))
+    for f in feitos:
+        existe[futuros[f]] = f.result()
+    ex.shutdown(wait=False, cancel_futures=True)              # consulta DNS que travou não segura a execução
     # 2) visitas: no máximo `max_visitas_por_lugar` por lugar e `max_paginas` no total
     orcamento = {"paginas": dc.get("max_paginas", 1200)}
-    fabrica = fabrica_cliente or (lambda: ClienteSeguro(cfg["rede"]["user_agent"], cfg["rede"]["timeout_s"], cfg["rede"]["max_bytes"], cfg["rede"]["max_redirecionamentos"],
+    fabrica = fabrica_cliente or (lambda: ClienteSeguro(cfg["rede"]["user_agent"], dc.get("timeout_s", 8), 1_500_000, cfg["rede"]["max_redirecionamentos"],
                                                        cfg["rede"]["intervalo_por_host_s"]))
     vistos_rede: dict[str, dict] = {}
 
@@ -325,11 +341,14 @@ def executar(dados="data", agora=None, maximo=None, desligadas: set | None = Non
             reg = {"status": "sem_dominio", "evidencia": f"{len(cands.get(ref, []))} domínios candidatos, {len(vivos)} existem", "verificado_em": iso, "nome": l["nome"]}
             tentativas = []
             for d in vivos[:dc.get("max_visitas_por_lugar", 3)]:
-                if orcamento["paginas"] <= 0:
-                    reg = {"status": "adiado", "evidencia": "orçamento de páginas desta execução acabou", "nome": l["nome"]}
+                if orcamento["paginas"] <= 0 or relogio() > prazo:
+                    reg = {"status": "adiado", "evidencia": "orçamento de páginas ou de tempo desta execução acabou", "nome": l["nome"]}
                     break
                 orcamento["paginas"] -= 1
-                a = avaliar(l, f"https://{d}/", cli, rede=e_rede)
+                try:
+                    a = avaliar(l, f"https://{d}/", cli, rede=e_rede)
+                except Exception as exc:  # noqa: BLE001 — página estranha vira "erro" deste domínio, não derruba os outros 1500 lugares
+                    a = {"status": "erro", "evidencia": f"{type(exc).__name__}: {str(exc)[:80]}"}
                 tentativas.append({"dominio": d, "status": a["status"]})
                 if a["status"] in ("oficial", "rede", "provavel"):
                     reg = a | {"dominio": d, "verificado_em": iso, "nome": l["nome"]}
@@ -351,7 +370,8 @@ def executar(dados="data", agora=None, maximo=None, desligadas: set | None = Non
     lotes = [alvos[i::n] for i in range(n)]
     with ThreadPoolExecutor(max_workers=n) as ex:
         resultados = [x for parte in ex.map(processar, lotes) for x in parte]
-    c = {"alvos": len(alvos), "dominios_testados": len(todos), "dominios_existentes": sum(existe.values()), "paginas_visitadas": dc.get("max_paginas", 1200) - orcamento["paginas"],
+    c = {"alvos": len(alvos), "dominios_testados": len(todos), "dns_sem_resposta": len(todos) - len(existe), "dominios_existentes": sum(existe.values()),
+         "minutos": round((relogio() - inicio) / 60, 1), "adiados": sum(1 for _, reg in resultados if reg.get("status") == "adiado"), "paginas_visitadas": dc.get("max_paginas", 1200) - orcamento["paginas"],
          "oficiais": 0, "redes": 0, "provaveis": 0, "campos_extraidos": 0, "eventos": 0, "redes_sociais": 0}
     obs = {(o["ref"], o["campo"], o["fonte"]): o for o in arquivos.ler(dados, "observacoes.json.gz", [])}
     for ref, reg in resultados:

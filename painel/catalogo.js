@@ -343,6 +343,7 @@ window.CATALOGO_BOTS = {
     "instagram",
     "enriquecimento",
     "descoberta_sites",
+    "wikidata",
     "social"
    ],
    "tarefa": "enriquecer",

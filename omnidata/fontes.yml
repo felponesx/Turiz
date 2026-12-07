@@ -86,6 +86,17 @@ fontes:
     autorizacao: nao_requer
     bot: descoberta_sites
     confiabilidade: 0.85
+  - id: wikidata
+    nome: Wikidata (dados abertos)
+    categoria: cadastral
+    tipo: dados_abertos
+    url: https://query.wikidata.org/
+    metodo: consulta SPARQL pública (bares, restaurantes, cafés, padarias, cervejarias e casas noturnas de São Paulo)
+    termos: CC0 (domínio público). Ligação a um lugar só com nome compatível e coordenada a até 250 m.
+    frequencia_horas: 24
+    autorizacao: nao_requer
+    bot: wikidata
+    confiabilidade: 0.75
   - id: google_places
     nome: Google Places API
     categoria: cadastral

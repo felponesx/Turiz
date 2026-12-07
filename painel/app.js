@@ -628,6 +628,7 @@ const SVG_BOT = {
   editorial: '<path d="M5 4.5h11.5v15H6.5A1.5 1.5 0 0 1 5 18z"/><path d="M16.5 8H19v10a1.5 1.5 0 0 1-3 0M8 8.5h5.5M8 11.5h5.5M8 14.5h3.5"/>',
   enriquecimento: '<circle cx="11" cy="11" r="7"/><path d="M4 11h14M11 4c2.2 2 2.2 12 0 14M11 4c-2.2 2-2.2 12 0 14"/><path d="M16.2 16.2l4.3 4.3"/>',
   descoberta_sites: '<circle cx="12" cy="12" r="8.5"/><path d="M15.6 8.4l-2.1 5.1-5.1 2.1 2.1-5.1z"/><path d="M12 3.5v1.8M12 18.7v1.8M3.5 12h1.8M18.7 12h1.8"/>',
+  wikidata: '<path d="M4 6v12M7.5 6v12M11 6v12"/><path d="M14.5 6.5l2.2 11 2.3-11"/><path d="M19.5 6v12"/>',
   social: '<rect x="3.5" y="5" width="11" height="8" rx="2"/><path d="M6.5 13v3l3-3"/><rect x="11" y="10" width="9.5" height="7" rx="2"/><path d="M17.5 17v2.5l-2.5-2.5"/>',
   todos: '<path d="M4 6h16M4 12h16M4 18h10"/>',
 };

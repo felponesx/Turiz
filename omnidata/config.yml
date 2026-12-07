@@ -22,6 +22,9 @@ descoberta_sites:         # sites oficiais achados pelo nome (sem chave de API)
   max_paginas: 1200        # teto de páginas visitadas por execução
   trabalhadores: 12        # visitas em paralelo (cada uma num domínio diferente)
   trabalhadores_dns: 48
+  timeout_s: 8             # site que não responde em 8 s não segura a fila
+  max_minutos: 15          # orçamento de tempo por execução (o que sobrar fica para a próxima)
+  max_minutos_dns: 4
   retentar_dias: 120       # lugar sem site achado: tenta de novo depois disso
   reverificar_dias: 30     # site oficial achado: confere de novo depois disso
 social:
@@ -37,7 +40,7 @@ rede:
 monitoramento:             # horas esperadas entre execuções bem-sucedidas de cada bot (alerta se passar do dobro)
   intervalo_horas: {osm: 168, sites: 168, enderecos: 168, imagens: 168, instagram: 168, cardapios: 168, fotos: 168, receita: 744, eventos: 6,
                     revisor: 24, deduplicador: 24, location_check: 24, cobertura: 24, geo_scanner: 24, mapeamento: 24, omnidata: 24,
-                    editorial: 12, enriquecimento: 24, social: 24, descoberta_sites: 24}
+                    editorial: 12, enriquecimento: 24, social: 24, descoberta_sites: 24, wikidata: 48}
   falhas_seguidas_alerta: 3
   queda_resultado: 0.3     # captura abaixo de 30% da mediana recente vira alerta
 ia:
