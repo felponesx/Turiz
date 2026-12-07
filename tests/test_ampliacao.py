@@ -219,3 +219,24 @@ def test_app_recebe_so_nomes_reais_e_respeita_o_limite_de_tamanho(tmp_path):
     tam = len(html.read_text().encode("utf-8"))
     assert build_api_all.caber(str(html), rows, rows2, limite=tam - 10) == 1 and nomes() == ["Bar OSM", "Bar Antigo", "Bar do Joao"]
     assert build_api_all.caber(str(html), rows, rows2, limite=10 ** 9) == 0
+
+
+def test_exportar_lugares_um_por_linha_e_json_valido(tmp_path, monkeypatch):
+    import coletar
+    from app.db import Base, SessionLocal, engine
+    from app.models import Lugar
+    Base.metadata.create_all(engine)
+    monkeypatch.chdir(tmp_path)
+    (tmp_path / "data").mkdir()
+    with SessionLocal() as db:
+        db.query(Lugar).filter(Lugar.fonte == "teste_export").delete()
+        db.add_all([Lugar(fonte="teste_export", fonte_id=f"x{i}", tipo="bar", nome=f"Bar {i}", lat=-23.5, lon=-46.6, extra={"categoria": "ibge_censo_2022"}) for i in range(3)])
+        db.commit()
+        coletar.exportar(db)
+        db.query(Lugar).filter(Lugar.fonte == "teste_export").delete()
+        db.commit()
+    txt = (tmp_path / "data" / "lugares.json").read_text(encoding="utf-8")
+    regs = json.loads(txt)
+    meus = [r for r in regs if r["fonte"] == "teste_export"]
+    assert [r["nome"] for r in meus] == ["Bar 0", "Bar 1", "Bar 2"] and meus[0]["extra"] == {"categoria": "ibge_censo_2022"}
+    assert txt.count("\n") == len(regs) + 2                     # "[", um registro por linha, "]"

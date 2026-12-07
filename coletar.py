@@ -32,8 +32,12 @@ def exportar(db):
     def d(o):
         return {c.name: (v.isoformat() if isinstance(v := getattr(o, c.name), datetime) else v) for c in o.__table__.columns}
     for nome, modelo in (("lugares", Lugar), ("eventos", Evento)):
+        regs = [d(o) for o in db.scalars(select(modelo).order_by(modelo.id))]
         with open(f"data/{nome}.json", "w", encoding="utf-8") as f:
-            json.dump([d(o) for o in db.scalars(select(modelo).order_by(modelo.id))], f, ensure_ascii=False, indent=1)
+            if nome == "lugares":   # um registro por linha, compacto: JSON válido, diff por registro e ~16% menor (a base passou de 80 mil)
+                f.write("[\n" + ",\n".join(json.dumps(r, ensure_ascii=False, separators=(",", ":")) for r in regs) + "\n]\n")
+            else:
+                json.dump(regs, f, ensure_ascii=False, indent=1)
 
 
 def main():
