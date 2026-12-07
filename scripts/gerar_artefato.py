@@ -7,6 +7,7 @@ import json
 import os
 import re
 import sys
+from datetime import datetime, timezone
 
 import httpx
 
@@ -68,6 +69,7 @@ def main(saida):
     corpo = re.sub(r'<script src="[^"]+"></script>', "", corpo)
     corpo = corpo.replace('href="#/"', 'href="#/"')
     snap = json.load(open(f"{saida}/d/geo_scanner.json")) if os.path.exists(f"{saida}/d/geo_scanner.json") else {}
+    gerado = datetime.now(timezone.utc).isoformat(timespec="seconds")      # hora do retrato, não a hora em que a página é aberta
     pagina = f'''<title>Turiz Inteligência</title>
 <meta name="description" content="Painel dos bots do TURIZ (retrato dos dados reais)">
 <meta name="claude:viewport-fit-sides" content="cover">
@@ -83,7 +85,7 @@ body{{font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;fon
 <script>window.TEMA_PADRAO = "claro";</script>
 <script>{bots}</script>
 <script>{catalogo}</script>
-<script>document.getElementById("retrato-quando").textContent = new Date().toLocaleString("pt-BR", {{timeZone: "America/Sao_Paulo", day: "2-digit", month: "2-digit", year: "numeric", hour: "2-digit", minute: "2-digit"}});</script>
+<script>document.getElementById("retrato-quando").textContent = new Date("{gerado}").toLocaleString("pt-BR", {{timeZone: "America/Sao_Paulo", day: "2-digit", month: "2-digit", year: "numeric", hour: "2-digit", minute: "2-digit"}});</script>
 <script>
 {js}
 </script>
