@@ -5,7 +5,19 @@ reais publicadas pelos bots (branch `bot-status`), das credenciais presentes (s�
 é lido para exibição nem gravado) e das chaves liga/desliga do painel (`control/config.json` › `fontes`).
 
 Regra: uma fonte que depende de credencial ou autorização que ainda não existe aparece como **Aguardando credencial** ou
-**Aguardando autorização**, nunca como funcionando.
+**Aguardando autorização**, nunca como funcionando. Quando existe uma fonte própria, sem chave, que entrega o mesmo dado, a fonte com
+chave aparece como **Opcional (substituída por fonte própria)**, com o nome da fonte que a substitui e o da credencial que falta. Com a
+chave configurada, ela volta a rodar e só complementa.
+
+## Fontes próprias, sem chave (o que substitui o quê)
+
+| Precisava de chave | Substituída por (sem chave) | Como funciona |
+|---|---|---|
+| `google_places` (site, telefone, horário) | `descoberta_sites`, `wikidata`, `osm_overpass`, `sites_oficiais` | Domínio pelo nome do lugar (DNS) + visita respeitando robots.txt; só vira **oficial** com nome **e** prova de local (CEP, telefone, endereço ou coordenada) na página. Rede só com presença em São Paulo. Wikidata (CC0) liga itens com nome compatível a até 250 m. |
+| `ticketmaster` (eventos) | `eventos_cadastrados` (Theatro Municipal; eventos JSON-LD dos sites oficiais achados) | `fontes_eventos.yml`: `theatro-municipal` (testado de verdade) e `sites-oficiais` (arquivo gerado pela descoberta). |
+| `youtube_data` (vídeos) | `youtube_oembed` | Vídeos que o site oficial ou uma matéria de imprensa publicou; título/canal/miniatura pelo oEmbed público. O RSS de canais é proibido pelo robots.txt do YouTube e não é usado. Não há busca. |
+| `instagram_graph`, `facebook_pages`, `tiktok_research`, `provedor_social_licenciado` (perfis) | `links_publicados` | Perfis que o próprio lugar publicou (site oficial verificado ou achado, OSM, Wikidata), com origem e status. Sem raspagem; seguidores e publicações só com a API oficial. |
+| `ia_claude`, `ia_openai` (classificação de notícias) | `ia_regras` | Regras determinísticas, sem custo. Medição em 07/12/2026: acertou 13 de 17 notícias reais da base, rotuladas pelo assistente (amostra pequena, sem conferência humana). Um provedor com modelo aberto local (Ollama) e o medidor estão num branch separado, aguardando revisão. |
 
 ## Fontes
 
@@ -17,22 +29,25 @@ Regra: uma fonte que depende de credencial ou autorização que ainda não exist
 | `nominatim` | geográfica | enderecos | — | 1 requisição/s, política de uso da OSMF |
 | `geosampa` | geográfica | cobertura | — | dados abertos da Prefeitura |
 | `sites_oficiais` | site oficial | enriquecimento | — | robots.txt respeitado |
-| `google_places` | cadastral | google | `GOOGLE_PLACES_API_KEY` | aguardando credencial (serviço pago: só com autorização explícita) |
+| `descoberta_sites` | site oficial | descoberta_sites | — | busca própria (DNS + página, robots.txt) |
+| `wikidata` | dados abertos | wikidata | — | CC0, consulta SPARQL pública |
+| `google_places` | cadastral | google | `GOOGLE_PLACES_API_KEY` | opcional (serviço pago: só com autorização explícita) |
 | `wikimedia_commons` | imagens | imagens | — | licenças livres |
 | `eventos_cadastrados` | eventos | eventos | — | fontes de `fontes_eventos.yml` |
-| `ticketmaster` | eventos | eventos | `TICKETMASTER_API_KEY` | aguardando credencial |
+| `ticketmaster` | eventos | eventos | `TICKETMASTER_API_KEY` | opcional |
 | `editorial` | editorial | editorial | — | só feeds RSS/Atom verificados |
 | `noticias` | notícias | editorial | — | só feeds RSS/Atom verificados |
 | `links_publicados` | social | instagram | — | perfis publicados pelo próprio lugar |
-| `instagram_graph` | social | social | `INSTAGRAM_GRAPH_TOKEN`, `INSTAGRAM_IG_USER_ID` | aguardando autorização (app aprovado pela Meta) |
-| `youtube_data` | social | social | `YOUTUBE_API_KEY` | aguardando credencial |
-| `facebook_pages` | social | social | `FACEBOOK_GRAPH_TOKEN` | aguardando autorização (Page Public Content Access) |
-| `tiktok_research` | social | social | `TIKTOK_CLIENT_KEY`, `TIKTOK_CLIENT_SECRET` | aguardando autorização (Research API) |
-| `provedor_social_licenciado` | social | social | `TURIZ_SOCIAL_PROVEDOR_URL`, `TURIZ_SOCIAL_PROVEDOR_TOKEN` | aguardando autorização (contrato) |
+| `instagram_graph` | social | social | `INSTAGRAM_GRAPH_TOKEN`, `INSTAGRAM_IG_USER_ID` | opcional (app aprovado pela Meta) |
+| `youtube_oembed` | social | social | — | vídeos publicados por sites e imprensa + oEmbed público |
+| `youtube_data` | social | social | `YOUTUBE_API_KEY` | opcional |
+| `facebook_pages` | social | social | `FACEBOOK_GRAPH_TOKEN` | opcional (Page Public Content Access) |
+| `tiktok_research` | social | social | `TIKTOK_CLIENT_KEY`, `TIKTOK_CLIENT_SECRET` | opcional (Research API) |
+| `provedor_social_licenciado` | social | social | `TURIZ_SOCIAL_PROVEDOR_URL`, `TURIZ_SOCIAL_PROVEDOR_TOKEN` | opcional (contrato) |
 | `indicacoes_usuarios` | comunitária | omnidata | API hospedada | aguardando hospedagem |
 | `ia_regras` | IA | omnidata | — | padrão, sem custo |
-| `ia_claude` | IA | omnidata | `ANTHROPIC_API_KEY` | aguardando credencial |
-| `ia_openai` | IA | omnidata | `TURIZ_IA_OPENAI_URL`, `TURIZ_IA_OPENAI_KEY`, `TURIZ_IA_MODELO_OPENAI` | aguardando credencial |
+| `ia_claude` | IA | omnidata | `ANTHROPIC_API_KEY` | opcional |
+| `ia_openai` | IA | omnidata | `TURIZ_IA_OPENAI_URL`, `TURIZ_IA_OPENAI_KEY`, `TURIZ_IA_MODELO_OPENAI` | opcional |
 
 Não há raspagem de redes sociais, contorno de login, CAPTCHA, limites ou bloqueios. Quando uma plataforma não oferece API oficial
 acessível, a fonte fica aguardando autorização.
