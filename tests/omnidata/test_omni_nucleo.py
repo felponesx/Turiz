@@ -64,6 +64,19 @@ def test_execucoes_vem_dos_bots_reais_e_bots_omnidata_nao_duplicam():
     assert est["a"]["execucoes"][0]["encontrados"] == 7 and "b" not in est
 
 
+def test_bot_que_conta_com_outro_nome_ou_sem_contagem_nao_vira_sem_resultados():
+    """Caso real: o bot de cobertura publica {"distritos": 96} e alguns bots não publicam contagem nenhuma."""
+    def hist(contagem):
+        return {"historico": [{"inicio": (AGORA - timedelta(hours=h)).isoformat(), "estado": "concluido", "contagem": contagem} for h in (1, 2, 3)]}
+    for contagem, esperado in (({"distritos": 96, "score_medio": 71.1}, "ok"), ({}, "ok"), ({"captados": 0, "novos": 0}, "sem_resultados")):
+        est = {}
+        fontes.atualizar_de_bots(est, [{"id": "x", "bot": "cobertura"}], {"cobertura": hist(contagem)})
+        assert fontes.status(_f(), est, env={}, agora=AGORA)["status"] == esperado, contagem
+    est = {}
+    fontes.atualizar_de_bots(est, [{"id": "x", "bot": "cobertura"}], {"cobertura": hist({"distritos": 96})})
+    assert est["x"]["execucoes"][-1]["encontrados"] == 96
+
+
 def test_painel_de_fontes_mostra_so_o_nome_da_credencial():
     linhas = fontes.painel([_f(credenciais=["SEGREDO_X"])], {}, env={"SEGREDO_X": ""}, agora=AGORA)
     assert linhas[0]["credenciais_faltando"] == ["SEGREDO_X"]

@@ -41,11 +41,14 @@ def _parse(iso):
 
 
 def registrar_execucao(estado: dict, fonte_id: str, inicio: str, fim: str | None, status: str, encontrados=0, novos=0, atualizados=0,
-                       rejeitados=0, erros=0, mensagem="", origem="omnidata") -> dict:
-    """Idempotente: a mesma (fonte, início) substitui a anterior. status: ok | parcial | falha | aguardando | pausada."""
+                       rejeitados=0, erros=0, mensagem="", origem="omnidata", sem_contagem=False) -> dict:
+    """Idempotente: a mesma (fonte, início) substitui a anterior. status: ok | parcial | falha | aguardando | pausada.
+    `sem_contagem`: o bot não publicou contagem nessa execução (não conta como "não encontrou nada")."""
     st = estado.setdefault(fonte_id, {"execucoes": []})
     reg = {"inicio": inicio, "fim": fim, "status": status, "encontrados": int(encontrados or 0), "novos": int(novos or 0), "atualizados": int(atualizados or 0),
            "rejeitados": int(rejeitados or 0), "erros": int(erros or 0), "mensagem": str(mensagem or "")[:200], "origem": origem}
+    if sem_contagem:
+        reg["sem_contagem"] = True
     st["execucoes"] = sorted([e for e in st["execucoes"] if e["inicio"] != inicio] + [reg], key=lambda e: e["inicio"])[-MAX_HISTORICO:]
     return reg
 
@@ -60,9 +63,12 @@ def execucoes_de_bot(status_bot: dict) -> list[dict]:
         c = h.get("contagem") or {}
         if not h.get("inicio"):
             continue
+        # volume da execução: cada bot usa um nome ("captados", "consultados", "distritos"...); sem número nenhum = sem contagem
+        nums = [v for k, v in c.items() if isinstance(v, (int, float)) and not isinstance(v, bool) and k not in ("falhas", "duplicados", "pendentes")]
+        vol = next((c[k] for k in ("captados", "encontrados", "consultados", "completados", "analisados") if isinstance(c.get(k), (int, float))), max(nums, default=0))
         out.append({"inicio": h["inicio"], "fim": h.get("fim"), "status": ESTADO_BOT.get(h.get("estado"), "falha" if h.get("estado") == "erro" else "parcial"),
-                    "encontrados": c.get("captados", c.get("encontrados", 0)) or 0, "novos": c.get("novos", 0) or 0, "atualizados": c.get("atualizados", 0) or 0,
-                    "rejeitados": c.get("duplicados", 0) or 0, "erros": c.get("falhas", 0) or 0, "mensagem": h.get("mensagem", "")})
+                    "encontrados": vol or 0, "novos": c.get("novos", 0) or 0, "atualizados": c.get("atualizados", 0) or 0,
+                    "rejeitados": c.get("duplicados", 0) or 0, "erros": c.get("falhas", 0) or 0, "mensagem": h.get("mensagem", ""), "sem_contagem": not nums})
     return out
 
 
@@ -78,7 +84,7 @@ def atualizar_de_bots(estado: dict, fontes: list[dict], status_bots: dict) -> in
                 continue
             for e in execucoes_de_bot(status_bots.get(b)):
                 registrar_execucao(estado, f["id"], e["inicio"], e["fim"], e["status"], e["encontrados"], e["novos"], e["atualizados"], e["rejeitados"], e["erros"],
-                                   e["mensagem"], origem=f"bot:{b}")
+                                   e["mensagem"], origem=f"bot:{b}", sem_contagem=e["sem_contagem"])
                 n += 1
     return n
 
@@ -151,7 +157,7 @@ def status(f: dict, estado: dict, env=os.environ, overrides: dict | None = None,
         return {**base, "status": "com_falha", "motivo": f"{seguidas} falhas seguidas", "falhas_seguidas": seguidas}
     if ultima["status"] == "aguardando":
         return {**base, "status": "aguardando_credencial", "motivo": ultima.get("mensagem") or "a fonte recusou a credencial"}
-    recentes = [e for e in execs[-3:] if e["status"] in ("ok", "parcial")]
+    recentes = [e for e in execs if e["status"] in ("ok", "parcial") and not e.get("sem_contagem")][-3:]
     if len(recentes) >= 3 and all(e["encontrados"] == 0 and e["novos"] == 0 for e in recentes):
         return {**base, "status": "sem_resultados", "motivo": "as 3 últimas execuções não encontraram nada"}
     if _parse(ultima["inicio"]) and agora - _parse(ultima["inicio"]) > 2 * freq:
