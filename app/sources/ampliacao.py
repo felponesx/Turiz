@@ -278,6 +278,7 @@ def montar_receita(com_nome: dict, sem_nome: dict, exato: dict, centro: dict, pe
         st[e][categoria] += 1
         st[e]["coord_aproximada" if aprox else "coord_exata"] += 1
         saida[e].append(reg)
+        return True
 
     for d in com_nome.values():
         e = escopo(d["mun"])
@@ -307,8 +308,8 @@ def montar_receita(com_nome: dict, sem_nome: dict, exato: dict, centro: dict, pe
         tipo, cul = TODOS_CNAES[d["cnae"]]
         nomes = [orig for norm, orig in pf["comidas"] if not generica(norm)]
         if len(pf["comidas"]) == 1 and nomes:
-            st[e]["empresa_sem_nome_com_nome_do_ibge"] += 1
-            emitir(d, "empresa_sem_nome", titulo(nomes[0]), {"nome_origem": "descricao_ibge_2022"})
+            if emitir(d, "empresa_sem_nome", titulo(nomes[0]), {"nome_origem": "descricao_ibge_2022"}):   # conta só o que foi gravado
+                st[e]["empresa_sem_nome_com_nome_do_ibge"] += 1
         else:
             emitir(d, "empresa_sem_nome", f"{_rotulo(tipo, cul)} (sem nome comercial registrado)", {"sem_nome_comercial": True})
     return saida, st
@@ -342,14 +343,14 @@ def montar_ibge(comidas: dict, perfil: dict, chaves_receita: set, nomes_ibge: di
             if receita.tem_dado_pessoal(reg):
                 st[e]["ibge_descartados_privacidade"] += 1
                 continue
-            st[e]["ibge_nome_generico"] += gen
             saida[e].append(reg)
     if osm:                                   # capital: o que o OSM já tem (nome parecido e perto) não entra de novo
         novos, _ = receita.mesclar_com_osm(saida["capital"], osm)
         st["capital"]["ibge_ja_no_osm"] = len(saida["capital"]) - len(novos)
         saida["capital"] = novos
-    for e in saida:
+    for e in saida:                           # contagens do que ficou (depois de tirar o que o OSM já tem)
         st[e]["ibge_listados"] = len(saida[e])
+        st[e]["ibge_nome_generico"] = sum(1 for r in saida[e] if r["extra"].get("nome_generico"))
     return saida, st
 
 

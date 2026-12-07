@@ -95,6 +95,8 @@ def test_regras_de_inclusao_na_capital(tmp_path):
     assert cap["Supermercado Bom"]["extra"]["cnae_origem"] == "secundario"
     s = st["capital"]
     assert (s["empresa_com_nome"], s["mei_endereco_comercial"], s["empresa_sem_nome"], s["empresa_sem_nome_com_nome_do_ibge"]) == (2, 1, 2, 1)
+    gravados = saida["receita"]["capital"]
+    assert s["empresa_sem_nome_com_nome_do_ibge"] == sum(1 for r in gravados if r["extra"].get("nome_origem") == "descricao_ibge_2022")
     assert (s["mei_com_moradia_no_endereco"], s["mei_endereco_nao_achado_no_ibge"], s["mei_sem_nome"]) == (1, 1, 1)
     assert (s["sem_nome_endereco_residencial"], s["sem_nome_natureza_desconhecida"]) == (1, 1)
     # universo comparável às estatísticas públicas: ativos com CNAE principal 5611 (o supermercado e a loja não contam)
@@ -133,6 +135,7 @@ def test_censo_ibge_nao_repete_o_que_o_osm_ja_tem(tmp_path):
     osm = [{"fonte": "osm", "fonte_id": "node/9", "nome": "Bar do Chico", "lat": -23.56001, "lon": -46.66001, "cep": ""}]
     saida, st = _rodar(tmp_path, osm)
     assert {r["nome"] for r in saida["ibge"]["capital"]} == {"Bar"} and st["capital"]["ibge_ja_no_osm"] == 1
+    assert st["capital"]["ibge_nome_generico"] == 1 and st["capital"]["ibge_listados"] == 1      # contagens do que ficou
 
 
 def test_nada_de_dado_pessoal_nas_saidas(tmp_path):
