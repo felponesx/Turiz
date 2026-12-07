@@ -19,7 +19,7 @@ def main():
     ap.add_argument("--distrito", default=None)
     ap.add_argument("--categoria", default=None)
     ap.add_argument("--max-minutos", type=float, default=60)
-    ap.add_argument("--perto", default=None, help="busca por proximidade: lat,lon,raio_m (ex.: -23.56,-46.69,800)")
+    ap.add_argument("--perto", default=None, help="busca por proximidade: lat,lon,raio_m (ex.: --perto=-23.56,-46.69,800; use \"=\" porque a latitude é negativa)")
     a = ap.parse_args()
     if a.perto:
         lat, lon, raio = (float(x) for x in a.perto.split(","))
