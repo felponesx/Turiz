@@ -12,7 +12,7 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.578325"
+  "atualizado_em": "2026-12-07T20:08:43.633745"
  },
  {
   "id": 2,
@@ -27,7 +27,7 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.579457"
+  "atualizado_em": "2026-12-07T20:08:43.634506"
  },
  {
   "id": 3,
@@ -42,7 +42,7 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.579975"
+  "atualizado_em": "2026-12-07T20:08:43.634851"
  },
  {
   "id": 4,
@@ -57,7 +57,7 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.580336"
+  "atualizado_em": "2026-12-07T20:08:43.635195"
  },
  {
   "id": 5,
@@ -72,7 +72,7 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.580967"
+  "atualizado_em": "2026-12-07T20:08:43.635508"
  },
  {
   "id": 6,
@@ -87,7 +87,7 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.581266"
+  "atualizado_em": "2026-12-07T20:08:43.635785"
  },
  {
   "id": 7,
@@ -102,7 +102,7 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.581967"
+  "atualizado_em": "2026-12-07T20:08:43.636045"
  },
  {
   "id": 8,
@@ -117,7 +117,7 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.582382"
+  "atualizado_em": "2026-12-07T20:08:43.636296"
  },
  {
   "id": 9,
@@ -132,7 +132,7 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.582873"
+  "atualizado_em": "2026-12-07T20:08:43.636554"
  },
  {
   "id": 10,
@@ -147,7 +147,7 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.583326"
+  "atualizado_em": "2026-12-07T20:08:43.636797"
  },
  {
   "id": 11,
@@ -162,7 +162,7 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.583993"
+  "atualizado_em": "2026-12-07T20:08:43.637035"
  },
  {
   "id": 12,
@@ -177,7 +177,7 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.584664"
+  "atualizado_em": "2026-12-07T20:08:43.637269"
  },
  {
   "id": 13,
@@ -192,7 +192,7 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.585142"
+  "atualizado_em": "2026-12-07T20:08:43.637515"
  },
  {
   "id": 14,
@@ -207,7 +207,37 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.585673"
+  "atualizado_em": "2026-12-07T20:08:43.637754"
+ },
+ {
+  "id": 316,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/10790994431",
+  "rede": "instagram",
+  "usuario": "extourohamburgueria",
+  "url": "https://www.instagram.com/extourohamburgueria/",
+  "origem": "site",
+  "confianca": 0.7,
+  "status": "provavel",
+  "nome_perfil": "",
+  "seguidores": null,
+  "extra": {},
+  "atualizado_em": "2026-12-07T20:34:25.905028"
+ },
+ {
+  "id": 315,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/10790994431",
+  "rede": "instagram",
+  "usuario": "grupoburgues",
+  "url": "https://www.instagram.com/grupoburgues/",
+  "origem": "site",
+  "confianca": 0.7,
+  "status": "provavel",
+  "nome_perfil": "",
+  "seguidores": null,
+  "extra": {},
+  "atualizado_em": "2026-12-07T20:34:25.904190"
  },
  {
   "id": 15,
@@ -222,7 +252,7 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.586255"
+  "atualizado_em": "2026-12-07T20:08:43.637989"
  },
  {
   "id": 16,
@@ -237,7 +267,7 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.586527"
+  "atualizado_em": "2026-12-07T20:08:43.638225"
  },
  {
   "id": 17,
@@ -252,7 +282,7 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.586809"
+  "atualizado_em": "2026-12-07T20:08:43.638470"
  },
  {
   "id": 18,
@@ -267,7 +297,7 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.587237"
+  "atualizado_em": "2026-12-07T20:08:43.638707"
  },
  {
   "id": 19,
@@ -282,7 +312,7 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.587518"
+  "atualizado_em": "2026-12-07T20:08:43.638941"
  },
  {
   "id": 20,
@@ -297,7 +327,7 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.587871"
+  "atualizado_em": "2026-12-07T20:08:43.639173"
  },
  {
   "id": 21,
@@ -312,7 +342,7 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.588167"
+  "atualizado_em": "2026-12-07T20:08:43.639425"
  },
  {
   "id": 22,
@@ -327,7 +357,7 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.588431"
+  "atualizado_em": "2026-12-07T20:08:43.639680"
  },
  {
   "id": 23,
@@ -342,7 +372,7 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.588700"
+  "atualizado_em": "2026-12-07T20:08:43.639916"
  },
  {
   "id": 24,
@@ -357,7 +387,7 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.589038"
+  "atualizado_em": "2026-12-07T20:08:43.640149"
  },
  {
   "id": 25,
@@ -372,7 +402,7 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.589308"
+  "atualizado_em": "2026-12-07T20:08:43.640382"
  },
  {
   "id": 26,
@@ -387,7 +417,7 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T20:14:24.714063"
+  "atualizado_em": "2026-12-07T20:34:25.929226"
  },
  {
   "id": 27,
@@ -402,7 +432,7 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.589897"
+  "atualizado_em": "2026-12-07T20:08:43.640883"
  },
  {
   "id": 28,
@@ -417,7 +447,7 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.590247"
+  "atualizado_em": "2026-12-07T20:08:43.641150"
  },
  {
   "id": 29,
@@ -432,7 +462,7 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.590555"
+  "atualizado_em": "2026-12-07T20:08:43.641399"
  },
  {
   "id": 30,
@@ -447,7 +477,7 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.590963"
+  "atualizado_em": "2026-12-07T20:08:43.641638"
  },
  {
   "id": 31,
@@ -462,7 +492,7 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.591268"
+  "atualizado_em": "2026-12-07T20:08:43.641870"
  },
  {
   "id": 32,
@@ -477,7 +507,7 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.591547"
+  "atualizado_em": "2026-12-07T20:08:43.642102"
  },
  {
   "id": 33,
@@ -492,7 +522,7 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.591879"
+  "atualizado_em": "2026-12-07T20:08:43.642334"
  },
  {
   "id": 34,
@@ -507,7 +537,7 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.592156"
+  "atualizado_em": "2026-12-07T20:08:43.642578"
  },
  {
   "id": 35,
@@ -522,7 +552,7 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.592461"
+  "atualizado_em": "2026-12-07T20:08:43.642810"
  },
  {
   "id": 36,
@@ -537,7 +567,7 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.592752"
+  "atualizado_em": "2026-12-07T20:08:43.643040"
  },
  {
   "id": 37,
@@ -552,7 +582,7 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.593050"
+  "atualizado_em": "2026-12-07T20:08:43.643269"
  },
  {
   "id": 38,
@@ -567,7 +597,7 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T20:14:24.715437"
+  "atualizado_em": "2026-12-07T20:34:25.930661"
  },
  {
   "id": 39,
@@ -582,7 +612,7 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.593647"
+  "atualizado_em": "2026-12-07T20:08:43.643742"
  },
  {
   "id": 40,
@@ -597,7 +627,7 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.594037"
+  "atualizado_em": "2026-12-07T20:08:43.643976"
  },
  {
   "id": 41,
@@ -612,7 +642,7 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.594325"
+  "atualizado_em": "2026-12-07T20:08:43.644209"
  },
  {
   "id": 42,
@@ -627,7 +657,7 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.594600"
+  "atualizado_em": "2026-12-07T20:08:43.644452"
  },
  {
   "id": 43,
@@ -642,7 +672,7 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.595020"
+  "atualizado_em": "2026-12-07T20:08:43.644686"
  },
  {
   "id": 44,
@@ -657,7 +687,7 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.595304"
+  "atualizado_em": "2026-12-07T20:08:43.644916"
  },
  {
   "id": 45,
@@ -672,7 +702,7 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.595608"
+  "atualizado_em": "2026-12-07T20:08:43.645150"
  },
  {
   "id": 46,
@@ -687,7 +717,7 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.596027"
+  "atualizado_em": "2026-12-07T20:08:43.645382"
  },
  {
   "id": 47,
@@ -702,7 +732,7 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.596322"
+  "atualizado_em": "2026-12-07T20:08:43.645629"
  },
  {
   "id": 48,
@@ -717,7 +747,7 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.596622"
+  "atualizado_em": "2026-12-07T20:08:43.645862"
  },
  {
   "id": 49,
@@ -732,7 +762,7 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.596956"
+  "atualizado_em": "2026-12-07T20:08:43.646093"
  },
  {
   "id": 50,
@@ -747,7 +777,7 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.597296"
+  "atualizado_em": "2026-12-07T20:08:43.646324"
  },
  {
   "id": 51,
@@ -762,7 +792,7 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.597593"
+  "atualizado_em": "2026-12-07T20:08:43.646568"
  },
  {
   "id": 52,
@@ -777,7 +807,7 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.597951"
+  "atualizado_em": "2026-12-07T20:08:43.646800"
  },
  {
   "id": 53,
@@ -792,7 +822,7 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.598263"
+  "atualizado_em": "2026-12-07T20:08:43.647032"
  },
  {
   "id": 54,
@@ -807,7 +837,7 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.598595"
+  "atualizado_em": "2026-12-07T20:08:43.647358"
  },
  {
   "id": 55,
@@ -822,7 +852,7 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.598925"
+  "atualizado_em": "2026-12-07T20:08:43.647613"
  },
  {
   "id": 56,
@@ -837,7 +867,7 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.599254"
+  "atualizado_em": "2026-12-07T20:08:43.647857"
  },
  {
   "id": 57,
@@ -852,7 +882,7 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.599543"
+  "atualizado_em": "2026-12-07T20:08:43.648092"
  },
  {
   "id": 58,
@@ -867,7 +897,7 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T20:14:24.717710"
+  "atualizado_em": "2026-12-07T20:34:25.933018"
  },
  {
   "id": 59,
@@ -882,7 +912,7 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.600202"
+  "atualizado_em": "2026-12-07T20:08:43.648568"
  },
  {
   "id": 60,
@@ -897,7 +927,7 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.600484"
+  "atualizado_em": "2026-12-07T20:08:43.648799"
  },
  {
   "id": 61,
@@ -912,7 +942,7 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.600809"
+  "atualizado_em": "2026-12-07T20:08:43.649030"
  },
  {
   "id": 62,
@@ -927,7 +957,7 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.601093"
+  "atualizado_em": "2026-12-07T20:08:43.649261"
  },
  {
   "id": 63,
@@ -942,7 +972,7 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.601371"
+  "atualizado_em": "2026-12-07T20:08:43.649501"
  },
  {
   "id": 64,
@@ -957,7 +987,7 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.601665"
+  "atualizado_em": "2026-12-07T20:08:43.649734"
  },
  {
   "id": 65,
@@ -972,7 +1002,7 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.601976"
+  "atualizado_em": "2026-12-07T20:08:43.649965"
  },
  {
   "id": 66,
@@ -987,7 +1017,7 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.602247"
+  "atualizado_em": "2026-12-07T20:08:43.650196"
  },
  {
   "id": 67,
@@ -1002,7 +1032,7 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.602527"
+  "atualizado_em": "2026-12-07T20:08:43.650436"
  },
  {
   "id": 68,
@@ -1017,7 +1047,7 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.602808"
+  "atualizado_em": "2026-12-07T20:08:43.650669"
  },
  {
   "id": 69,
@@ -1032,7 +1062,7 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.603074"
+  "atualizado_em": "2026-12-07T20:08:43.650898"
  },
  {
   "id": 70,
@@ -1047,7 +1077,7 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.603356"
+  "atualizado_em": "2026-12-07T20:08:43.651128"
  },
  {
   "id": 71,
@@ -1062,7 +1092,7 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.603670"
+  "atualizado_em": "2026-12-07T20:08:43.651356"
  },
  {
   "id": 72,
@@ -1077,7 +1107,7 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.603970"
+  "atualizado_em": "2026-12-07T20:08:43.651600"
  },
  {
   "id": 73,
@@ -1092,7 +1122,7 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.604253"
+  "atualizado_em": "2026-12-07T20:08:43.651830"
  },
  {
   "id": 74,
@@ -1107,7 +1137,7 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.604546"
+  "atualizado_em": "2026-12-07T20:08:43.652059"
  },
  {
   "id": 75,
@@ -1122,7 +1152,7 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.604859"
+  "atualizado_em": "2026-12-07T20:08:43.652286"
  },
  {
   "id": 76,
@@ -1137,7 +1167,7 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.605149"
+  "atualizado_em": "2026-12-07T20:08:43.652525"
  },
  {
   "id": 77,
@@ -1152,7 +1182,7 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.605421"
+  "atualizado_em": "2026-12-07T20:08:43.652756"
  },
  {
   "id": 78,
@@ -1167,7 +1197,7 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.605795"
+  "atualizado_em": "2026-12-07T20:08:43.652982"
  },
  {
   "id": 79,
@@ -1182,7 +1212,7 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.606081"
+  "atualizado_em": "2026-12-07T20:08:43.653209"
  },
  {
   "id": 80,
@@ -1197,7 +1227,37 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.606412"
+  "atualizado_em": "2026-12-07T20:08:43.653461"
+ },
+ {
+  "id": 299,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/14232812863",
+  "rede": "instagram",
+  "usuario": "bullguer",
+  "url": "https://www.instagram.com/bullguer/",
+  "origem": "site",
+  "confianca": 0.7,
+  "status": "provavel",
+  "nome_perfil": "",
+  "seguidores": null,
+  "extra": {},
+  "atualizado_em": "2026-12-07T20:34:25.935415"
+ },
+ {
+  "id": 317,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/14232812863",
+  "rede": "instagram",
+  "usuario": "bullguerpt",
+  "url": "https://www.instagram.com/bullguerpt/",
+  "origem": "site",
+  "confianca": 0.7,
+  "status": "provavel",
+  "nome_perfil": "",
+  "seguidores": null,
+  "extra": {},
+  "atualizado_em": "2026-12-07T20:34:25.935683"
  },
  {
   "id": 81,
@@ -1212,7 +1272,7 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.606720"
+  "atualizado_em": "2026-12-07T20:08:43.653698"
  },
  {
   "id": 82,
@@ -1227,10 +1287,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.607007"
+  "atualizado_em": "2026-12-07T20:08:43.653931"
  },
  {
-  "id": 295,
+  "id": 83,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/14345992701",
   "rede": "instagram",
@@ -1242,10 +1302,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T20:14:24.733206"
+  "atualizado_em": "2026-12-07T20:08:43.654161"
  },
  {
-  "id": 296,
+  "id": 84,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/14355308546",
   "rede": "instagram",
@@ -1257,10 +1317,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T20:14:24.733550"
+  "atualizado_em": "2026-12-07T20:08:43.654400"
  },
  {
-  "id": 294,
+  "id": 85,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/14372964101",
   "rede": "instagram",
@@ -1272,10 +1332,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:04.750826"
+  "atualizado_em": "2026-12-07T20:08:43.654634"
  },
  {
-  "id": 297,
+  "id": 86,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/14397927938",
   "rede": "instagram",
@@ -1287,10 +1347,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T20:14:24.733830"
+  "atualizado_em": "2026-12-07T20:08:43.654862"
  },
  {
-  "id": 83,
+  "id": 87,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/1443220349",
   "rede": "instagram",
@@ -1302,10 +1362,460 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.607283"
+  "atualizado_em": "2026-12-07T20:08:43.655094"
  },
  {
-  "id": 84,
+  "id": 300,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/14455330958",
+  "rede": "instagram",
+  "usuario": "bullguer",
+  "url": "https://www.instagram.com/bullguer/",
+  "origem": "site",
+  "confianca": 0.7,
+  "status": "provavel",
+  "nome_perfil": "",
+  "seguidores": null,
+  "extra": {},
+  "atualizado_em": "2026-12-07T20:34:25.950298"
+ },
+ {
+  "id": 318,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/14455330958",
+  "rede": "instagram",
+  "usuario": "bullguerpt",
+  "url": "https://www.instagram.com/bullguerpt/",
+  "origem": "site",
+  "confianca": 0.7,
+  "status": "provavel",
+  "nome_perfil": "",
+  "seguidores": null,
+  "extra": {},
+  "atualizado_em": "2026-12-07T20:34:25.950575"
+ },
+ {
+  "id": 301,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/14455330960",
+  "rede": "instagram",
+  "usuario": "bullguer",
+  "url": "https://www.instagram.com/bullguer/",
+  "origem": "site",
+  "confianca": 0.7,
+  "status": "provavel",
+  "nome_perfil": "",
+  "seguidores": null,
+  "extra": {},
+  "atualizado_em": "2026-12-07T20:34:25.950842"
+ },
+ {
+  "id": 319,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/14455330960",
+  "rede": "instagram",
+  "usuario": "bullguerpt",
+  "url": "https://www.instagram.com/bullguerpt/",
+  "origem": "site",
+  "confianca": 0.7,
+  "status": "provavel",
+  "nome_perfil": "",
+  "seguidores": null,
+  "extra": {},
+  "atualizado_em": "2026-12-07T20:34:25.951098"
+ },
+ {
+  "id": 302,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/14455330962",
+  "rede": "instagram",
+  "usuario": "bullguer",
+  "url": "https://www.instagram.com/bullguer/",
+  "origem": "site",
+  "confianca": 0.7,
+  "status": "provavel",
+  "nome_perfil": "",
+  "seguidores": null,
+  "extra": {},
+  "atualizado_em": "2026-12-07T20:34:25.951354"
+ },
+ {
+  "id": 320,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/14455330962",
+  "rede": "instagram",
+  "usuario": "bullguerpt",
+  "url": "https://www.instagram.com/bullguerpt/",
+  "origem": "site",
+  "confianca": 0.7,
+  "status": "provavel",
+  "nome_perfil": "",
+  "seguidores": null,
+  "extra": {},
+  "atualizado_em": "2026-12-07T20:34:25.951619"
+ },
+ {
+  "id": 303,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/14455330963",
+  "rede": "instagram",
+  "usuario": "bullguer",
+  "url": "https://www.instagram.com/bullguer/",
+  "origem": "site",
+  "confianca": 0.7,
+  "status": "provavel",
+  "nome_perfil": "",
+  "seguidores": null,
+  "extra": {},
+  "atualizado_em": "2026-12-07T20:34:25.951873"
+ },
+ {
+  "id": 321,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/14455330963",
+  "rede": "instagram",
+  "usuario": "bullguerpt",
+  "url": "https://www.instagram.com/bullguerpt/",
+  "origem": "site",
+  "confianca": 0.7,
+  "status": "provavel",
+  "nome_perfil": "",
+  "seguidores": null,
+  "extra": {},
+  "atualizado_em": "2026-12-07T20:34:25.952122"
+ },
+ {
+  "id": 304,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/14455330965",
+  "rede": "instagram",
+  "usuario": "bullguer",
+  "url": "https://www.instagram.com/bullguer/",
+  "origem": "site",
+  "confianca": 0.7,
+  "status": "provavel",
+  "nome_perfil": "",
+  "seguidores": null,
+  "extra": {},
+  "atualizado_em": "2026-12-07T20:34:25.952406"
+ },
+ {
+  "id": 322,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/14455330965",
+  "rede": "instagram",
+  "usuario": "bullguerpt",
+  "url": "https://www.instagram.com/bullguerpt/",
+  "origem": "site",
+  "confianca": 0.7,
+  "status": "provavel",
+  "nome_perfil": "",
+  "seguidores": null,
+  "extra": {},
+  "atualizado_em": "2026-12-07T20:34:25.952660"
+ },
+ {
+  "id": 305,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/14455330967",
+  "rede": "instagram",
+  "usuario": "bullguer",
+  "url": "https://www.instagram.com/bullguer/",
+  "origem": "site",
+  "confianca": 0.7,
+  "status": "provavel",
+  "nome_perfil": "",
+  "seguidores": null,
+  "extra": {},
+  "atualizado_em": "2026-12-07T20:34:25.952918"
+ },
+ {
+  "id": 323,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/14455330967",
+  "rede": "instagram",
+  "usuario": "bullguerpt",
+  "url": "https://www.instagram.com/bullguerpt/",
+  "origem": "site",
+  "confianca": 0.7,
+  "status": "provavel",
+  "nome_perfil": "",
+  "seguidores": null,
+  "extra": {},
+  "atualizado_em": "2026-12-07T20:34:25.953166"
+ },
+ {
+  "id": 313,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/14455330970",
+  "rede": "instagram",
+  "usuario": "bullguer",
+  "url": "https://www.instagram.com/bullguer/",
+  "origem": "site",
+  "confianca": 0.7,
+  "status": "provavel",
+  "nome_perfil": "",
+  "seguidores": null,
+  "extra": {},
+  "atualizado_em": "2026-12-07T20:34:25.956927"
+ },
+ {
+  "id": 331,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/14455330970",
+  "rede": "instagram",
+  "usuario": "bullguerpt",
+  "url": "https://www.instagram.com/bullguerpt/",
+  "origem": "site",
+  "confianca": 0.7,
+  "status": "provavel",
+  "nome_perfil": "",
+  "seguidores": null,
+  "extra": {},
+  "atualizado_em": "2026-12-07T20:34:25.957167"
+ },
+ {
+  "id": 306,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/14455330972",
+  "rede": "instagram",
+  "usuario": "bullguer",
+  "url": "https://www.instagram.com/bullguer/",
+  "origem": "site",
+  "confianca": 0.7,
+  "status": "provavel",
+  "nome_perfil": "",
+  "seguidores": null,
+  "extra": {},
+  "atualizado_em": "2026-12-07T20:34:25.953432"
+ },
+ {
+  "id": 324,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/14455330972",
+  "rede": "instagram",
+  "usuario": "bullguerpt",
+  "url": "https://www.instagram.com/bullguerpt/",
+  "origem": "site",
+  "confianca": 0.7,
+  "status": "provavel",
+  "nome_perfil": "",
+  "seguidores": null,
+  "extra": {},
+  "atualizado_em": "2026-12-07T20:34:25.953683"
+ },
+ {
+  "id": 307,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/14455330973",
+  "rede": "instagram",
+  "usuario": "bullguer",
+  "url": "https://www.instagram.com/bullguer/",
+  "origem": "site",
+  "confianca": 0.7,
+  "status": "provavel",
+  "nome_perfil": "",
+  "seguidores": null,
+  "extra": {},
+  "atualizado_em": "2026-12-07T20:34:25.953934"
+ },
+ {
+  "id": 325,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/14455330973",
+  "rede": "instagram",
+  "usuario": "bullguerpt",
+  "url": "https://www.instagram.com/bullguerpt/",
+  "origem": "site",
+  "confianca": 0.7,
+  "status": "provavel",
+  "nome_perfil": "",
+  "seguidores": null,
+  "extra": {},
+  "atualizado_em": "2026-12-07T20:34:25.954178"
+ },
+ {
+  "id": 308,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/14455331658",
+  "rede": "instagram",
+  "usuario": "bullguer",
+  "url": "https://www.instagram.com/bullguer/",
+  "origem": "site",
+  "confianca": 0.7,
+  "status": "provavel",
+  "nome_perfil": "",
+  "seguidores": null,
+  "extra": {},
+  "atualizado_em": "2026-12-07T20:34:25.954437"
+ },
+ {
+  "id": 326,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/14455331658",
+  "rede": "instagram",
+  "usuario": "bullguerpt",
+  "url": "https://www.instagram.com/bullguerpt/",
+  "origem": "site",
+  "confianca": 0.7,
+  "status": "provavel",
+  "nome_perfil": "",
+  "seguidores": null,
+  "extra": {},
+  "atualizado_em": "2026-12-07T20:34:25.954684"
+ },
+ {
+  "id": 314,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/14455331659",
+  "rede": "instagram",
+  "usuario": "bullguer",
+  "url": "https://www.instagram.com/bullguer/",
+  "origem": "site",
+  "confianca": 0.7,
+  "status": "provavel",
+  "nome_perfil": "",
+  "seguidores": null,
+  "extra": {},
+  "atualizado_em": "2026-12-07T20:34:25.957422"
+ },
+ {
+  "id": 332,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/14455331659",
+  "rede": "instagram",
+  "usuario": "bullguerpt",
+  "url": "https://www.instagram.com/bullguerpt/",
+  "origem": "site",
+  "confianca": 0.7,
+  "status": "provavel",
+  "nome_perfil": "",
+  "seguidores": null,
+  "extra": {},
+  "atualizado_em": "2026-12-07T20:34:25.957665"
+ },
+ {
+  "id": 309,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/14455331660",
+  "rede": "instagram",
+  "usuario": "bullguer",
+  "url": "https://www.instagram.com/bullguer/",
+  "origem": "site",
+  "confianca": 0.7,
+  "status": "provavel",
+  "nome_perfil": "",
+  "seguidores": null,
+  "extra": {},
+  "atualizado_em": "2026-12-07T20:34:25.954931"
+ },
+ {
+  "id": 327,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/14455331660",
+  "rede": "instagram",
+  "usuario": "bullguerpt",
+  "url": "https://www.instagram.com/bullguerpt/",
+  "origem": "site",
+  "confianca": 0.7,
+  "status": "provavel",
+  "nome_perfil": "",
+  "seguidores": null,
+  "extra": {},
+  "atualizado_em": "2026-12-07T20:34:25.955179"
+ },
+ {
+  "id": 310,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/14455331661",
+  "rede": "instagram",
+  "usuario": "bullguer",
+  "url": "https://www.instagram.com/bullguer/",
+  "origem": "site",
+  "confianca": 0.7,
+  "status": "provavel",
+  "nome_perfil": "",
+  "seguidores": null,
+  "extra": {},
+  "atualizado_em": "2026-12-07T20:34:25.955443"
+ },
+ {
+  "id": 328,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/14455331661",
+  "rede": "instagram",
+  "usuario": "bullguerpt",
+  "url": "https://www.instagram.com/bullguerpt/",
+  "origem": "site",
+  "confianca": 0.7,
+  "status": "provavel",
+  "nome_perfil": "",
+  "seguidores": null,
+  "extra": {},
+  "atualizado_em": "2026-12-07T20:34:25.955689"
+ },
+ {
+  "id": 311,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/14455331665",
+  "rede": "instagram",
+  "usuario": "bullguer",
+  "url": "https://www.instagram.com/bullguer/",
+  "origem": "site",
+  "confianca": 0.7,
+  "status": "provavel",
+  "nome_perfil": "",
+  "seguidores": null,
+  "extra": {},
+  "atualizado_em": "2026-12-07T20:34:25.955937"
+ },
+ {
+  "id": 329,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/14455331665",
+  "rede": "instagram",
+  "usuario": "bullguerpt",
+  "url": "https://www.instagram.com/bullguerpt/",
+  "origem": "site",
+  "confianca": 0.7,
+  "status": "provavel",
+  "nome_perfil": "",
+  "seguidores": null,
+  "extra": {},
+  "atualizado_em": "2026-12-07T20:34:25.956178"
+ },
+ {
+  "id": 312,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/14455331667",
+  "rede": "instagram",
+  "usuario": "bullguer",
+  "url": "https://www.instagram.com/bullguer/",
+  "origem": "site",
+  "confianca": 0.7,
+  "status": "provavel",
+  "nome_perfil": "",
+  "seguidores": null,
+  "extra": {},
+  "atualizado_em": "2026-12-07T20:34:25.956435"
+ },
+ {
+  "id": 330,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/14455331667",
+  "rede": "instagram",
+  "usuario": "bullguerpt",
+  "url": "https://www.instagram.com/bullguerpt/",
+  "origem": "site",
+  "confianca": 0.7,
+  "status": "provavel",
+  "nome_perfil": "",
+  "seguidores": null,
+  "extra": {},
+  "atualizado_em": "2026-12-07T20:34:25.956680"
+ },
+ {
+  "id": 88,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/1654663498",
   "rede": "instagram",
@@ -1317,10 +1827,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.607553"
+  "atualizado_em": "2026-12-07T20:08:43.655325"
  },
  {
-  "id": 85,
+  "id": 89,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/1738042648",
   "rede": "instagram",
@@ -1332,10 +1842,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.607873"
+  "atualizado_em": "2026-12-07T20:08:43.655567"
  },
  {
-  "id": 86,
+  "id": 90,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/1846150927",
   "rede": "instagram",
@@ -1347,10 +1857,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.608184"
+  "atualizado_em": "2026-12-07T20:08:43.655798"
  },
  {
-  "id": 87,
+  "id": 91,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/2283621582",
   "rede": "instagram",
@@ -1362,10 +1872,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.608444"
+  "atualizado_em": "2026-12-07T20:08:43.656026"
  },
  {
-  "id": 88,
+  "id": 92,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/2558589778",
   "rede": "instagram",
@@ -1377,10 +1887,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.608752"
+  "atualizado_em": "2026-12-07T20:08:43.656254"
  },
  {
-  "id": 89,
+  "id": 93,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/2610217600",
   "rede": "instagram",
@@ -1392,10 +1902,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.609096"
+  "atualizado_em": "2026-12-07T20:08:43.656492"
  },
  {
-  "id": 90,
+  "id": 94,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/2637707882",
   "rede": "instagram",
@@ -1407,10 +1917,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.609400"
+  "atualizado_em": "2026-12-07T20:08:43.656725"
  },
  {
-  "id": 91,
+  "id": 95,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/2939956125",
   "rede": "instagram",
@@ -1422,10 +1932,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.609669"
+  "atualizado_em": "2026-12-07T20:08:43.656954"
  },
  {
-  "id": 92,
+  "id": 96,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/2942871501",
   "rede": "instagram",
@@ -1437,10 +1947,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.609949"
+  "atualizado_em": "2026-12-07T20:08:43.657184"
  },
  {
-  "id": 93,
+  "id": 97,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/2964766095",
   "rede": "instagram",
@@ -1452,10 +1962,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.610218"
+  "atualizado_em": "2026-12-07T20:08:43.657423"
  },
  {
-  "id": 94,
+  "id": 98,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/3107981695",
   "rede": "instagram",
@@ -1467,10 +1977,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.610503"
+  "atualizado_em": "2026-12-07T20:08:43.657655"
  },
  {
-  "id": 95,
+  "id": 99,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/3355042933",
   "rede": "instagram",
@@ -1482,10 +1992,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.610807"
+  "atualizado_em": "2026-12-07T20:08:43.657886"
  },
  {
-  "id": 96,
+  "id": 100,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/3418059722",
   "rede": "instagram",
@@ -1497,10 +2007,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T20:14:24.694462"
+  "atualizado_em": "2026-12-07T20:34:25.909287"
  },
  {
-  "id": 97,
+  "id": 101,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/3719540067",
   "rede": "instagram",
@@ -1512,10 +2022,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.611432"
+  "atualizado_em": "2026-12-07T20:08:43.658348"
  },
  {
-  "id": 98,
+  "id": 102,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/3873686200",
   "rede": "instagram",
@@ -1527,10 +2037,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.611701"
+  "atualizado_em": "2026-12-07T20:08:43.658594"
  },
  {
-  "id": 99,
+  "id": 103,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4124598111",
   "rede": "instagram",
@@ -1542,10 +2052,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.611988"
+  "atualizado_em": "2026-12-07T20:08:43.658825"
  },
  {
-  "id": 100,
+  "id": 104,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4128376190",
   "rede": "instagram",
@@ -1557,10 +2067,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.612257"
+  "atualizado_em": "2026-12-07T20:08:43.659055"
  },
  {
-  "id": 101,
+  "id": 105,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4128823609",
   "rede": "instagram",
@@ -1572,10 +2082,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.612526"
+  "atualizado_em": "2026-12-07T20:08:43.659284"
  },
  {
-  "id": 102,
+  "id": 106,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4150329895",
   "rede": "instagram",
@@ -1587,10 +2097,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T20:14:24.695882"
+  "atualizado_em": "2026-12-07T20:34:25.910585"
  },
  {
-  "id": 103,
+  "id": 107,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4210898997",
   "rede": "instagram",
@@ -1602,10 +2112,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.613114"
+  "atualizado_em": "2026-12-07T20:08:43.659755"
  },
  {
-  "id": 104,
+  "id": 108,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4285462391",
   "rede": "instagram",
@@ -1617,10 +2127,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.613386"
+  "atualizado_em": "2026-12-07T20:08:43.659984"
  },
  {
-  "id": 105,
+  "id": 109,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4320291032",
   "rede": "instagram",
@@ -1632,10 +2142,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.613657"
+  "atualizado_em": "2026-12-07T20:08:43.660213"
  },
  {
-  "id": 106,
+  "id": 110,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4339110864",
   "rede": "instagram",
@@ -1647,10 +2157,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.613971"
+  "atualizado_em": "2026-12-07T20:08:43.660503"
  },
  {
-  "id": 107,
+  "id": 111,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4339110864",
   "rede": "instagram",
@@ -1662,10 +2172,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.614281"
+  "atualizado_em": "2026-12-07T20:08:43.660763"
  },
  {
-  "id": 108,
+  "id": 112,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4341891590",
   "rede": "instagram",
@@ -1677,10 +2187,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.614557"
+  "atualizado_em": "2026-12-07T20:08:43.660992"
  },
  {
-  "id": 109,
+  "id": 113,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4366660090",
   "rede": "instagram",
@@ -1692,10 +2202,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.614914"
+  "atualizado_em": "2026-12-07T20:08:43.661219"
  },
  {
-  "id": 110,
+  "id": 114,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4367772290",
   "rede": "instagram",
@@ -1707,10 +2217,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.615200"
+  "atualizado_em": "2026-12-07T20:08:43.661456"
  },
  {
-  "id": 111,
+  "id": 115,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4367772290",
   "rede": "instagram",
@@ -1722,10 +2232,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.615535"
+  "atualizado_em": "2026-12-07T20:08:43.661685"
  },
  {
-  "id": 112,
+  "id": 116,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4367774791",
   "rede": "instagram",
@@ -1737,10 +2247,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.615816"
+  "atualizado_em": "2026-12-07T20:08:43.661909"
  },
  {
-  "id": 113,
+  "id": 117,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4367774792",
   "rede": "instagram",
@@ -1752,10 +2262,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.616101"
+  "atualizado_em": "2026-12-07T20:08:43.662135"
  },
  {
-  "id": 114,
+  "id": 118,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4369789880",
   "rede": "instagram",
@@ -1767,10 +2277,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.616373"
+  "atualizado_em": "2026-12-07T20:08:43.662361"
  },
  {
-  "id": 115,
+  "id": 119,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4394024912",
   "rede": "instagram",
@@ -1782,10 +2292,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.616688"
+  "atualizado_em": "2026-12-07T20:08:43.662610"
  },
  {
-  "id": 116,
+  "id": 120,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4398192524",
   "rede": "instagram",
@@ -1797,10 +2307,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.617037"
+  "atualizado_em": "2026-12-07T20:08:43.662847"
  },
  {
-  "id": 117,
+  "id": 121,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4398192524",
   "rede": "instagram",
@@ -1812,10 +2322,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.617300"
+  "atualizado_em": "2026-12-07T20:08:43.663075"
  },
  {
-  "id": 118,
+  "id": 122,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4398192524",
   "rede": "instagram",
@@ -1827,10 +2337,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.617568"
+  "atualizado_em": "2026-12-07T20:08:43.663302"
  },
  {
-  "id": 119,
+  "id": 123,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4416945589",
   "rede": "instagram",
@@ -1842,10 +2352,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.617842"
+  "atualizado_em": "2026-12-07T20:08:43.663541"
  },
  {
-  "id": 120,
+  "id": 124,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4449679689",
   "rede": "instagram",
@@ -1857,10 +2367,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.618131"
+  "atualizado_em": "2026-12-07T20:08:43.663768"
  },
  {
-  "id": 121,
+  "id": 125,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4470727724",
   "rede": "instagram",
@@ -1872,10 +2382,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.618349"
+  "atualizado_em": "2026-12-07T20:08:43.663994"
  },
  {
-  "id": 122,
+  "id": 126,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4524542389",
   "rede": "instagram",
@@ -1887,10 +2397,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.618568"
+  "atualizado_em": "2026-12-07T20:08:43.664220"
  },
  {
-  "id": 123,
+  "id": 127,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4527197091",
   "rede": "instagram",
@@ -1902,10 +2412,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.618796"
+  "atualizado_em": "2026-12-07T20:08:43.664458"
  },
  {
-  "id": 124,
+  "id": 128,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4528875793",
   "rede": "instagram",
@@ -1917,10 +2427,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.619017"
+  "atualizado_em": "2026-12-07T20:08:43.664687"
  },
  {
-  "id": 125,
+  "id": 129,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4528895690",
   "rede": "instagram",
@@ -1932,10 +2442,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.619236"
+  "atualizado_em": "2026-12-07T20:08:43.664914"
  },
  {
-  "id": 126,
+  "id": 130,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4528895690",
   "rede": "instagram",
@@ -1947,10 +2457,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.619454"
+  "atualizado_em": "2026-12-07T20:08:43.665145"
  },
  {
-  "id": 127,
+  "id": 131,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4528895690",
   "rede": "instagram",
@@ -1962,10 +2472,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.619672"
+  "atualizado_em": "2026-12-07T20:08:43.665373"
  },
  {
-  "id": 128,
+  "id": 132,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4528907291",
   "rede": "instagram",
@@ -1977,10 +2487,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.619902"
+  "atualizado_em": "2026-12-07T20:08:43.665612"
  },
  {
-  "id": 129,
+  "id": 133,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4528907393",
   "rede": "instagram",
@@ -1992,10 +2502,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.620119"
+  "atualizado_em": "2026-12-07T20:08:43.665839"
  },
  {
-  "id": 130,
+  "id": 134,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4528920989",
   "rede": "instagram",
@@ -2007,10 +2517,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.620336"
+  "atualizado_em": "2026-12-07T20:08:43.666068"
  },
  {
-  "id": 131,
+  "id": 135,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4566867799",
   "rede": "instagram",
@@ -2022,10 +2532,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.620555"
+  "atualizado_em": "2026-12-07T20:08:43.666293"
  },
  {
-  "id": 132,
+  "id": 136,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4567326571",
   "rede": "instagram",
@@ -2037,10 +2547,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.620784"
+  "atualizado_em": "2026-12-07T20:08:43.666532"
  },
  {
-  "id": 133,
+  "id": 137,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4641297791",
   "rede": "instagram",
@@ -2052,10 +2562,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.621005"
+  "atualizado_em": "2026-12-07T20:08:43.666760"
  },
  {
-  "id": 134,
+  "id": 138,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4641297791",
   "rede": "instagram",
@@ -2067,10 +2577,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.621225"
+  "atualizado_em": "2026-12-07T20:08:43.666986"
  },
  {
-  "id": 135,
+  "id": 139,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4676624389",
   "rede": "instagram",
@@ -2082,10 +2592,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.621441"
+  "atualizado_em": "2026-12-07T20:08:43.667212"
  },
  {
-  "id": 136,
+  "id": 140,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4726512848",
   "rede": "instagram",
@@ -2097,10 +2607,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.621655"
+  "atualizado_em": "2026-12-07T20:08:43.667451"
  },
  {
-  "id": 137,
+  "id": 141,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4778884214",
   "rede": "instagram",
@@ -2112,10 +2622,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.621882"
+  "atualizado_em": "2026-12-07T20:08:43.667680"
  },
  {
-  "id": 138,
+  "id": 142,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4785226033",
   "rede": "instagram",
@@ -2127,10 +2637,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.622097"
+  "atualizado_em": "2026-12-07T20:08:43.667906"
  },
  {
-  "id": 139,
+  "id": 143,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4804394122",
   "rede": "instagram",
@@ -2142,10 +2652,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.622311"
+  "atualizado_em": "2026-12-07T20:08:43.668132"
  },
  {
-  "id": 140,
+  "id": 144,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4899871493",
   "rede": "instagram",
@@ -2157,10 +2667,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.622532"
+  "atualizado_em": "2026-12-07T20:08:43.668357"
  },
  {
-  "id": 141,
+  "id": 145,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4899871493",
   "rede": "instagram",
@@ -2172,10 +2682,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.622759"
+  "atualizado_em": "2026-12-07T20:08:43.668595"
  },
  {
-  "id": 142,
+  "id": 146,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4899871493",
   "rede": "instagram",
@@ -2187,10 +2697,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.622977"
+  "atualizado_em": "2026-12-07T20:08:43.668821"
  },
  {
-  "id": 143,
+  "id": 147,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4915679021",
   "rede": "instagram",
@@ -2202,10 +2712,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.623192"
+  "atualizado_em": "2026-12-07T20:08:43.669049"
  },
  {
-  "id": 144,
+  "id": 148,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4944684721",
   "rede": "instagram",
@@ -2217,10 +2727,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.623405"
+  "atualizado_em": "2026-12-07T20:08:43.669275"
  },
  {
-  "id": 145,
+  "id": 149,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4945044214",
   "rede": "instagram",
@@ -2232,10 +2742,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.623618"
+  "atualizado_em": "2026-12-07T20:08:43.669512"
  },
  {
-  "id": 146,
+  "id": 150,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4960843326",
   "rede": "instagram",
@@ -2247,10 +2757,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.623849"
+  "atualizado_em": "2026-12-07T20:08:43.669742"
  },
  {
-  "id": 147,
+  "id": 151,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4962188946",
   "rede": "instagram",
@@ -2262,71 +2772,71 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.624065"
- },
- {
-  "id": 148,
-  "lugar_fonte": "osm",
-  "lugar_fonte_id": "node/4979826272",
-  "rede": "instagram",
-  "usuario": "athenaspizzaoficial",
-  "url": "https://www.instagram.com/athenaspizzaoficial/",
-  "origem": "site",
-  "confianca": 0.7,
-  "status": "provavel",
-  "nome_perfil": "",
-  "seguidores": null,
-  "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.624280"
- },
- {
-  "id": 149,
-  "lugar_fonte": "osm",
-  "lugar_fonte_id": "node/4979826272",
-  "rede": "instagram",
-  "usuario": "athenasrestauranteoficial",
-  "url": "https://www.instagram.com/athenasrestauranteoficial/",
-  "origem": "site",
-  "confianca": 0.7,
-  "status": "provavel",
-  "nome_perfil": "",
-  "seguidores": null,
-  "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.624497"
- },
- {
-  "id": 150,
-  "lugar_fonte": "osm",
-  "lugar_fonte_id": "node/4979826272",
-  "rede": "instagram",
-  "usuario": "athenastogo",
-  "url": "https://www.instagram.com/athenastogo/",
-  "origem": "site",
-  "confianca": 0.7,
-  "status": "provavel",
-  "nome_perfil": "",
-  "seguidores": null,
-  "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.624714"
- },
- {
-  "id": 151,
-  "lugar_fonte": "osm",
-  "lugar_fonte_id": "node/4979826276",
-  "rede": "instagram",
-  "usuario": "athenaspizzaoficial",
-  "url": "https://www.instagram.com/athenaspizzaoficial/",
-  "origem": "site",
-  "confianca": 0.7,
-  "status": "provavel",
-  "nome_perfil": "",
-  "seguidores": null,
-  "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.624943"
+  "atualizado_em": "2026-12-07T20:08:43.669973"
  },
  {
   "id": 152,
   "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/4979826272",
+  "rede": "instagram",
+  "usuario": "athenaspizzaoficial",
+  "url": "https://www.instagram.com/athenaspizzaoficial/",
+  "origem": "site",
+  "confianca": 0.7,
+  "status": "provavel",
+  "nome_perfil": "",
+  "seguidores": null,
+  "extra": {},
+  "atualizado_em": "2026-12-07T20:08:43.670199"
+ },
+ {
+  "id": 153,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/4979826272",
+  "rede": "instagram",
+  "usuario": "athenasrestauranteoficial",
+  "url": "https://www.instagram.com/athenasrestauranteoficial/",
+  "origem": "site",
+  "confianca": 0.7,
+  "status": "provavel",
+  "nome_perfil": "",
+  "seguidores": null,
+  "extra": {},
+  "atualizado_em": "2026-12-07T20:08:43.670434"
+ },
+ {
+  "id": 154,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/4979826272",
+  "rede": "instagram",
+  "usuario": "athenastogo",
+  "url": "https://www.instagram.com/athenastogo/",
+  "origem": "site",
+  "confianca": 0.7,
+  "status": "provavel",
+  "nome_perfil": "",
+  "seguidores": null,
+  "extra": {},
+  "atualizado_em": "2026-12-07T20:08:43.670665"
+ },
+ {
+  "id": 155,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/4979826276",
+  "rede": "instagram",
+  "usuario": "athenaspizzaoficial",
+  "url": "https://www.instagram.com/athenaspizzaoficial/",
+  "origem": "site",
+  "confianca": 0.7,
+  "status": "provavel",
+  "nome_perfil": "",
+  "seguidores": null,
+  "extra": {},
+  "atualizado_em": "2026-12-07T20:08:43.670891"
+ },
+ {
+  "id": 156,
+  "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4979826276",
   "rede": "instagram",
   "usuario": "athenasrestauranteoficial",
@@ -2337,10 +2847,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.625159"
+  "atualizado_em": "2026-12-07T20:08:43.671125"
  },
  {
-  "id": 153,
+  "id": 157,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4979826276",
   "rede": "instagram",
@@ -2352,10 +2862,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.625375"
+  "atualizado_em": "2026-12-07T20:08:43.671354"
  },
  {
-  "id": 154,
+  "id": 158,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4985185141",
   "rede": "instagram",
@@ -2367,10 +2877,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.625590"
+  "atualizado_em": "2026-12-07T20:08:43.671594"
  },
  {
-  "id": 155,
+  "id": 159,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4992680228",
   "rede": "instagram",
@@ -2382,10 +2892,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.625813"
+  "atualizado_em": "2026-12-07T20:08:43.671827"
  },
  {
-  "id": 156,
+  "id": 160,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/5018131095",
   "rede": "instagram",
@@ -2397,10 +2907,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.626034"
+  "atualizado_em": "2026-12-07T20:08:43.672055"
  },
  {
-  "id": 157,
+  "id": 161,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/5046052946",
   "rede": "instagram",
@@ -2412,10 +2922,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.626251"
+  "atualizado_em": "2026-12-07T20:08:43.672282"
  },
  {
-  "id": 158,
+  "id": 162,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/5049076690",
   "rede": "instagram",
@@ -2427,10 +2937,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.626468"
+  "atualizado_em": "2026-12-07T20:08:43.672520"
  },
  {
-  "id": 159,
+  "id": 163,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/5103818949",
   "rede": "instagram",
@@ -2442,10 +2952,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.626691"
+  "atualizado_em": "2026-12-07T20:08:43.672747"
  },
  {
-  "id": 160,
+  "id": 164,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/5138039022",
   "rede": "instagram",
@@ -2457,10 +2967,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.626922"
+  "atualizado_em": "2026-12-07T20:08:43.672974"
  },
  {
-  "id": 161,
+  "id": 165,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/5209256522",
   "rede": "instagram",
@@ -2472,10 +2982,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.627145"
+  "atualizado_em": "2026-12-07T20:08:43.673199"
  },
  {
-  "id": 162,
+  "id": 166,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/5249431521",
   "rede": "instagram",
@@ -2487,10 +2997,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.627363"
+  "atualizado_em": "2026-12-07T20:08:43.673433"
  },
  {
-  "id": 163,
+  "id": 167,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/5273024466",
   "rede": "instagram",
@@ -2502,10 +3012,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.627578"
+  "atualizado_em": "2026-12-07T20:08:43.673662"
  },
  {
-  "id": 164,
+  "id": 168,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/5278298946",
   "rede": "instagram",
@@ -2517,10 +3027,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.627803"
+  "atualizado_em": "2026-12-07T20:08:43.673888"
  },
  {
-  "id": 165,
+  "id": 169,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/5323842922",
   "rede": "instagram",
@@ -2532,10 +3042,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.628021"
+  "atualizado_em": "2026-12-07T20:08:43.674114"
  },
  {
-  "id": 166,
+  "id": 170,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/5359986823",
   "rede": "instagram",
@@ -2547,10 +3057,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.628240"
+  "atualizado_em": "2026-12-07T20:08:43.674339"
  },
  {
-  "id": 167,
+  "id": 171,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/5375686279",
   "rede": "instagram",
@@ -2562,10 +3072,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.628457"
+  "atualizado_em": "2026-12-07T20:08:43.674578"
  },
  {
-  "id": 168,
+  "id": 172,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/5376011998",
   "rede": "instagram",
@@ -2577,10 +3087,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.628672"
+  "atualizado_em": "2026-12-07T20:08:43.674804"
  },
  {
-  "id": 169,
+  "id": 173,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/5573896421",
   "rede": "instagram",
@@ -2592,10 +3102,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.628901"
+  "atualizado_em": "2026-12-07T20:08:43.675029"
  },
  {
-  "id": 170,
+  "id": 174,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/5595301022",
   "rede": "instagram",
@@ -2607,10 +3117,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.629121"
+  "atualizado_em": "2026-12-07T20:08:43.675261"
  },
  {
-  "id": 171,
+  "id": 175,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/5628634061",
   "rede": "instagram",
@@ -2622,10 +3132,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T20:14:24.706449"
+  "atualizado_em": "2026-12-07T20:34:25.921657"
  },
  {
-  "id": 172,
+  "id": 176,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/5648011827",
   "rede": "instagram",
@@ -2637,10 +3147,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T20:14:24.706720"
+  "atualizado_em": "2026-12-07T20:34:25.921926"
  },
  {
-  "id": 173,
+  "id": 177,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/5920747017",
   "rede": "instagram",
@@ -2652,10 +3162,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.629778"
+  "atualizado_em": "2026-12-07T20:08:43.675952"
  },
  {
-  "id": 174,
+  "id": 178,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/5980471071",
   "rede": "instagram",
@@ -2667,10 +3177,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.629998"
+  "atualizado_em": "2026-12-07T20:08:43.676176"
  },
  {
-  "id": 175,
+  "id": 179,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/5980471073",
   "rede": "instagram",
@@ -2682,10 +3192,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.630216"
+  "atualizado_em": "2026-12-07T20:08:43.676411"
  },
  {
-  "id": 176,
+  "id": 180,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/6109038386",
   "rede": "instagram",
@@ -2697,10 +3207,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.630434"
+  "atualizado_em": "2026-12-07T20:08:43.676637"
  },
  {
-  "id": 177,
+  "id": 181,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/6177261352",
   "rede": "instagram",
@@ -2712,10 +3222,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.630650"
+  "atualizado_em": "2026-12-07T20:08:43.676872"
  },
  {
-  "id": 178,
+  "id": 182,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/6422063345",
   "rede": "instagram",
@@ -2727,10 +3237,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T20:14:24.707164"
+  "atualizado_em": "2026-12-07T20:34:25.922356"
  },
  {
-  "id": 179,
+  "id": 183,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/6429335377",
   "rede": "instagram",
@@ -2742,10 +3252,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.631097"
+  "atualizado_em": "2026-12-07T20:08:43.677326"
  },
  {
-  "id": 180,
+  "id": 184,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/6429345301",
   "rede": "instagram",
@@ -2757,10 +3267,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.631312"
+  "atualizado_em": "2026-12-07T20:08:43.677565"
  },
  {
-  "id": 181,
+  "id": 185,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/6443914041",
   "rede": "instagram",
@@ -2772,10 +3282,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.631538"
+  "atualizado_em": "2026-12-07T20:08:43.677794"
  },
  {
-  "id": 182,
+  "id": 186,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/6463706717",
   "rede": "instagram",
@@ -2787,10 +3297,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.631765"
+  "atualizado_em": "2026-12-07T20:08:43.678021"
  },
  {
-  "id": 183,
+  "id": 187,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/6530576385",
   "rede": "instagram",
@@ -2802,10 +3312,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.631986"
+  "atualizado_em": "2026-12-07T20:08:43.678249"
  },
  {
-  "id": 184,
+  "id": 188,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/6553722651",
   "rede": "instagram",
@@ -2817,10 +3327,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.632204"
+  "atualizado_em": "2026-12-07T20:08:43.678487"
  },
  {
-  "id": 185,
+  "id": 189,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/6591239060",
   "rede": "instagram",
@@ -2832,10 +3342,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.632419"
+  "atualizado_em": "2026-12-07T20:08:43.678718"
  },
  {
-  "id": 186,
+  "id": 190,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/6628695265",
   "rede": "instagram",
@@ -2847,10 +3357,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.632638"
+  "atualizado_em": "2026-12-07T20:08:43.678945"
  },
  {
-  "id": 187,
+  "id": 191,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/6646716512",
   "rede": "instagram",
@@ -2862,10 +3372,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.632864"
+  "atualizado_em": "2026-12-07T20:08:43.679171"
  },
  {
-  "id": 188,
+  "id": 192,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/6652315310",
   "rede": "instagram",
@@ -2877,10 +3387,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.633078"
+  "atualizado_em": "2026-12-07T20:08:43.679408"
  },
  {
-  "id": 189,
+  "id": 193,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/6670536620",
   "rede": "instagram",
@@ -2892,10 +3402,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.633290"
+  "atualizado_em": "2026-12-07T20:34:25.923376"
  },
  {
-  "id": 190,
+  "id": 194,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/6670536620",
   "rede": "instagram",
@@ -2907,10 +3417,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.633502"
+  "atualizado_em": "2026-12-07T20:08:43.679864"
  },
  {
-  "id": 191,
+  "id": 195,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/6736650585",
   "rede": "instagram",
@@ -2922,10 +3432,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.633714"
+  "atualizado_em": "2026-12-07T20:08:43.680090"
  },
  {
-  "id": 192,
+  "id": 196,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/6789357704",
   "rede": "instagram",
@@ -2937,10 +3447,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.633947"
+  "atualizado_em": "2026-12-07T20:08:43.680316"
  },
  {
-  "id": 193,
+  "id": 197,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/6856197181",
   "rede": "instagram",
@@ -2952,10 +3462,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.634163"
+  "atualizado_em": "2026-12-07T20:08:43.680554"
  },
  {
-  "id": 194,
+  "id": 198,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/6873217915",
   "rede": "instagram",
@@ -2967,10 +3477,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.634377"
+  "atualizado_em": "2026-12-07T20:08:43.680782"
  },
  {
-  "id": 195,
+  "id": 199,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/7004330307",
   "rede": "instagram",
@@ -2982,10 +3492,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.634592"
+  "atualizado_em": "2026-12-07T20:08:43.681008"
  },
  {
-  "id": 196,
+  "id": 200,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/7093050585",
   "rede": "instagram",
@@ -2997,10 +3507,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.634816"
+  "atualizado_em": "2026-12-07T20:08:43.681240"
  },
  {
-  "id": 197,
+  "id": 201,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/7569552171",
   "rede": "instagram",
@@ -3012,10 +3522,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.635031"
+  "atualizado_em": "2026-12-07T20:08:43.681479"
  },
  {
-  "id": 198,
+  "id": 202,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/7619829384",
   "rede": "instagram",
@@ -3027,10 +3537,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.635243"
+  "atualizado_em": "2026-12-07T20:08:43.681711"
  },
  {
-  "id": 199,
+  "id": 203,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/7619829384",
   "rede": "instagram",
@@ -3042,10 +3552,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.635456"
+  "atualizado_em": "2026-12-07T20:08:43.681940"
  },
  {
-  "id": 200,
+  "id": 204,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/7850807416",
   "rede": "instagram",
@@ -3057,10 +3567,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.635668"
+  "atualizado_em": "2026-12-07T20:08:43.682171"
  },
  {
-  "id": 201,
+  "id": 205,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/7872677408",
   "rede": "instagram",
@@ -3072,10 +3582,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.635899"
+  "atualizado_em": "2026-12-07T20:08:43.682410"
  },
  {
-  "id": 202,
+  "id": 206,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/8098031826",
   "rede": "instagram",
@@ -3087,10 +3597,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.636113"
+  "atualizado_em": "2026-12-07T20:08:43.682642"
  },
  {
-  "id": 203,
+  "id": 207,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/8425982191",
   "rede": "instagram",
@@ -3102,10 +3612,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.636327"
+  "atualizado_em": "2026-12-07T20:08:43.682871"
  },
  {
-  "id": 204,
+  "id": 208,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/8425982197",
   "rede": "instagram",
@@ -3117,10 +3627,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.636538"
+  "atualizado_em": "2026-12-07T20:08:43.683099"
  },
  {
-  "id": 205,
+  "id": 209,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/865280465",
   "rede": "instagram",
@@ -3132,10 +3642,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.636761"
+  "atualizado_em": "2026-12-07T20:08:43.683328"
  },
  {
-  "id": 206,
+  "id": 210,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/8791812381",
   "rede": "instagram",
@@ -3147,10 +3657,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.636976"
+  "atualizado_em": "2026-12-07T20:08:43.683568"
  },
  {
-  "id": 207,
+  "id": 211,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/8825298645",
   "rede": "instagram",
@@ -3162,10 +3672,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.637194"
+  "atualizado_em": "2026-12-07T20:08:43.683797"
  },
  {
-  "id": 208,
+  "id": 212,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/9755534756",
   "rede": "instagram",
@@ -3177,10 +3687,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.637408"
+  "atualizado_em": "2026-12-07T20:08:43.684024"
  },
  {
-  "id": 209,
+  "id": 213,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/9842072720",
   "rede": "instagram",
@@ -3192,10 +3702,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.637619"
+  "atualizado_em": "2026-12-07T20:08:43.684253"
  },
  {
-  "id": 210,
+  "id": 214,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/9848226599",
   "rede": "instagram",
@@ -3207,10 +3717,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.637850"
+  "atualizado_em": "2026-12-07T20:08:43.684492"
  },
  {
-  "id": 211,
+  "id": 215,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/9909596355",
   "rede": "instagram",
@@ -3222,10 +3732,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.638066"
+  "atualizado_em": "2026-12-07T20:08:43.684723"
  },
  {
-  "id": 212,
+  "id": 216,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/9923104917",
   "rede": "instagram",
@@ -3237,10 +3747,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.638277"
+  "atualizado_em": "2026-12-07T20:08:43.684950"
  },
  {
-  "id": 213,
+  "id": 217,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1058336450",
   "rede": "instagram",
@@ -3252,10 +3762,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.638493"
+  "atualizado_em": "2026-12-07T20:08:43.685184"
  },
  {
-  "id": 214,
+  "id": 218,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1061794491",
   "rede": "instagram",
@@ -3267,10 +3777,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.638702"
+  "atualizado_em": "2026-12-07T20:08:43.685420"
  },
  {
-  "id": 215,
+  "id": 219,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1062175770",
   "rede": "instagram",
@@ -3282,10 +3792,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.638925"
+  "atualizado_em": "2026-12-07T20:08:43.685649"
  },
  {
-  "id": 216,
+  "id": 220,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1084458726",
   "rede": "instagram",
@@ -3297,10 +3807,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.639181"
+  "atualizado_em": "2026-12-07T20:08:43.685875"
  },
  {
-  "id": 217,
+  "id": 221,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1086107387",
   "rede": "instagram",
@@ -3312,10 +3822,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.639417"
+  "atualizado_em": "2026-12-07T20:08:43.686106"
  },
  {
-  "id": 218,
+  "id": 222,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1087736689",
   "rede": "instagram",
@@ -3327,10 +3837,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.639634"
+  "atualizado_em": "2026-12-07T20:08:43.686333"
  },
  {
-  "id": 219,
+  "id": 223,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1104123599",
   "rede": "instagram",
@@ -3342,10 +3852,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.639876"
+  "atualizado_em": "2026-12-07T20:08:43.686573"
  },
  {
-  "id": 220,
+  "id": 224,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1123413822",
   "rede": "instagram",
@@ -3357,10 +3867,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.640098"
+  "atualizado_em": "2026-12-07T20:08:43.686802"
  },
  {
-  "id": 221,
+  "id": 225,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1125862168",
   "rede": "instagram",
@@ -3372,10 +3882,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.640317"
+  "atualizado_em": "2026-12-07T20:08:43.687028"
  },
  {
-  "id": 222,
+  "id": 226,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1171316458",
   "rede": "instagram",
@@ -3387,10 +3897,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.640531"
+  "atualizado_em": "2026-12-07T20:08:43.687254"
  },
  {
-  "id": 223,
+  "id": 227,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1171316459",
   "rede": "instagram",
@@ -3402,10 +3912,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.640754"
+  "atualizado_em": "2026-12-07T20:08:43.687489"
  },
  {
-  "id": 224,
+  "id": 228,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1180734344",
   "rede": "instagram",
@@ -3417,10 +3927,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.640971"
+  "atualizado_em": "2026-12-07T20:08:43.687717"
  },
  {
-  "id": 225,
+  "id": 229,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1187642396",
   "rede": "instagram",
@@ -3432,10 +3942,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.641183"
+  "atualizado_em": "2026-12-07T20:08:43.687945"
  },
  {
-  "id": 226,
+  "id": 230,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1207042847",
   "rede": "instagram",
@@ -3447,10 +3957,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.641398"
+  "atualizado_em": "2026-12-07T20:08:43.688172"
  },
  {
-  "id": 227,
+  "id": 231,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1214538180",
   "rede": "instagram",
@@ -3462,10 +3972,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.641609"
+  "atualizado_em": "2026-12-07T20:08:43.688413"
  },
  {
-  "id": 228,
+  "id": 232,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1216270366",
   "rede": "instagram",
@@ -3477,10 +3987,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.641848"
+  "atualizado_em": "2026-12-07T20:08:43.688643"
  },
  {
-  "id": 229,
+  "id": 233,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1217908989",
   "rede": "instagram",
@@ -3492,10 +4002,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.642070"
+  "atualizado_em": "2026-12-07T20:08:43.688871"
  },
  {
-  "id": 230,
+  "id": 234,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1218157405",
   "rede": "instagram",
@@ -3507,10 +4017,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.642286"
+  "atualizado_em": "2026-12-07T20:08:43.689098"
  },
  {
-  "id": 231,
+  "id": 235,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1219671767",
   "rede": "instagram",
@@ -3522,10 +4032,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.642506"
+  "atualizado_em": "2026-12-07T20:08:43.689324"
  },
  {
-  "id": 232,
+  "id": 236,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1221808847",
   "rede": "instagram",
@@ -3537,10 +4047,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.642721"
+  "atualizado_em": "2026-12-07T20:08:43.689562"
  },
  {
-  "id": 233,
+  "id": 237,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1225208591",
   "rede": "instagram",
@@ -3552,10 +4062,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.642951"
+  "atualizado_em": "2026-12-07T20:08:43.689795"
  },
  {
-  "id": 234,
+  "id": 238,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1225726934",
   "rede": "instagram",
@@ -3567,10 +4077,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.643167"
+  "atualizado_em": "2026-12-07T20:08:43.690023"
  },
  {
-  "id": 235,
+  "id": 239,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1228465378",
   "rede": "instagram",
@@ -3582,10 +4092,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.643377"
+  "atualizado_em": "2026-12-07T20:08:43.690252"
  },
  {
-  "id": 236,
+  "id": 240,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1228465379",
   "rede": "instagram",
@@ -3597,10 +4107,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.643587"
+  "atualizado_em": "2026-12-07T20:08:43.690497"
  },
  {
-  "id": 237,
+  "id": 241,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1229455890",
   "rede": "instagram",
@@ -3612,10 +4122,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.643814"
+  "atualizado_em": "2026-12-07T20:08:43.690724"
  },
  {
-  "id": 238,
+  "id": 242,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1229500136",
   "rede": "instagram",
@@ -3627,10 +4137,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.644030"
+  "atualizado_em": "2026-12-07T20:08:43.690950"
  },
  {
-  "id": 239,
+  "id": 243,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1271252825",
   "rede": "instagram",
@@ -3642,10 +4152,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.644248"
+  "atualizado_em": "2026-12-07T20:08:43.691178"
  },
  {
-  "id": 240,
+  "id": 244,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1271254778",
   "rede": "instagram",
@@ -3657,10 +4167,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.644462"
+  "atualizado_em": "2026-12-07T20:08:43.691412"
  },
  {
-  "id": 241,
+  "id": 245,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1327957623",
   "rede": "instagram",
@@ -3672,10 +4182,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.644673"
+  "atualizado_em": "2026-12-07T20:08:43.691640"
  },
  {
-  "id": 242,
+  "id": 246,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1353488907",
   "rede": "instagram",
@@ -3687,10 +4197,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.644897"
+  "atualizado_em": "2026-12-07T20:08:43.691866"
  },
  {
-  "id": 243,
+  "id": 247,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1376188419",
   "rede": "instagram",
@@ -3702,10 +4212,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.645110"
+  "atualizado_em": "2026-12-07T20:08:43.692093"
  },
  {
-  "id": 244,
+  "id": 248,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1409290025",
   "rede": "instagram",
@@ -3717,10 +4227,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.645320"
+  "atualizado_em": "2026-12-07T20:08:43.692320"
  },
  {
-  "id": 245,
+  "id": 249,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1421737373",
   "rede": "instagram",
@@ -3732,10 +4242,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.645532"
+  "atualizado_em": "2026-12-07T20:08:43.692610"
  },
  {
-  "id": 246,
+  "id": 250,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1422562001",
   "rede": "instagram",
@@ -3747,10 +4257,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.645759"
+  "atualizado_em": "2026-12-07T20:08:43.692845"
  },
  {
-  "id": 247,
+  "id": 251,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1442932704",
   "rede": "instagram",
@@ -3762,10 +4272,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.645976"
+  "atualizado_em": "2026-12-07T20:08:43.693074"
  },
  {
-  "id": 248,
+  "id": 252,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1482321203",
   "rede": "instagram",
@@ -3777,10 +4287,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.646192"
+  "atualizado_em": "2026-12-07T20:08:43.693302"
  },
  {
-  "id": 249,
+  "id": 253,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1497767864",
   "rede": "instagram",
@@ -3792,10 +4302,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.646405"
+  "atualizado_em": "2026-12-07T20:08:43.693559"
  },
  {
-  "id": 250,
+  "id": 254,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1557419754",
   "rede": "instagram",
@@ -3807,10 +4317,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T20:14:24.731044"
+  "atualizado_em": "2026-12-07T20:34:25.947352"
  },
  {
-  "id": 251,
+  "id": 255,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1563600198",
   "rede": "instagram",
@@ -3822,10 +4332,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.646845"
+  "atualizado_em": "2026-12-07T20:08:43.694022"
  },
  {
-  "id": 298,
+  "id": 256,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1576198686",
   "rede": "instagram",
@@ -3837,10 +4347,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T20:14:24.734031"
+  "atualizado_em": "2026-12-07T20:08:43.694249"
  },
  {
-  "id": 252,
+  "id": 257,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/222065667",
   "rede": "instagram",
@@ -3852,10 +4362,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T20:14:24.720014"
+  "atualizado_em": "2026-12-07T20:34:25.935952"
  },
  {
-  "id": 253,
+  "id": 258,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/222065667",
   "rede": "instagram",
@@ -3867,10 +4377,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.647283"
+  "atualizado_em": "2026-12-07T20:08:43.694731"
  },
  {
-  "id": 254,
+  "id": 259,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/222065667",
   "rede": "instagram",
@@ -3882,10 +4392,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.647500"
+  "atualizado_em": "2026-12-07T20:08:43.694972"
  },
  {
-  "id": 255,
+  "id": 260,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/242397151",
   "rede": "instagram",
@@ -3897,10 +4407,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.647719"
+  "atualizado_em": "2026-12-07T20:08:43.695208"
  },
  {
-  "id": 256,
+  "id": 261,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/242397151",
   "rede": "instagram",
@@ -3912,10 +4422,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.647950"
+  "atualizado_em": "2026-12-07T20:08:43.695459"
  },
  {
-  "id": 257,
+  "id": 262,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/270895986",
   "rede": "instagram",
@@ -3927,10 +4437,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.648167"
+  "atualizado_em": "2026-12-07T20:08:43.695691"
  },
  {
-  "id": 258,
+  "id": 263,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/290781574",
   "rede": "instagram",
@@ -3942,10 +4452,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.648381"
+  "atualizado_em": "2026-12-07T20:08:43.695921"
  },
  {
-  "id": 259,
+  "id": 264,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/304375141",
   "rede": "instagram",
@@ -3957,10 +4467,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.648603"
+  "atualizado_em": "2026-12-07T20:08:43.696147"
  },
  {
-  "id": 260,
+  "id": 265,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/372287478",
   "rede": "instagram",
@@ -3972,10 +4482,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.648829"
+  "atualizado_em": "2026-12-07T20:08:43.696373"
  },
  {
-  "id": 261,
+  "id": 266,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/380629725",
   "rede": "instagram",
@@ -3987,10 +4497,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.649045"
+  "atualizado_em": "2026-12-07T20:08:43.696613"
  },
  {
-  "id": 262,
+  "id": 267,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/380629725",
   "rede": "instagram",
@@ -4002,10 +4512,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.649263"
+  "atualizado_em": "2026-12-07T20:08:43.696843"
  },
  {
-  "id": 263,
+  "id": 268,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/414738188",
   "rede": "instagram",
@@ -4017,10 +4527,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.649480"
+  "atualizado_em": "2026-12-07T20:08:43.697069"
  },
  {
-  "id": 264,
+  "id": 269,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/416295991",
   "rede": "instagram",
@@ -4032,10 +4542,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.649699"
+  "atualizado_em": "2026-12-07T20:08:43.697295"
  },
  {
-  "id": 265,
+  "id": 270,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/421150784",
   "rede": "instagram",
@@ -4047,10 +4557,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.649928"
+  "atualizado_em": "2026-12-07T20:08:43.697534"
  },
  {
-  "id": 266,
+  "id": 271,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/423241877",
   "rede": "instagram",
@@ -4062,10 +4572,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.650145"
+  "atualizado_em": "2026-12-07T20:08:43.697760"
  },
  {
-  "id": 267,
+  "id": 272,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/423241877",
   "rede": "instagram",
@@ -4077,10 +4587,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.650363"
+  "atualizado_em": "2026-12-07T20:08:43.697984"
  },
  {
-  "id": 268,
+  "id": 273,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/423241877",
   "rede": "instagram",
@@ -4092,10 +4602,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.650577"
+  "atualizado_em": "2026-12-07T20:08:43.698207"
  },
  {
-  "id": 269,
+  "id": 274,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/427410157",
   "rede": "instagram",
@@ -4107,10 +4617,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.650799"
+  "atualizado_em": "2026-12-07T20:08:43.698446"
  },
  {
-  "id": 270,
+  "id": 275,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/440962614",
   "rede": "instagram",
@@ -4122,10 +4632,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.651014"
+  "atualizado_em": "2026-12-07T20:08:43.698674"
  },
  {
-  "id": 271,
+  "id": 276,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/450165411",
   "rede": "instagram",
@@ -4137,10 +4647,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.651230"
+  "atualizado_em": "2026-12-07T20:08:43.698900"
  },
  {
-  "id": 272,
+  "id": 277,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/458971453",
   "rede": "instagram",
@@ -4152,10 +4662,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.651443"
+  "atualizado_em": "2026-12-07T20:08:43.699126"
  },
  {
-  "id": 273,
+  "id": 278,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/458971453",
   "rede": "instagram",
@@ -4167,10 +4677,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.651659"
+  "atualizado_em": "2026-12-07T20:08:43.699353"
  },
  {
-  "id": 274,
+  "id": 279,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/458971453",
   "rede": "instagram",
@@ -4182,10 +4692,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.651889"
+  "atualizado_em": "2026-12-07T20:08:43.699591"
  },
  {
-  "id": 275,
+  "id": 280,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/468284554",
   "rede": "instagram",
@@ -4197,10 +4707,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.652118"
+  "atualizado_em": "2026-12-07T20:08:43.699817"
  },
  {
-  "id": 276,
+  "id": 281,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/520830534",
   "rede": "instagram",
@@ -4212,10 +4722,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.652339"
+  "atualizado_em": "2026-12-07T20:08:43.700042"
  },
  {
-  "id": 277,
+  "id": 282,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/521407735",
   "rede": "instagram",
@@ -4227,10 +4737,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.652552"
+  "atualizado_em": "2026-12-07T20:08:43.700271"
  },
  {
-  "id": 278,
+  "id": 283,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/553187300",
   "rede": "instagram",
@@ -4242,10 +4752,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.652776"
+  "atualizado_em": "2026-12-07T20:08:43.700507"
  },
  {
-  "id": 279,
+  "id": 284,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/563892004",
   "rede": "instagram",
@@ -4257,10 +4767,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.652992"
+  "atualizado_em": "2026-12-07T20:08:43.700732"
  },
  {
-  "id": 280,
+  "id": 285,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/619055805",
   "rede": "instagram",
@@ -4272,10 +4782,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.653206"
+  "atualizado_em": "2026-12-07T20:08:43.700958"
  },
  {
-  "id": 281,
+  "id": 286,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/619055861",
   "rede": "instagram",
@@ -4287,10 +4797,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.653420"
+  "atualizado_em": "2026-12-07T20:08:43.701182"
  },
  {
-  "id": 282,
+  "id": 287,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/621005163",
   "rede": "instagram",
@@ -4302,10 +4812,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.653638"
+  "atualizado_em": "2026-12-07T20:08:43.701416"
  },
  {
-  "id": 283,
+  "id": 288,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/621005163",
   "rede": "instagram",
@@ -4317,10 +4827,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.653888"
+  "atualizado_em": "2026-12-07T20:08:43.701644"
  },
  {
-  "id": 284,
+  "id": 289,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/621005163",
   "rede": "instagram",
@@ -4332,10 +4842,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.654115"
+  "atualizado_em": "2026-12-07T20:08:43.701873"
  },
  {
-  "id": 285,
+  "id": 290,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/685336152",
   "rede": "instagram",
@@ -4347,10 +4857,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.654333"
+  "atualizado_em": "2026-12-07T20:08:43.702097"
  },
  {
-  "id": 286,
+  "id": 291,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/685336152",
   "rede": "instagram",
@@ -4362,10 +4872,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.654548"
+  "atualizado_em": "2026-12-07T20:08:43.702323"
  },
  {
-  "id": 287,
+  "id": 292,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/696032967",
   "rede": "instagram",
@@ -4377,10 +4887,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.654783"
+  "atualizado_em": "2026-12-07T20:08:43.702560"
  },
  {
-  "id": 288,
+  "id": 293,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/714052636",
   "rede": "instagram",
@@ -4392,10 +4902,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.655010"
+  "atualizado_em": "2026-12-07T20:08:43.702787"
  },
  {
-  "id": 289,
+  "id": 294,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/714055449",
   "rede": "instagram",
@@ -4407,10 +4917,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.655228"
+  "atualizado_em": "2026-12-07T20:08:43.703015"
  },
  {
-  "id": 290,
+  "id": 295,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/714078089",
   "rede": "instagram",
@@ -4422,10 +4932,25 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.655444"
+  "atualizado_em": "2026-12-07T20:08:43.703241"
  },
  {
-  "id": 291,
+  "id": 333,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "way/717697023",
+  "rede": "instagram",
+  "usuario": "euamomundoanimal",
+  "url": "https://www.instagram.com/euamomundoanimal/",
+  "origem": "site",
+  "confianca": 0.7,
+  "status": "provavel",
+  "nome_perfil": "",
+  "seguidores": null,
+  "extra": {},
+  "atualizado_em": "2026-12-07T20:34:25.957858"
+ },
+ {
+  "id": 296,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/732230696",
   "rede": "instagram",
@@ -4437,10 +4962,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.655657"
+  "atualizado_em": "2026-12-07T20:08:43.703475"
  },
  {
-  "id": 292,
+  "id": 297,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/898199996",
   "rede": "instagram",
@@ -4452,10 +4977,10 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.655883"
+  "atualizado_em": "2026-12-07T20:08:43.703704"
  },
  {
-  "id": 293,
+  "id": 298,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/998395941",
   "rede": "instagram",
@@ -4467,6 +4992,6 @@
   "nome_perfil": "",
   "seguidores": null,
   "extra": {},
-  "atualizado_em": "2026-11-30T19:44:00.656051"
+  "atualizado_em": "2026-12-07T20:08:43.703880"
  }
 ]
