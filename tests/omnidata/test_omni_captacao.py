@@ -212,7 +212,8 @@ def test_social_sem_chaves_nao_acessa_rede_e_usa_so_links_publicados(tmp_path):
         raise AssertionError("não deveria acessar a rede sem chave")
     r = social.executar(d, cliente=type("C", (), {"get": proibido, "get_api": proibido})(), agora=AGORA, env={})
     s = arquivos.ler(d, "social.json")
-    assert r["youtube"].startswith("aguardando") and r["instagram"].startswith("aguardando")
+    # sem vídeo publicado por site/imprensa não há o que consultar no oEmbed; a busca com chave é opcional
+    assert r["youtube"].startswith("busca com chave não configurada") and r["instagram"].startswith("aguardando") and r["youtube_sem_chave"]["consultados"] == 0
     assert [x["usuario"] for x in s["referencias"]] == ["bellanapoli_sp"] and s["videos"] == []    # rejeitado pelo revisor não entra
 
 

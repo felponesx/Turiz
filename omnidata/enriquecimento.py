@@ -27,6 +27,8 @@ REDES = [("instagram", re.compile(r"https?://(?:www\.)?instagram\.com/([A-Za-z0-
          ("facebook", re.compile(r"https?://(?:www\.|pt-br\.|m\.)?facebook\.com/([A-Za-z0-9_.\-]{2,60})/?(?=[\"'?#\s<])")),
          ("tiktok", re.compile(r"https?://(?:www\.)?tiktok\.com/@([A-Za-z0-9_.]{2,30})/?(?=[\"'?#\s<])")),
          ("youtube", re.compile(r"https?://(?:www\.)?youtube\.com/(@[A-Za-z0-9_.\-]{2,40}|channel/[A-Za-z0-9_\-]{10,40})/?(?=[\"'?#\s<])"))]
+# vídeo do YouTube embutido ou linkado na página (watch, embed, shorts, live, youtu.be); o ID tem sempre 11 caracteres
+VIDEO = re.compile(r"(?:youtube(?:-nocookie)?\.com/(?:watch\?(?:[^\"'<>\s]*?&(?:amp;)?)?v=|embed/|shorts/|live/|v/)|youtu\.be/)([A-Za-z0-9_-]{11})(?![A-Za-z0-9_-])")
 NAO_PERFIL = {"sharer", "share", "intent", "plugins", "tr", "dialog", "p", "reel", "explore", "watch", "embed", "home", "policy", "privacy", "help", "legal", "about"}
 
 
@@ -91,6 +93,11 @@ def redes_na_pagina(html) -> list[dict]:
     return out[:8]
 
 
+def videos_na_pagina(html, maximo=10) -> list[str]:
+    """IDs de vídeos do YouTube publicados na página (o próprio lugar ou o veículo escolheu mostrar o vídeo)."""
+    return list(dict.fromkeys(VIDEO.findall(html or "")))[:maximo]
+
+
 def analisar(lugar: dict, url_final: str, html: str) -> dict:
     lugs, _ = extrair(html, url_final, "restaurante")
     status, evid = verificar_oficial(lugar["nome"], html, lugs)
@@ -105,6 +112,7 @@ def analisar(lugar: dict, url_final: str, html: str) -> dict:
         if h:
             campos["horario"] = h[:300]
     return {"status": status, "evidencia": evid, "campos": campos, "redes": redes_na_pagina(html) if status == "oficial" else [],
+            "videos": videos_na_pagina(html) if status == "oficial" else [],
             "titulo": _titulo(html)[:150], "assinatura": hashlib.sha1(json.dumps(campos, sort_keys=True, ensure_ascii=False).encode(), usedforsecurity=False).hexdigest()[:16]}
 
 
@@ -164,7 +172,7 @@ def executar(dados="data", cliente=None, agora=None, maximo=None, desligadas: se
                 c["erros"] += 1
             else:
                 a = analisar(l, str(r.request.url) if r.request else url, r.text)
-                reg.update(status=a["status"], evidencia=a["evidencia"], campos=a["campos"], redes=a["redes"], titulo=a["titulo"], assinatura=a["assinatura"])
+                reg.update(status=a["status"], evidencia=a["evidencia"], campos=a["campos"], redes=a["redes"], videos=a["videos"], titulo=a["titulo"], assinatura=a["assinatura"])
                 if a["status"] == "oficial":
                     c["oficiais"] += 1
                     c["campos_extraidos"] += len(a["campos"])

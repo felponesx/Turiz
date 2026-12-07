@@ -29,6 +29,8 @@ descoberta_sites:         # sites oficiais achados pelo nome (sem chave de API)
   reverificar_dias: 30     # site oficial achado: confere de novo depois disso
 social:
   max_buscas_youtube: 8    # search.list custa 100 unidades de cota; a cota gratuita diária é 10.000
+  max_videos_oembed: 250   # vídeos publicados por sites/imprensa completados pelo oEmbed público (sem chave), 1,5 s entre pedidos
+  reverificar_videos_dias: 90   # vídeo já conhecido é reconferido (removido/privado) depois disso
   max_perfis_instagram: 25   # business_discovery: limite da Meta é 200 chamadas/hora por usuário
   termos_youtube: ["restaurante são paulo", "bar são paulo", "onde comer em são paulo", "gastronomia são paulo", "boteco são paulo", "novo restaurante são paulo", "festival gastronômico são paulo", "melhores restaurantes são paulo"]
 rede:

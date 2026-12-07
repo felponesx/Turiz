@@ -70,7 +70,7 @@ BOTS = [
      "descricao": "Consulta o Wikidata por bares, restaurantes e cafés de São Paulo com site, telefone, perfis, prêmios e data de fechamento; só liga a um lugar com nome compatível a até 250 m.",
      "workflow": "omnidata.yml", "agenda": "diário", "requer": [], "saidas": ["data/omnidata/wikidata.json", "data/omnidata/observacoes.json.gz"]},
     {"id": "social", "entradas": {"etapa": "social"}, "nome": "Inteligência social", "fonte": "Perfis publicados + APIs oficiais", "grupo": "Enriquecimento", "icone": "share",
-     "descricao": "Junta os perfis que os lugares publicaram. YouTube e Instagram (Graph API) só rodam com chave/autorização oficial; Facebook e TikTok aguardam aprovação. Sem raspagem.",
+     "descricao": "Junta os perfis que os lugares publicaram (site oficial, OSM, Wikidata) e os vídeos do YouTube que o site oficial ou a imprensa publicaram, completados pelo oEmbed público, sem chave. Busca do YouTube e Instagram Graph são opcionais (com chave); Facebook e TikTok aguardam aprovação. Sem raspagem.",
      "workflow": "omnidata.yml", "agenda": "diário", "requer": [], "saidas": ["data/omnidata/social.json"]},
     {"id": "eventos", "entradas": {"forcar": "true"}, "nome": "Eventos", "fonte": "Sites, Ticketmaster e feeds", "grupo": "Eventos", "icone": "calendar",
      "descricao": "Capta eventos com data, local, preço e foto de todas as fontes cadastradas, tira duplicados e guarda o histórico.",

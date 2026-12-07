@@ -37,7 +37,7 @@ from revisao.texto import (
 
 from . import arquivos, config, fontes, log
 from .editorial import LIGACAO, TIPOS
-from .enriquecimento import _meta, _titulo, agregador, horario_jsonld, redes_na_pagina
+from .enriquecimento import _meta, _titulo, agregador, horario_jsonld, redes_na_pagina, videos_na_pagina
 from .rede import Bloqueado, ClienteSeguro, validar_url
 
 FONTE = "descoberta_sites"
@@ -205,7 +205,7 @@ def extrair_dados(lugar: dict, html: str, url: str) -> dict:
     h = horario_jsonld(html)
     if h:
         campos["horario"] = h[:300]
-    return {"campos": campos, "redes": redes_na_pagina(html), "eventos": [e for e in eventos if e.get("titulo")][:20]}
+    return {"campos": campos, "redes": redes_na_pagina(html), "videos": videos_na_pagina(html), "eventos": [e for e in eventos if e.get("titulo")][:20]}
 
 
 # ---------------- visita ----------------

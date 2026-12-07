@@ -270,7 +270,7 @@ def coletar(dados="data", cliente=None, agora=None, ia=None, verificados=VERIFIC
                                      "trecho": _trecho(it, ed.get("trecho_max", 200)), "tipo": res.dados["tipo"], "confianca": res.dados["confianca"],
                                      "classificado_por": f"{res.provedor}:{res.modelo}", "lugares": [{"ref": a["refs"][0], "nome": idx.nome.get(a["refs"][0], "")}
                                                                                                     for a in achados if not a["ambiguo"]][:5],
-                                     "lugares_metodo": METODO_MENCAO, "coletado_em": iso}
+                                     "lugares_metodo": METODO_MENCAO, "coletado_em": iso} | ({"videos": it["videos"]} if it.get("videos") else {})
                     cont[tipo]["novos"] += 1
                 else:
                     res = escolher("regras").extrair("extrair_mencao", texto)
@@ -283,7 +283,7 @@ def coletar(dados="data", cliente=None, agora=None, ia=None, verificados=VERIFIC
                             continue
                         mencoes[mid] = {"id": mid, "ref": ref, "nome_lugar": idx.nome.get(ref, ""), "fonte": fd["veiculo"], "link": it["link"], "titulo": it["titulo"][:250],
                                         "data": it["data"] or iso, "trecho": _trecho(it, ed.get("trecho_max", 200)), "tipo": res.dados["tipo"] if res.valido else "outro",
-                                        "metodo": METODO_MENCAO, "coletado_em": iso}
+                                        "metodo": METODO_MENCAO, "coletado_em": iso} | ({"videos": it["videos"]} if it.get("videos") else {})
                         cont[tipo]["novos"] += 1
     lista_m = sorted(mencoes.values(), key=lambda m: m["data"])[-MAX_MENCOES:]
     lista_n = sorted(noticias.values(), key=lambda n: n["data"])[-MAX_NOTICIAS:]

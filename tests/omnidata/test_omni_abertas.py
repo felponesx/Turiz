@@ -239,3 +239,73 @@ def test_orcamento_de_tempo_adia_sem_gravar_e_pagina_quebrada_nao_derruba(tmp_pa
             raise RuntimeError("parser explodiu")
     r = ds.executar(d, agora=AGORA, fabrica_cliente=lambda: Quebra({}), resolver=resolver_de({"feijaodecorda.com.br"}))
     assert arquivos.ler(d, "sites_descobertos.json")["lugares"]["receita:r1"]["tentativas"][0]["status"] == "erro"
+
+
+# ---------------- YouTube sem chave (vídeos publicados + oEmbed) ----------------
+
+class CliOembed:
+    def __init__(self, respostas):
+        self.respostas, self.pedidos = respostas, []
+
+    def get(self, url, dominios=None):
+        self.pedidos.append((url, dominios))
+        vid = url.rsplit("v=", 1)[-1]
+        st, js = self.respostas.get(vid, (404, {}))
+        if st == "rede":
+            raise httpx.ConnectError("caiu")
+        return httpx.Response(st, json=js, request=httpx.Request("GET", url))
+
+
+def test_videos_do_site_oficial_e_da_imprensa_completados_pelo_oembed(tmp_path):
+    from omnidata import feeds, social
+    from omnidata.enriquecimento import videos_na_pagina
+    assert videos_na_pagina('<iframe src="https://www.youtube-nocookie.com/embed/AAAAAAAAAA1?rel=0"></iframe> youtu.be/BBBBBBBBBB2 '
+                            'https://www.youtube.com/watch?feature=share&amp;v=CCCCCCCCCC3 https://www.youtube.com/shorts/DDDDDDDDDDDD4') == ["AAAAAAAAAA1", "BBBBBBBBBB2", "CCCCCCCCCC3"]
+    rss = b"""<rss><channel><item><title>Feijao de Corda abre segunda casa</title><link>https://guia.exemplo.com.br/a</link>
+<description>&lt;p&gt;Veja&lt;/p&gt;&lt;iframe src="https://www.youtube.com/embed/PPPPPPPPPP5"&gt;&lt;/iframe&gt;</description></item></channel></rss>"""
+    assert feeds.ler(rss)[0]["videos"] == ["PPPPPPPPPP5"] and "iframe" not in feeds.ler(rss)[0]["resumo"]
+
+    d = _dados(tmp_path, [L_CORDA, L_OUTRO])
+    arquivos.gravar(d, "sites_descobertos.json", {"lugares": {"receita:r1": {"status": "oficial", "url": "https://feijaodecorda.com.br/", "videos": ["OOOOOOOOOO1"]},
+                                                              "receita:r2": {"status": "provavel", "url": "https://x.com.br/", "videos": ["NNNNNNNNNN9"]}}})
+    arquivos.gravar(d, "mencoes.json.gz", [
+        {"ref": "receita:r1", "link": "https://guia.exemplo.com.br/a", "fonte": "Guia", "data": "2026-11-01T10:00:00+00:00", "videos": ["PPPPPPPPPP5"]},
+        {"ref": "receita:r1", "link": "https://guia.exemplo.com.br/lista", "fonte": "Guia", "videos": ["LLLLLLLLLL7"]},
+        {"ref": "receita:r2", "link": "https://guia.exemplo.com.br/lista", "fonte": "Guia", "videos": ["LLLLLLLLLL7"]}], gz=True)
+    cli = CliOembed({"OOOOOOOOOO1": (200, {"title": "Nosso baião de dois", "author_name": "Feijão de Corda", "author_url": "https://www.youtube.com/@feijaodecorda",
+                                           "thumbnail_url": "https://i.ytimg.com/vi/OOOOOOOOOO1/hqdefault.jpg"}),
+                     "PPPPPPPPPP5": (200, {"title": "Visitamos o novo endereço", "author_name": "Guia", "author_url": "javascript:alert(1)"}),
+                     "LLLLLLLLLL7": (200, {"title": "10 lugares: Senzala Restaurante e outros", "author_name": "Guia"}),
+                     "NNNNNNNNNN9": (200, {"title": "não deve ser consultado"})})
+    videos, c = social.youtube_sem_chave(cli, d, [], [L_CORDA, L_OUTRO], {}, AGORA)
+    assert all(dom == ["youtube.com"] for _, dom in cli.pedidos) and not any("NNNNNNNNNN9" in u for u, _ in cli.pedidos)   # site só "provável" não conta
+    v = {x["id"]: x for x in videos}
+    assert c["novos"] == 3 and set(v) == {"OOOOOOOOOO1", "PPPPPPPPPP5", "LLLLLLLLLL7"}
+    assert v["OOOOOOOOOO1"]["lugares"][0] | {} == {"ref": "receita:r1", "origem": "site_descoberto", "status": "confirmado", "fonte_url": "https://feijaodecorda.com.br/",
+                                                  "nome": "Restaurante Feijão de Corda"}
+    assert v["OOOOOOOOOO1"]["miniatura"].startswith("https://i.ytimg.com/")
+    assert v["PPPPPPPPPP5"]["lugares"][0]["status"] == "provavel" and v["PPPPPPPPPP5"]["canal_url"] == "" and v["PPPPPPPPPP5"]["data"] == "2026-11-01"
+    # matéria com 2 lugares: o vídeo não vai para nenhum pela matéria, mas o título cita o Senzala
+    assert [(x["ref"], x["origem"]) for x in v["LLLLLLLLLL7"]["lugares"]] == [("receita:r2", "titulo_do_video")]
+
+    # segunda rodada: nada a reconsultar; depois de 90 dias, vídeo removido fica marcado (não apagado)
+    cli2 = CliOembed({})
+    videos2, c2 = social.youtube_sem_chave(cli2, d, videos, [L_CORDA, L_OUTRO], {}, AGORA)
+    assert c2["consultados"] == 0
+    from datetime import timedelta
+    videos3, c3 = social.youtube_sem_chave(CliOembed({"OOOOOOOOOO1": ("rede", None)}), d, videos2, [L_CORDA, L_OUTRO], {}, AGORA + timedelta(days=91))
+    v3 = {x["id"]: x for x in videos3}
+    assert c3["erros"] == 1 and v3["OOOOOOOOOO1"]["situacao"] == "ok"                  # erro de rede não muda nada
+    assert v3["PPPPPPPPPP5"]["situacao"] == "indisponivel" and len(videos3) == 3
+
+
+def test_social_sem_chave_grava_videos_e_registra_fonte(tmp_path, monkeypatch):
+    from omnidata import social
+    d = _dados(tmp_path, [L_CORDA])
+    arquivos.gravar(d, "sites_descobertos.json", {"lugares": {"receita:r1": {"status": "oficial", "url": "https://feijaodecorda.com.br/", "videos": ["OOOOOOOOOO1"]}}})
+    cli = CliOembed({"OOOOOOOOOO1": (200, {"title": "Nosso baião", "author_name": "Feijão de Corda"})})
+    r = social.executar(d, cliente=cli, agora=AGORA, env={})
+    s = arquivos.ler(d, "social.json")
+    assert r["youtube_sem_chave_novos"] == 1 and s["resumo"]["videos"] == 1 and s["resumo"]["videos_com_lugar"] == 1
+    assert arquivos.ler(d, "fontes_estado.json")["youtube_oembed"]["execucoes"][-1]["status"] == "ok"
+    assert social.executar(d, cliente=cli, agora=AGORA, env={}, desligadas={"youtube_oembed"})["youtube_sem_chave"] == "desligada no painel"

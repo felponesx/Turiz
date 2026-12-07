@@ -8,6 +8,8 @@ from email.utils import parsedate_to_datetime
 from defusedxml import ElementTree as ET
 
 ATOM = "{http://www.w3.org/2005/Atom}"
+CONTEUDO = "{http://purl.org/rss/1.0/modules/content/}encoded"
+MEDIA = "{http://search.yahoo.com/mrss/}"
 TAG = re.compile(r"<[^>]+>")
 
 
@@ -36,6 +38,18 @@ def _txt(e, tag):
     return "".join(x.itertext()) if x is not None else ""
 
 
+def _videos(e, *tags) -> list[str]:
+    """IDs de vídeos do YouTube que o veículo embutiu/linkou no item (HTML bruto do resumo/conteúdo, enclosures e media:content).
+    Só o ID é guardado; o texto do artigo continua fora."""
+    from .enriquecimento import videos_na_pagina
+    bruto = " ".join(_txt(e, t) for t in tags)
+    for x in e.iter():
+        for k in ("url", "href"):
+            if x.get(k):
+                bruto += " " + x.get(k)
+    return videos_na_pagina(bruto, 5)
+
+
 def ler(conteudo: bytes, limite_resumo=300) -> list[dict]:
     raiz = ET.fromstring(conteudo)
     itens = []
@@ -48,10 +62,11 @@ def ler(conteudo: bytes, limite_resumo=300) -> list[dict]:
                     break
             itens.append({"titulo": texto_limpo(_txt(e, f"{ATOM}title")), "link": link.strip(),
                           "data": _data(e.findtext(f"{ATOM}published") or e.findtext(f"{ATOM}updated")),
-                          "resumo": texto_limpo(_txt(e, f"{ATOM}summary") or _txt(e, f"{ATOM}content"), limite_resumo)})
+                          "resumo": texto_limpo(_txt(e, f"{ATOM}summary") or _txt(e, f"{ATOM}content"), limite_resumo),
+                          "videos": _videos(e, f"{ATOM}summary", f"{ATOM}content")})
     else:
         canal = raiz.find("channel")
         for e in (canal.findall("item") if canal is not None else raiz.findall(".//item")):
             itens.append({"titulo": texto_limpo(_txt(e, "title")), "link": (e.findtext("link") or "").strip(), "data": _data(e.findtext("pubDate")),
-                          "resumo": texto_limpo(_txt(e, "description"), limite_resumo)})
+                          "resumo": texto_limpo(_txt(e, "description"), limite_resumo), "videos": _videos(e, "description", CONTEUDO, "link")})
     return [i for i in itens if i["titulo"] and re.match(r"^https?://", i["link"])]

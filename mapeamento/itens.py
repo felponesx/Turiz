@@ -72,7 +72,7 @@ def contexto(dados: str) -> dict:
     c["contato_descoberto"] = {r for r, v in desc.items() if v.get("status") == "oficial" and (v.get("campos") or {}).get("telefone")}
     soc = omni.ler(dados, "social.json", {}) or {}
     c["com_perfil"] = {r["ref"] for r in soc.get("referencias", [])}
-    c["em_video"] = {x["ref"] for v in soc.get("videos", []) for x in v.get("lugares", [])}
+    c["em_video"] = {x["ref"] for v in soc.get("videos", []) if v.get("situacao", "ok") == "ok" for x in v.get("lugares", [])}
     c["videos"] = len(soc.get("videos", []))
     pend = set()
     for r in ((omni.ler(dados, "entidades.json.gz", {}) or {}).get("relacoes") or {}).values():
@@ -156,7 +156,7 @@ def itens_por_bot() -> dict:
         "wikidata": [Item("ligado", "Ligado a um item do Wikidata", "lugares", lambda l, c: _ref(l) in c["no_wikidata"], nota="Dados abertos CC0; costuma cobrir os lugares mais conhecidos")],
         "social": [Item("perfil", "Com perfil publicado pelo próprio lugar", "lugares", lambda l, c: _ent(l, c) in c["com_perfil"]),
                    Item("video", "Citado em vídeo do YouTube", "lugares", lambda l, c: _ent(l, c) in c["em_video"],
-                        nota="Depende da YOUTUBE_API_KEY (API oficial); sem a chave fica em 0")],
+                        nota="Sem chave: vídeos publicados pelo site oficial ou por matéria de imprensa (oEmbed); a busca com chave é opcional")],
         "turiz_app": [Item("lugares", "Lugares enviados ao app", "custom", contagem=lambda c: ((c["app"] or {}).get("totais", {}).get("lugares", 0), len(c["lugares"]))),
                       Item("eventos", "Eventos enviados ao app", "custom", contagem=lambda c: ((c["app"] or {}).get("totais", {}).get("eventos", 0), len(c["eventos"])))],
     }

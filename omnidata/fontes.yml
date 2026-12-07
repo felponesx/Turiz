@@ -194,6 +194,17 @@ fontes:
     autorizacao: aguardando_autorizacao
     bot: social
     confiabilidade: 0.75
+  - id: youtube_oembed
+    nome: YouTube por vídeos publicados (oEmbed público, sem chave)
+    categoria: social
+    tipo: coleta_propria
+    url: https://www.youtube.com/oembed
+    metodo: vídeos que o site oficial do lugar ou uma matéria de imprensa publicou; título/canal/miniatura pelo oEmbed (robots.txt permite)
+    termos: oEmbed é o formato público de incorporação do YouTube; o RSS de canais é proibido pelo robots.txt e não é usado. Sem busca, sem varredura.
+    frequencia_horas: 24
+    autorizacao: nao_requer
+    bot: social
+    confiabilidade: 0.8
   - id: youtube_data
     nome: YouTube Data API v3
     categoria: social

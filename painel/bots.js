@@ -365,7 +365,7 @@ window.BOTS_REGISTRY = {
    "fonte": "Perfis publicados + APIs oficiais",
    "grupo": "Enriquecimento",
    "icone": "share",
-   "descricao": "Junta os perfis que os lugares publicaram. YouTube e Instagram (Graph API) só rodam com chave/autorização oficial; Facebook e TikTok aguardam aprovação. Sem raspagem.",
+   "descricao": "Junta os perfis que os lugares publicaram (site oficial, OSM, Wikidata) e os vídeos do YouTube que o site oficial ou a imprensa publicaram, completados pelo oEmbed público, sem chave. Busca do YouTube e Instagram Graph são opcionais (com chave); Facebook e TikTok aguardam aprovação. Sem raspagem.",
    "workflow": "omnidata.yml",
    "agenda": "diário",
    "requer": [],
