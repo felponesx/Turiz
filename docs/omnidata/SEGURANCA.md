@@ -34,6 +34,8 @@
   limite por IP (5/h) e global (300/h); IP não é gravado em claro. Ficam pendentes até um admin decidir.
 - Redes sociais: só perfis comerciais/publicações públicas pelas APIs oficiais; nenhum dado de pessoa física é coletado.
 - O workflow `seguranca.yml` roda um verificador de privacidade (padrões de CNPJ/CPF/e-mail nos dados publicados) a cada push.
+  Ele varre `data/` e todas as subpastas, inclusive `data/omnidata/` (`.json`, `.json.gz` e `.jsonl`). Ids internos no formato
+  `fonte:hash` (16 caracteres hexadecimais) são ignorados, porque um hash pode conter 14 dígitos seguidos sem ser CNPJ.
 
 ## Credenciais
 

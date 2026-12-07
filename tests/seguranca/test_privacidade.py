@@ -35,6 +35,21 @@ def test_detecta_em_arquivo_gz(tmp_path):
     assert r.returncode == 1 and "e-mail" in r.stdout
 
 
+def test_varre_subpastas_e_jsonl_e_ignora_id_interno_com_hash(tmp_path):
+    _script_em(tmp_path)
+    d = tmp_path / "data" / "omnidata"; d.mkdir(parents=True)
+    (d / "entidades.json").write_text(json.dumps({"relacoes": {"x": {"b": "receita:78799541084576e9", "par": "receita:d34365584085617e|osm:node/1"}}}))
+    rodar = lambda: subprocess.run([sys.executable, "scripts/verificar_privacidade.py"], cwd=tmp_path, capture_output=True, text=True)
+    assert rodar().returncode == 0                                    # hash hexadecimal com 14 dígitos seguidos não é CNPJ
+    (d / "log.jsonl").write_text(json.dumps({"msg": "ok"}) + "\n" + json.dumps({"msg": "dono 12345678000195"}) + "\n")
+    r = rodar()
+    assert r.returncode == 1 and "log.jsonl" in r.stdout and "12345678000195" not in r.stdout
+    (d / "log.jsonl").unlink()
+    (d / "mencoes.json").write_text(json.dumps([{"trecho": "CNPJ 12.345.678/0001-95"}]))
+    r = rodar()
+    assert r.returncode == 1 and "data/omnidata/mencoes.json" in r.stdout
+
+
 def test_dados_reais_do_repositorio_estao_limpos():
     r = subprocess.run([sys.executable, "scripts/verificar_privacidade.py"], capture_output=True, text=True)
     assert r.returncode == 0, r.stdout
