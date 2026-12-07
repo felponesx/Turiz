@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-07T01:50:01+00:00",
+ "gerado_em": "2026-12-07T04:05:24+00:00",
  "timezone": "America/Sao_Paulo",
  "bots": [
   {
@@ -897,6 +897,56 @@
    "grupo": "Enriquecimento",
    "icone": "globe",
    "descricao": "Visita o site que o lugar publicou (robots.txt respeitado), confirma se é oficial e extrai telefone, endereço e horário do JSON-LD; avisa quando o site muda.",
+   "workflow": "omnidata.yml",
+   "agenda": "diário",
+   "requer": [],
+   "config": {
+    "ativo": true,
+    "gerenciado": false,
+    "prioridade": "normal",
+    "agenda": {
+     "tipo": "manual"
+    },
+    "depende_de": [],
+    "max_tentativas": 3,
+    "limites": {
+     "max_minutos": 180,
+     "lote": null
+    },
+    "parametros": {},
+    "regiao": null,
+    "categorias": [],
+    "reprocessar": "ignorar_existentes",
+    "regras_revisao": {}
+   },
+   "agenda_texto": "Só manual",
+   "proxima_execucao": null,
+   "ativas": 0,
+   "estatisticas": {
+    "execucoes": 0,
+    "sucessos": 0,
+    "falhas": 0,
+    "duracao_media_s": null,
+    "contagens": {
+     "captados": 0,
+     "novos": 0,
+     "atualizados": 0,
+     "duplicados": 0,
+     "rejeitados": 0
+    },
+    "ultima": null
+   }
+  },
+  {
+   "id": "descoberta_sites",
+   "entradas": {
+    "etapa": "descoberta"
+   },
+   "nome": "Descoberta de sites",
+   "fonte": "Busca própria, sem chave de API",
+   "grupo": "Enriquecimento",
+   "icone": "globe",
+   "descricao": "Para lugares sem site: testa domínios prováveis pelo nome, visita os que existem (robots.txt respeitado) e só aceita com o nome do lugar E o CEP, telefone ou endereço na página. Extrai telefone, horário, redes e eventos.",
    "workflow": "omnidata.yml",
    "agenda": "diário",
    "requer": [],
