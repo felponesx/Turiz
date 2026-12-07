@@ -17,22 +17,27 @@ REGRAS_NOTICIA = [
     ("evento", r"\b(festival|feira|evento|show|degustacao|jantar especial|harmonizacao|festa)\b"),
     ("tendencia", r"\b(tendencia|moda|febre|onda de|virou hit|cada vez mais)\b"),
 ]
-PALAVRAS_GASTRO = re.compile(r"\b(restaurante|bar|boteco|cozinha|chef|cardapio|prato|gastronom|comida|bistro|pizzaria|cafe|padaria|hamburguer|hamburgueria|sushi|drinque|coquetel|"
-                             r"cantina|lanchonete|churrascaria|confeitaria|doceria|cervejaria|sorveteria|massa|culinaria|menu)", re.I)
+PALAVRAS_GASTRO = re.compile(r"\b(restaurantes?|bares|bar|botecos?|botequins?|cozinhas?|chefs?|cardapios?|pratos?|gastronomi\w*|comidas?|bistros?|pizzarias?|cafes?|"
+                             r"cafeterias?|padarias?|hamburguer\w*|sushis?|drinques?|drinks?|coqueteis|coquetel|cantinas?|lanchonetes?|churrascarias?|"
+                             r"confeitarias?|docerias?|cervejarias?|sorveterias?|massas|culinari\w*|menus?|lanchonetes?|food ?trucks?|feijoadas?|pizzas?)\b", re.I)
+DIA_DA_SEMANA = re.compile(r"\b(segunda|terca|quarta|quinta|sexta)[- ]feiras?\b")    # "sexta-feira" não é feira
 
 
 class Regras(Provedor):
     nome = "regras"
-    modelo = "palavras-chave-v1"
+    modelo = "palavras-chave-v3"
 
     def disponivel(self, env=None):
         return True, ""
 
     def classificar(self, texto: str) -> tuple[str, float]:
-        t = sem_acento(texto or "").lower()
-        for tipo, rx in REGRAS_NOTICIA:
-            if re.search(rx, t):
-                return tipo, 0.6
+        """A 1ª linha (título) decide; o resto do texto só entra se o título não disser nada (e com confiança menor)."""
+        titulo = (texto or "").partition("\n")[0]
+        for alvo, conf in ((titulo, 0.6), (texto or "", 0.45)):
+            t = DIA_DA_SEMANA.sub(" ", sem_acento(alvo).lower())
+            for tipo, rx in REGRAS_NOTICIA:
+                if re.search(rx, t):
+                    return tipo, conf
         return "outro", 0.3
 
     def extrair(self, tarefa, texto, contexto=""):
@@ -40,7 +45,7 @@ class Regras(Provedor):
             tipo, conf = self.classificar(texto)
             bruto = {"tipo": tipo, "estabelecimentos": [], "bairro": None, "confianca": conf}
         elif tarefa == "extrair_mencao":
-            t = sem_acento(texto or "").lower()
+            t = DIA_DA_SEMANA.sub(" ", sem_acento(texto or "").lower())
             tipo = "premiacao" if re.search(r"premi|michelin", t) else "lista" if re.search(r"\b(melhores|os \d+|as \d+|lista)\b", t) else "recomendacao" if PALAVRAS_GASTRO.search(t) else "outro"
             bruto = {"tipo": tipo, "estabelecimentos": [], "pratos": [], "confianca": 0.4}
         else:

@@ -138,6 +138,9 @@ def executar(dados="data", cliente=None, agora=None, maximo=None, desligadas: se
     lugares = arquivos.ler_dados(dados, "lugares", [])
     est = arquivos.ler(dados, "enriquecimento.json", {}) or {}
     sites = est.get("sites", {})
+    for v in sites.values():
+        if v.get("status") == "bloqueado" and "não resolveu o host" in str(v.get("evidencia")):
+            v.update(status="dominio_inexistente", evidencia="o domínio não resolve (DNS) — site provavelmente desativado")
     alvos = escolher_alvos(lugares, sites, agora, en["intervalo_dias"], maximo or en["max_sites_por_execucao"])
     cli = cliente or cliente_padrao()
     obs = {(o["ref"], o["campo"], o["fonte"]): o for o in arquivos.ler(dados, "observacoes.json.gz", [])}
@@ -176,9 +179,13 @@ def executar(dados="data", cliente=None, agora=None, maximo=None, desligadas: se
                 else:
                     c["nao_confirmados"] += 1
         except Bloqueado as exc:
-            reg.update(status="bloqueado", evidencia=str(exc)[:120])
-            c["bloqueados_robots"] += "robots" in str(exc)
-            c["erros"] += "robots" not in str(exc)
+            if "não resolveu o host" in str(exc):           # domínio não existe mais: sinal útil de que o site saiu do ar
+                reg.update(status="dominio_inexistente", evidencia="o domínio não resolve (DNS) — site provavelmente desativado")
+                c["dominios_inexistentes"] = c.get("dominios_inexistentes", 0) + 1
+            else:
+                reg.update(status="bloqueado", evidencia=str(exc)[:120])
+                c["bloqueados_robots"] += "robots" in str(exc)
+                c["erros"] += "robots" not in str(exc)
         except (httpx.HTTPError, OSError, UnicodeDecodeError) as exc:
             reg.update(status="erro", evidencia=type(exc).__name__)
             c["erros"] += 1
@@ -187,7 +194,8 @@ def executar(dados="data", cliente=None, agora=None, maximo=None, desligadas: se
         arquivos.gravar(dados, "observacoes.json.gz", sorted(obs.values(), key=lambda o: (o["ref"], o["campo"], o["fonte"])), gz=True)
     tot = {"sites_conhecidos": sum(1 for l in lugares if (l.get("site") or "").strip()), "verificados": len(sites),
            "oficiais": sum(1 for s in sites.values() if s.get("status") == "oficial"), "nao_confirmados": sum(1 for s in sites.values() if s.get("status") == "nao_confirmado"),
-           "agregadores": sum(1 for s in sites.values() if s.get("status") == "agregador")}
+           "agregadores": sum(1 for s in sites.values() if s.get("status") == "agregador"),
+           "dominios_inexistentes": sum(1 for s in sites.values() if s.get("status") == "dominio_inexistente")}
     arquivos.gravar(dados, "enriquecimento.json", {"gerado_em": iso, "resumo": tot | {"ultima_execucao": c}, "sites": sites, "mudancas": mud[-1000:]})
     estado = arquivos.ler(dados, "fontes_estado.json", {})
     st = "ok" if c["erros"] <= max(1, len(alvos) // 3) else "parcial" if c["oficiais"] else "falha"

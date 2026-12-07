@@ -63,6 +63,24 @@ def test_indice_so_casa_nomes_distintivos():
     assert idx.achar("um bar qualquer em Pinheiros") == []
 
 
+def test_indice_sem_falso_positivo_de_palavra_comum():
+    """Casos reais da primeira execução: nomes que viravam palavra comum depois de tirar 'Café', 'Pizzaria' etc."""
+    nomes = ["Cafe e Presentes", "Pizzaria Saborosa", "Gastronomia", "De Primeira", "Pizzaria Novos Sabores", "Francisco Restaurante",
+             "Nacoes Unidas", "Soffio Pizzeria", "Cine Joia", "Bar da Madalena"]
+    ls = [{"id": i, "fonte": "osm", "fonte_id": f"n/{i}", "nome": n, "endereco": "Avenida das Nações Unidas 100" if i == 0 else ""} for i, n in enumerate(nomes)]
+    idx = editorial.Indice(ls, {}, 8)
+
+    def nomes_achados(t):
+        return [idx.nome[a["refs"][0]] for a in idx.achar(t)]
+    assert nomes_achados("Fãs enchem de presentes cafeteria do pai do cantor") == []
+    assert nomes_achados("Pizzaria aposta em novos sabores; gastronomia de primeira na zona sul") == []
+    assert nomes_achados("Exposição em São Francisco reúne obras; restaurante abre") == []
+    assert nomes_achados("Brasileira é reconduzida a cargo nas Nações Unidas") == []          # nome de avenida, sem tipo de lugar
+    assert nomes_achados("Soffio Pizzeria faz collab com chef libanês") == ["Soffio Pizzeria"]
+    assert nomes_achados("Show no Cine Joia com convidados") == ["Cine Joia"]
+    assert nomes_achados("O Bar da Madalena reabre") == ["Bar da Madalena"]
+
+
 def test_rede_com_varias_unidades_e_ambigua():
     ls = [{"id": i, "fonte": "osm", "fonte_id": f"n/{i}", "nome": "Rede Famosa Burger", "lat": -23.5 + i / 100, "lon": -46.6} for i in range(4)]
     idx = editorial.Indice(ls, {}, 8)
@@ -166,6 +184,13 @@ def test_site_bloqueado_por_robots_nao_e_erro_nem_dado(tmp_path):
     d = _dados(tmp_path, LUGARES[:1])
     r = enriquecimento.executar(d, cliente=Cli(lambda u: Bloqueado("proibido pelo robots.txt")), agora=AGORA, maximo=5)
     assert r["bloqueados_robots"] == 1 and r["oficiais"] == 0 and r["erros"] == 0
+
+
+def test_dominio_que_nao_existe_mais_vira_sinal_proprio(tmp_path):
+    d = _dados(tmp_path, LUGARES[:1])
+    r = enriquecimento.executar(d, cliente=Cli(lambda u: Bloqueado("não resolveu o host: gaierror")), agora=AGORA, maximo=5)
+    assert r["dominios_inexistentes"] == 1 and r["erros"] == 0 and r["total"]["dominios_inexistentes"] == 1
+    assert arquivos.ler(d, "enriquecimento.json")["sites"]["osm:n/1"]["status"] == "dominio_inexistente"
 
 
 # ---------- social ----------

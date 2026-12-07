@@ -1012,7 +1012,7 @@ function omniQualidade() {
   raiz.append(secao("Média por dimensão (0–100)", barrasObj(q.media_por_dimensao, DIM_ROT, 100, virgula)));
   raiz.append(secao("Campos que mais faltam", barrasObj(q.campos_faltando, CAMPO_ROT)));
   const en = r.enriquecimento;
-  if (en) raiz.append(secao("Sites oficiais verificados", h("div", { class: "kpis g4" }, kpi("Sites conhecidos", en.sites_conhecidos), kpi("Verificados", en.verificados), kpi("Confirmados como oficiais", en.oficiais), kpi("Agregadores (não oficiais)", en.agregadores))));
+  if (en) raiz.append(secao("Sites oficiais verificados", h("div", { class: "kpis g4" }, kpi("Sites conhecidos", en.sites_conhecidos), kpi("Verificados", en.verificados), kpi("Confirmados como oficiais", en.oficiais), kpi("Agregadores (não oficiais)", en.agregadores), kpi("Domínio fora do ar", en.dominios_inexistentes || 0, "o endereço não existe mais"))));
   const pv = omniArq("proveniencia.json.gz");
   const esp = omniEspera(pv, "A proveniência ainda não foi gerada.");
   if (esp) raiz.append(secao("Fontes discordando", esp));

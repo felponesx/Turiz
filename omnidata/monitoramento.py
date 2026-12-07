@@ -24,8 +24,11 @@ def condicoes(status_bots: dict, fontes_painel: list, cfg: dict, agora: datetime
     out = []
     intervalos = cfg.get("intervalo_horas", {})
     for b, st in sorted(status_bots.items()):
-        hist = st.get("historico") or []
-        ult = _parse(st.get("fim") or st.get("inicio") or (hist[-1].get("inicio") if hist else None))
+        # bots/status.py publica o histórico do MAIS NOVO para o mais antigo: ordena sempre por início (mais antigo → mais novo)
+        hist = sorted((h for h in st.get("historico") or [] if _parse(h.get("inicio"))), key=lambda h: _parse(h["inicio"]))
+        datas = [_parse(x) for x in (st.get("finalizado_em"), st.get("iniciado_em"), st.get("atualizado_em"))]
+        datas += [_parse(h.get("fim") or h.get("inicio")) for h in hist[-1:]]
+        ult = max((x for x in datas if x), default=None)
         lim = intervalos.get(b)
         if lim and ult and (agora - ult).total_seconds() > 1.5 * lim * 3600 and st.get("estado") != "pausado":
             out.append({"tipo": "bot_parado", "alvo": b, "texto": f"{b}: sem rodar há {int((agora - ult).total_seconds() // 3600)} h (esperado a cada {lim} h)"})

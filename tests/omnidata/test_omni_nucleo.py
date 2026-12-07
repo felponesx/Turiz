@@ -182,7 +182,10 @@ def test_resposta_fora_do_esquema_e_descartada():
 @pytest.mark.parametrize("texto,tipo", [("Bar Z inaugura nova unidade em Pinheiros", "expansao"), ("Restaurante X fecha as portas após 20 anos", "fechamento"),
                                         ("Novo chef assume a cozinha do Y", "novo_chef"), ("Casa recebe estrela Michelin", "premiacao"),
                                         ("Festival de comida japonesa no fim de semana", "evento"), ("Restaurante inaugura na Vila Mariana", "inauguracao"),
-                                        ("Chuva forte em SP", "outro")])
+                                        ("Chuva forte em SP", "outro"),
+                                        # casos reais: dia da semana não é "feira"; o título decide antes do resumo
+                                        ("Previsão do tempo para sexta-feira: chuva", "outro"),
+                                        ("Zé Latte inaugura segunda unidade em Pinheiros.\nA casa se muda de endereço no ano que vem", "expansao")])
 def test_regras_classificam_noticias(texto, tipo):
     r = Regras().extrair("classificar_noticia", texto)
     assert r.valido and r.dados["tipo"] == tipo
@@ -338,10 +341,16 @@ def test_primeira_execucao_e_so_linha_de_base_e_depois_detecta():
 
 # ---------- monitoramento ----------
 def test_alertas_de_bot_parado_falhas_e_queda_com_recorrencia():
-    st = {"osm": {"fim": (AGORA - timedelta(days=30)).isoformat(), "historico": [{"estado": "erro"}] * 3},
-          "sites": {"fim": AGORA.isoformat(), "historico": [{"estado": "concluido", "contagem": {"captados": 100}}] * 5 + [{"estado": "concluido", "contagem": {"captados": 5}}]}}
+    # formato real de bots/status.py: histórico do MAIS NOVO para o mais antigo, datas em iniciado_em/finalizado_em
+    def h(dias, estado, captados=None):
+        return {"inicio": (AGORA - timedelta(days=dias)).isoformat(), "fim": (AGORA - timedelta(days=dias)).isoformat(), "estado": estado,
+                "contagem": {"captados": captados} if captados is not None else {}}
+    st = {"osm": {"finalizado_em": (AGORA - timedelta(days=30)).isoformat(), "historico": [h(30, "erro"), h(31, "erro"), h(32, "erro"), h(33, "concluido", 9)]},
+          "sites": {"finalizado_em": AGORA.isoformat(), "historico": [h(0, "concluido", 5)] + [h(d, "concluido", 100) for d in range(1, 6)]},
+          # rodou ontem, mas o histórico antigo está no fim da lista: não pode virar "parado", nem "queda" (o mais novo é o maior)
+          "eventos": {"finalizado_em": (AGORA - timedelta(hours=5)).isoformat(), "historico": [h(0.2, "concluido", 40)] + [h(d, "concluido", 38) for d in range(8, 13)]}}
     c = monitoramento.condicoes(st, [], CFG["monitoramento"], AGORA)
-    assert {x["tipo"] for x in c} == {"bot_parado", "falhas_seguidas", "queda_resultado"}
+    assert {(x["tipo"], x["alvo"]) for x in c} == {("bot_parado", "osm"), ("falhas_seguidas", "osm"), ("queda_resultado", "sites")}
     a1 = monitoramento.atualizar({}, c, AGORA)
     a2 = monitoramento.atualizar(a1, c, AGORA + timedelta(hours=1))
     assert all(x["ocorrencias"] == 2 for x in a2.values())
