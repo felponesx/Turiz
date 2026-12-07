@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-07T11:21:02+00:00",
+ "gerado_em": "2026-12-07T15:07:26+00:00",
  "global": {
   "pausado": false,
   "max_concorrencia": 1,
@@ -23,7 +23,7 @@
   "dead_letter": 0
  },
  "externos_ocupados": [
-  "omnidata.yml"
+  "receita.yml"
  ],
- "ultimo_ciclo": "2026-12-07T11:16:05+00:00"
+ "ultimo_ciclo": "2026-12-07T15:07:26+00:00"
 }
