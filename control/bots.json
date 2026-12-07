@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-06T22:55:46+00:00",
+ "gerado_em": "2026-12-07T01:50:01+00:00",
  "timezone": "America/Sao_Paulo",
  "bots": [
   {
@@ -749,6 +749,206 @@
    "descricao": "Conta, para cada bot, quanto de cada item já está mapeado na base (ex.: Instagram em 1% dos lugares) e quanto falta por zona. Só lê os dados; não coleta nada novo.",
    "workflow": "mapeamento.yml",
    "agenda": "diário, depois da cobertura",
+   "requer": [],
+   "config": {
+    "ativo": true,
+    "gerenciado": false,
+    "prioridade": "normal",
+    "agenda": {
+     "tipo": "manual"
+    },
+    "depende_de": [],
+    "max_tentativas": 3,
+    "limites": {
+     "max_minutos": 180,
+     "lote": null
+    },
+    "parametros": {},
+    "regiao": null,
+    "categorias": [],
+    "reprocessar": "ignorar_existentes",
+    "regras_revisao": {}
+   },
+   "agenda_texto": "Só manual",
+   "proxima_execucao": null,
+   "ativas": 0,
+   "estatisticas": {
+    "execucoes": 0,
+    "sucessos": 0,
+    "falhas": 0,
+    "duracao_media_s": null,
+    "contagens": {
+     "captados": 0,
+     "novos": 0,
+     "atualizados": 0,
+     "duplicados": 0,
+     "rejeitados": 0
+    },
+    "ultima": null
+   }
+  },
+  {
+   "id": "omnidata",
+   "entradas": {
+    "etapa": "motor"
+   },
+   "nome": "OMNIDATA (inteligência de dados)",
+   "fonte": "Base do Turiz + todas as fontes",
+   "grupo": "Inteligência",
+   "icone": "check",
+   "descricao": "Registro de fontes, resolução de entidades (com desfazer), proveniência por campo, score de qualidade 0–100, detecção de mudanças, alertas e insights com evidência. Não altera os lugares.",
+   "workflow": "omnidata.yml",
+   "agenda": "diário, depois da revisão",
+   "requer": [],
+   "config": {
+    "ativo": true,
+    "gerenciado": false,
+    "prioridade": "normal",
+    "agenda": {
+     "tipo": "manual"
+    },
+    "depende_de": [],
+    "max_tentativas": 3,
+    "limites": {
+     "max_minutos": 180,
+     "lote": null
+    },
+    "parametros": {},
+    "regiao": null,
+    "categorias": [],
+    "reprocessar": "ignorar_existentes",
+    "regras_revisao": {}
+   },
+   "agenda_texto": "Só manual",
+   "proxima_execucao": null,
+   "ativas": 0,
+   "estatisticas": {
+    "execucoes": 0,
+    "sucessos": 0,
+    "falhas": 0,
+    "duracao_media_s": null,
+    "contagens": {
+     "captados": 0,
+     "novos": 0,
+     "atualizados": 0,
+     "duplicados": 0,
+     "rejeitados": 0
+    },
+    "ultima": null
+   }
+  },
+  {
+   "id": "editorial",
+   "entradas": {
+    "etapa": "editorial"
+   },
+   "nome": "Editorial e notícias",
+   "fonte": "Feeds RSS públicos (Veja SP, Folha, Estadão...)",
+   "grupo": "Inteligência",
+   "icone": "globe",
+   "descricao": "Lê feeds públicos de guias e portais, liga menções a lugares da base (só título, link, data e trecho curto) e classifica notícias: inauguração, fechamento, novo chef, prêmio...",
+   "workflow": "omnidata.yml",
+   "agenda": "a cada 12 horas",
+   "requer": [],
+   "config": {
+    "ativo": true,
+    "gerenciado": false,
+    "prioridade": "normal",
+    "agenda": {
+     "tipo": "manual"
+    },
+    "depende_de": [],
+    "max_tentativas": 3,
+    "limites": {
+     "max_minutos": 180,
+     "lote": null
+    },
+    "parametros": {},
+    "regiao": null,
+    "categorias": [],
+    "reprocessar": "ignorar_existentes",
+    "regras_revisao": {}
+   },
+   "agenda_texto": "Só manual",
+   "proxima_execucao": null,
+   "ativas": 0,
+   "estatisticas": {
+    "execucoes": 0,
+    "sucessos": 0,
+    "falhas": 0,
+    "duracao_media_s": null,
+    "contagens": {
+     "captados": 0,
+     "novos": 0,
+     "atualizados": 0,
+     "duplicados": 0,
+     "rejeitados": 0
+    },
+    "ultima": null
+   }
+  },
+  {
+   "id": "enriquecimento",
+   "entradas": {
+    "etapa": "enriquecimento"
+   },
+   "nome": "Sites oficiais",
+   "fonte": "Site publicado pelo próprio lugar",
+   "grupo": "Enriquecimento",
+   "icone": "globe",
+   "descricao": "Visita o site que o lugar publicou (robots.txt respeitado), confirma se é oficial e extrai telefone, endereço e horário do JSON-LD; avisa quando o site muda.",
+   "workflow": "omnidata.yml",
+   "agenda": "diário",
+   "requer": [],
+   "config": {
+    "ativo": true,
+    "gerenciado": false,
+    "prioridade": "normal",
+    "agenda": {
+     "tipo": "manual"
+    },
+    "depende_de": [],
+    "max_tentativas": 3,
+    "limites": {
+     "max_minutos": 180,
+     "lote": null
+    },
+    "parametros": {},
+    "regiao": null,
+    "categorias": [],
+    "reprocessar": "ignorar_existentes",
+    "regras_revisao": {}
+   },
+   "agenda_texto": "Só manual",
+   "proxima_execucao": null,
+   "ativas": 0,
+   "estatisticas": {
+    "execucoes": 0,
+    "sucessos": 0,
+    "falhas": 0,
+    "duracao_media_s": null,
+    "contagens": {
+     "captados": 0,
+     "novos": 0,
+     "atualizados": 0,
+     "duplicados": 0,
+     "rejeitados": 0
+    },
+    "ultima": null
+   }
+  },
+  {
+   "id": "social",
+   "entradas": {
+    "etapa": "social"
+   },
+   "nome": "Inteligência social",
+   "fonte": "Perfis publicados + APIs oficiais",
+   "grupo": "Enriquecimento",
+   "icone": "share",
+   "descricao": "Junta os perfis que os lugares publicaram. YouTube e Instagram (Graph API) só rodam com chave/autorização oficial; Facebook e TikTok aguardam aprovação. Sem raspagem.",
+   "workflow": "omnidata.yml",
+   "agenda": "diário",
    "requer": [],
    "config": {
     "ativo": true,
