@@ -101,7 +101,9 @@ def instagram(cli, token, ig_id, perfis, maximo) -> tuple[dict, int, str]:
     return out, erros, aviso
 
 
-def executar(dados="data", cliente=None, agora=None, env=os.environ) -> dict:
+def executar(dados="data", cliente=None, agora=None, env=os.environ, desligadas: set | None = None) -> dict:
+    """`desligadas`: fontes desligadas no painel (links_publicados, youtube_data, instagram_graph) não são consultadas."""
+    desligadas = desligadas or set()
     cfg = config.carregar()
     sc = cfg["social"]
     agora = agora or datetime.now(timezone.utc)
@@ -110,13 +112,18 @@ def executar(dados="data", cliente=None, agora=None, env=os.environ) -> dict:
     fusoes = (arquivos.ler(dados, "fusoes.json", {}) or {}).get("fusoes", {})
     estado = arquivos.ler(dados, "fontes_estado.json", {})
     ant = arquivos.ler(dados, "social.json", {}) or {}
-    refs = links_publicados(dados, lugares, fusoes)
-    fontes.registrar_execucao(estado, "links_publicados", iso, iso, "ok", len(refs), max(0, len(refs) - len(ant.get("referencias") or [])), 0, 0, 0, "perfis publicados pelos próprios lugares")
+    if "links_publicados" in desligadas:
+        refs = ant.get("referencias") or []        # mantém o que já existia, sem atualizar
+    else:
+        refs = links_publicados(dados, lugares, fusoes)
+        fontes.registrar_execucao(estado, "links_publicados", iso, iso, "ok", len(refs), max(0, len(refs) - len(ant.get("referencias") or [])), 0, 0, 0, "perfis publicados pelos próprios lugares")
     res = {"links_publicados": len(refs)}
     videos = ant.get("videos") or []
     ig = ant.get("instagram") or {}
     cli = None
-    if str(env.get("YOUTUBE_API_KEY", "")).strip():
+    if "youtube_data" in desligadas:
+        res["youtube"] = "desligada no painel"
+    elif str(env.get("YOUTUBE_API_KEY", "")).strip():
         from .editorial import Indice
         cli = cliente or cliente_padrao()
         novos, erros = youtube(cli, env["YOUTUBE_API_KEY"], sc.get("termos_youtube") or [], sc["max_buscas_youtube"], agora, Indice(lugares, fusoes))
@@ -128,7 +135,9 @@ def executar(dados="data", cliente=None, agora=None, env=os.environ) -> dict:
         res["youtube_videos_novos"] = len(add)
     else:
         res["youtube"] = "aguardando YOUTUBE_API_KEY"
-    if str(env.get("INSTAGRAM_GRAPH_TOKEN", "")).strip() and str(env.get("INSTAGRAM_IG_USER_ID", "")).strip():
+    if "instagram_graph" in desligadas:
+        res["instagram"] = "desligada no painel"
+    elif str(env.get("INSTAGRAM_GRAPH_TOKEN", "")).strip() and str(env.get("INSTAGRAM_IG_USER_ID", "")).strip():
         cli = cli or cliente or cliente_padrao()
         perfis = sorted([r for r in refs if r["rede"] == "instagram"], key=lambda r: (r["ref"] in ig, (ig.get(r["ref"]) or {}).get("verificado_em", "")))
         novos, erros, aviso = instagram(cli, env["INSTAGRAM_GRAPH_TOKEN"], env["INSTAGRAM_IG_USER_ID"], perfis, sc.get("max_perfis_instagram", 25))
@@ -156,7 +165,7 @@ def main(argv=None):
     from bots.status import bot
     with bot("social") as rep:
         rep.progresso(0, 1, atual="Perfis publicados + APIs oficiais configuradas")
-        r = executar(a.dados)
+        r = executar(a.dados, desligadas=fontes.desligadas())
         rep.contar(captados=r["links_publicados"], novos=r.get("youtube_videos_novos", 0) + r.get("instagram_perfis", 0))
         for k in ("youtube", "instagram"):
             if k in r:

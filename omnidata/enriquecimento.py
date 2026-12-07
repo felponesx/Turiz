@@ -127,7 +127,10 @@ def escolher_alvos(lugares, estado_sites: dict, agora, intervalo_dias, maximo) -
     return [l for _, _, l in cand[:maximo]]
 
 
-def executar(dados="data", cliente=None, agora=None, maximo=None) -> dict:
+def executar(dados="data", cliente=None, agora=None, maximo=None, desligadas: set | None = None) -> dict:
+    if "sites_oficiais" in (desligadas or set()):
+        log.registrar("enriquecimento", "fonte sites_oficiais desligada no painel: nada visitado")
+        return {"pausada": True, "visitados": 0}
     cfg = config.carregar()
     en = cfg["enriquecimento"]
     agora = agora or datetime.now(timezone.utc)
@@ -203,7 +206,7 @@ def main(argv=None):
     from bots.status import bot
     with bot("enriquecimento") as rep:
         rep.progresso(0, 1, atual="Visitando sites oficiais (robots.txt respeitado)")
-        r = executar(a.dados, maximo=a.max)
+        r = executar(a.dados, maximo=a.max, desligadas=fontes.desligadas())
         rep.contar(captados=r["visitados"], novos=r["oficiais"], falhas=r["erros"])
         rep.total_no_sistema(sites_oficiais=r["total"]["oficiais"], sites_verificados=r["total"]["verificados"])
         print(r)

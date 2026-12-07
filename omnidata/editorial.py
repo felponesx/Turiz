@@ -126,7 +126,9 @@ def _id(*partes):
     return hashlib.sha1("|".join(partes).encode(), usedforsecurity=False).hexdigest()[:14]
 
 
-def coletar(dados="data", cliente=None, agora=None, ia=None, verificados=VERIFICADOS) -> dict:
+def coletar(dados="data", cliente=None, agora=None, ia=None, verificados=VERIFICADOS, desligadas: set | None = None) -> dict:
+    """`desligadas`: ids de fonte desligados no painel (editorial e/ou noticias são pulados, sem registrar execução)."""
+    desligadas = desligadas or set()
     cfg = config.carregar()
     ed = cfg["editorial"]
     agora = agora or datetime.now(timezone.utc)
@@ -151,6 +153,9 @@ def coletar(dados="data", cliente=None, agora=None, ia=None, verificados=VERIFIC
     noticias = {n["id"]: n for n in (arquivos.ler(dados, "noticias.json", {}) or {}).get("itens", [])}
     cont = {"editorial": {"feeds_ok": 0, "feeds_falha": 0, "itens": 0, "novos": 0}, "noticias": {"feeds_ok": 0, "feeds_falha": 0, "itens": 0, "novos": 0}}
     for tipo in ("editorial", "noticias"):
+        if tipo in desligadas:
+            log.registrar("editorial", f"fonte {tipo} desligada no painel: pulada")
+            continue
         for fd in ver.get(tipo) or []:
             try:
                 r = cli.get(fd["url"], dominios=[_dominio(fd["url"])])
@@ -203,6 +208,8 @@ def coletar(dados="data", cliente=None, agora=None, ia=None, verificados=VERIFIC
     arquivos.gravar(dados, "noticias.json", {"gerado_em": iso, "itens": lista_n})
     arquivos.gravar(dados, "editorial.json", {"gerado_em": iso, "resumo": cont, "indicadores": indicadores(lista_m, agora, ed.get("janela_recencia_dias", 180))})
     for tipo, fonte_id in (("editorial", "editorial"), ("noticias", "noticias")):
+        if tipo in desligadas:
+            continue
         c = cont[tipo]
         st = "falha" if c["feeds_ok"] == 0 and c["feeds_falha"] else "parcial" if c["feeds_falha"] else "ok"
         fontes.registrar_execucao(estado, fonte_id, iso, datetime.now(timezone.utc).isoformat(timespec="seconds"), st, c["itens"], c["novos"], 0, 0, c["feeds_falha"],
@@ -255,7 +262,7 @@ def main(argv=None):
     if a.coletar:
         with bot("editorial") as rep:
             rep.progresso(0, 1, atual="Lendo feeds verificados")
-            r = coletar(a.dados)
+            r = coletar(a.dados, desligadas=fontes.desligadas())
             rep.contar(captados=(r.get("editorial") or {}).get("itens", 0) if isinstance(r.get("editorial"), dict) else 0,
                        novos=(r.get("editorial") or {}).get("novos", 0) if isinstance(r.get("editorial"), dict) else 0)
             rep.total_no_sistema(mencoes=r.get("mencoes_total", 0), noticias=r.get("noticias_total", 0))

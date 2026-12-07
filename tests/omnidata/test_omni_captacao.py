@@ -197,6 +197,27 @@ def test_youtube_e_instagram_pelas_apis_oficiais(tmp_path):
     assert all(dom == ["graph.facebook.com"] for u, dom in cli.pedidos if "graph.facebook" in u and isinstance(dom, list))
 
 
+def test_fonte_desligada_no_painel_nao_e_consultada(tmp_path):
+    from omnidata import fontes
+    reg = [{"id": "editorial"}, {"id": "ticketmaster", "ativo": False}]
+    assert fontes.desligadas({"youtube_data": {"ativo": False}, "noticias": {"ativo": True}}, reg) == {"youtube_data", "ticketmaster"}
+    d = _dados(tmp_path, LUGARES)
+
+    def proibido(*a, **k):
+        raise AssertionError("fonte desligada não deveria acessar a rede")
+    cli = type("C", (), {"get": proibido, "get_api": proibido})()
+    r = social.executar(d, cliente=cli, agora=AGORA, env={"YOUTUBE_API_KEY": "k", "INSTAGRAM_GRAPH_TOKEN": "t", "INSTAGRAM_IG_USER_ID": "1"},
+                        desligadas={"youtube_data", "instagram_graph"})
+    assert r["youtube"] == r["instagram"] == "desligada no painel"
+    assert enriquecimento.executar(d, cliente=cli, agora=AGORA, desligadas={"sites_oficiais"}) == {"pausada": True, "visitados": 0}
+    ver = tmp_path / "ver.yml"
+    ver.write_text(yaml.safe_dump({"editorial": [{"veiculo": "V", "url": "https://v.com/feed"}], "noticias": [{"veiculo": "N", "url": "https://n.com/feed"}]}))
+    r = editorial.coletar(d, cliente=cli, agora=AGORA, verificados=str(ver), desligadas={"editorial", "noticias"})
+    assert r["editorial"]["feeds_ok"] == r["noticias"]["feeds_ok"] == 0
+    est = arquivos.ler(d, "fontes_estado.json", {})
+    assert "youtube_data" not in est and "editorial" not in est      # desligada: nenhuma execução registrada
+
+
 def test_instagram_para_quando_a_meta_recusa_o_token():
     chamadas = []
 

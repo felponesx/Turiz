@@ -108,6 +108,13 @@ def ler_overrides(repo=None, cliente=None) -> dict:
         return {}
 
 
+def desligadas(overrides: dict | None = None, registro: list[dict] | None = None) -> set[str]:
+    """Fontes que os coletores devem pular: desligadas no painel (overrides) ou com `ativo: false` no registro."""
+    ov = ler_overrides() if overrides is None else overrides
+    reg = carregar_registro() if registro is None else registro
+    return {k for k, v in ov.items() if isinstance(v, dict) and v.get("ativo") is False} | {f["id"] for f in reg if f.get("ativo") is False}
+
+
 def credenciais_ok(f: dict, env=os.environ) -> tuple[bool, list[str]]:
     faltam = [c for c in f.get("credenciais") or [] if not str(env.get(c, "")).strip()]
     return not faltam, faltam
