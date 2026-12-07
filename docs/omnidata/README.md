@@ -75,7 +75,10 @@ Mudanças em módulos existentes:
 - **Receita** (`app/sources/receita.py`, `coletar_receita.py`): CNAEs secundários de alimentação, atualização incremental pelo mês
   dos arquivos, estabelecimentos encerrados marcados (não apagados). CNPJ, razão social, CPF e sócios continuam fora do repositório;
   o id é derivado de CEP + número + nome.
-- **OSM/geoscanner**: grade de busca e busca por proximidade (raio) além dos distritos.
+- **OSM/geoscanner**: grade de busca (cada distrito é dividido em quadrículas de ~2,2 km, para não estourar o tempo do Overpass
+  público) e busca por proximidade (raio de 100 a 3000 m). A busca por proximidade roda em Actions › Geo Scanner › Run workflow,
+  campo `perto` = `lat,lon,raio_m` (ex.: `-23.5665,-46.6915,800`), ou localmente com `python coletar_geo.py --perto ...`.
+  Os achados viram **descobertas aguardando validação**; nada entra em `lugares.json` sem revisão.
 - **Núcleo** (`core/comandos.py`): ações `config_fonte` (ligar/desligar fonte) e `decisao_revisao` (fusões e correções de campo), validadas.
 - **Frontend** (`frontend/build_api_all.py`): esconde encerrados e registros fundidos; a imagem passa para o registro canônico.
 - **Painel** (`painel/app.js`): seção TURIZ OMNIDATA com 13 subseções.
