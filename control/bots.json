@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-08T01:50:03+00:00",
+ "gerado_em": "2026-12-08T02:20:08+00:00",
  "timezone": "America/Sao_Paulo",
  "bots": [
   {
@@ -234,10 +234,10 @@
    "proxima_execucao": null,
    "ativas": 0,
    "estatisticas": {
-    "execucoes": 1,
-    "sucessos": 1,
+    "execucoes": 0,
+    "sucessos": 0,
     "falhas": 0,
-    "duracao_media_s": 66,
+    "duracao_media_s": null,
     "contagens": {
      "captados": 0,
      "novos": 0,
@@ -245,11 +245,7 @@
      "duplicados": 0,
      "rejeitados": 0
     },
-    "ultima": {
-     "estado": "concluida",
-     "finalizada_em": "2026-11-24T01:53:08+00:00",
-     "erro": null
-    }
+    "ultima": null
    }
   },
   {
