@@ -427,9 +427,9 @@
   "local_id": 8,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-12-07T08:32:16.802033",
+  "visto_em": "2026-12-08T18:46:07.502687",
   "extra": {},
-  "atualizado_em": "2026-12-07T08:32:16.802261"
+  "atualizado_em": "2026-12-08T18:46:07.502861"
  },
  {
   "id": 13,
@@ -463,9 +463,9 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-12-07T08:32:19.124107",
+  "visto_em": "2026-12-08T18:46:09.694364",
   "extra": {},
-  "atualizado_em": "2026-12-07T08:32:19.124308"
+  "atualizado_em": "2026-12-08T18:46:09.694535"
  },
  {
   "id": 14,
@@ -535,9 +535,9 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-12-07T08:32:24.128967",
+  "visto_em": "2026-12-08T18:46:14.553103",
   "extra": {},
-  "atualizado_em": "2026-12-07T08:32:24.129183"
+  "atualizado_em": "2026-12-08T18:46:14.553280"
  },
  {
   "id": 16,
@@ -571,9 +571,9 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-12-07T08:33:04.599520",
+  "visto_em": "2026-12-08T18:46:52.071758",
   "extra": {},
-  "atualizado_em": "2026-12-07T08:33:04.599738"
+  "atualizado_em": "2026-12-08T18:46:52.071932"
  },
  {
   "id": 17,
@@ -679,9 +679,9 @@
   "local_id": 2,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-12-07T08:31:41.230933",
+  "visto_em": "2026-12-08T18:45:33.886689",
   "extra": {},
-  "atualizado_em": "2026-12-07T08:31:41.231164"
+  "atualizado_em": "2026-12-08T18:45:33.886863"
  },
  {
   "id": 20,
@@ -715,9 +715,9 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-12-07T08:31:53.450612",
+  "visto_em": "2026-12-08T18:45:44.883956",
   "extra": {},
-  "atualizado_em": "2026-12-07T18:30:01.236063"
+  "atualizado_em": "2026-12-08T18:45:44.884115"
  },
  {
   "id": 21,
@@ -751,9 +751,9 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-12-07T08:32:26.441969",
+  "visto_em": "2026-12-08T18:46:16.759148",
   "extra": {},
-  "atualizado_em": "2026-12-07T08:32:26.442292"
+  "atualizado_em": "2026-12-08T18:46:16.759312"
  },
  {
   "id": 22,
@@ -2095,11 +2095,11 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": "2026-11-19T20:46:44.783824",
-  "visto_em": "2026-12-07T08:32:02.803570",
+  "visto_em": "2026-12-08T18:45:53.784171",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-07T18:30:01.236066"
+  "atualizado_em": "2026-12-08T18:45:53.784337"
  },
  {
   "id": 58,
@@ -2361,11 +2361,11 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": "2026-11-21T07:24:09.415626",
-  "visto_em": "2026-12-07T08:31:33.508519",
+  "visto_em": "2026-12-08T18:45:26.511017",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-07T18:30:01.236066"
+  "atualizado_em": "2026-12-08T18:45:26.511186"
  },
  {
   "id": 65,
@@ -2399,11 +2399,11 @@
   "local_id": 6,
   "organizador_id": null,
   "coletado_em": "2026-11-21T07:24:11.651000",
-  "visto_em": "2026-12-07T08:31:36.237687",
+  "visto_em": "2026-12-08T18:45:28.891965",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-07T08:31:36.239253"
+  "atualizado_em": "2026-12-08T18:45:28.892130"
  },
  {
   "id": 66,
@@ -2422,7 +2422,7 @@
   "lugar_fonte_id": "node/2981644654",
   "categoria": "shows",
   "imagem_url": "https://images.ticket360.com.br/images.ticket360/eventos/principal/33222-20260901150844.webp",
-  "preco_min": 120.0,
+  "preco_min": 150.0,
   "gratuito": false,
   "ingresso_url": "https://www.ticket360.com.br/evento/33222/ingressos-para-armandinho-se-o-tempo-passa",
   "nome_norm": "armandinho se o tempo passa",
@@ -2437,11 +2437,11 @@
   "local_id": 7,
   "organizador_id": null,
   "coletado_em": "2026-11-21T07:24:13.833835",
-  "visto_em": "2026-12-07T08:31:46.366355",
+  "visto_em": "2026-12-08T18:45:38.291930",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-07T08:31:46.366588"
+  "atualizado_em": "2026-12-08T18:45:38.293230"
  },
  {
   "id": 67,
@@ -2460,7 +2460,7 @@
   "lugar_fonte_id": "node/5075597941",
   "categoria": "shows",
   "imagem_url": "https://images.ticket360.com.br/images.ticket360/eventos/principal/34186-20260927102522.webp",
-  "preco_min": 84.0,
+  "preco_min": 96.0,
   "gratuito": false,
   "ingresso_url": "https://www.ticket360.com.br/evento/34186/ingressos-para-matheus-e-kauan",
   "nome_norm": "matheus kauan",
@@ -2475,11 +2475,11 @@
   "local_id": 5,
   "organizador_id": null,
   "coletado_em": "2026-11-21T07:24:16.016488",
-  "visto_em": "2026-12-07T08:31:48.791115",
+  "visto_em": "2026-12-08T18:45:40.513359",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-07T08:31:48.791331"
+  "atualizado_em": "2026-12-08T18:45:40.513784"
  },
  {
   "id": 68,
@@ -2665,11 +2665,11 @@
   "local_id": 7,
   "organizador_id": null,
   "coletado_em": "2026-11-22T19:50:57.230516",
-  "visto_em": "2026-12-07T08:32:33.406289",
+  "visto_em": "2026-12-08T18:46:23.396745",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-07T08:32:33.406524"
+  "atualizado_em": "2026-12-08T18:46:23.396900"
  },
  {
   "id": 73,
@@ -2703,11 +2703,11 @@
   "local_id": 6,
   "organizador_id": null,
   "coletado_em": "2026-11-22T19:50:59.859246",
-  "visto_em": "2026-12-07T08:32:09.794910",
+  "visto_em": "2026-12-08T18:46:00.698531",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-07T08:32:09.795124"
+  "atualizado_em": "2026-12-08T18:46:00.698709"
  },
  {
   "id": 74,
@@ -2741,11 +2741,11 @@
   "local_id": 9,
   "organizador_id": null,
   "coletado_em": "2026-11-22T19:51:03.568204",
-  "visto_em": "2026-12-07T08:32:35.929109",
+  "visto_em": "2026-12-08T18:46:25.602750",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-07T18:30:01.236067"
+  "atualizado_em": "2026-12-08T18:46:25.602916"
  },
  {
   "id": 75,
@@ -3311,11 +3311,11 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": "2026-11-25T21:50:49.237860",
-  "visto_em": "2026-12-07T08:32:38.216661",
+  "visto_em": "2026-12-08T18:46:27.799174",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-07T08:32:38.216879"
+  "atualizado_em": "2026-12-08T18:46:27.799334"
  },
  {
   "id": 90,
@@ -3691,11 +3691,11 @@
   "local_id": 37,
   "organizador_id": null,
   "coletado_em": "2026-11-28T20:19:15.743031",
-  "visto_em": "2026-12-07T08:32:42.956423",
+  "visto_em": "2026-12-08T18:46:29.999057",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-07T08:32:42.956946"
+  "atualizado_em": "2026-12-08T18:46:29.999224"
  },
  {
   "id": 100,
@@ -3729,11 +3729,11 @@
   "local_id": 5,
   "organizador_id": null,
   "coletado_em": "2026-11-28T20:19:18.130300",
-  "visto_em": "2026-12-07T08:32:45.254236",
+  "visto_em": "2026-12-08T18:46:32.177637",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-07T08:32:45.254445"
+  "atualizado_em": "2026-12-08T18:46:32.177820"
  },
  {
   "id": 101,
@@ -3752,7 +3752,7 @@
   "lugar_fonte_id": "5e87afae7224f74e",
   "categoria": "shows",
   "imagem_url": "https://images.ticket360.com.br/images.ticket360/eventos/principal/34460-20261107121223.webp",
-  "preco_min": 90.0,
+  "preco_min": 114.0,
   "gratuito": false,
   "ingresso_url": "https://www.ticket360.com.br/evento/34460/ingressos-para-mundo-torajo-especial-de-natal-data-extra",
   "nome_norm": "mundo torajo especial de natal data extra",
@@ -3767,11 +3767,11 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": "2026-11-28T20:19:20.416781",
-  "visto_em": "2026-12-07T08:32:47.571816",
+  "visto_em": "2026-12-08T18:46:34.363842",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-07T18:30:01.236069"
+  "atualizado_em": "2026-12-08T18:46:34.364279"
  },
  {
   "id": 102,
@@ -3805,11 +3805,11 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": "2026-11-28T20:19:22.720017",
-  "visto_em": "2026-12-07T08:32:49.879403",
+  "visto_em": "2026-12-08T18:46:36.582726",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-07T18:30:01.236069"
+  "atualizado_em": "2026-12-08T18:46:36.582990"
  },
  {
   "id": 103,
@@ -3843,11 +3843,11 @@
   "local_id": 38,
   "organizador_id": null,
   "coletado_em": "2026-11-28T20:19:24.988867",
-  "visto_em": "2026-12-07T08:32:52.157519",
+  "visto_em": "2026-12-08T18:46:38.806232",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-07T08:32:52.157737"
+  "atualizado_em": "2026-12-08T18:46:38.806393"
  },
  {
   "id": 104,
@@ -3881,11 +3881,11 @@
   "local_id": 39,
   "organizador_id": null,
   "coletado_em": "2026-11-28T20:19:27.284563",
-  "visto_em": "2026-12-07T08:32:54.435458",
+  "visto_em": "2026-12-08T18:46:40.972037",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-07T08:32:54.435703"
+  "atualizado_em": "2026-12-08T18:46:40.972204"
  },
  {
   "id": 105,
@@ -3919,11 +3919,11 @@
   "local_id": 40,
   "organizador_id": null,
   "coletado_em": "2026-11-29T20:41:50.089137",
-  "visto_em": "2026-12-07T08:32:57.485964",
+  "visto_em": "2026-12-08T18:46:43.250760",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-07T08:32:57.486540"
+  "atualizado_em": "2026-12-08T18:46:43.250924"
  },
  {
   "id": 106,
@@ -3957,11 +3957,11 @@
   "local_id": 5,
   "organizador_id": null,
   "coletado_em": "2026-11-29T20:41:52.349660",
-  "visto_em": "2026-12-07T08:32:59.816819",
+  "visto_em": "2026-12-08T18:46:45.427859",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-07T08:32:59.817028"
+  "atualizado_em": "2026-12-08T18:46:45.428025"
  },
  {
   "id": 107,
@@ -3995,11 +3995,11 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": "2026-11-29T20:41:54.528125",
-  "visto_em": "2026-12-07T08:32:07.444137",
+  "visto_em": "2026-12-08T18:45:58.328910",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-07T08:32:07.444347"
+  "atualizado_em": "2026-12-08T18:45:58.329073"
  },
  {
   "id": 108,
@@ -4033,11 +4033,11 @@
   "local_id": 5,
   "organizador_id": null,
   "coletado_em": "2026-11-29T20:41:56.679287",
-  "visto_em": "2026-12-07T08:33:02.093184",
+  "visto_em": "2026-12-08T18:46:47.600622",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-07T08:33:02.093390"
+  "atualizado_em": "2026-12-08T18:46:47.600811"
  },
  {
   "id": 109,
@@ -4284,7 +4284,7 @@
   "lugar_fonte_id": "",
   "categoria": "shows",
   "imagem_url": "https://images.ticket360.com.br/images.ticket360/eventos/principal/34590-20261127113619.webp",
-  "preco_min": 108.0,
+  "preco_min": 132.0,
   "gratuito": false,
   "ingresso_url": "https://www.ticket360.com.br/evento/34590/ingressos-para-luisa-sonza-brutal-paraiso-tour",
   "nome_norm": "luisa sonza brutal paraiso tour",
@@ -4299,11 +4299,11 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": "2026-12-02T02:59:10.735344",
-  "visto_em": "2026-12-07T08:32:28.749320",
+  "visto_em": "2026-12-08T18:46:18.955873",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-07T08:32:28.749546"
+  "atualizado_em": "2026-12-08T18:46:18.956294"
  },
  {
   "id": 116,
@@ -4337,11 +4337,11 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": "2026-12-02T02:59:48.782962",
-  "visto_em": "2026-12-07T08:33:06.894996",
+  "visto_em": "2026-12-08T18:46:54.249708",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-07T18:30:01.236070"
+  "atualizado_em": "2026-12-08T18:46:54.249884"
  },
  {
   "id": 117,
@@ -4641,11 +4641,11 @@
   "local_id": 8,
   "organizador_id": null,
   "coletado_em": "2026-12-04T08:02:58.161811",
-  "visto_em": "2026-12-07T08:32:21.773589",
+  "visto_em": "2026-12-08T18:46:12.251046",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-07T08:32:21.773818"
+  "atualizado_em": "2026-12-08T18:46:12.251216"
  },
  {
   "id": 125,
@@ -4831,11 +4831,11 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": "2026-12-05T20:42:09.567290",
-  "visto_em": "2026-12-07T08:32:31.070730",
+  "visto_em": "2026-12-08T18:46:21.169365",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-07T08:32:31.070944"
+  "atualizado_em": "2026-12-08T18:46:21.169531"
  },
  {
   "id": 130,
@@ -5135,11 +5135,11 @@
   "local_id": 56,
   "organizador_id": null,
   "coletado_em": "2026-12-07T08:33:39.907674",
-  "visto_em": "2026-12-07T08:33:39.908294",
+  "visto_em": "2026-12-08T18:47:17.010662",
   "extra": {
    "prioridade": 40
   },
-  "atualizado_em": "2026-12-07T08:33:39.909152"
+  "atualizado_em": "2026-12-08T18:47:17.010864"
  },
  {
   "id": 138,
@@ -5173,10 +5173,162 @@
   "local_id": 57,
   "organizador_id": null,
   "coletado_em": "2026-12-07T11:14:39.164959",
-  "visto_em": "2026-12-07T11:14:39.166350",
+  "visto_em": "2026-12-08T18:45:13.171797",
   "extra": {
    "prioridade": 60
   },
-  "atualizado_em": "2026-12-07T11:14:39.174244"
+  "atualizado_em": "2026-12-08T18:45:13.172311"
+ },
+ {
+  "id": 139,
+  "fonte": "ticket360",
+  "fonte_id": "8b5d56734c1c72346201",
+  "titulo": "Erikka Rodrigues apresenta Blue Night Club",
+  "descricao": "ERIKKA RODRIGUES Erikka Rodrigues é cantora e compositora brasileira, reconhecida por sua personalidade marcante, interpretação intensa e conexão com a música sertaneja. Com uma identidade artística que une a tradição do sertanejo brasileiro a influências do country, blues e pop, Erikka explora novas possibilidades…",
+  "inicio": "2027-01-22T01:00:00",
+  "fim": "2027-01-22T13:00:00",
+  "local_nome": "Villa Country",
+  "endereco": "Av. Francisco Matarazzo, 774, São Paulo",
+  "lat": -23.52717019356943,
+  "lon": -46.670425873930924,
+  "url": "https://www.ticket360.com.br/evento/34664/ingressos-para-erikka-rodrigues-apresenta-blue-night-club",
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/5075597941",
+  "categoria": "shows",
+  "imagem_url": "https://images.ticket360.com.br/images.ticket360/eventos/principal/34664-20261203170847.webp",
+  "preco_min": 36.0,
+  "gratuito": false,
+  "ingresso_url": "https://www.ticket360.com.br/evento/34664/ingressos-para-erikka-rodrigues-apresenta-blue-night-club",
+  "nome_norm": "erikka rodrigues apresenta blue night club",
+  "status": "agendado",
+  "fuso": "",
+  "data_incerta": false,
+  "preco_max": null,
+  "moeda": "",
+  "classificacao_indicativa": "",
+  "acessibilidade": "",
+  "url_oficial": "https://www.ticket360.com.br/evento/34664/ingressos-para-erikka-rodrigues-apresenta-blue-night-club",
+  "local_id": 5,
+  "organizador_id": null,
+  "coletado_em": "2026-12-08T18:46:49.825443",
+  "visto_em": "2026-12-08T18:46:49.826741",
+  "extra": {
+   "prioridade": 50
+  },
+  "atualizado_em": "2026-12-08T18:49:45.933398"
+ },
+ {
+  "id": 140,
+  "fonte": "visitesaopaulo",
+  "fonte_id": "9436ac0fee1b88d7ae68",
+  "titulo": "Fórum Brasileiro de Moda Circular",
+  "descricao": "2º Fórum Brasileiro de Moda Circular - Planejamento e orquestração de ecossistemas circulares\n\n \n\nComo conectar políticas públicas, conhecimento, inovação e negócios para avançar na circularidade da cadeia têxtil e de confecção brasileira?\n\n \n\nNos dias 9 e 10 de dezembro de 2026, o 2º Fórum Brasileiro de Moda Circular reunirá, na Universidade de São Paulo, representantes do poder público, empresas, entidades setoriais, pesquisadores e especialistas brasileiros e internacionais para discutir caminhos para essa transformação.\n\n \n\nRealizado pela ESGtex em parceria com a USP, por meio do CEPID BRIDGE, o encontro terá como tema “Planejamento e orquestração de ecossistemas circulares”. A proposta é discutir como articular os diferentes atores da cadeia para transformar iniciativas de circularidade em soluções integradas, com viabilidade econômica e benefícios ambientais e sociais.\n\n \n\nSerão dois dias de apresentações e debates, em sete painéis que conectam o ambiente regulatório às experiências empresariais, à pesquisa e à inclusão produtiva.\n\n \n\nPara quem é o Fórum?\n\n \n\nEmpresários, executivos e profissionais da indústria têxtil, da confecção e do varejo; especialistas em sustentabilidade e inovação; designers; gestores públicos; pesquisadores; docentes; estudantes; e organizações que atuam com reciclagem, logística reversa e inclusão produtiva.\n\n \n\nPor que participar?\n\n \n\nConheça experiências brasileiras e internacionais, aprofunde sua compreensão sobre os desafios da moda circular e dialogue com profissionais e instituições que atuam nessa transformação. Um espaço para trocar conhecimentos, identificar oportunidades de cooperação e contribuir para a construção de caminhos conjuntos para o setor.",
+  "inicio": "2026-12-08T00:00:00",
+  "fim": "2026-12-10T00:00:00",
+  "local_nome": "Auditório István Jancsó - Complexo Brasiliana - USP",
+  "endereco": "Rua da Biblioteca, 21\n\nSão Paulo, SP, São Paulo",
+  "lat": null,
+  "lon": null,
+  "url": "https://visitesaopaulo.com/evento/forum-brasileiro-de-moda-circular-2026/",
+  "lugar_fonte": "",
+  "lugar_fonte_id": "",
+  "categoria": "",
+  "imagem_url": "",
+  "preco_min": null,
+  "gratuito": false,
+  "ingresso_url": "",
+  "nome_norm": "forum brasileiro de moda circular",
+  "status": "agendado",
+  "fuso": "",
+  "data_incerta": false,
+  "preco_max": null,
+  "moeda": "",
+  "classificacao_indicativa": "",
+  "acessibilidade": "",
+  "url_oficial": "https://visitesaopaulo.com/evento/forum-brasileiro-de-moda-circular-2026/",
+  "local_id": 58,
+  "organizador_id": null,
+  "coletado_em": "2026-12-08T18:47:03.862911",
+  "visto_em": "2026-12-08T18:47:03.863306",
+  "extra": {
+   "prioridade": 40
+  },
+  "atualizado_em": "2026-12-08T18:47:03.863947"
+ },
+ {
+  "id": 141,
+  "fonte": "visitesaopaulo",
+  "fonte_id": "7f1697b20ed8adbe9403",
+  "titulo": "Prêmio Caio",
+  "descricao": "",
+  "inicio": "2026-12-08T00:00:00",
+  "fim": "2026-12-08T00:00:00",
+  "local_nome": "Expo Center Norte",
+  "endereco": "Rua José Bernardo Pinto, 333 Vila Guilherme\n\nSão Paulo, SP, São Paulo",
+  "lat": null,
+  "lon": null,
+  "url": "https://visitesaopaulo.com/evento/premio-caio-2026/",
+  "lugar_fonte": "",
+  "lugar_fonte_id": "",
+  "categoria": "",
+  "imagem_url": "",
+  "preco_min": null,
+  "gratuito": false,
+  "ingresso_url": "",
+  "nome_norm": "premio caio",
+  "status": "encerrado",
+  "fuso": "",
+  "data_incerta": false,
+  "preco_max": null,
+  "moeda": "",
+  "classificacao_indicativa": "",
+  "acessibilidade": "",
+  "url_oficial": "https://visitesaopaulo.com/evento/premio-caio-2026/",
+  "local_id": 18,
+  "organizador_id": null,
+  "coletado_em": "2026-12-08T18:47:23.146166",
+  "visto_em": "2026-12-08T18:47:23.146763",
+  "extra": {
+   "prioridade": 40
+  },
+  "atualizado_em": "2026-12-08T18:47:34.465159"
+ },
+ {
+  "id": 142,
+  "fonte": "visitesaopaulo",
+  "fonte_id": "a01e43ca364c174d3ccd",
+  "titulo": "Visible Evidence Conference",
+  "descricao": "",
+  "inicio": "2026-12-08T00:00:00",
+  "fim": "2026-12-11T00:00:00",
+  "local_nome": "Museu de Arte Contemporânea da Universidade de São Paulo",
+  "endereco": "Avenida Pedro Álvares Cabral, 1301, Vila Mariana, Parque do Ibirapuera,, São Paulo",
+  "lat": null,
+  "lon": null,
+  "url": "https://visitesaopaulo.com/evento/visible-evidence-conference-2026/",
+  "lugar_fonte": "",
+  "lugar_fonte_id": "",
+  "categoria": "",
+  "imagem_url": "",
+  "preco_min": null,
+  "gratuito": false,
+  "ingresso_url": "",
+  "nome_norm": "visible evidence conference",
+  "status": "agendado",
+  "fuso": "",
+  "data_incerta": false,
+  "preco_max": null,
+  "moeda": "",
+  "classificacao_indicativa": "",
+  "acessibilidade": "",
+  "url_oficial": "https://visitesaopaulo.com/evento/visible-evidence-conference-2026/",
+  "local_id": 59,
+  "organizador_id": null,
+  "coletado_em": "2026-12-08T18:47:29.080796",
+  "visto_em": "2026-12-08T18:47:29.081227",
+  "extra": {
+   "prioridade": 40
+  },
+  "atualizado_em": "2026-12-08T18:47:29.081552"
  }
 ]
