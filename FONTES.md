@@ -8,7 +8,7 @@ Gerado em 2026-11-13 17:54 (UTC) pelo GitHub Actions. Resultado de acesso por ro
 | [ticket360](https://www.ticket360.com.br/) | evento | Dá para coletar seguindo os links dos eventos (modo listagem) | 200 | 0 (nos detalhes: 5/5) | shows e festas |
 | [visite_sp](https://www.visitesaopaulo.com/) | evento | Dá para coletar seguindo os links dos eventos (modo listagem) | 200 | 0 (nos detalhes: 4/4) | SPTuris, agenda da cidade |
 | [brasilapi_cep](https://brasilapi.com.br/api/cep/v2/01001000) | dados_abertos | Acessível | 200 | - | CEP -> coordenadas |
-| [cnpj_brasilapi](https://brasilapi.com.br/api/cnpj/v1/00000000000191) | dados_abertos | Acessível | 200 | - | consulta de um CNPJ por vez |
+| [cnpj_brasilapi](https://brasilapi.com.br/api/banks/v1) | dados_abertos | Acessível | 200 | - | consulta de um CNPJ por vez |
 | [commons](https://commons.wikimedia.org/w/api.php?action=query&meta=siteinfo&format=json) | imagem | Acessível | 200 | - | fotos com licença livre |
 | [geofabrik_sp](https://download.geofabrik.de/south-america/brazil/sudeste.html) | lugar | Acessível | 200 | - | extrato OSM completo (alternativa ao Overpass) |
 | [nominatim](https://nominatim.openstreetmap.org/status.php?format=json) | lugar | Acessível | 200 | - | endereços (1 req/s) |

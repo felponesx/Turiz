@@ -1,11 +1,11 @@
 {
-  "versao": "6322aca518c5",
+  "versao": "a2197e647438",
   "total": 77522,
   "bares": 8121,
   "restaurantes": 69401,
-  "com_foto_real": 156,
+  "com_foto_real": 45,
   "bytes_json": 10018056,
-  "bytes_gz": 2670297,
+  "bytes_gz": 2670219,
   "colunas": [
     "id",
     "tipo_bar",

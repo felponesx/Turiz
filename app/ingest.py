@@ -1,6 +1,7 @@
 """Upsert de registros normalizados no banco."""
 from sqlalchemy import select
 from sqlalchemy.orm import Session
+from .cnpj import contem_cnpj
 from .models import Avaliacao, Cardapio, Evento, Imagem, Lugar, RedeSocial
 
 _CAMPOS = {Lugar: {c.name for c in Lugar.__table__.columns} - {"id", "atualizado_em"},
@@ -15,6 +16,13 @@ def upsert(db: Session, modelo, registros: list[dict]) -> dict:
     novos = atualizados = 0
     for r in registros:
         r = {k: v for k, v in r.items() if k in _CAMPOS[modelo]}
+        if modelo is Lugar and contem_cnpj(r.get("site")):
+            r["site"] = ""                        # URL com CNPJ no caminho (ex.: loja de marketplace): regra do projeto é nunca gravar
+        if modelo is Imagem:
+            if contem_cnpj(r.get("url")) or contem_cnpj(r.get("thumb_url")):
+                continue
+            if contem_cnpj(r.get("creditos_url")):
+                r["creditos_url"] = ""
         if modelo is Imagem:
             cond = (Imagem.lugar_fonte == r["lugar_fonte"], Imagem.lugar_fonte_id == r["lugar_fonte_id"], Imagem.url == r["url"])
         elif modelo is RedeSocial:
@@ -32,6 +40,8 @@ def upsert(db: Session, modelo, registros: list[dict]) -> dict:
             novos += 1
         else:
             for k, v in r.items():
+                if k == "status" and getattr(obj, "status", None) in ("rejeitada", "rejeitado"):
+                    continue                      # rejeição da moderação (PATCH /imagens, /redes...) vale: o bot não reaprova
                 if k == "extra" and isinstance(v, dict) and isinstance(obj.extra, dict):
                     v = {**obj.extra, **v}  # preserva chaves de outros bots (ex.: endereço do Nominatim)
                 setattr(obj, k, v)

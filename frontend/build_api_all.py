@@ -73,15 +73,20 @@ def main(pasta, dst):
     html, n1 = bloco(html, "API-DATA", "api-lugares", rows + rows2)
     import base64
     idx = json.load(open(f"{pasta}/fotos/indice.json", encoding="utf-8")) if os.path.exists(f"{pasta}/fotos/indice.json") else {}
+    # logotipo, banner, foto da marca de uma rede... (coletar_fotos.py): nem miniatura nem link para a original
+    descartadas = json.load(open(f"{pasta}/fotos/descartadas.json", encoding="utf-8")) if os.path.exists(f"{pasta}/fotos/descartadas.json") else {}
     imgs = {}
     for i in json.load(open(f"{pasta}/imagens.json", encoding="utf-8")):
         k = chave.get((i["lugar_fonte"], i["lugar_fonte_id"]))
         i["url"] = re.sub(r"^http://", "https://", (i.get("url") or "").strip()).replace(" ", "%20")   # a página é https: imagem http seria bloqueada
-        if k is None or i.get("status") == "rejeitada" or not re.match(r"^https://[^\s\"'<>]+$", i["url"]): continue
+        if k is None or i.get("status") == "rejeitada" or i["url"] in descartadas or not re.match(r"^https://[^\s\"'<>]+$", i["url"]): continue
         th = idx.get(str(i["id"]))
         src = i["url"]
-        if th and os.path.exists(f"{pasta}/fotos/{th['arquivo']}"):       # miniatura local embutida: não depende do site de origem nem de CSP
+        th_url = re.sub(r"^http://", "https://", ((th or {}).get("url") or "").strip()).replace(" ", "%20")
+        if th and th_url == i["url"] and os.path.exists(f"{pasta}/fotos/{th['arquivo']}"):   # miniatura local embutida (é da URL, não do id): não depende do site de origem nem de CSP
             src = data_uri(f"{pasta}/fotos/{th['arquivo']}")
+        elif i.get("fonte") in ("site", "osm_image"):
+            continue        # foto de site só aparece depois que o bot de fotos a baixou e passou no filtro (logotipo, banner, marca)
         imgs.setdefault("api-%s" % k, []).append([src, i.get("licenca", ""), i.get("autor", ""), i.get("creditos_url", ""), i.get("status", "pendente")])
     html, n2 = bloco(html, "API-IMAGENS", "api-imagens", imgs)
     redes = {}

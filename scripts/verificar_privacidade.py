@@ -18,12 +18,36 @@ ID_HASH = re.compile(r"\b[a-z_]+:[0-9a-f]{16}\b")      # id interno = prefixo da
 IGNORAR = {"fonte_id", "id", "lugar_fonte_id", "url", "thumb_url", "creditos_url", "ingresso_url", "imagem_url", "hash_nota", "hash_emitente", "pagina", "arquivo"}
 
 
-SO_PONTUADO = {"site"}      # URLs podem ter ids numéricos longos (ex.: loja 12345678901234): nelas só vale o CNPJ pontuado
+SO_PONTUADO = {"site"}      # URLs podem ter ids numéricos longos (ex.: loja 12345678901234): nelas, 14 dígitos só contam se forem CNPJ válido
+URLS = {"site", "url", "thumb_url", "creditos_url", "ingresso_url", "imagem_url", "pagina"}
+
+
+def _cnpj_valido(d: str) -> bool:
+    """Mesma conta de app/cnpj.py (este script roda sozinho, sem o pacote app). Carimbo AAAAMMDDhhmmss não conta."""
+    if len(set(d)) == 1:
+        return False
+    n = [int(c) for c in d]
+
+    def dv(k):
+        r = sum(a * b for a, b in zip(n[:k], list(range(k - 7, 1, -1)) + list(range(9, 1, -1)))) % 11
+        return 0 if r < 2 else 11 - r
+    a, me, di, h, mi, se = int(d[:4]), int(d[4:6]), int(d[6:8]), int(d[8:10]), int(d[10:12]), int(d[12:])
+    data_hora = 1990 <= a <= 2099 and 1 <= me <= 12 and 1 <= di <= 31 and h < 24 and mi < 60 and se < 60 and int(d[8:12]) > 99
+    return dv(12) == n[12] and dv(13) == n[13] and not data_hora
+
+
+def contem_cnpj(texto: str) -> bool:
+    return bool(CNPJ.search(texto)) or any(_cnpj_valido(m) for m in re.findall(r"(?<!\d)\d{14}(?!\d)", texto))
 
 
 def varrer(obj, caminho, achados, arq, campo=""):
     if isinstance(obj, dict):
         for k, v in obj.items():
+            if k in URLS and isinstance(v, str):
+                if contem_cnpj(v):
+                    achados.append((arq, f"{caminho}.{k}" if caminho else k, "CNPJ em URL"))
+                if k in IGNORAR:
+                    continue
             if k in IGNORAR:
                 continue
             varrer(v, f"{caminho}.{k}" if caminho else k, achados, arq, k)

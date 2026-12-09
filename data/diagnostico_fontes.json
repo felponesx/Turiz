@@ -74,7 +74,7 @@
   {
    "id": "cnpj_brasilapi",
    "categoria": "dados_abertos",
-   "url": "https://brasilapi.com.br/api/cnpj/v1/00000000000191",
+   "url": "https://brasilapi.com.br/api/banks/v1",
    "tipo": "api",
    "nota": "consulta de um CNPJ por vez",
    "status": 200,

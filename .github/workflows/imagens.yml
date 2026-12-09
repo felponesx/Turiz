@@ -6,10 +6,13 @@ on:
         description: "Disparar o próximo bot da cadeia ao terminar (o Core passa false)"
         default: "true"
       fontes:
-        description: "Fontes (commons site)"
-        default: "commons site"
+        description: "Fontes (commons wikidata site commons_geo)"
+        default: "commons wikidata site commons_geo"
       limite_sites:
         description: "Máximo de sites a visitar (vazio = todos)"
+        default: ""
+      limite_celulas:
+        description: "Máximo de células da grade no Commons por proximidade (vazio = todas)"
         default: ""
 permissions:
   contents: write
@@ -31,7 +34,7 @@ jobs:
       - run: pip install -r requirements.txt
       - name: Coletar imagens
         run: |
-          python coletar_imagens.py ${{ inputs.fontes || 'commons site' }} ${{ inputs.limite_sites && format('--limite-sites {0}', inputs.limite_sites) || '' }}
+          python coletar_imagens.py ${{ inputs.fontes || 'commons wikidata site commons_geo' }} ${{ inputs.limite_sites && format('--limite-sites {0}', inputs.limite_sites) || '' }} ${{ inputs.limite_celulas && format('--limite-celulas {0}', inputs.limite_celulas) || '' }}
       - name: Commitar dados
         if: always()
         run: |

@@ -68,8 +68,8 @@ def test_geocoder_rapido_sem_csv_nao_inventa_e_com_csv_desloca_pouco(tmp_path):
 
 
 def test_site_com_14_digitos_no_caminho_nao_vai_para_o_front():
-    a = L("osm", "a", "Bar do Zé", -23.55, -46.65, site="https://lojalocal.com/amstel/08691819000154")
-    b = L("osm", "b", "Bar do Zé", -23.55001, -46.65, site="https://lojalocal.com/x/08691819000154")
+    a = L("osm", "a", "Bar do Zé", -23.55, -46.65, site="https://loja.exemplo/marca/12345678901234")   # 14 dígitos fictícios
+    b = L("osm", "b", "Bar do Zé", -23.55001, -46.65, site="https://loja.exemplo/x/12345678901234")
     c = L("osm", "c", "Padaria Pão", -23.56, -46.66, site="https://padaria.com.br/menu")
     regs, _ = E.consolidar([a, b, c], {})
     assert [r[10] for r in sorted(regs, key=lambda r: r[2])] == ["", "https://padaria.com.br/menu"]

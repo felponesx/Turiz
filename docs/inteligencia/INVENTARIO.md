@@ -50,10 +50,10 @@ Concorrência: todos os bots de dados usam `concurrency: dados` (um por vez; o G
 | google | `coletar.py google` | Google Places API (precisa de chave) | `data/lugares.json` |
 | receita | `coletar_receita.py` | Receita Federal + IBGE (sem CNPJ, sem MEI) | `data/lugares_receita.json.gz` |
 | enderecos | `coletar_enderecos.py` | Nominatim (1 req/s) | `data/lugares.json` |
-| imagens | `coletar_imagens.py` | Commons + `og:image` dos sites | `data/imagens.json` |
+| imagens | `coletar_imagens.py` | Commons, Wikidata (P18 dos casados), capa dos sites (cadastro + OMNIDATA, nome conferido na página, sem redes) e Commons por proximidade + nome — veja `IMAGENS.md` | `data/imagens.json` |
 | instagram (redes) | `coletar_instagram.py` | tag do OSM + links no site oficial (+ API oficial com credencial) | `data/redes_sociais.json` |
 | cardapios | `coletar_cardapios.py` | link/JSON-LD/PDF no site oficial | `data/cardapios.json` |
-| fotos | `coletar_fotos.py` | baixa miniaturas das imagens aprovadas | `data/fotos/` |
+| fotos | `coletar_fotos.py` | baixa miniaturas das imagens aprovadas; descarta logotipo, banner, foto de marca de rede e imagem repetida entre lugares (`data/fotos/descartadas.json`) | `data/fotos/` |
 | fotos_exemplo | `coletar_fotos_exemplo.py` | Commons por tema | `data/fotos_exemplo/` |
 | eventos | `coletar_eventos.py` | 7 conectores (ticketmaster, jsonld, feeds, planilha, navegador) | `data/eventos_v2.json.gz` + `eventos.json` |
 | turiz_app | tarefa do Claude + `scripts/atualizar_app_turiz.py` | `data/*` | blocos do app |
@@ -111,7 +111,7 @@ Infra de bots: `bots/status.py` (progresso %, itens, contagens, log, histórico,
 | Bot 06 Menu Scanner | parcial | falta itens/preços e detecção de mudanças em escala |
 | Bot 07 Revisor | ausente | |
 | Bot 08 Deduplicador (lugares) | ausente | lógica de eventos reaproveitável |
-| Bot 09 Image Check | parcial | `fotos` valida download; falta classificação e verificação de correspondência |
+| Bot 09 Image Check | parcial | `fotos` valida download, descarta arte/logotipo/foto de marca e confere que a miniatura é da URL certa; o nome do lugar é conferido na página de origem. Falta classificar o conteúdo (salão × prato × fachada) |
 | Bot 10 Location Check | ausente | (texto da especificação chegou cortado aqui) |
 
 ## 8. Regra de preservação — o que não pode quebrar

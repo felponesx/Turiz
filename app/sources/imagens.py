@@ -4,20 +4,28 @@ Fontes, da mais segura para a menos:
   commons  - Wikimedia Commons, via tags `wikimedia_commons` / `wikidata` (P18) do OSM.
              Licença e autor vêm da própria API -> status "aprovada" se a licença for livre.
   osm_image- tag `image` do OSM apontando para outro site: licença desconhecida -> "pendente".
-  site     - og:image do site oficial do estabelecimento (respeita robots.txt):
-             direitos do dono -> sempre "pendente" até alguém aprovar/ter permissão.
+  wikidata - P18 (imagem) dos itens da Wikidata que o OMNIDATA casou com um lugar (data/omnidata/wikidata.json).
+  commons_geo - arquivos do Commons fotografados a poucos metros do lugar E com o nome dele no título.
+  site     - imagem de capa do site do estabelecimento (og:image, JSON-LD do negócio, twitter:image, foto da galeria),
+             respeitando robots.txt. Alvos: site do cadastro + sites "oficial"/"provavel" descobertos pelo OMNIDATA.
+             Só é aprovada (politicas.yml) se a PÁGINA tiver o nome do lugar; senão fica "pendente" (site sequestrado,
+             domínio vencido, página de outro negócio). Site de rede (o mesmo site para endereços diferentes) não é usado:
+             a foto seria da marca, não da unidade. Endereço com cara de logotipo/ícone também não.
 
-Não baixamos nem republicamos os arquivos; só guardamos a referência e os créditos.
+Não republicamos os arquivos aqui; só guardamos a referência e os créditos (o bot de fotos faz as miniaturas).
 """
+import json
+import math
 import os
 import re
 import yaml
 import time
-from urllib.parse import quote, unquote, urlparse
+from urllib.parse import unquote, urljoin, urlparse
 import httpx
 from bs4 import BeautifulSoup
 from . import osm
-from .sites import permitido, UA, cliente_http
+from .qualidade_imagem import _nome_norm, _tokens, chave_site, distancia_m, motivo_url, nomes_parecidos, sites_de_rede
+from .sites import permitido, cliente_http, itens_jsonld
 
 # A Wikimedia exige User-Agent descritivo com contato (aqui, o repositório).
 UA_WIKI = "TurizImagensBot/1.0 (https://github.com/felponesx/Turiz; image reference bot)"
@@ -144,20 +152,132 @@ def og_image(html: str, base_url: str) -> str | None:
     for attrs in ({"property": "og:image"}, {"name": "twitter:image"}, {"property": "og:image:url"}):
         tag = soup.find("meta", attrs=attrs)
         if tag and tag.get("content"):
-            c = tag["content"].strip()
-            if c.startswith("//"):
-                c = "https:" + c
-            elif c.startswith("/"):
-                p = urlparse(base_url)
-                c = f"{p.scheme}://{p.netloc}{c}"
-            return c if c.startswith("http") else None
+            c = _absoluta(tag["content"], base_url)
+            return c or None
     return None
 
 
+def _absoluta(u, base_url: str) -> str:
+    u = (u or "").strip() if isinstance(u, str) else ""
+    if not u or u.startswith("data:"):
+        return ""
+    c = urljoin(base_url, "https:" + u if u.startswith("//") else u)
+    return c if c.startswith("http") else ""
+
+
+_TIPOS_NEGOCIO = re.compile(r"Restaurant|FoodEstablishment|LocalBusiness|BarOrPub|CafeOrCoffeeShop|Bakery|Brewery|Winery|IceCreamShop|"
+                            r"NightClub|Hotel|TouristAttraction|Museum|Store", re.I)
+_FOTO_NO_CORPO = re.compile(r"ambiente|sal[aã]o|fachada|interior|espa[cç]o|galeria|gallery|restaurante|prato|hero|capa|cover", re.I)
+_EXT_FOTO = re.compile(r"\.(jpe?g|webp|png|avif)(\?|#|$)", re.I)
+
+
+def _imagens_jsonld(v) -> list[str]:
+    if isinstance(v, str):
+        return [v]
+    if isinstance(v, dict):
+        return [x for x in (v.get("url") or v.get("contentUrl"),) if isinstance(x, str)]
+    if isinstance(v, list):
+        return [u for x in v for u in _imagens_jsonld(x)]
+    return []
+
+
+def candidatas(html: str, base_url: str, maximo: int = 3) -> list[str]:
+    """Imagens de capa de uma página, da mais provável para a menos: og:image, imagem do negócio no JSON-LD, twitter:image,
+    link image_src e fotos da galeria (alt/endereço com ambiente, salão, fachada...). Sem endereços de logotipo/ícone."""
+    soup = BeautifulSoup(html or "", "html.parser")
+    urls = []
+    for attrs in ({"property": "og:image"}, {"property": "og:image:url"}, {"property": "og:image:secure_url"}):
+        urls += [t.get("content") for t in soup.find_all("meta", attrs=attrs)]
+    for it in itens_jsonld(html or ""):
+        tipo = it.get("@type")
+        if _TIPOS_NEGOCIO.search(" ".join(tipo) if isinstance(tipo, list) else str(tipo or "")):
+            urls += _imagens_jsonld(it.get("image")) + _imagens_jsonld(it.get("photo"))
+    urls += [t.get("content") for t in soup.find_all("meta", attrs={"name": "twitter:image"})]
+    urls += [t.get("href") for t in soup.find_all("link", rel="image_src")]
+    for img in soup.find_all("img"):
+        src = img.get("src") or img.get("data-src") or ""
+        if _EXT_FOTO.search(src) and _FOTO_NO_CORPO.search(f"{src} {img.get('alt') or ''}"):
+            urls.append(src)
+    saida = []
+    for u in urls:
+        a = _absoluta(u, base_url)
+        if a and a not in saida and not motivo_url(a):
+            saida.append(a)
+    return saida[:maximo]
+
+
+def nome_confere(html: str, nome: str) -> bool:
+    """O nome do lugar aparece na PÁGINA (título, og:site_name/og:title, nome no JSON-LD, h1, descrição)? Domínio sozinho não basta:
+    site sequestrado (anúncio de IPTV no domínio do restaurante) ou vencido mantém o domínio. Sem nome cadastrado: não há o que conferir."""
+    nn = _nome_norm(nome)
+    if not nn:
+        return True
+    soup = BeautifulSoup(html or "", "html.parser")
+    textos = [soup.title.get_text(" ") if soup.title else ""]
+    for attrs in ({"property": "og:site_name"}, {"property": "og:title"}, {"name": "application-name"}, {"name": "description"},
+                  {"property": "og:description"}):
+        textos += [t.get("content") or "" for t in soup.find_all("meta", attrs=attrs)]
+    textos += [str(it.get("name") or "") for it in itens_jsonld(html or "")]
+    textos += [h.get_text(" ") for h in soup.find_all("h1")[:3]]
+    tudo = _nome_norm(" ".join(textos))
+    if len(nn.replace(" ", "")) >= 5 and nn.replace(" ", "") in tudo.replace(" ", ""):
+        return True
+    return any(re.search(rf"\b{re.escape(t)}\b", tudo) for t in _tokens(nn)) or any(nomes_parecidos(t, nome) for t in textos if t)
+
+
+def _ler_json(caminho, padrao):
+    try:
+        with open(caminho, encoding="utf-8") as f:
+            return json.load(f)
+    except (OSError, ValueError):
+        return padrao
+
+
+def alvos_sites(lugares: list[dict], omnidata: str = "data/omnidata", com_imagem=frozenset()) -> tuple[list[dict], dict]:
+    """lugares: [{fonte, fonte_id, nome, lat, lon, site}] do banco. -> (alvos [{fonte, fonte_id, nome, site, origem}], contagens).
+
+    Junta o site do cadastro com os que o OMNIDATA descobriu ("oficial"/"provavel") e confirmou (enriquecimento "oficial"); tira os
+    que o OMNIDATA marcou como agregador/inexistente e os sites de rede. Lugares ainda sem foto vêm primeiro."""
+    por_chave = {(str(l["fonte"]), str(l["fonte_id"])): l for l in lugares}
+    alvos, cont = {}, {"cadastro": 0, "omnidata": 0, "descartados_omnidata": 0, "rede": 0}
+    for k, l in por_chave.items():
+        if (l.get("site") or "").strip():
+            alvos[k] = {"site": l["site"].strip(), "origem": "cadastro"}
+            cont["cadastro"] += 1
+    redes_omni = set()
+    for chave, v in ((_ler_json(f"{omnidata}/sites_descobertos.json", {}) or {}).get("lugares") or {}).items():
+        k = tuple(chave.split(":", 1))
+        if v.get("status") == "rede" and v.get("url"):
+            redes_omni.add(chave_site(v["url"]))
+        elif v.get("status") in ("oficial", "provavel") and v.get("url") and k in por_chave and k not in alvos:
+            alvos[k] = {"site": v["url"], "origem": f"omnidata_{v['status']}"}
+            cont["omnidata"] += 1
+    for chave, v in ((_ler_json(f"{omnidata}/enriquecimento.json", {}) or {}).get("sites") or {}).items():
+        k = tuple(chave.split(":", 1))
+        if k not in por_chave:
+            continue
+        if v.get("status") in ("agregador", "dominio_inexistente") and k in alvos and chave_site(alvos[k]["site"]) == chave_site(v.get("url") or ""):
+            alvos.pop(k)
+            cont["descartados_omnidata"] += 1
+        elif v.get("status") == "oficial" and v.get("url") and k not in alvos:
+            alvos[k] = {"site": v["url"], "origem": "omnidata_oficial"}
+            cont["omnidata"] += 1
+    redes = set(sites_de_rede({k: a["site"] for k, a in alvos.items()}, por_chave)) | redes_omni
+    saida = []
+    for k, a in alvos.items():
+        if chave_site(a["site"]) in redes:
+            cont["rede"] += 1
+            continue
+        saida.append({"fonte": k[0], "fonte_id": k[1], "nome": por_chave[k].get("nome") or "", "site": a["site"], "origem": a["origem"]})
+    saida.sort(key=lambda a: ((a["fonte"], a["fonte_id"]) in com_imagem, a["origem"] != "cadastro", a["fonte"], a["fonte_id"]))
+    return saida, cont
+
+
 def coletar_sites(lugares: list[dict], client=None, pausa=1.0, limite=None, progresso=None):
-    """lugares: [{'fonte','fonte_id','site'}]. Pega o og:image do site oficial (status pendente)."""
+    """lugares: [{'fonte','fonte_id','site', 'nome'?}]. Pega até 3 imagens de capa de cada site (veja candidatas()).
+    Aprovada só se a página tiver o nome do lugar (e a política permitir); senão pendente."""
     client = client or cliente_http(20)
-    saida, bloqueados, falhas = [], 0, 0
+    saida, bloqueados, falhas, sem_nome = [], 0, 0, 0
     alvo = lugares[:limite]
     for n, l in enumerate(alvo, 1):
         url = l["site"] if l["site"].startswith("http") else "https://" + l["site"]
@@ -170,16 +290,120 @@ def coletar_sites(lugares: list[dict], client=None, pausa=1.0, limite=None, prog
                 continue
             r = client.get(url)
             r.raise_for_status()
-            img = og_image(r.text, str(r.url))
+            imgs = candidatas(r.text, str(r.url))
+            confere = nome_confere(r.text, l.get("nome") or "")
         except httpx.HTTPError:
             falhas += 1
             if progresso:
                 progresso(n, len(alvo), host, falhas=1)
             continue
+        sem_nome += 0 if confere else 1
         if progresso:
-            progresso(n, len(alvo), host, itens=[f"{host}: imagem de capa"] if img else (), captados=1 if img else 0)
-        if img:
+            progresso(n, len(alvo), host, itens=[f"{host}: {len(imgs)} imagem(ns)" + ("" if confere else " (nome não confere: pendente)")] if imgs else (),
+                      captados=1 if imgs else 0)
+        status = _status_site() if confere else "pendente"
+        for img in imgs:
             saida.append({"lugar_fonte": l["fonte"], "lugar_fonte_id": l["fonte_id"], "fonte": "site", "url": img, "thumb_url": "",
-                          "licenca": "direitos do estabelecimento", "autor": "", "creditos_url": url, "status": _status_site()})
+                          "licenca": "direitos do estabelecimento", "autor": "", "creditos_url": url, "status": status})
         time.sleep(pausa)
-    return saida, {"bloqueados_robots": bloqueados, "falhas": falhas}
+    return saida, {"bloqueados_robots": bloqueados, "falhas": falhas, "nome_nao_confere": sem_nome}
+
+
+def coletar_wikidata(client=None, caminho: str = "data/omnidata/wikidata.json") -> list[dict]:
+    """Foto (P18) dos itens da Wikidata que o OMNIDATA casou com um lugar. Licença vem do Commons."""
+    casados = (_ler_json(caminho, {}) or {}).get("casados") or {}
+    if not casados:
+        return []
+    client = client or httpx.Client(timeout=60, headers={"User-Agent": UA_WIKI})
+    p18 = p18_wikidata(sorted(casados), client)
+    infos = info_commons(sorted(set(p18.values())), client) if p18 else {}
+    saida = []
+    for q, tit in p18.items():
+        fonte, _, fid = casados[q].partition(":")
+        if tit in infos and fid:
+            saida.append({"lugar_fonte": fonte, "lugar_fonte_id": fid, "fonte": "commons", **infos[tit]})
+    print(f"  wikidata: {len(casados)} itens casados | {len(p18)} com P18 | {len(saida)} imagens")
+    return saida
+
+
+_VAZIAS_ARQUIVO = {"brasil", "brazil", "file", "avenida", "rua", "praca", "centro", "vila", "jardim", "bairro", "fachada", "interior",
+                   "street", "photo", "foto", "jpeg", "view", "night", "noite", "entrada", "predio", "edificio", "building"}
+
+
+def _tokens_arquivo(titulo: str) -> tuple[str, set[str]]:
+    t = re.sub(r"^file:", "", titulo.strip(), flags=re.I)
+    t = re.sub(r"\.(jpe?g|png|webp|tiff?|gif|svg)$", "", t, flags=re.I)
+    n = _nome_norm(re.sub(r"\d+", " ", t))
+    return n, {x for x in _tokens(n) if x not in _VAZIAS_ARQUIVO}
+
+
+def casar_arquivo(titulo: str, lat, lon, lugar: dict) -> str | None:
+    """'forte' (nome no título e até 150 m), 'fraco' (1 palavra distintiva e até 80 m) ou None."""
+    d = distancia_m((lat, lon), (lugar.get("lat"), lugar.get("lon")))
+    if d > 150:
+        return None
+    n_arq, t_arq = _tokens_arquivo(titulo)
+    n_lugar = _nome_norm(lugar.get("nome") or "")
+    t_lugar = {x for x in _tokens(n_lugar) if x not in _VAZIAS_ARQUIVO}
+    comuns = t_lugar & t_arq
+    if (len(n_lugar.replace(" ", "")) >= 6 and f" {n_lugar} " in f" {n_arq} " and t_lugar) or len(comuns) >= 2:
+        return "forte"
+    if d <= 80 and any(len(x) >= 5 for x in comuns):
+        return "fraco"
+    return None
+
+
+def coletar_commons_geo(lugares: list[dict], client=None, passo=0.02, raio=1600, max_celulas=None, por_lugar=3, progresso=None, pausa=1.0):
+    """lugares: [{fonte, fonte_id, nome, lat, lon}] (os que ainda não têm foto). Busca arquivos do Commons por proximidade
+    (list=geosearch, por célula da grade) e fica só com os que têm o NOME do lugar no título. Forte + licença livre = aprovada."""
+    client = client or httpx.Client(timeout=60, headers={"User-Agent": UA_WIKI})
+    celulas: dict[tuple[int, int], list] = {}
+    for l in lugares:
+        if l.get("lat") is None or l.get("lon") is None or not _tokens(_nome_norm(l.get("nome") or "")):
+            continue
+        celulas.setdefault((math.floor(float(l["lat"]) / passo), math.floor(float(l["lon"]) / passo)), []).append(l)
+    ordem = sorted(celulas, key=lambda c: -len(celulas[c]))[:max_celulas]
+    achados: dict[tuple[str, str], list] = {}
+    for n, c in enumerate(ordem, 1):
+        centro = ((c[0] + 0.5) * passo, (c[1] + 0.5) * passo)
+        try:
+            r = client.get(COMMONS_API, params={"action": "query", "format": "json", "list": "geosearch", "gsnamespace": 6, "gslimit": 500,
+                                                "gscoord": f"{centro[0]:.5f}|{centro[1]:.5f}", "gsradius": raio})
+            r.raise_for_status()
+            arquivos = r.json().get("query", {}).get("geosearch", [])
+        except (httpx.HTTPError, ValueError):
+            if progresso:
+                progresso(n, len(ordem), f"célula {n}", falhas=1)
+            continue
+        indice: dict[str, list] = {}
+        for l in celulas[c]:
+            for t in _tokens(_nome_norm(l["nome"])):
+                indice.setdefault(t, []).append(l)
+        casados = 0
+        for a in arquivos:
+            _, t_arq = _tokens_arquivo(a.get("title", ""))
+            vistos = set()
+            for t in t_arq:
+                for l in indice.get(t, []):
+                    k = (str(l["fonte"]), str(l["fonte_id"]))
+                    if k in vistos:
+                        continue
+                    vistos.add(k)
+                    forca = casar_arquivo(a["title"], a.get("lat"), a.get("lon"), l)
+                    if forca:
+                        achados.setdefault(k, []).append((forca != "forte", distancia_m((a["lat"], a["lon"]), (l["lat"], l["lon"])), a["title"], forca))
+                        casados += 1
+        if progresso:
+            progresso(n, len(ordem), f"célula {n}/{len(ordem)}", itens=[f"{casados} arquivo(s) com o nome do lugar"] if casados else (), captados=casados)
+        time.sleep(pausa)
+    escolhidos = {k: sorted(v)[:por_lugar] for k, v in achados.items()}
+    infos = info_commons(sorted({t for v in escolhidos.values() for _, _, t, _ in v}), client) if escolhidos else {}
+    saida = []
+    for (fonte, fid), v in escolhidos.items():
+        for _, _, tit, forca in v:
+            i = infos.get(tit)
+            if i:
+                saida.append({"lugar_fonte": fonte, "lugar_fonte_id": fid, "fonte": "commons", **i,
+                              "status": i["status"] if forca == "forte" else "pendente"})
+    print(f"  commons_geo: {len(ordem)} células | {len(achados)} lugares com arquivo próximo e de mesmo nome | {len(saida)} imagens")
+    return saida

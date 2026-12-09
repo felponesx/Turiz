@@ -90,10 +90,14 @@ def carregar_fotos_reais(data_dir: Path = DATA_DIR) -> dict[tuple[str, str], str
     """{(lugar_fonte, lugar_fonte_id): arquivo}: só imagens APROVADAS que já foram baixadas (fotos/indice.json é indexado pelo id da IMAGEM)."""
     indice = _ler_json(data_dir / "fotos" / "indice.json") or {}
     imagens = _ler_json(data_dir / "imagens.json") or []
+    descartadas = _ler_json(data_dir / "fotos" / "descartadas.json") or {}
+    url = lambda u: re.sub(r"^http://", "https://", (u or "").strip()).replace(" ", "%20")   # noqa: E731
     out: dict[tuple[str, str], str] = {}
     for im in imagens if isinstance(imagens, list) else []:
         th = indice.get(str(im.get("id"))) if isinstance(indice, dict) else None
-        if im.get("status") == "aprovada" and th and th.get("arquivo"):
+        # a miniatura vale só para a URL de onde veio (o id de uma imagem muda quando o banco é recriado) e nunca se foi descartada
+        if (im.get("status") == "aprovada" and th and th.get("arquivo") and url(th.get("url")) == url(im.get("url"))
+                and url(im.get("url")) not in descartadas):
             out.setdefault((im.get("lugar_fonte"), im.get("lugar_fonte_id")), th["arquivo"])
     return out
 

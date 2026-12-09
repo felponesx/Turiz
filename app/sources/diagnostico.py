@@ -20,7 +20,7 @@ FONTES = [
     # --- dados abertos oficiais
     {"id": "cnpj_receita", "categoria": "dados_abertos", "tipo": "arquivo", "url": "https://dadosabertos.rfb.gov.br/CNPJ/", "nota": "estabelecimentos CNAE 5611 (restaurantes/bares): ampliaria a base"},
     {"id": "cnpj_receita_novo", "categoria": "dados_abertos", "tipo": "arquivo", "url": "https://arquivos.receitafederal.gov.br/dados/cnpj/dados_abertos_cnpj/", "nota": "novo endereço dos mesmos dados"},
-    {"id": "cnpj_brasilapi", "categoria": "dados_abertos", "tipo": "api", "url": "https://brasilapi.com.br/api/cnpj/v1/00000000000191", "nota": "consulta de um CNPJ por vez"},
+    {"id": "cnpj_brasilapi", "categoria": "dados_abertos", "tipo": "api", "url": "https://brasilapi.com.br/api/banks/v1", "nota": "consulta de um CNPJ por vez (o teste usa outra rota da mesma API: nenhum CNPJ no código nem nos dados)"},
     {"id": "brasilapi_cep", "categoria": "dados_abertos", "tipo": "api", "url": "https://brasilapi.com.br/api/cep/v2/01001000", "nota": "CEP -> coordenadas"},
     {"id": "sp_dados_abertos", "categoria": "dados_abertos", "tipo": "api", "url": "https://dados.prefeitura.sp.gov.br/api/3/action/package_list", "nota": "CKAN da Prefeitura de SP"},
     {"id": "geofabrik_sp", "categoria": "lugar", "tipo": "arquivo", "url": "https://download.geofabrik.de/south-america/brazil/sudeste.html", "nota": "extrato OSM completo (alternativa ao Overpass)"},
