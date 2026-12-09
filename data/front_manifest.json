@@ -1,0 +1,31 @@
+{
+  "versao": "87db661b6c59",
+  "schema": "posicional-13",
+  "colunas": [
+    "id",
+    "tipo_bar",
+    "nome",
+    "rotulo|slug_foto",
+    "lat",
+    "lng",
+    "endereco",
+    "bairro",
+    "horario",
+    "telefone",
+    "site",
+    "tem_foto_real",
+    "score_qualidade"
+  ],
+  "total": 23546,
+  "bares": 2626,
+  "restaurantes": 20920,
+  "com_foto_real": 152,
+  "bytes_json": 2968232,
+  "bytes_gz": 803936,
+  "raio_dedup_metros": 35.0,
+  "ocultos_pela_revisao": 523,
+  "duplicados_mesclados": 49,
+  "coordenadas_aproximadas": 6085,
+  "campos_com_cara_de_cnpj_removidos": 1,
+  "receita_aguardando_consolidacao": 0
+}

@@ -9,7 +9,7 @@ from app import escala
 from app.db import Base, SessionLocal, engine
 from app.models import Lugar
 from app.restaurar import restaurar
-from app.sources import enderecos
+from app.sources import enderecos, geocoder_rapido
 from coletar import exportar
 from bots.status import bot
 
@@ -48,6 +48,13 @@ def _executar(a, rep):
     cli = enderecos.novo_cliente()
     feitos = alterados = erros = 0
     with SessionLocal() as db:
+        # 1) passe local por CEP (data/ceps_sp.csv, se existir): sem rede, então não gasta o limite de 1 consulta/s da Nominatim
+        local = enderecos.passe_local(db.scalars(select(Lugar).order_by(Lugar.id)), geocoder_rapido.GeocoderRapido())
+        if local["coordenada"] or local["bairro"]:
+            db.commit()
+            print(f"passe local por CEP: {local['coordenada']} coordenada(s) aproximada(s), {local['bairro']} bairro(s)")
+            rep.definir(resolvidos_localmente=local["coordenada"] + local["bairro"])
+        # 2) o que continua incompleto vai para a Nominatim
         pendentes = [l for l in db.scalars(select(Lugar).order_by(Lugar.id))
                      if not (l.extra or {}).get("nominatim") and l.lat is not None and (not l.bairro or not l.cep or not l.endereco)]
         alvo, nota = planejar_lote(pendentes, a.limite or escala.carregar().enderecos_por_execucao, a.max_minutos)

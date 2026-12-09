@@ -51,8 +51,11 @@ def test_service_worker_de_avisos():
     r = TestClient(app).get("/sw-turiz.js")
     assert r.status_code == 200 and "javascript" in r.headers["content-type"]
     sw = r.text
-    assert "caches." not in sw and "fetch" not in sw.replace("addEventListener", "")          # só avisos: sem cache, sem interceptar rede
     assert "ROTA.test" in sw and "(?!\\/)" in sw                                              # rota interna e caminho sem '//' (outro host)
+    # o worker também guarda o catálogo PÚBLICO (/data/): só por lista fechada, só GET, só mesma origem. O comportamento
+    # (o que ele intercepta e o que nunca toca) é testado de verdade em tests/seguranca/test_sw_catalogo.py
+    assert "PERMITIDO" in sw and 'r.method!=="GET"' in sw and "u.origin!==self.location.origin" in sw
+    assert "localStorage" not in sw and "indexedDB" not in sw and "document." not in sw        # o worker não guarda nada do usuário
 
 
 def test_csp_de_producao_permite_so_worker_da_mesma_origem():

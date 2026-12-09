@@ -1,0 +1,38 @@
+name: Exportar base do front
+# Gera data/lugares_front.json(.gz) + data/front_manifest.json (contrato em docs/front/CONTRATO.md) para o TURIZ.html estático.
+# Roda ao fim dos bots que mudam os dados do catálogo e à mão. A saída é determinística: sem mudança nos dados, não há commit.
+on:
+  workflow_dispatch:
+  workflow_run:
+    # os nomes precisam ser idênticos ao `name:` de cada workflow. Não incluí o "TURIZ Core (despachante)": ele roda a cada 10 min
+    # e não muda dados; os bots que ele dispara já acionam esta exportação quando terminam.
+    workflows:
+      - "Coleta agendada"
+      - "Bot da Receita (CNPJ + IBGE)"
+      - "Bot de enderecos"
+      - "Bot de fotos (miniaturas)"
+      - "Revisão (deduplicador, location check, revisor)"
+      - "Cobertura geográfica"
+    types: [completed]
+permissions:
+  contents: write
+concurrency:
+  group: exportar-front       # grupo PRÓPRIO: no grupo `dados`, uma exportação na fila poderia substituir um bot da cadeia que também espera
+  cancel-in-progress: false
+jobs:
+  exportar:
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -r requirements.txt
+      - name: Exportar
+        run: python exportar_front.py
+      - name: Varredura de privacidade (nada de CNPJ, CPF ou e-mail no arquivo público; falha antes do commit)
+        run: python scripts/verificar_privacidade.py
+      - name: Commitar dados
+        run: |
+          scripts/commitar_dados.sh "dados: base do front $(date -u +%F)" data/lugares_front.json data/lugares_front.json.gz data/front_manifest.json

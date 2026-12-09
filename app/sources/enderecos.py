@@ -10,6 +10,8 @@ Política da Nominatim: no máximo 1 requisição/segundo, User-Agent identifica
 import time
 import httpx
 
+from . import geocoder_rapido
+
 URL = "https://nominatim.openstreetmap.org/reverse"
 UA_NOMINATIM = "TurizEnderecosBot/1.0 (https://github.com/felponesx/Turiz; address enrichment)"
 PAUSA = 1.1
@@ -42,6 +44,41 @@ def aplicar(lugar, dados: dict) -> bool:
         lugar.endereco, mudou = dados["rua"], True
         lugar.extra = {**(lugar.extra or {}), "endereco_aproximado": True}
     return mudou
+
+
+def completar_local(lugar, geo) -> dict:
+    """Passe local, SEM rede, antes da Nominatim (que só aceita 1 consulta/s): usa a tabela de CEPs (`geocoder_rapido`).
+    - lugar sem coordenada mas com CEP: ponto do CEP exato (nunca do prefixo), marcado `coordenada_aproximada` + `geocodificacao: cep_local`;
+    - bairro vazio com CEP: bairro do CEP exato.
+    Só preenche o que está vazio. Retorna {"coordenada": 0|1, "bairro": 0|1}."""
+    feito = {"coordenada": 0, "bairro": 0}
+    cep = (getattr(lugar, "cep", "") or "").strip()
+    if not cep:
+        return feito
+    if lugar.lat is None or lugar.lon is None:
+        r = geo.resolver_detalhado(cep, geocoder_rapido.numero_do_endereco(lugar.endereco), permitir_prefixo=False)
+        if r:
+            lugar.lat, lugar.lon = r["lat"], r["lng"]
+            lugar.extra = {**(lugar.extra or {}), "coordenada_aproximada": True, "geocodificacao": "cep_local"}
+            feito["coordenada"] = 1
+    if not lugar.bairro:
+        b = geo.bairro_do_cep(cep)
+        if b:
+            lugar.bairro = b
+            feito["bairro"] = 1
+    return feito
+
+
+def passe_local(lugares, geo) -> dict:
+    """`completar_local` em todos os lugares. Sem a tabela de CEPs (`geo.disponivel` falso) não faz nada."""
+    total = {"coordenada": 0, "bairro": 0}
+    if not geo.disponivel:
+        return total
+    for l in lugares:
+        if l.lat is None or l.lon is None or not l.bairro:
+            for k, v in completar_local(l, geo).items():
+                total[k] += v
+    return total
 
 
 def novo_cliente():

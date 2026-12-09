@@ -22,8 +22,16 @@ Conferido no código em 06/12/2026 (versão da política `2026-12-06`, igual a `
 **Marketing e publicidade:** o TURIZ não usa. Não há cookie, pixel, SDK de anúncios ou rastreador de terceiros.
 A categoria aparece no aviso como "Não usamos", sem botão, para não sugerir que existe.
 
-**Não usamos:** `sessionStorage`, IndexedDB, Cache Storage (o service worker de avisos não guarda cache), cookies de terceiros,
-fingerprinting, localização do aparelho.
+**Cópia offline do catálogo público (Cache Storage e, no app estático `TURIZ.html`, IndexedDB):** o service worker (`/sw-turiz.js`) guarda no
+aparelho só arquivos públicos do catálogo, por uma lista fechada: o manifesto (`front_manifest.json`), a lista de lugares (`lugares_front.json`)
+e as fotos de `data/fotos/` e `data/fotos_exemplo/` (no máximo 400 fotos). É a mesma lista que qualquer pessoa vê no app; **não há dado pessoal,
+nada da conta, nada de formulários e nada da API**. O worker só intercepta pedidos GET da mesma origem para esses caminhos (testado em
+`tests/seguranca/test_sw_catalogo.py`). Serve para o app abrir sem rede; quem quiser apaga em "limpar dados do site". Como é função
+essencial do app e o conteúdo é público, não pede consentimento nem mudou a `VERSAO` da política; se algum dia o worker passar a guardar
+algo além dessa lista, isso muda: revise esta página e a `VERSAO`.
+
+**Não usamos:** `sessionStorage`, cookies de terceiros, fingerprinting, localização do aparelho. Nenhum cookie, `localStorage` ou
+IndexedDB guarda dado pessoal por causa do catálogo.
 
 **Conteúdo de terceiros:** fotos de alguns lugares são carregadas dos sites dos próprios estabelecimentos. O navegador faz esse pedido
 diretamente (o site de origem recebe o IP e o endereço da imagem, como em qualquer página com imagens). Nenhum cookie do TURIZ vai junto.
