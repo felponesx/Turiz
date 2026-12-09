@@ -32,7 +32,10 @@ CNAE_TIPO = {"5611201": ("restaurante", ""), "5611203": ("restaurante", "Lanchon
              "5611202": ("bar", ""), "5611204": ("bar", ""), "5611205": ("bar", "")}
 # CNAEs adicionais de alimentação fora do lar (OMNIDATA). Entram com o CNAE gravado em `extra`, para o painel separar.
 CNAE_EXTRA = {"5612100": ("restaurante", "Comida de rua"), "4721102": ("restaurante", "Padaria"), "1091102": ("restaurante", "Padaria"),
-              "1053800": ("restaurante", "Sorveteria"), "5620104": ("restaurante", "Marmitaria")}
+              "1053800": ("restaurante", "Sorveteria"), "5620104": ("restaurante", "Marmitaria"),
+              # acrescentados em 09/12/2026 (cobertura_config.yml > cnaes_alvo): comércio de bebidas e casas noturnas
+              "4721103": ("restaurante", "Laticínios e frios"), "4721104": ("restaurante", "Doceria"), "4723700": ("bar", "Adega"),
+              "9329801": ("bar", "Casa noturna"), "9329899": ("bar", "Casa de show e lazer")}
 SITUACAO = {"01": "nula", "02": "ativa", "03": "suspensa", "04": "inapta", "08": "baixada"}
 INDIVIDUAIS = {"2135"}             # natureza jurídica: Empresário (Individual)
 _MINUSCULAS = {"de", "da", "do", "das", "dos", "e", "em", "a", "o", "na", "no", "para"}

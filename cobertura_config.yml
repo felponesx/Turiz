@@ -89,3 +89,25 @@ geo_scanner:          # Fase 6. Filtros do OpenStreetMap por categoria (só cate
     vegetariana: ['["amenity"~"^(restaurant|fast_food|cafe)$"]["diet:vegan"~"yes|only"]', '["amenity"~"^(restaurant|fast_food|cafe)$"]["diet:vegetarian"~"yes|only"]']
     nordestina: ['["amenity"~"^(restaurant|fast_food)$"]["cuisine"~"nordest|regional"]']
     brasileira: ['["amenity"~"^(restaurant|fast_food)$"]["cuisine"~"brazilian|regional|mineira"]']
+
+# ---- Escala (09/12/2026): meta de base ampla. Lidos por exportar_front.py (raio_dedup_metros) e, na lista de CNAEs, por app/sources/receita.py.
+escala:
+  meta_minima: 80000
+  meta_alvo: 150000
+  passo_grid_graus: 0.025       # ~2,7 km por quadrante (Geo Scanner; ainda não lido pelo código)
+  raio_dedup_metros: 35         # raio de fusão do exportador do front
+municipios_ibge_prioritarios:   # só documentação: a Receita já coleta o estado inteiro; o exportador filtra a Grande São Paulo por caixa geográfica
+  - "3550308"   # São Paulo (80.010 CNPJs ativos com CNAE principal 5611, medido em 07/12/2026)
+  - "3518800"   # Guarulhos
+  - "3547809"   # Santo André
+  - "3548708"   # São Bernardo do Campo
+  - "3548807"   # São Caetano do Sul
+  - "3534401"   # Osasco
+  - "3505708"   # Barueri
+  - "3513801"   # Diadema
+  - "3529401"   # Mauá
+  - "3552809"   # Taboão da Serra
+  - "3510609"   # Carapicuíba
+  - "3513009"   # Cotia
+cnaes_alvo: ["5611201", "5611202", "5611203", "5611204", "5611205", "5612100", "5620104", "4721102", "4721103", "4721104", "4723700", "9329801", "9329899"]
+lotes: {receita_por_execucao: 20000, enderecos_por_execucao: 25000, concorrencia_http: 6}   # ainda não lidos pelo código

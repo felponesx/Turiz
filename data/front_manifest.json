@@ -1,0 +1,24 @@
+{
+  "versao": "6322aca518c5",
+  "total": 77522,
+  "bares": 8121,
+  "restaurantes": 69401,
+  "com_foto_real": 156,
+  "bytes_json": 10018056,
+  "bytes_gz": 2670297,
+  "colunas": [
+    "id",
+    "tipo_bar",
+    "nome",
+    "categoria|slug_foto",
+    "lat",
+    "lng",
+    "endereco",
+    "bairro",
+    "horario",
+    "telefone",
+    "site",
+    "tem_foto_real",
+    "score_qualidade"
+  ]
+}

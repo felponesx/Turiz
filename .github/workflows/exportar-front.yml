@@ -1,0 +1,28 @@
+name: Exportar base para o front
+on:
+  workflow_dispatch:
+  workflow_run:
+    workflows: ["TURIZ Core (despachante)", "Bot da Receita (CNPJ + IBGE)", "Bot de enderecos", "Cobertura geográfica"]
+    types: [completed]
+permissions:
+  contents: write
+concurrency:
+  group: dados
+  cancel-in-progress: false
+jobs:
+  exportar:
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main                     # o estado atual, não o commit que disparou o workflow anterior
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install pyyaml
+      - name: Exportar (só lê data/; não grava CNPJ nem dado pessoal)
+        run: python exportar_front.py
+      - name: Commitar (só se o conteúdo mudou)
+        run: |
+          scripts/commitar_dados.sh "dados: base do front $(date -u +%F)" data/lugares_front.json data/lugares_front.json.gz data/front_manifest.json data/front_fotos.json
