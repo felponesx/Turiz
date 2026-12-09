@@ -27,6 +27,7 @@ const { chromium } = require('playwright');
       ok(c && cr(c[0], c[1]) >= 4.5, `[${nome}] ${r}: chip escolhido "${c && c[2]}" legível (contraste ${c ? cr(c[0], c[1]).toFixed(1) : '-'})`);
     }
     await ir('explore', 'filterSheet&&sheet(filterSheet())'); await p.waitForTimeout(300);
+    await p.evaluate(() => { const c = document.querySelector('#panel [data-act="fdist:3"]'); c && c.click(); }); await p.waitForTimeout(250);     // sem preço/nota reais não há chip marcado por padrão: escolhe "Até 3 km"
     const fc = await p.evaluate(() => { const e = document.querySelector('#panel .chip[aria-pressed="true"]'); const cs = getComputedStyle(e); return [cs.color, cs.backgroundColor]; });
     ok(cr(fc[0], fc[1]) >= 4.5, `[${nome}] folha de filtros: escolha legível`);
     ok(await p.evaluate(() => { const r = document.querySelector('#panel>.row:last-child'); return r && getComputedStyle(r).position === 'sticky'; }), `[${nome}] folha de filtros: rodapé "Limpar / Ver resultados" fixo`);
@@ -54,7 +55,9 @@ const { chromium } = require('playwright');
     ok(reduz === 'reduce' ? !/pl-pop/.test(chc) : /pl-pop/.test(chc), `[${nome}] chip: ${reduz === 'reduce' ? 'sem' : 'com'} animação ao escolher`);
     await p.evaluate(() => document.querySelector('#root [data-act="qall"]').click()); await p.waitForTimeout(100);
     // 4. Configurações → Empreendedor: ícones desenhados, também depois de abrir o painel
-    await ir('emp'); await p.evaluate(() => { const b = document.querySelector('[data-act="emp:demo"]'); b && b.click(); }); await p.waitForTimeout(1200);
+    await ir('emp'); const temPainel = await p.evaluate(() => { const b = document.querySelector('[data-act="emp:demo"]'); b && b.click(); return !!b; }); await p.waitForTimeout(1200);
+    // o painel só abre sem servidor real no protótipo de desenvolvimento (servidor simulado); no publicado, sem exemplos, ele depende da API e é coberto por teste_empreendedor_real.py
+    if (temPainel) {
     if (reduz === 'no-preference') {
       await p.evaluate(() => document.querySelectorAll('.emp-tabs button')[2].click()); await p.waitForTimeout(40);
       ok(await p.evaluate(() => { const i = document.querySelector('.emp-tabs .pl-eind'); return !!i && i.getAnimations().length > 0; }), `[${nome}] painel: destaque do menu desliza até a aba`);
@@ -64,7 +67,9 @@ const { chromium } = require('playwright');
     ok(d.tw < 260 && d.mx > d.tx + d.tw - 1 && d.mw > 600, `[${nome}] painel no computador: menu à esquerda (${Math.round(d.tw)}px), conteúdo à direita (${Math.round(d.mw)}px)`);
     ok(d.ind, `[${nome}] painel no computador: destaque sobre a aba atual`);
     await p.setViewportSize({ width: 390, height: 844 });
-    await p.evaluate(() => { try { PNL.act(['emp', 'sair']) } catch (e) { } }); await ir('settings');
+    await p.evaluate(() => { try { PNL.act(['emp', 'sair']) } catch (e) { } });
+    } else console.log(`NOTA  [${nome}] painel do empreendedor sem servidor simulado: verificações do painel puladas (ver teste_empreendedor_real.py)`);
+    await ir('settings');
     const ic = await p.evaluate(() => { const u = [...document.querySelectorAll('#root use[href^="#e-"]')]; return [u.length, u.filter(x => document.getElementById(x.getAttribute('href').slice(1))).length]; });
     ok(ic[0] > 0 && ic[0] === ic[1], `[${nome}] Configurações → Empreendedor: ${ic[1]}/${ic[0]} ícones desenhados`);
     ok(await p.evaluate(() => new Set([...document.querySelectorAll('[id]')].map(x => x.id)).size === document.querySelectorAll('[id]').length), `[${nome}] sem ids repetidos na página`);

@@ -4,7 +4,7 @@
 | Dado | Onde vive hoje | Reconstruível? |
 |---|---|---|
 | Lugares, eventos, imagens (referências), cardápios, redes | `data/*.json(.gz)` no Git (snapshot) + banco | **Sim**, a partir do snapshot (`python restaurar.py`) e das coletas |
-| Fotos (miniaturas) | `data/fotos/`, `data/fotos_exemplo/` no Git | Sim (bot de fotos) |
+| Fotos (miniaturas) | `data/fotos/` no Git | Sim (bot de fotos) |
 | **Contas, sessões, favoritos, auditoria** | **Banco de produção** (ainda não existe hospedagem) | **Não** — só por backup do banco |
 | Segredos (chaves, TOTP) | Variáveis de ambiente / GitHub Secrets | Não — guarde em gerenciador de segredos com cópia |
 

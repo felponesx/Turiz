@@ -18,8 +18,8 @@ const INV=[
   ["turiz-theme","Armazenamento local","preferencias","Tema claro ou escuro.","Até você mudar ou apagar"],
   ["turiz-motion","Armazenamento local","preferencias","Reduzir animações.","Até você mudar ou apagar"],
   ["turiz-vis","Armazenamento local","analise","Código aleatório diário para contar visitas únicas sem identificar você.","Trocado todo dia"]];
-const INV_PROTO=[["turiz-demo","Armazenamento local","preferencias","Só na prévia: mostrar dados de exemplo.","Até você mudar"],["turiz-imgpend","Armazenamento local","preferencias","Só na prévia: mostrar fotos aguardando revisão.","Até você mudar"]];
-const CHAVES={preferencias:["turiz-theme","turiz-motion","turiz-demo","turiz-imgpend"],analise:["turiz-vis"]};
+const INV_PROTO=[["turiz-imgpend","Armazenamento local","preferencias","Só na prévia: mostrar fotos aguardando revisão.","Até você mudar"]];
+const CHAVES={preferencias:["turiz-theme","turiz-motion","turiz-imgpend"],analise:["turiz-vis"]};
 const MEM={};
 const ls={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v);return true}catch(e){return false}},del(k){try{localStorage.removeItem(k)}catch(e){}}};
 let C=null;

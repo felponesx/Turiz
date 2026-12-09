@@ -3,7 +3,7 @@ const { chromium } = require('playwright');
 const ctx=await b.newContext({viewport:{width:390,height:844},isMobile:true,reducedMotion:'reduce'});const p=await ctx.newPage();
 const er=[];p.on('pageerror',e=>er.push(e.message));p.on('dialog',d=>{er.push('DIALOG '+d.message());d.dismiss()});
 await p.goto('file://'+process.argv[2]);await p.evaluate(()=>go('login',null,true));await p.fill('#f-mail','admin');await p.fill('#f-pass','admin');await p.evaluate(()=>submitAuth(new Event('submit')));await p.waitForTimeout(800);
-await p.evaluate(()=>{IMGP.on=true;applyDemo(true)});
+await p.evaluate(()=>{IMGP.on=true});
 const telas=[['home'],['explore'],['parties'],['favs'],['foryou'],['profile'],['notifs'],['settings']];
 const ver=async(rot)=>{await p.waitForTimeout(250);const r=await p.evaluate(()=>({xss:window.__xss,inj:document.querySelectorAll('img[src="x"],svg[onload],script:not([src]):not([type])').length-document.querySelectorAll('script:not([src]):not([type])').length+0,
   js:[...document.querySelectorAll('a[href],[src]')].filter(e=>/^\s*javascript:/i.test(e.getAttribute('href')||e.getAttribute('src')||'')).length,

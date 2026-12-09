@@ -38,7 +38,7 @@ Prova de encaixe: `contratos/adaptadores.py` converte a saída real do Geo Scann
 | Busca territorial | Varre distritos, bairros e ruas | parcial | geo_scanner | `buscar_por_area` | oportunidades | `descoberta` |
 | Descoberta | Encontra locais ainda não cadastrados | parcial | geo_scanner | `descobrir_estabelecimento` | oportunidades | `descoberta` |
 | Eventos | Capta eventos e festivais | existe | eventos | `buscar_eventos` | — | `evento` |
-| Imagens | Encontra fotografias com origem e licença | existe | imagens, fotos, fotos_exemplo | `buscar_imagens` | — | `imagem` |
+| Imagens | Encontra fotografias com origem e licença | existe | imagens, fotos | `buscar_imagens` | — | `imagem` |
 | Cardápios | Identifica menus e pratos | parcial | cardapios | `buscar_cardapio` | sites | `cardapio` |
 | Sites | Pesquisa sites oficiais | parcial | sites | `encontrar_site` | — | `site` |
 

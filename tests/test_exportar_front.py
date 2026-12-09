@@ -18,10 +18,23 @@ def L(i, nome="Padaria Sol", lat=-23.55, lon=-46.65, **kw):
 
 @pytest.fixture
 def pasta(tmp_path):
-    (tmp_path / "fotos_exemplo").mkdir()
-    for s in ("bar", "brasileira", "padaria", "pizzaria", "japonesa", "churrasco", "cafeteria", "festa", "lanchonete", "hamburguer"):
-        (tmp_path / "fotos_exemplo" / f"{s}-1.jpg").write_bytes(b"x")
     return tmp_path
+
+
+def foto_real(pasta, imagem_id, fonte, fonte_id, status="aprovada", arquivo=True, indice=True):
+    """Cria a foto de um lugar do jeito do bot de fotos: imagens.json liga a imagem ao lugar por (fonte, fonte_id); o arquivo leva o id da IMAGEM."""
+    (pasta / "fotos").mkdir(exist_ok=True)
+    arq = pasta / "imagens.json"
+    regs = json.loads(arq.read_text(encoding="utf-8")) if arq.exists() else []
+    regs.append({"id": imagem_id, "lugar_fonte": fonte, "lugar_fonte_id": fonte_id, "status": status, "url": "https://exemplo.test/f.jpg"})
+    arq.write_text(json.dumps(regs), encoding="utf-8")
+    if arquivo:
+        (pasta / "fotos" / f"{imagem_id}.jpg").write_bytes(b"x")
+    ind = pasta / "fotos" / "indice.json"
+    dados = json.loads(ind.read_text(encoding="utf-8")) if ind.exists() else {}
+    if indice:
+        dados[str(imagem_id)] = {"arquivo": f"{imagem_id}.jpg"}
+    ind.write_text(json.dumps(dados), encoding="utf-8")
 
 
 def gravar(pasta, regs, **extras):
@@ -50,10 +63,9 @@ def test_contrato_de_13_colunas_e_arquivos(pasta):
 
 
 def test_id_e_o_do_banco_e_nao_muda_com_a_ordem_nem_com_a_ordenacao(pasta):
-    regs = [L(101, "Sem foto A", lat=-23.50), L(205, "Com foto B", lat=-23.51), L(333, "Sem foto C", lat=-23.52)]
-    (pasta / "fotos").mkdir()
-    (pasta / "fotos" / "205.jpg").write_bytes(b"x")
-    (pasta / "fotos" / "indice.json").write_text(json.dumps({"205": {"arquivo": "205.jpg"}, "999": {"arquivo": "999.jpg"}}), encoding="utf-8")   # 999 não tem arquivo
+    regs = [L(101, "Sem foto A", lat=-23.50), L(205, "Com foto B", lat=-23.51, fonte_id="n/B"), L(333, "Sem foto C", lat=-23.52)]
+    foto_real(pasta, 7, "osm", "n/B")                                          # imagem 7 é do lugar 205 (n/B)
+    foto_real(pasta, 999, "osm", "n/X", arquivo=False)                         # 999 não tem arquivo
     gravar(pasta, regs)
     ef.exportar(pasta)
     a, _ = saida(pasta)
@@ -61,7 +73,47 @@ def test_id_e_o_do_banco_e_nao_muda_com_a_ordem_nem_com_a_ordenacao(pasta):
     ef.exportar(pasta)
     b, _ = saida(pasta)
     assert a == b and [r[0] for r in a] == [205, 101, 333]                    # com foto primeiro; ids originais, não 1,2,3
-    assert [r[11] for r in a] == [1, 0, 0]
+    assert [r[11] for r in a] == [7, 0, 0]                                     # coluna 11 = número do arquivo (id da imagem), 0 = sem foto real
+
+
+def test_foto_segue_o_lugar_e_nunca_o_numero_do_lugar(pasta):
+    """Regressão: o arquivo é data/fotos/<id da IMAGEM>.jpg. Um lugar cujo id seja igual ao de uma imagem alheia NÃO pode herdar essa foto."""
+    regs = [L(1, "Lugar Um", lat=-23.50, fonte_id="n/1"), L(2042, "Gopala", lat=-23.51, fonte_id="n/G")]
+    foto_real(pasta, 1, "osm", "n/G")                                          # a imagem 1 é do Gopala (lugar 2042), não do lugar 1
+    gravar(pasta, regs)
+    ef.exportar(pasta)
+    linhas, man = saida(pasta)
+    assert {r[0]: r[11] for r in linhas} == {2042: 1, 1: 0}
+    assert man["com_foto_real"] == 1
+
+
+def test_so_conta_foto_aprovada_com_arquivo_e_indice(pasta):
+    regs = [L(i, f"Lugar {i}", lat=-23.50 - i / 1000, fonte_id=f"n/{i}") for i in range(1, 6)]
+    foto_real(pasta, 11, "osm", "n/1")                                         # ok
+    foto_real(pasta, 12, "osm", "n/2", status="pendente")                      # não aprovada
+    foto_real(pasta, 13, "osm", "n/3", arquivo=False)                          # sem arquivo
+    foto_real(pasta, 14, "osm", "n/4", indice=False)                           # fora do índice
+    gravar(pasta, regs)
+    ef.exportar(pasta)
+    linhas, _ = saida(pasta)
+    assert {r[0]: r[11] for r in linhas} == {1: 11, 2: 0, 3: 0, 4: 0, 5: 0}
+
+
+def test_duas_imagens_no_mesmo_lugar_ficam_com_a_de_menor_numero(pasta):
+    foto_real(pasta, 30, "osm", "n/1")
+    foto_real(pasta, 20, "osm", "n/1")
+    gravar(pasta, [L(5, "Lugar", fonte_id="n/1")])
+    ef.exportar(pasta)
+    assert [r[11] for r in saida(pasta)[0]] == [20]
+
+
+def test_sem_imagens_json_nao_ha_foto_nem_erro(pasta):
+    (pasta / "fotos").mkdir()
+    (pasta / "fotos" / "indice.json").write_text(json.dumps({"1": {"arquivo": "1.jpg"}}), encoding="utf-8")
+    (pasta / "fotos" / "1.jpg").write_bytes(b"x")
+    gravar(pasta, [L(1, "Sem liga")])
+    ef.exportar(pasta)
+    assert [r[11] for r in saida(pasta)[0]] == [0]                             # índice sem imagens.json não prova de quem é a foto: ninguém ganha foto por palpite
 
 
 def test_filtros_regiao_nome_e_revisor(pasta):
@@ -96,13 +148,11 @@ def test_dedup_nunca_une_unidades_nem_pontos_aproximados_sem_endereco_em_comum(p
 
 
 def test_dedup_mantem_o_registro_que_tem_a_foto(pasta):
-    (pasta / "fotos").mkdir()
-    (pasta / "fotos" / "9.jpg").write_bytes(b"x")
-    (pasta / "fotos" / "indice.json").write_text(json.dumps({"9": {"arquivo": "9.jpg"}}), encoding="utf-8")
-    gravar(pasta, [L(1, "Cafe Lua", fonte="google"), L(9, "Cafe Lua", fonte="receita", lon=-46.65 + metros_em_lon(5))])
+    foto_real(pasta, 9, "receita", "r9")
+    gravar(pasta, [L(1, "Cafe Lua", fonte="google", fonte_id="g1"), L(9, "Cafe Lua", fonte="receita", fonte_id="r9", lon=-46.65 + metros_em_lon(5))])
     ef.exportar(pasta)
     linhas, _ = saida(pasta)
-    assert [(r[0], r[11]) for r in linhas] == [(9, 1)]                        # a foto é por id: o id da foto não pode sumir
+    assert [(r[0], r[11]) for r in linhas] == [(9, 9)]                        # o registro com a foto é o que fica, com o número do arquivo dela
 
 
 def test_raio_vem_da_configuracao(pasta, monkeypatch):
@@ -113,25 +163,20 @@ def test_raio_vem_da_configuracao(pasta, monkeypatch):
 
 
 @pytest.mark.parametrize("nome, cul, tipo, esperado", [
-    ("Sem pista", "", "restaurante", ("Restaurante", "brasileira")),                        # sem culinária conhecida: não afirma "Brasileira"
+    ("Sem pista", "", "restaurante", ("Restaurante", "restaurante")),                        # sem culinária conhecida: não afirma "Brasileira"
     ("Sem pista", "", "bar", ("Bar", "bar")),
     ("Capão Redondo Lanches", "", "restaurante", ("Lanchonete", "lanchonete")),             # "pao" no meio de "capao" não vira padaria
-    ("Public House", "", "restaurante", ("Restaurante", "brasileira")),                      # "pub" não casa com "public"
+    ("Public House", "", "restaurante", ("Restaurante", "restaurante")),                      # "pub" não casa com "public"
     ("Boteco da Barra", "", "bar", ("Bar", "bar")),
     ("Pão Quente", "", "restaurante", ("Padaria", "padaria")),
     ("Casa do Sushi", "japanese", "restaurante", ("Japonesa", "japonesa")),
     ("X Burger", "burger", "restaurante", ("Hambúrguer", "hamburguer")),
-    ("Algum Lugar", "peruvian", "restaurante", ("Peruana", "brasileira")),
+    ("Algum Lugar", "peruvian", "restaurante", ("Peruana", "restaurante")),
     ("Pipe | Bar", "", "bar", ("Bar", "bar")),
 ])
 def test_classificacao_honesta(pasta, nome, cul, tipo, esperado):
-    _, rotulo, slug = ef.classificar_local(nome, cul, "", tipo, ef.slugs_de_foto(pasta))
+    _, rotulo, slug = ef.classificar_local(nome, cul, "", tipo)
     assert (rotulo, slug) == esperado and "|" not in rotulo
-
-
-def test_slug_sem_foto_ilustrativa_cai_no_generico(pasta):
-    (pasta / "fotos_exemplo" / "pizzaria-1.jpg").unlink()
-    assert ef.classificar_local("Pizzaria Z", "", "", "restaurante", ef.slugs_de_foto(pasta))[2] == "brasileira"
 
 
 def test_tipo_do_cadastro_manda_e_cnae_so_vale_sem_tipo(pasta):
@@ -187,7 +232,7 @@ def test_manifest_informa_receita_ainda_fora_do_snapshot(pasta):
 
 
 def test_com_os_dados_reais_do_repositorio_o_contrato_fecha(tmp_path):
-    """Roda sobre uma cópia dos dados reais: ids únicos, 13 colunas, slugs com foto ilustrativa e sem CNPJ."""
+    """Roda sobre uma cópia dos dados reais: ids únicos, 13 colunas, só foto real (id com arquivo em data/fotos) e sem CNPJ."""
     import shutil
     from pathlib import Path
     real = Path(ef.DATA_DIR)
@@ -196,10 +241,8 @@ def test_com_os_dados_reais_do_repositorio_o_contrato_fecha(tmp_path):
     for n in ("lugares.json", "revisao.json.gz"):
         if (real / n).exists():
             shutil.copy(real / n, tmp_path / n)
-    shutil.copytree(real / "fotos_exemplo", tmp_path / "fotos_exemplo")
     m = ef.exportar(tmp_path)
     linhas, _ = saida(tmp_path)
     assert m["total"] == len(linhas) > 1000 and len({r[0] for r in linhas}) == len(linhas) and all(len(r) == 13 for r in linhas)
-    ok = ef.slugs_de_foto(tmp_path)
-    assert all(r[3].split("|")[1] in ok for r in linhas)
+    assert all(r[3].count("|") == 1 and r[3].split("|")[1] for r in linhas)       # "Rótulo|categoria", sem slug de foto de exemplo
     assert not re.search(r"\d{2}\.\d{3}\.\d{3}/\d{4}-\d{2}|\b\d{14}\b", (tmp_path / "lugares_front.json").read_text(encoding="utf-8"))

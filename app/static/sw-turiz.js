@@ -8,10 +8,12 @@ const ROTA=/^[a-z]{2,20}(:[A-Za-z0-9._-]{1,60})?$/;
 const APP=(p=>/^\/(?!\/)[A-Za-z0-9_\-/.]{0,60}$/.test(p||"")&&!(p||"").includes("..")?p:"/")(new URL(self.location.href).searchParams.get("app"));
 const CATALOGO="turiz-catalogo-v1",MAX_FOTOS=400;
 /* únicos arquivos que podem ir para o cache: [1] = nome dentro de /data/ (com um prefixo de pasta opcional, ex.: /turiz/data/) */
-const PERMITIDO=/^(?:\/[A-Za-z0-9_-]{1,40})?\/data\/(front_manifest\.json|lugares_front\.json(?:\.gz)?|fotos\/[0-9]{1,9}\.jpg|fotos_exemplo\/[a-z_]{2,30}-[1-9]\.jpg)$/;
+const PERMITIDO=/^(?:\/[A-Za-z0-9_-]{1,40})?\/data\/(front_manifest\.json|lugares_front\.json(?:\.gz)?|fotos\/[0-9]{1,9}\.jpg)$/;
 self.addEventListener("install",()=>self.skipWaiting());
 self.addEventListener("activate",e=>e.waitUntil(Promise.all([
   caches.keys().then(ns=>Promise.all(ns.filter(n=>n.startsWith("turiz-catalogo-")&&n!==CATALOGO).map(n=>caches.delete(n)))),
+  /* o app não usa mais fotos ilustrativas: remove as que versões antigas deste worker guardaram */
+  caches.open(CATALOGO).then(async c=>{for(const k of await c.keys())if(/\/data\/fotos_exemplo\//.test(new URL(k.url).pathname))await c.delete(k)}).catch(()=>{}),
   self.clients.claim()])));
 self.addEventListener("push",e=>{
   let d={};try{d=e.data?e.data.json():{}}catch(x){d={}}
@@ -55,7 +57,7 @@ async function revalidar(e,req){
   const rede=fetch(req).then(async r=>{
     if(guardavel(r)){
       await guardar(req,r);
-      const fotos=(await c.keys()).filter(k=>/\/data\/fotos(?:_exemplo)?\//.test(new URL(k.url).pathname));
+      const fotos=(await c.keys()).filter(k=>/\/data\/fotos\//.test(new URL(k.url).pathname));
       for(const k of fotos.slice(0,Math.max(0,fotos.length-MAX_FOTOS)))await c.delete(k);
     }
     return r;

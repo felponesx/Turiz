@@ -16,7 +16,6 @@ Conferido no código em 06/12/2026 (versão da política `2026-12-06`, igual a `
 | `turiz-theme` | localStorage | Preferências | Tema claro ou escuro. | Até mudar ou revogar |
 | `turiz-motion` | localStorage | Preferências | Reduzir animações. | Até mudar ou revogar |
 | `turiz-vis` | localStorage | Análise e estatísticas | Código aleatório **diário** para contar visitas únicas a perfis de lugares sem identificar a pessoa. | Trocado todo dia |
-| `turiz-demo` | localStorage | Preferências (só na prévia) | Mostrar dados de exemplo. Não existe no build de produção. | Até mudar |
 | `turiz-imgpend` | localStorage | Preferências (só na prévia) | Mostrar fotos aguardando revisão. Não existe no build de produção. | Até mudar |
 
 **Marketing e publicidade:** o TURIZ não usa. Não há cookie, pixel, SDK de anúncios ou rastreador de terceiros.
@@ -24,7 +23,7 @@ A categoria aparece no aviso como "Não usamos", sem botão, para não sugerir q
 
 **Cópia offline do catálogo público (Cache Storage e, no app estático `TURIZ.html`, IndexedDB):** o service worker (`/sw-turiz.js`) guarda no
 aparelho só arquivos públicos do catálogo, por uma lista fechada: o manifesto (`front_manifest.json`), a lista de lugares (`lugares_front.json`)
-e as fotos de `data/fotos/` e `data/fotos_exemplo/` (no máximo 400 fotos). É a mesma lista que qualquer pessoa vê no app; **não há dado pessoal,
+e as fotos reais de `data/fotos/` (no máximo 400 fotos). É a mesma lista que qualquer pessoa vê no app; **não há dado pessoal,
 nada da conta, nada de formulários e nada da API**. O worker só intercepta pedidos GET da mesma origem para esses caminhos (testado em
 `tests/seguranca/test_sw_catalogo.py`). Serve para o app abrir sem rede; quem quiser apaga em "limpar dados do site". Como é função
 essencial do app e o conteúdo é público, não pede consentimento nem mudou a `VERSAO` da política; se algum dia o worker passar a guardar

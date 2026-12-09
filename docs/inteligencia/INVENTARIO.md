@@ -31,7 +31,7 @@ GitHub Actions (cron / manual / dispatch)  ──►  bot (Python) ──►  SQ
 | Bot de endereços → imagens → redes sociais → cardápios → fotos → Google Places | disparados em sequência pelo anterior (`gh workflow run`) | `workflow_run` não serve: o GitHub corta em 3 níveis |
 | Coleta de eventos | a cada 6 h (:17) + manual | cada fonte só roda quando vence o intervalo de `fontes_eventos.yml` |
 | Bot da Receita (CNPJ + IBGE) | dias 20 a 27, 03:00 UTC (em lotes) + manual | |
-| Fotos ilustrativas, Diagnóstico de fontes, Testar fonte, Sondagem Receita | só manual | |
+| Diagnóstico de fontes, Testar fonte, Sondagem Receita | só manual | |
 | Backup e teste de restauração | diário 03:37 UTC | |
 | Segurança (testes, Bandit, pip-audit, Gitleaks, privacidade) | diário 05:23 UTC | |
 | CodeQL | segunda 04:41 UTC | |
@@ -54,7 +54,6 @@ Concorrência: todos os bots de dados usam `concurrency: dados` (um por vez; o G
 | instagram (redes) | `coletar_instagram.py` | tag do OSM + links no site oficial (+ API oficial com credencial) | `data/redes_sociais.json` |
 | cardapios | `coletar_cardapios.py` | link/JSON-LD/PDF no site oficial | `data/cardapios.json` |
 | fotos | `coletar_fotos.py` | baixa miniaturas das imagens aprovadas | `data/fotos/` |
-| fotos_exemplo | `coletar_fotos_exemplo.py` | Commons por tema | `data/fotos_exemplo/` |
 | eventos | `coletar_eventos.py` | 7 conectores (ticketmaster, jsonld, feeds, planilha, navegador) | `data/eventos_v2.json.gz` + `eventos.json` |
 | turiz_app | tarefa do Claude + `scripts/atualizar_app_turiz.py` | `data/*` | blocos do app |
 

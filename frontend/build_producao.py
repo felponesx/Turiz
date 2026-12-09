@@ -38,8 +38,8 @@ def main():
     # painel do empreendedor: a demonstração com dados de exemplo (servidor simulado) sai do arquivo, não só fica desligada
     if "/* ===== TURIZ EMPREENDEDOR ===== */" in h:
         h, n_demo = re.subn(r"/\*EMP-DEMO-INI\*/.*?/\*EMP-DEMO-FIM\*/", "", h, flags=re.S)
-        if n_demo != 1:
-            erros.append(f"não consegui remover a demonstração do painel do empreendedor ({n_demo} blocos)")
+        if n_demo > 1:         # 0 = o protótipo já vem sem a demonstração (patch_sem_exemplos.py); mais de 1 = marcadores duplicados
+            erros.append(f"marcadores da demonstração do painel do empreendedor duplicados ({n_demo} blocos)")
 
     # dependências locais
     fonts_css = open(f"{a.vendor}/fonts.css", encoding="utf-8").read()

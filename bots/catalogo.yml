@@ -17,7 +17,7 @@ bots:
   - {id: busca_territorial, nome: "Busca territorial", camada: captacao, funcao: "Varre distritos, bairros e ruas", estado: parcial, bot_atual: [geo_scanner], tarefa: buscar_por_area, depende: [oportunidades], saida: descoberta, restricao: "Hoje a unidade é o distrito; não existe malha oficial de bairros ou ruas"}
   - {id: descoberta, nome: "Descoberta", camada: captacao, funcao: "Encontra locais ainda não cadastrados", estado: parcial, bot_atual: [geo_scanner], tarefa: descobrir_estabelecimento, depende: [oportunidades], saida: descoberta}
   - {id: eventos, nome: "Eventos", camada: captacao, funcao: "Capta eventos e festivais", estado: existente, bot_atual: [eventos], tarefa: buscar_eventos, depende: [], saida: evento}
-  - {id: imagens, nome: "Imagens", camada: captacao, funcao: "Encontra fotografias com origem e licença", estado: existente, bot_atual: [imagens, fotos, fotos_exemplo], tarefa: buscar_imagens, depende: [], saida: imagem}
+  - {id: imagens, nome: "Imagens", camada: captacao, funcao: "Encontra fotografias com origem e licença", estado: existente, bot_atual: [imagens, fotos], tarefa: buscar_imagens, depende: [], saida: imagem}
   - {id: cardapios, nome: "Cardápios", camada: captacao, funcao: "Identifica menus e pratos", estado: parcial, bot_atual: [cardapios], tarefa: buscar_cardapio, depende: [sites], saida: cardapio, restricao: "Hoje acha o link/PDF do cardápio; itens e preços só quando o site publica"}
   - {id: sites, nome: "Sites", camada: captacao, funcao: "Pesquisa sites oficiais", estado: parcial, bot_atual: [sites], tarefa: encontrar_site, depende: [], saida: site}
   # ---- 2. Inteligência

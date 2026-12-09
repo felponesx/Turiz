@@ -1,5 +1,7 @@
 /* Turiz Empreendedor (protótipo): estados sem servidor, painel com dados de exemplo, 6 abas, formulários, permissões, acessibilidade e 360 px.
-   Uso: NODE_PATH=/opt/node-tools/node_modules node teste_empreendedor.js /caminho/turiz.html */
+   ATENÇÃO: este teste usa o servidor SIMULADO da prévia (empreendedor/emp-demo.js), que existe só no protótipo de DESENVOLVIMENTO. O protótipo
+   publicado passa por patch_sem_exemplos.py, que remove esse servidor e a "Casa Exemplo"; nele só vale a parte 1 (sem servidor) e o teste_sem_exemplos.js.
+   O painel real é testado contra a API de verdade em teste_empreendedor_real.py. Uso: NODE_PATH=/opt/node-tools/node_modules node teste_empreendedor.js /caminho/turiz.html */
 const { chromium } = require('playwright');
 const fs = require('fs');
 const AXE = fs.readFileSync(require.resolve('axe-core/axe.min.js'), 'utf8');

@@ -50,11 +50,11 @@ async function pedir(url, opts = {}) {
     outra_origem: ["https://evil.test/data/front_manifest.json", {}], range: ["https://app.test/data/fotos/12.jpg", { headers: { Range: "bytes=0-10" } }],
     foto_texto: ["https://app.test/data/fotos/abc.jpg", {}], prefixo_fundo: ["https://app.test/a/b/data/front_manifest.json", {}],
     manifesto: ["https://app.test/data/front_manifest.json", {}], manifesto_prefixo: ["https://app.test/turiz/data/front_manifest.json", {}],
-    foto: ["https://app.test/data/fotos/12.jpg", {}], exemplo: ["https://app.test/data/fotos_exemplo/bar-3.jpg", {}], lista: ["https://app.test/data/lugares_front.json.gz?v=a", {}],
+    foto: ["https://app.test/data/fotos/12.jpg", {}], foto_exemplo_antiga: ["https://app.test/data/fotos_exemplo/bar-3.jpg", {}], lista: ["https://app.test/data/lugares_front.json.gz?v=a", {}],
   };
   out.interceptou = {};
   for (const [k, [u, o]] of Object.entries(casos)) { modoRede = "ok"; out.interceptou[k] = (await pedir(u, o)).tomou; }
-  out.fetch_dos_nao_interceptados = rede.filter(u => /lugares\?|consentimentos|lugares\.json$|receita_resumo|evil\.test|abc\.jpg|a\/b\/data/.test(u)).length;
+  out.fetch_dos_nao_interceptados = rede.filter(u => /lugares\?|consentimentos|lugares\.json$|receita_resumo|evil\.test|abc\.jpg|a\/b\/data|fotos_exemplo/.test(u)).length;
   store.clear(); rede.length = 0;
 
   // 2) manifesto: rede primeiro; sem rede, a última cópia boa; erro do servidor não vira cópia
@@ -80,8 +80,10 @@ async function pedir(url, opts = {}) {
   out.fotos_guardadas = [...store.keys()].filter(u => u.includes("/data/fotos/")).length;
   out.foto_mais_antiga_saiu = !store.has("https://app.test/data/fotos/7.jpg");
 
-  // 5) ativação: apaga só caches antigos do catálogo; push segue de pé
+  // 5) ativação: apaga só caches antigos do catálogo (e fotos ilustrativas que versões antigas guardaram); push segue de pé
+  store.set("https://app.test/data/fotos_exemplo/bar-3.jpg", new Response("antiga"));
   await handlers.activate({ waitUntil: p => pendentes.push(p) }); await Promise.all(pendentes.splice(0));
+  out.exemplo_antiga_removida = !store.has("https://app.test/data/fotos_exemplo/bar-3.jpg"); out.fotos_reais_ficaram = [...store.keys()].some(u => u.includes("/data/fotos/"));
   out.apagados = deletados; out.tem_push = typeof handlers.push === "function" && typeof handlers.notificationclick === "function";
   console.log(JSON.stringify(out));
 })();
@@ -99,9 +101,9 @@ def r(tmp_path_factory):
 
 def test_so_intercepta_a_lista_fechada_de_get_da_mesma_origem(r):
     i = r["interceptou"]
-    for nunca in ("api", "conta", "sem_lista", "resumo", "post", "outra_origem", "range", "foto_texto", "prefixo_fundo"):
+    for nunca in ("api", "conta", "sem_lista", "resumo", "post", "outra_origem", "range", "foto_texto", "prefixo_fundo", "foto_exemplo_antiga"):
         assert i[nunca] is False, nunca                                  # API, conta, POST, outro site, resposta parcial e arquivos fora da lista passam direto
-    for sim in ("manifesto", "manifesto_prefixo", "foto", "exemplo", "lista"):
+    for sim in ("manifesto", "manifesto_prefixo", "foto", "lista"):
         assert i[sim] is True, sim
     assert r["fetch_dos_nao_interceptados"] == 0                         # o worker nem tentou buscar o que não é dele
 
@@ -126,3 +128,4 @@ def test_fotos_revalidam_em_segundo_plano_e_tem_teto(r):
 
 def test_ativacao_so_apaga_cache_antigo_do_catalogo_e_o_push_continua(r):
     assert r["apagados"] == ["turiz-catalogo-v0"] and r["tem_push"] is True
+    assert r["exemplo_antiga_removida"] is True and r["fotos_reais_ficaram"] is True      # foto ilustrativa antiga sai do cache; foto real fica

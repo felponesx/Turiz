@@ -60,8 +60,6 @@ def contexto(dados: str) -> dict:
     c["app"] = atu[0] if atu else None
     pasta = os.path.join(dados, "fotos")
     c["fotos_baixadas"] = {f.rsplit(".", 1)[0] for f in os.listdir(pasta)} if os.path.isdir(pasta) else set()
-    ex = os.path.join(dados, "fotos_exemplo")
-    c["temas_ilustrados"] = sorted({re.sub(r"-\d+$", "", f.rsplit(".", 1)[0]) for f in os.listdir(ex)}) if os.path.isdir(ex) else []
     c["filtros_geo"] = len((_cfg().get("geo_scanner") or {}).get("filtros") or {})
     return c
 
@@ -99,7 +97,6 @@ def itens_por_bot() -> dict:
                       Item("confirmado", "Cardápio confirmado", "lugares", lambda l, c: any(x.get("status") == "confirmado" for x in c["card_por_lugar"].get(l["id"], ()))),
                       Item("itens", "Com pratos e preços", "lugares", lambda l, c: any(x.get("itens") for x in c["card_por_lugar"].get(l["id"], ())), nota="Hoje o bot acha o cardápio, mas ainda não lê pratos e preços")],
         "fotos": [Item("baixadas", "Fotos já guardadas no sistema", "imagens", lambda x, c: str(x.get("id")) in c["fotos_baixadas"])],
-        "fotos_exemplo": [Item("temas", "Temas com foto ilustrativa", "custom", contagem=lambda c: (len(c["temas_ilustrados"]), None), nota="Fotos de licença livre para lugares sem foto própria")],
         "eventos": [Item("data", "Com data confirmada", "eventos", lambda e, c: not e.get("data_incerta")), Item("local", "Com local", "eventos", lambda e, c: bool(e.get("local_nome"))),
                     Item("preco", "Com preço ou gratuito", "eventos", lambda e, c: bool(e.get("preco_min") or e.get("gratuito"))), Item("imagem", "Com imagem", "eventos", lambda e, c: bool(e.get("imagem_url"))),
                     Item("lugar", "Ligado a um lugar da base", "eventos", lambda e, c: bool(e.get("lugar_fonte_id")))],
