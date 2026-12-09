@@ -73,3 +73,17 @@ def test_site_com_14_digitos_no_caminho_nao_vai_para_o_front():
     c = L("osm", "c", "Padaria Pão", -23.56, -46.66, site="https://padaria.com.br/menu")
     regs, _ = E.consolidar([a, b, c], {})
     assert [r[10] for r in sorted(regs, key=lambda r: r[2])] == ["", "https://padaria.com.br/menu"]
+
+
+def test_escopo_estado_e_censo_marcado_com_score_zero():
+    brutos = [L("osm", "a", "Bar do Zé", -23.55, -46.65),
+              L("receita", "b", "Pizzaria Interior", -21.20, -47.80),                                        # Ribeirão Preto: só no escopo estado
+              L("ibge", "c", "Cantina da Nona", -23.60, -46.70, extra={"categoria": "ibge_censo_2022"}),
+              L("ibge", "d", "Bar", -23.61, -46.71, extra={"categoria": "ibge_censo_2022", "nome_generico": True}),
+              L("ibge", "e", "Bar do Zé", -23.55001, -46.65, extra={"categoria": "ibge_censo_2022"})]          # mesmo lugar do OSM: funde
+    assert [r[2] for r in E.consolidar(brutos, {})[0]] == ["Bar do Zé"]                                     # padrão: Grande SP, sem Censo
+    regs, _ = E.consolidar(brutos, {}, caixa=E.CAIXAS["estado"], censo=True)
+    por = {r[2]: r for r in regs}
+    assert sorted(por) == ["Bar do Zé", "Cantina da Nona", "Pizzaria Interior"]
+    assert len(por["Cantina da Nona"]) == 14 and por["Cantina da Nona"][13] == "censo2022" and por["Cantina da Nona"][12] == 0
+    assert len(por["Bar do Zé"]) == 13 and len(por["Pizzaria Interior"]) == 13                              # o Censo não marca quem outra fonte confirma

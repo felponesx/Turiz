@@ -20,7 +20,9 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 DATA_DIR = ROOT / "data"
-CAIXA = (-24.20, -23.15, -47.20, -46.05)       # lat_min, lat_max, lng_min, lng_max (Grande São Paulo)
+CAIXAS = {"grande_sp": (-24.20, -23.15, -47.20, -46.05),     # lat_min, lat_max, lng_min, lng_max
+          "estado": (-25.40, -19.70, -53.20, -44.10)}        # estado de SP (as fontes já são só de SP)
+CAIXA = CAIXAS["grande_sp"]
 RAIO_DEDUP_M = 35.0
 STEP = 0.00036                                  # ~40 m
 
@@ -119,7 +121,7 @@ def _sqlite(raiz: Path, data_dir: Path) -> list[dict]:
 
 def carregar_registros_brutos(data_dir: Path = DATA_DIR, sqlite: bool = False) -> list:
     regs: list = []
-    for nome in ("lugares.json", "lugares_receita.json.gz", "estado/lugares_receita.json.gz", "coverage_places.json.gz"):
+    for nome in ("lugares.json", "lugares_receita.json.gz", "estado/lugares_receita.json.gz", "estado/lugares_ibge.json.gz", "coverage_places.json.gz"):
         d = _ler_json(data_dir / nome)
         if isinstance(d, dict):
             d = d.get("places") or d.get("items") or d.get("lugares") or []
@@ -130,24 +132,24 @@ def carregar_registros_brutos(data_dir: Path = DATA_DIR, sqlite: bool = False) -
     return regs
 
 
-def _excluir(item: dict) -> bool:
+def _excluir(item: dict, censo: bool = False) -> bool:
     ex = item.get("extra") or {}
-    return (item.get("fonte") == "ibge" or ex.get("ativo") is False or bool(ex.get("sem_nome_comercial")) or bool(ex.get("nome_generico"))
-            or ex.get("categoria") == "ibge_censo_2022")
+    eh_censo = item.get("fonte") == "ibge" or ex.get("categoria") == "ibge_censo_2022"
+    return (ex.get("ativo") is False or bool(ex.get("sem_nome_comercial")) or bool(ex.get("nome_generico")) or (eh_censo and not censo))
 
 
 def _distancia_metros(lat1, lng1, lat2, lng2) -> float:
     return math.hypot((lat2 - lat1) * 111320.0, (lng2 - lng1) * 101800.0)
 
 
-def _normalizar(item, idx):
+def _normalizar(item, idx, censo=False):
     """-> dict padronizado ou None."""
     if isinstance(item, list) and len(item) >= 6:
         g = lambda i: str(item[i] if len(item) > i and item[i] is not None else "").strip()
         return {"nome": g(2), "cat": g(3), "lat": item[4], "lng": item[5], "endereco": g(6), "bairro": g(7), "horario": g(8), "telefone": g(9),
                 "site": g(10), "chave": ("lista", str(item[0])), "cnae": ""}
     if isinstance(item, dict):
-        if _excluir(item):
+        if _excluir(item, censo):
             return None
         s = lambda *ks: next((str(item[k]).strip() for k in ks if item.get(k) not in (None, "")), "")
         ex = item.get("extra") or {}
@@ -156,21 +158,21 @@ def _normalizar(item, idx):
                 "lng": item.get("lng", item.get("lon", item.get("longitude"))), "endereco": s("endereco", "logradouro"), "bairro": s("bairro", "suburb"),
                 "horario": s("horario", "opening_hours"), "telefone": s("telefone", "phone"), "site": s("site", "website", "instagram"),
                 "chave": (fonte, fid) if fonte and fid else ("idx", str(item.get("id") or idx)), "cnae": str(ex.get("cnae") or item.get("cnae") or item.get("cnae_principal") or ""),
-                "tipo_orig": item.get("tipo")}
+                "tipo_orig": item.get("tipo"), "censo": item.get("fonte") == "ibge"}
     return None
 
 
-def consolidar(brutos: list, fotos: dict, raio: float = RAIO_DEDUP_M) -> tuple[list[list], dict]:
+def consolidar(brutos: list, fotos: dict, raio: float = RAIO_DEDUP_M, caixa: tuple = CAIXA, censo: bool = False) -> tuple[list[list], dict]:
     vistos, lista = set(), []
     for idx, item in enumerate(brutos, start=1):
-        r = _normalizar(item, idx)
+        r = _normalizar(item, idx, censo)
         if not r or not r["nome"] or r["lat"] is None or r["lng"] is None or r["chave"] in vistos:
             continue
         try:
             r["lat"], r["lng"] = round(float(r["lat"]), 5), round(float(r["lng"]), 5)
         except (TypeError, ValueError):
             continue
-        if not (CAIXA[0] <= r["lat"] <= CAIXA[1] and CAIXA[2] <= r["lng"] <= CAIXA[3]):
+        if not (caixa[0] <= r["lat"] <= caixa[1] and caixa[2] <= r["lng"] <= caixa[3]):
             continue
         vistos.add(r["chave"])
         lista.append(r)
@@ -193,18 +195,22 @@ def consolidar(brutos: list, fotos: dict, raio: float = RAIO_DEDUP_M) -> tuple[l
                     continue
                 if not dup[pos] and r[k]:
                     dup[pos] = r[k]
+            if not r.get("censo"):
+                meta[id(dup)]["censo"] = False          # confirmado por fonte melhor: deixa de ser só "visto em 2022"
             if foto and not meta[id(dup)]["foto"]:
                 meta[id(dup)]["foto"] = foto
             continue
         if re.search(r"(?<!\d)\d{14}(?!\d)", r["site"]):      # URL com 14 dígitos no caminho pode ser CNPJ: regra do projeto é nunca gravar (o site sai, o resto fica)
             r["site"] = ""
         reg = [0, tipo_bar, r["nome"], f"{cat_final}|{slug}", r["lat"], r["lng"], r["endereco"], r["bairro"], r["horario"], r["telefone"], r["site"], 0, 0]
-        meta[id(reg)] = {"foto": foto}
+        meta[id(reg)] = {"foto": foto, "censo": bool(r.get("censo"))}
         consolidados.append(reg)
         grade.setdefault((gx, gy), []).append(reg)
     for reg in consolidados:
         reg[11] = 1 if meta[id(reg)]["foto"] else 0
-        reg[12] = sum(bool(x) for x in (reg[6], reg[8], reg[9], reg[10]))
+        reg[12] = 0 if meta[id(reg)]["censo"] else sum(bool(x) for x in (reg[6], reg[8], reg[9], reg[10]))   # Censo 2022: confiança menor, nunca prioritário
+        if meta[id(reg)]["censo"]:
+            reg.append("censo2022")        # posição 13: o front que ler só 13 colunas ignora; quem quiser pode rotular "visto pelo IBGE em 2022"
     consolidados.sort(key=lambda r: (-r[11], -r[12], _norm(r[2]), r[4], r[5]))
     fotos_por_id = {}
     for i, reg in enumerate(consolidados, start=1):
@@ -214,8 +220,8 @@ def consolidar(brutos: list, fotos: dict, raio: float = RAIO_DEDUP_M) -> tuple[l
     return consolidados, fotos_por_id
 
 
-def exportar(data_dir: Path = DATA_DIR, sqlite: bool = False) -> dict:
-    consolidados, fotos_por_id = consolidar(carregar_registros_brutos(data_dir, sqlite), carregar_fotos_reais(data_dir), raio_do_config())
+def exportar(data_dir: Path = DATA_DIR, sqlite: bool = False, escopo: str = "grande_sp", censo: bool = False) -> dict:
+    consolidados, fotos_por_id = consolidar(carregar_registros_brutos(data_dir, sqlite), carregar_fotos_reais(data_dir), raio_do_config(), CAIXAS[escopo], censo)
     payload = json.dumps(consolidados, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
     (data_dir / "lugares_front.json").write_bytes(payload)
     with open(data_dir / "lugares_front.json.gz", "wb") as bruto, gzip.GzipFile(fileobj=bruto, mode="wb", compresslevel=9, mtime=0) as gz:   # mtime=0: mesmo conteúdo, mesmo arquivo
@@ -223,7 +229,7 @@ def exportar(data_dir: Path = DATA_DIR, sqlite: bool = False) -> dict:
     (data_dir / "front_fotos.json").write_text(json.dumps(fotos_por_id, ensure_ascii=False, separators=(",", ":"), sort_keys=True), encoding="utf-8")
     manifest = {"versao": hashlib.sha256(payload).hexdigest()[:12], "total": len(consolidados), "bares": sum(1 for r in consolidados if r[1] == 1),
                 "restaurantes": sum(1 for r in consolidados if r[1] == 0), "com_foto_real": len(fotos_por_id), "bytes_json": len(payload),
-                "bytes_gz": (data_dir / "lugares_front.json.gz").stat().st_size,
+                "escopo": escopo, "com_censo_2022": sum(1 for r in consolidados if len(r) > 13), "bytes_gz": (data_dir / "lugares_front.json.gz").stat().st_size,
                 "colunas": ["id", "tipo_bar", "nome", "categoria|slug_foto", "lat", "lng", "endereco", "bairro", "horario", "telefone", "site", "tem_foto_real", "score_qualidade"]}
     (data_dir / "front_manifest.json").write_text(json.dumps(manifest, indent=2, ensure_ascii=False), encoding="utf-8")
     return manifest
@@ -231,8 +237,11 @@ def exportar(data_dir: Path = DATA_DIR, sqlite: bool = False) -> dict:
 
 def main() -> None:
     ap = argparse.ArgumentParser()
+    ap.add_argument("--escopo", choices=sorted(CAIXAS), default="grande_sp", help="área exportada (padrão: Grande São Paulo)")
+    ap.add_argument("--incluir-censo", action="store_true", help="inclui o Censo IBGE 2022 (nome real; confiança menor, score 0, marcado na posição 13)")
     ap.add_argument("--sqlite", action="store_true", help="também lê bancos *.db (lugares/places/estabelecimentos/empresas)")
-    print("Base front gerada:", exportar(sqlite=ap.parse_args().sqlite))
+    a = ap.parse_args()
+    print("Base front gerada:", exportar(sqlite=a.sqlite, escopo=a.escopo, censo=a.incluir_censo))
 
 
 if __name__ == "__main__":

@@ -22,7 +22,7 @@ jobs:
         with: { python-version: "3.12" }
       - run: pip install pyyaml
       - name: Exportar (só lê data/; não grava CNPJ nem dado pessoal)
-        run: python exportar_front.py
+        run: python exportar_front.py --escopo estado --incluir-censo
       - name: Commitar (só se o conteúdo mudou)
         run: |
           scripts/commitar_dados.sh "dados: base do front $(date -u +%F)" data/lugares_front.json data/lugares_front.json.gz data/front_manifest.json data/front_fotos.json
