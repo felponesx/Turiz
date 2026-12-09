@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-08T18:50:12+00:00",
+ "gerado_em": "2026-12-09T00:00:11+00:00",
  "global": {
   "pausado": false,
   "max_concorrencia": 1,
@@ -21,5 +21,5 @@
   "dead_letter": 0
  },
  "externos_ocupados": [],
- "ultimo_ciclo": "2026-12-08T18:50:12+00:00"
+ "ultimo_ciclo": "2026-12-09T00:00:11+00:00"
 }
