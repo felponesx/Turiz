@@ -53,11 +53,12 @@ return topbar("Como chegar")+`<div style="display:grid;gap:12px;max-width:620px"
 <p class="note">O TURIZ não desenha trajeto nem estima tempo de viagem: a rota, o trânsito e a navegação passo a passo vêm do app de mapas que você escolher. A distância é em linha reta a partir da Praça da Sé (ponto de referência); o TURIZ não usa a localização do seu aparelho.</p></div>`};"""
 
 # (rótulo, regex, substituição, nº exato esperado de ocorrências; 0 = só se existir)
-CSS_SEM_FOTO = ("<style>/* sem foto real: nas miniaturas pequenas da lista (64 px) o bloco neutro mostra só a categoria, sem a frase que seria cortada */"
-                ".m-ev-th .evtile{min-height:0;padding:4px;font-size:.74rem;line-height:1.15}.m-ev-th .evtile small{display:none}</style></head>")
+CSS_SEM_FOTO = ("/* sem foto real: nas miniaturas pequenas da lista (64 px) o bloco neutro mostra só a categoria, sem a frase que seria cortada */\n"
+                ".m-ev-th .evtile{min-height:0;padding:4px;font-size:.74rem;line-height:1.15}.m-ev-th .evtile small{display:none}\n"
+                "/* ===== EVENTOS REAIS (css) ===== */")
 
 EDICOES = [
-    ("bloco sem foto legível na miniatura da lista", r"</head>", CSS_SEM_FOTO, 1),
+    ("bloco sem foto legível na miniatura da lista", r"/\* ===== EVENTOS REAIS \(css\) ===== \*/", CSS_SEM_FOTO, 1),
     ("selo Exemplo (função)", r"\$\{exm\(\)\}", "", None),
     ("selo Exemplo nos eventos", r"\$\{e\.demo\?`[^`]*`:\"\"\}", "", None),
     ("selo Exemplo no horário", r"\+\(p\.hoursDemo\?`[^`]*`:\"\"\)", "", 1),
