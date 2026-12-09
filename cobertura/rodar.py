@@ -2,6 +2,8 @@
 import os
 from datetime import datetime, timezone
 
+from app import escala
+
 from . import analise, execucao, geo
 from .categorias import config
 
@@ -37,6 +39,11 @@ def rodar(rep=None, dados=DADOS, agora=None):
     resumo["descobertas"] = {"total": len(desc), "novas": sum(1 for x in desc if x["status"] == "novo"), "possiveis_duplicados": sum(1 for x in desc if x["status"] == "possivel_duplicado")}
     resumo["buscas"] = {"total": len(hist["buscas"]), "falhas": sum(1 for b in hist["buscas"] if b.get("status") == "falhou")}
     resumo["erros_de_registro"] = len(erros)
+    prog = execucao.progresso_escala(escala.carregar(), len(lugares), resumo.get("lugares_confiaveis"))
+    if prog:
+        resumo["escala"] = prog
+        resumo["limites"] = resumo["limites"] + ["A meta de escala conta só lugares reais do cadastro (OpenStreetMap, Receita, Google, sites); ela não é completada com registro estimado. "
+                                                 "Se as fontes abertas não chegarem lá, o número fica como está e a lacuna aparece em `escala.faltam_para_minima`."]
     bairros = [{"id": d["codigo"], "name": d["nome"], "normalized_name": d["nome_norm"], "district": d["nome"], "zone": d["zona"], "subprefecture": geo.nome_bonito(d["subprefeitura"]) if d.get("subprefeitura") else None,
                 "city": "São Paulo", "state": "SP", "area_km2": d.get("area_km2"), "neighborhood": None, "neighborhood_status": "unknown", "geometry": d["poligonos"], "source": "GeoSampa/Prefeitura de São Paulo",
                 "source_updated_at": g["baixado_em"]} for d in g["distritos"]]

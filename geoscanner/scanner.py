@@ -7,6 +7,9 @@ import time
 from collections import defaultdict
 from datetime import datetime, timedelta, timezone
 
+from math import ceil
+
+from app import escala
 from app.sources import osm
 from cobertura import execucao, geo
 from cobertura.categorias import categorias_do_lugar
@@ -26,6 +29,35 @@ def consulta(bbox, filtros, timeout=120) -> str:
 def bbox_distrito(d, folga=0.0005):
     x0, y0, x1, y1 = d["bbox"]
     return (y0 - folga, x0 - folga, y1 + folga, x1 + folga)       # sul, oeste, norte, leste
+
+
+FATOR_BLOCO = 4      # bloco = 4 x passo (0,025° -> 0,1° ≈ 11 km): distrito pequeno continua numa consulta só; não multiplica as buscas no Overpass
+
+
+def blocos(bbox, passo):
+    """Divide o bbox (sul, oeste, norte, leste) em blocos de no máximo `FATOR_BLOCO * passo` graus, para o Overpass não estourar o tempo em
+    distritos grandes. Sem `passo` (cobertura_config.yml sem o bloco `escala`), ou com o bbox que já cabe num bloco: o próprio bbox."""
+    s, w, n, e = bbox
+    lado = (passo or 0) * FATOR_BLOCO
+    if not lado or (n - s <= lado and e - w <= lado):
+        return [bbox]
+    nl, nc = ceil(round((n - s) / lado, 9)), ceil(round((e - w) / lado, 9))
+    dl, dc = (n - s) / nl, (e - w) / nc
+    return [(s + i * dl, w + j * dc, s + (i + 1) * dl, w + (j + 1) * dc) for i in range(nl) for j in range(nc)]
+
+
+def consultar_blocos(post, bbox, filtros, passo, pausa_s=0, dormir=time.sleep):
+    """Roda `consulta` em cada bloco e junta os elementos sem repetir (um elemento que cruza dois blocos aparece nos dois)."""
+    vistos, out = set(), []
+    for i, b in enumerate(blocos(bbox, passo)):
+        if i:
+            dormir(pausa_s)
+        for el in post(consulta(b, filtros)).get("elements", []):
+            chave = (el.get("type"), el.get("id"))
+            if chave not in vistos:
+                vistos.add(chave)
+                out.append(el)
+    return {"elements": out}
 
 
 def indice_lugares(lugares):
@@ -144,6 +176,7 @@ def executar(dados, cfg, post, agora=None, max_tarefas=None, distrito=None, cate
     gs = cfg["geo_scanner"]
     _DEFS.clear(); _DEFS.update(cfg["categorias"])
     filtros = gs["filtros"]
+    passo = escala.interpretar(cfg).passo_grid_graus          # None se cobertura_config.yml não tem o bloco `escala`
     if distrito and not ID_DISTRITO.match(distrito):
         raise ValueError("distrito inválido")
     if categoria and (not ID_CATEGORIA.match(categoria) or categoria not in filtros):
@@ -185,7 +218,7 @@ def executar(dados, cfg, post, agora=None, max_tarefas=None, distrito=None, cate
         termo = " | ".join(filtros[cat])
         busca = {"neighborhood_id": d["codigo"], "category": cat, "scanner": "geo", "source": "osm_overpass", "search_started_at": ini.isoformat(timespec="seconds")}
         try:
-            resp = post(consulta(bbox_distrito(d), filtros[cat]))
+            resp = consultar_blocos(post, bbox_distrito(d), filtros[cat], passo, gs["pausa_s"], dormir)
             cont, achados = processar_resposta(resp.get("elements", []), d, cat, existentes, celulas, rede, ini.isoformat(timespec="seconds"), termo)
             fim = ini + timedelta(seconds=max(0, relogio() - inicio))
             execucao.registrar_busca(hist, **busca, search_completed_at=fim.isoformat(timespec="seconds"), results_found=cont["encontrados"], new_places=cont["novos"], duplicates=cont["duplicados"] + cont["existentes"],

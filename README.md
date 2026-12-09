@@ -104,7 +104,7 @@ Só avaliações **do próprio TURIZ**, enviadas pelo backend do app depois de u
 `GOOGLE_PLACES_API_KEY`, `EVENTBRITE_TOKEN`, `TICKETMASTER_API_KEY`, `INSTAGRAM_TOKEN`, `INSTAGRAM_USER_ID` em Settings → Secrets → Actions. Sem eles, a fonte correspondente é simplesmente ignorada.
 
 ## Bot da Receita (amplia a base de bares e restaurantes)
-`python coletar_receita.py [--arquivos 0,1,...,9]` lê os **dados abertos oficiais da Receita Federal** (CNPJ) e as coordenadas do **IBGE (CNEFE 2022)** e gera `data/lugares_receita.json.gz`: bares, restaurantes e lanchonetes (CNAE 5611-2/01 a 05) **ativos em São Paulo, com nome fantasia**. A coordenada vem do CNEFE por CEP + número (`extra.coordenada_aproximada` = `true` quando só há o centro do CEP). Workflow: `receita.yml` (todo dia 20 e manual).
+`python coletar_receita.py [--arquivos 0,1,...,9]` lê os **dados abertos oficiais da Receita Federal** (CNPJ) e as coordenadas do **IBGE (CNEFE 2022)** e gera `data/lugares_receita.json.gz`: bares, restaurantes e lanchonetes (CNAE 5611-2/01 a 05) **ativos em São Paulo, com nome fantasia**. A coordenada vem do CNEFE por CEP + número (`extra.coordenada_aproximada` = `true` quando só há o centro do CEP). Workflow: `receita.yml` (dias 20 a 27, em lotes, e manual). Municípios, CNAEs e tamanho do lote vêm do `cobertura_config.yml` (veja *Escala* abaixo).
 
 **Privacidade (regra do projeto): o CNPJ de ninguém é gravado, exibido ou devolvido pela API.**
 - O número do CNPJ existe só na memória, durante a ligação entre os arquivos da Receita, e é descartado. Os registros de saída nem têm esse campo.
@@ -116,6 +116,26 @@ Só avaliações **do próprio TURIZ**, enviadas pelo backend do app depois de u
 Limites: "ativo na Receita" não garante que o lugar esteja aberto (pode ser só escritório ou cozinha de delivery) e a coordenada aproximada pode errar algumas centenas de metros. Lugares que já existem no OSM são tratados em `mesclar_com_osm`.
 
 `python sondar_receita.py` (workflow *Sondagem Receita e IBGE*) mostra o formato dos arquivos sem imprimir nenhum dado real.
+
+## Escala (Grande São Paulo, meta de 80.000 a 150.000 estabelecimentos)
+Tudo é configurado no `cobertura_config.yml` (lido por `app/escala.py`, que valida e para com a mensagem do campo errado; sem os blocos, o sistema se comporta como antes):
+
+| Bloco | O que controla | Quem lê |
+|---|---|---|
+| `escala.meta_minima` / `meta_alvo` | metas (80.000 / 150.000) e o progresso em `coverage_summary.json` → `escala` | `cobertura/rodar.py` |
+| `escala.passo_grid_graus` (0,025°) | tamanho do quadrante do OSM (~2,7 km); distritos do Geo Scanner maiores que 4× o passo são divididos | `app/sources/grade.py`, `coletar.py`, `geoscanner/scanner.py` |
+| `escala.raio_dedup_metros` (35) | raio em que "mesmo nome no mesmo ponto" confirma duplicado (60 m se o bloco faltar). Raio menor = mais pares "possível duplicado" para revisão; nada é apagado | `revisao/dedup.py` (Deduplicador e Geo Scanner) |
+| `municipios_ibge` (12) | municípios: código do IBGE validado (dígito verificador) e nome; o código da Receita é achado pelo nome | `coletar_receita.py`, OSM em grade |
+| `cnaes_alvo` (13) | CNAEs aceitos da Receita; os que não são restaurante/bar puro passam pelo filtro de nome e viram categoria pelo `categorias` | `app/sources/receita.py` |
+| `lotes.receita_por_execucao` (20.000) | candidatos por execução; o cursor `data/receita_cursor.json` (só mês, arquivos lidos e contagens) guarda onde parou | `coletar_receita.py` |
+| `lotes.enderecos_por_execucao` (25.000) | teto de lugares por execução do bot de endereços | `coletar_enderecos.py` |
+| `lotes.concorrencia_http` (6) | downloads em paralelo da Receita (Estabelecimentos no máximo 2, pelo disco do runner) | `coletar_receita.py` |
+
+- **OSM em grade**: `python coletar.py osm [--osm-max-celulas N] [--osm-max-minutos 70]`. Os limites dos municípios são descobertos uma vez no Overpass (`IBGE:GEOCODIGO`, com o nome como reserva) e guardados em `data/geo/municipios_osm.json`; o cursor `data/osm_grade.json` guarda a próxima posição e os quadrantes pendentes (os que falharam ou ficaram sem tempo são os primeiros da execução seguinte). `python -m app.sources.grade` imprime a consulta de descoberta para conferir no overpass-turbo. Cron extra: terça a sábado só OSM.
+- **Receita em lotes**: o ciclo do mês só fecha quando os 10 arquivos foram lidos; só então registros que a Receita deixou de mostrar saem da base. `--reiniciar` recomeça; `--lote 0` volta ao "tudo de uma vez".
+- **Endereços**: a Nominatim permite **1 consulta por segundo no total**, então não há paralelismo ali. Em 150 min cabem ~8.100 lugares; em 330 min (máximo, `max_minutos` no *dispatch*), ~18.000. O teto de 25.000 é um limite, não uma garantia por execução; o restante continua nas execuções seguintes.
+
+**Limites que não dependem de código**: a meta *não* é preenchida com registro estimado. O último levantamento real da capital deu ~24.700 candidatos na Receita e ~19.200 registros depois das regras de privacidade (sem MEI, sem empresário individual, com nome fantasia). Chegar a 80.000 depende de os 12 municípios entregarem o suficiente depois dessas regras; o progresso real aparece em `escala` no resumo da cobertura. Tamanho: `data/lugares.json` tem ~550 B por lugar (13 MB com 24 mil); a 80.000 serão ~44 MB e a 150.000 ~82 MB, perto do limite de 100 MB por arquivo do GitHub, e um pacote estático que embuta tudo precisa de formato compacto/dividido.
 
 ## Segurança
 Auditoria completa, correções e status: [docs/seguranca/RELATORIO.md](docs/seguranca/RELATORIO.md). Política de reporte: [SECURITY.md](SECURITY.md).

@@ -1,7 +1,8 @@
 name: Bot da Receita (CNPJ + IBGE)
 on:
   schedule:
-    - cron: "0 3 20 * *"   # todo dia 20, 03:00 UTC (a Receita publica a base do mês em torno do dia 10-15)
+    - cron: "0 3 20-27 * *"   # dias 20 a 27, 03:00 UTC (a Receita publica a base do mês em torno do dia 10-15). Cada execução faz um lote
+                              # (lotes.receita_por_execucao) e continua de onde a anterior parou; com o ciclo do mês completo, não faz nada
   workflow_dispatch:
     inputs:
       arquivos:
@@ -10,6 +11,12 @@ on:
       gravar_dados:
         description: "Gravar data/lugares_receita.json.gz? (false = só o resumo, para testes)"
         default: "true"
+      lote:
+        description: "Candidatos por execução (vazio = lotes.receita_por_execucao do cobertura_config.yml; 0 = tudo de uma vez, como antes)"
+        default: ""
+      reiniciar:
+        description: "Recomeçar o ciclo do mês, ignorando data/receita_cursor.json? (true/false)"
+        default: "false"
 permissions:
   contents: write
 concurrency:
@@ -28,10 +35,18 @@ jobs:
         with: { python-version: "3.12" }
       - run: pip install -r requirements.txt
       - name: Coletar (o CNPJ nunca é gravado; os logs só mostram contagens)
-        run: python coletar_receita.py --arquivos "${{ inputs.arquivos || '0,1,2,3,4,5,6,7,8,9' }}"
+        env:                                   # entradas por variável de ambiente (nunca coladas no script): sem injeção de comando
+          ARQUIVOS: ${{ inputs.arquivos }}
+          LOTE: ${{ inputs.lote }}
+          REINICIAR: ${{ inputs.reiniciar }}
+        run: |
+          args=(--arquivos "${ARQUIVOS:-0,1,2,3,4,5,6,7,8,9}")
+          if [ -n "${LOTE:-}" ]; then args+=(--lote "$LOTE"); fi
+          if [ "${REINICIAR:-false}" = "true" ]; then args+=(--reiniciar); fi
+          python coletar_receita.py "${args[@]}"
       - name: Commitar dados
         if: always()
         run: |
-          arquivos="data/receita_resumo.md"
+          arquivos="data/receita_resumo.md data/receita_cursor.json"   # o cursor (sem nenhum dado de empresa) é o que faz a próxima execução continuar
           if [ "${{ inputs.gravar_dados || 'true' }}" = "true" ]; then arquivos="$arquivos data/lugares_receita.json.gz"; fi
           scripts/commitar_dados.sh "dados: receita+ibge $(date -u +%F)" $arquivos

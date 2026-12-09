@@ -18,9 +18,9 @@
    "fonte": "OpenStreetMap",
    "grupo": "Lugares",
    "icone": "pin",
-   "descricao": "Varre São Paulo em regiões e capta restaurantes, lanchonetes, cafés e bares com nome, endereço, telefone, site e horário.",
+   "descricao": "Varre os municípios da Grande São Paulo em quadrantes (em lotes que continuam de onde pararam) e capta restaurantes, lanchonetes, cafés e bares com nome, endereço, telefone, site e horário.",
    "workflow": "coleta.yml",
-   "agenda": "segunda 03:00 (Brasília)",
+   "agenda": "segunda 03:00 e terça a sábado 01:00 (Brasília)",
    "requer": [],
    "saidas": [
     "data/lugares.json"
@@ -32,9 +32,9 @@
    "fonte": "Receita + IBGE (dados abertos)",
    "grupo": "Lugares",
    "icone": "building",
-   "descricao": "Amplia a base com bares e restaurantes ativos em São Paulo (sem CNPJ, sem MEI) e coordenadas do IBGE.",
+   "descricao": "Amplia a base com bares e restaurantes ativos nos municípios da Grande São Paulo (sem CNPJ, sem MEI) e coordenadas do IBGE, em lotes por execução.",
    "workflow": "receita.yml",
-   "agenda": "dia 20 de cada mês",
+   "agenda": "dias 20 a 27 de cada mês",
    "requer": [],
    "saidas": [
     "data/lugares_receita.json.gz"
@@ -81,7 +81,7 @@
    "fonte": "Nominatim (OpenStreetMap)",
    "grupo": "Enriquecimento",
    "icone": "map",
-   "descricao": "Completa bairro, CEP e rua pelas coordenadas. Nunca inventa número de casa.",
+   "descricao": "Completa bairro, CEP e rua pelas coordenadas, no ritmo de 1 consulta por segundo (regra da Nominatim). Nunca inventa número de casa.",
    "workflow": "enderecos.yml",
    "agenda": "depois da coleta semanal",
    "requer": [],

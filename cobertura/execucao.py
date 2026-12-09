@@ -77,6 +77,21 @@ def comparar(historico):
             "pioraram": sorted([m for m in mud if m["delta_cobertura"] < 0], key=lambda m: m["delta_cobertura"])[:10], "novos_lugares": sum(m["delta_lugares"] for m in mud)}
 
 
+def progresso_escala(e, total, publicaveis=None):
+    """Progresso até a meta de escala (`escala.meta_minima`/`meta_alvo` do cobertura_config.yml). None se a meta não está configurada.
+    Conta só lugares REAIS do cadastro: a meta não é preenchida com registro inventado, estimado ou sem fonte; se não for atingida, o número fica como está."""
+    if not e.configurada or not e.meta_minima:
+        return None
+    pct = lambda m: round(100 * total / m, 1) if m else None
+    out = {"meta_minima": e.meta_minima, "meta_alvo": e.meta_alvo, "lugares_total": total, "percentual_da_minima": pct(e.meta_minima),
+           "percentual_do_alvo": pct(e.meta_alvo), "faltam_para_minima": max(0, e.meta_minima - total), "faltam_para_alvo": max(0, (e.meta_alvo or 0) - total),
+           "atingiu_minima": total >= e.meta_minima, "atingiu_alvo": bool(e.meta_alvo) and total >= e.meta_alvo,
+           "municipios_configurados": len(e.municipios), "cnaes_configurados": len(e.cnaes)}
+    if publicaveis is not None:
+        out["lugares_publicaveis"] = publicaveis
+    return out
+
+
 def resumo(res, geo_dados, cfg, terr, rev, lugares, agora):
     dn = {d["codigo"]: d for d in geo_dados["distritos"]}
     ms = res["metricas"]

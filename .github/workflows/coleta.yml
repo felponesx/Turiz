@@ -2,6 +2,7 @@ name: Coleta agendada
 on:
   schedule:
     - cron: "0 6 * * 1"   # segundas, 06:00 UTC
+    - cron: "0 4 * * 2-6" # terça a sábado, 04:00 UTC: só o OSM em grade (escala), que continua de onde a execução anterior parou
   workflow_dispatch:
     inputs:
       encadear:
@@ -35,12 +36,12 @@ jobs:
           GOOGLE_PLACES_API_KEY: ${{ secrets.GOOGLE_PLACES_API_KEY }}
           EVENTBRITE_TOKEN: ${{ secrets.EVENTBRITE_TOKEN }}
           TICKETMASTER_API_KEY: ${{ secrets.TICKETMASTER_API_KEY }}
-        run: python coletar.py ${{ inputs.fontes || 'osm sites ticketmaster' }}
+        run: python coletar.py ${{ inputs.fontes || (github.event.schedule == '0 4 * * 2-6' && 'osm' || 'osm sites ticketmaster') }}
       - name: Commitar dados
         run: |
           scripts/commitar_dados.sh "dados: coleta $(date -u +%F)" data/
       - name: Disparar o próximo bot da cadeia (enderecos)
-        if: always() && !cancelled() && inputs.encadear != 'false'
+        if: always() && !cancelled() && inputs.encadear != 'false' && github.event.schedule != '0 4 * * 2-6'   # a coleta extra do OSM não dispara a cadeia toda
         env:
           GH_TOKEN: ${{ github.token }}
         run: gh workflow run enderecos.yml --ref main || echo "não consegui disparar o próximo bot"

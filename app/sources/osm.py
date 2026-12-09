@@ -19,10 +19,14 @@ TAGS_EXTRA = ("contact:instagram", "contact:facebook", "contact:whatsapp", "deli
               "description:pt", "website:menu", "menu:url", "opening_hours:kitchen", "happy_hours", "capacity", "start_date")
 
 
-def query(bbox, amenities):
+AREA_SP = 'area["name"="São Paulo"]["boundary"="administrative"]["admin_level"="8"]->.sp;'
+
+
+def query(bbox, amenities, area=None):
+    """`area`: trecho que define o conjunto `.sp` (veja app/sources/grade.py: área dos municípios da configuração). Padrão: só a capital."""
     s, w, n, e = bbox
     return f"""[out:json][timeout:180];
-area["name"="São Paulo"]["boundary"="administrative"]["admin_level"="8"]->.sp;
+{area or AREA_SP}
 nwr["amenity"~"^({'|'.join(amenities)})$"](area.sp)({s},{w},{n},{e});
 out center tags;"""
 
@@ -55,18 +59,24 @@ def normalizar(el: dict) -> dict | None:
     }
 
 
-def coletar(amenities=("restaurant", "fast_food", "cafe", "bar", "pub", "nightclub"), linhas=4, colunas=4, post=None, progresso=None, falhas=None):
+def coletar(amenities=("restaurant", "fast_food", "cafe", "bar", "pub", "nightclub"), linhas=4, colunas=4, post=None, progresso=None, falhas=None,
+            celulas=None, area=None, concluidas=None, max_segundos=None, relogio=time.monotonic):
     """Retorna lista de lugares normalizados (sem duplicados). `progresso(feitos, total, atual, itens, **contagem)` é opcional.
     Uma região sem resposta do Overpass NÃO derruba a coleta: ela é tentada de novo no fim e, se continuar falhando,
-    o número da região vai para a lista `falhas` (se fornecida) e o resto é devolvido."""
+    o número da região vai para a lista `falhas` (se fornecida) e o resto é devolvido.
+    `celulas`: quadrantes (s, w, n, e) a varrer (padrão: a grade antiga `linhas` x `colunas` sobre São Paulo); `area`: veja `query`.
+    `concluidas` (lista, opcional) recebe o número (1, 2, ...) de cada quadrante que respondeu. `max_segundos`: não começa quadrante novo
+    depois desse tempo (os que ficaram sem tentar não entram em `falhas` nem em `concluidas`: quem chamou sabe que ficaram pendentes)."""
     post = post or _post
     vistos = {}
-    celulas = list(grade(linhas=linhas, colunas=colunas))
+    celulas = list(celulas) if celulas is not None else list(grade(linhas=linhas, colunas=colunas))
     pendentes = list(enumerate(celulas, 1))
+    inicio = relogio()
+    sem_tempo = lambda: bool(max_segundos) and relogio() - inicio > max_segundos
 
     def uma(i, cel):
         novos = []
-        for el in post(query(cel, amenities)).get("elements", []):
+        for el in post(query(cel, amenities, area)).get("elements", []):
             r = normalizar(el)
             if r:
                 if r["fonte_id"] not in vistos:
@@ -76,6 +86,10 @@ def coletar(amenities=("restaurant", "fast_food", "cafe", "bar", "pub", "nightcl
 
     ruins = []
     for i, cel in pendentes:
+        if sem_tempo():
+            if progresso:
+                progresso(i - 1, len(celulas), f"Tempo esgotado: região {i} em diante fica para a próxima execução")
+            break
         if progresso:
             progresso(i - 1, len(celulas), f"Região {i} de {len(celulas)}")
         try:
@@ -84,14 +98,20 @@ def coletar(amenities=("restaurant", "fast_food", "cafe", "bar", "pub", "nightcl
             ruins.append((i, cel))
             time.sleep(2)
             continue
+        if concluidas is not None:
+            concluidas.append(i)
         if progresso:
             progresso(i, len(celulas), f"Região {i} de {len(celulas)}", itens=novos[:4], captados=len(novos))
         time.sleep(2)
     for i, cel in ruins:                       # segunda chance, com o servidor já "descansado"
+        if sem_tempo():                        # sem tempo: fica pendente (não conta como falha definitiva)
+            continue
         if progresso:
             progresso(len(celulas) - len(ruins), len(celulas), f"Região {i} de {len(celulas)} (nova tentativa)")
         try:
             novos = uma(i, cel)
+            if concluidas is not None:
+                concluidas.append(i)
             if progresso:
                 progresso(len(celulas) - len(ruins) + 1, len(celulas), f"Região {i} de {len(celulas)}", itens=novos[:4], captados=len(novos))
         except RuntimeError:

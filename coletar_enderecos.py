@@ -5,6 +5,7 @@ import argparse
 import time
 import httpx
 from sqlalchemy import select
+from app import escala
 from app.db import Base, SessionLocal, engine
 from app.models import Lugar
 from app.restaurar import restaurar
@@ -13,11 +14,28 @@ from coletar import exportar
 from bots.status import bot
 
 
+MAX_MINUTOS = 330   # o workflow dá 350 min ao job (limite do GitHub: 360)
+
+
+def planejar_lote(pendentes, limite, max_minutos, pausa=enderecos.PAUSA):
+    """(alvo, nota). `limite`: teto de lugares por execução (--limite ou `lotes.enderecos_por_execucao` do cobertura_config.yml; None = sem teto).
+    A Nominatim aceita no máximo 1 consulta por segundo no total (política de uso): não há paralelismo aqui, então o que cabe numa execução
+    é `max_minutos * 60 / pausa`. Se o teto configurado passa disso, o tempo manda, e o resto fica para as próximas execuções (retomável)."""
+    alvo = pendentes[:limite] if limite else list(pendentes)
+    cabem = int(max_minutos * 60 / pausa)
+    nota = None
+    if len(alvo) > cabem:
+        nota = (f"{len(alvo)} lugares no lote, mas em {max_minutos:g} min cabem ~{cabem} consultas (1 por {pausa:g} s, limite da Nominatim); "
+                f"o restante continua nas próximas execuções")
+    return alvo, nota
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--max-minutos", type=float, default=150)
-    ap.add_argument("--limite", type=int, default=None, help="máximo de lugares (teste)")
+    ap.add_argument("--limite", type=int, default=None, help="máximo de lugares nesta execução (padrão: lotes.enderecos_por_execucao do cobertura_config.yml)")
     a = ap.parse_args()
+    a.max_minutos = min(a.max_minutos, MAX_MINUTOS)          # acima disso o job do GitHub (6 h) cortaria antes de gravar os dados
     with bot("enderecos") as rep:
         _executar(a, rep)
 
@@ -32,9 +50,12 @@ def _executar(a, rep):
     with SessionLocal() as db:
         pendentes = [l for l in db.scalars(select(Lugar).order_by(Lugar.id))
                      if not (l.extra or {}).get("nominatim") and l.lat is not None and (not l.bairro or not l.cep or not l.endereco)]
-        alvo = pendentes[:a.limite]
-        print(f"pendentes: {len(pendentes)}")
+        alvo, nota = planejar_lote(pendentes, a.limite or escala.carregar().enderecos_por_execucao, a.max_minutos)
+        print(f"pendentes: {len(pendentes)} | lote desta execução: {len(alvo)}")
         rep.definir(pendentes=len(pendentes))
+        if nota:
+            print(f"::notice::{nota}")
+            rep.log(nota)
         for l in alvo:
             if time.time() > fim:
                 print("tempo máximo atingido; o restante fica para a próxima execução")

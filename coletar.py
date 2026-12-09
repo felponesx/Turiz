@@ -8,10 +8,11 @@ import os
 from datetime import datetime
 import httpx
 from sqlalchemy import select
+from app import escala
 from app.db import Base, SessionLocal, engine
 from app.ingest import upsert
 from app.models import Evento, Lugar
-from app.sources import eventbrite, google_places, osm, sites, ticketmaster, vincular
+from app.sources import eventbrite, google_places, grade, osm, sites, ticketmaster, vincular
 from bots.status import Pular, aguardar_credencial, bot, pausado, registrar_pausa
 
 # Centros aproximados para varrer SP no Google (raio de 1,5 km cada ~ grade de 3 km).
@@ -41,6 +42,9 @@ def main():
     ap.add_argument("fontes", nargs="+", choices=["osm", "google", "eventbrite", "sites", "ticketmaster"])
     ap.add_argument("--centros", help="lat,lon;lat,lon (Google). Padrão: grade de SP")
     ap.add_argument("--orgs", nargs="*", default=[], help="IDs de organização Eventbrite")
+    ap.add_argument("--osm-max-celulas", type=int, default=None, help="OSM em grade (cobertura_config.yml > escala): máximo de quadrantes por execução")
+    ap.add_argument("--osm-max-minutos", type=float, default=float(os.getenv("OSM_MAX_MINUTOS", "70")),
+                    help="OSM em grade: não começa quadrante novo depois desse tempo (o resto fica para a próxima execução)")
     a = ap.parse_args()
     __import__("app.migrar", fromlist=["x"]).upgrade_head()
     with SessionLocal() as db:
@@ -64,11 +68,39 @@ def main():
         print("falhas:", falhas or "nenhuma")
 
 
+def coletar_osm(cb, max_celulas=None, max_minutos=70.0, cfg=None, post=None, cache=grade.CACHE_MUNICIPIOS, cursor_arq=grade.CURSOR):
+    """Retorna (registros, regioes_ruins, resumo). Sem os blocos de escala em cobertura_config.yml: a coleta antiga (grade 4x4 sobre São Paulo).
+    Com eles: quadrantes de `passo_grid_graus` sobre os municípios da configuração, retomáveis (cursor em data/osm_grade.json):
+    os que falharam ou ficaram sem tempo são os primeiros da execução seguinte; ao varrer todos, o ciclo recomeça (e atualiza os lugares)."""
+    cfg = cfg or escala.carregar()
+    post = post or osm._post
+    if not (cfg.configurada and cfg.passo_grid_graus and cfg.municipios):
+        ruins = []
+        return osm.coletar(progresso=cb, falhas=ruins, post=post), ruins, None
+    achados = grade.municipios_osm(post, cfg.municipios, cache=cache)
+    cel = grade.quadrantes([v["bbox"] for v in achados.values()], cfg.passo_grid_graus)
+    plano = grade.id_plano(cfg.passo_grid_graus, achados)
+    cursor = grade.ler_cursor(cursor_arq)
+    idx = grade.planejar(cursor, plano, len(cel), max_celulas)
+    feitas, ruins = [], []
+    regs = osm.coletar(celulas=[cel[i] for i in idx], area=grade.area_ql(achados), post=post, progresso=cb, falhas=ruins, concluidas=feitas,
+                       max_segundos=(max_minutos * 60) if max_minutos else None)
+    ok = [idx[n - 1] for n in feitas]
+    novo = grade.registrar(cursor, plano, len(cel), idx, ok)
+    grade.gravar_cursor(novo, cursor_arq)
+    resumo = {"quadrantes_total": len(cel), "quadrantes_feitos": len(ok), "pendentes": len(novo["pendentes"]), "proximo": novo["proxima"], "ciclos": novo["ciclos"]}
+    return regs, [idx[n - 1] + 1 for n in ruins], resumo
+
+
 def _fonte(f, a, db, rep, cb):
     if f == "osm":
-        regioes_ruins = []
-        r = upsert(db, Lugar, osm.coletar(progresso=cb, falhas=regioes_ruins))
-        print("osm", r)
+        regs, regioes_ruins, resumo = coletar_osm(cb, a.osm_max_celulas, a.osm_max_minutos)
+        r = upsert(db, Lugar, regs)
+        print("osm", r, resumo or "")
+        if resumo:
+            rep.log(f"grade OSM: {resumo['quadrantes_feitos']} de {resumo['quadrantes_total']} quadrantes nesta execução; "
+                    f"{resumo['pendentes']} pendente(s); próximo = quadrante {resumo['proximo'] + 1}; ciclos completos = {resumo['ciclos']}")
+            rep.definir(quadrantes_total=resumo["quadrantes_total"], quadrantes_pendentes=resumo["pendentes"], ciclos_grade=resumo["ciclos"])
         if regioes_ruins:
             rep.aviso(f"{len(regioes_ruins)} região(ões) sem resposta do Overpass ({', '.join(map(str, regioes_ruins))}); entram na próxima coleta")
         rep.contar(novos=r["novos"], atualizados=r["atualizados"])

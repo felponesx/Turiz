@@ -3,11 +3,13 @@ só relaciona o duplicado ao registro canônico (IDs, histórico e origem preser
 from collections import defaultdict
 from difflib import SequenceMatcher
 
+from app import escala
+
 from .texto import distancia_m, nome_chave, numero_do_endereco, rua_do_endereco, so_digitos, dominio
 
 CELULA = 0.001           # ~110 m
-RAIO_MAX_M = 150
-RAIO_CONFIRMADO_M = 60
+RAIO_MAX_M = 150         # acima disso o par nem é comparado (a vizinhança de células é de ~110 m)
+RAIO_CONFIRMADO_M = 60   # valor antigo: vale quando cobertura_config.yml não tem o bloco `escala`
 SIM_CONFIRMADO = 0.97
 SIM_POSSIVEL = 0.86
 MIN_UNIDADES_FRANQUIA = 4  # mesmo nome em ≥4 pontos diferentes = rede/franquia
@@ -32,14 +34,23 @@ def franquias(lugares):
     return {k for k, v in c.items() if v >= MIN_UNIDADES_FRANQUIA and k}
 
 
-def comparar(a, b, rede):
-    """Classifica um par de lugares próximos. Retorna (tipo, motivo, distância, similaridade) ou None."""
+def raio_confirmado():
+    """Raio (m) em que "mesmo nome no mesmo ponto" já basta para confirmar duplicado: `escala.raio_dedup_metros` do cobertura_config.yml
+    (35 m na configuração atual; 60 m, o valor antigo, se o bloco `escala` não existir). Raio menor = menos fusões automáticas e
+    mais pares "possível duplicado" para revisão; nunca apaga nada."""
+    return escala.carregar().raio_dedup_metros
+
+
+def comparar(a, b, rede, raio=None):
+    """Classifica um par de lugares próximos. Retorna (tipo, motivo, distância, similaridade) ou None.
+    `raio`: sobrescreve o raio de confirmação (padrão: o da configuração, veja `raio_confirmado`)."""
     na, nb = nome_chave(a["nome"]), nome_chave(b["nome"])
     if not na or not nb:
         return None
+    raio = raio_confirmado() if raio is None else raio
     d = distancia_m(a["lat"], a["lon"], b["lat"], b["lon"])
     sim = _sim(na, nb)
-    if sim < SIM_POSSIVEL and not (na in nb or nb in na) or d > RAIO_MAX_M:
+    if sim < SIM_POSSIVEL and not (na in nb or nb in na) or d > max(RAIO_MAX_M, raio):
         return None
     tel_a, tel_b = so_digitos(a.get("telefone")), so_digitos(b.get("telefone"))
     mesmo_contato = (len(tel_a) >= 8 and tel_a[-8:] == tel_b[-8:]) or (dominio(a.get("site")) and dominio(a.get("site")) == dominio(b.get("site")) and na == nb and not rede)
@@ -54,7 +65,7 @@ def comparar(a, b, rede):
     if mesmo_contato and nome_igual:
         return CONFIRMADO, "mesmo nome e mesmo telefone/site", d, sim
     if nome_igual and not rede:
-        if d <= RAIO_CONFIRMADO_M and (not aproximado or mesmo_cep or rua_igual):
+        if d <= raio and (not aproximado or mesmo_cep or rua_igual):
             return CONFIRMADO, "mesmo nome no mesmo ponto", d, sim
         if num_a and num_a == num_b and rua_igual:
             return CONFIRMADO, "mesmo nome, rua e número", d, sim

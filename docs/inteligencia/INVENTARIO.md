@@ -30,7 +30,7 @@ GitHub Actions (cron / manual / dispatch)  ──►  bot (Python) ──►  SQ
 | Coleta agendada (OSM, sites, Ticketmaster) | segunda 06:00 UTC (03:00 Brasília) + manual | início da cadeia semanal |
 | Bot de endereços → imagens → redes sociais → cardápios → fotos → Google Places | disparados em sequência pelo anterior (`gh workflow run`) | `workflow_run` não serve: o GitHub corta em 3 níveis |
 | Coleta de eventos | a cada 6 h (:17) + manual | cada fonte só roda quando vence o intervalo de `fontes_eventos.yml` |
-| Bot da Receita (CNPJ + IBGE) | dia 20, 03:00 UTC + manual | |
+| Bot da Receita (CNPJ + IBGE) | dias 20 a 27, 03:00 UTC (em lotes) + manual | |
 | Fotos ilustrativas, Diagnóstico de fontes, Testar fonte, Sondagem Receita | só manual | |
 | Backup e teste de restauração | diário 03:37 UTC | |
 | Segurança (testes, Bandit, pip-audit, Gitleaks, privacidade) | diário 05:23 UTC | |
