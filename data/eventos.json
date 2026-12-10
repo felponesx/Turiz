@@ -427,9 +427,9 @@
   "local_id": 8,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-12-08T18:46:07.502687",
+  "visto_em": "2026-12-10T03:20:39.070751",
   "extra": {},
-  "atualizado_em": "2026-12-08T18:46:07.502861"
+  "atualizado_em": "2026-12-10T03:20:39.070976"
  },
  {
   "id": 13,
@@ -463,9 +463,9 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-12-08T18:46:09.694364",
+  "visto_em": "2026-12-10T03:20:41.262224",
   "extra": {},
-  "atualizado_em": "2026-12-08T18:46:09.694535"
+  "atualizado_em": "2026-12-10T03:20:41.262438"
  },
  {
   "id": 14,
@@ -535,9 +535,9 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-12-08T18:46:14.553103",
+  "visto_em": "2026-12-10T03:20:45.635306",
   "extra": {},
-  "atualizado_em": "2026-12-08T18:46:14.553280"
+  "atualizado_em": "2026-12-10T03:20:45.635545"
  },
  {
   "id": 16,
@@ -571,9 +571,9 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-12-08T18:46:52.071758",
+  "visto_em": "2026-12-10T03:21:25.684527",
   "extra": {},
-  "atualizado_em": "2026-12-08T18:46:52.071932"
+  "atualizado_em": "2026-12-10T03:21:25.684748"
  },
  {
   "id": 17,
@@ -679,9 +679,9 @@
   "local_id": 2,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-12-08T18:45:33.886689",
+  "visto_em": "2026-12-10T03:20:05.047702",
   "extra": {},
-  "atualizado_em": "2026-12-08T18:45:33.886863"
+  "atualizado_em": "2026-12-10T03:20:05.047921"
  },
  {
   "id": 20,
@@ -715,9 +715,9 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-12-08T18:45:44.883956",
+  "visto_em": "2026-12-10T03:20:14.418188",
   "extra": {},
-  "atualizado_em": "2026-12-08T18:45:44.884115"
+  "atualizado_em": "2026-12-10T03:20:14.418410"
  },
  {
   "id": 21,
@@ -751,9 +751,9 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-12-08T18:46:16.759148",
+  "visto_em": "2026-12-10T03:20:47.830806",
   "extra": {},
-  "atualizado_em": "2026-12-08T18:46:16.759312"
+  "atualizado_em": "2026-12-10T03:20:47.831019"
  },
  {
   "id": 22,
@@ -2095,11 +2095,11 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": "2026-11-19T20:46:44.783824",
-  "visto_em": "2026-12-08T18:45:53.784171",
+  "visto_em": "2026-12-10T03:20:25.660201",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-08T18:45:53.784337"
+  "atualizado_em": "2026-12-10T03:20:25.660414"
  },
  {
   "id": 58,
@@ -2361,11 +2361,11 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": "2026-11-21T07:24:09.415626",
-  "visto_em": "2026-12-08T18:45:26.511017",
+  "visto_em": "2026-12-10T03:19:58.409832",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-08T18:45:26.511186"
+  "atualizado_em": "2026-12-10T03:19:58.410063"
  },
  {
   "id": 65,
@@ -2384,7 +2384,7 @@
   "lugar_fonte_id": "",
   "categoria": "shows",
   "imagem_url": "https://images.ticket360.com.br/images.ticket360/eventos/principal/34209-20261123150313.webp",
-  "preco_min": 115.2,
+  "preco_min": 134.4,
   "gratuito": false,
   "ingresso_url": "https://www.ticket360.com.br/evento/34209/ingressos-para-festa-do-branco-com-joelma",
   "nome_norm": "festa do branco com joelma",
@@ -2399,11 +2399,11 @@
   "local_id": 6,
   "organizador_id": null,
   "coletado_em": "2026-11-21T07:24:11.651000",
-  "visto_em": "2026-12-08T18:45:28.891965",
+  "visto_em": "2026-12-10T03:20:00.671423",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-08T18:45:28.892130"
+  "atualizado_em": "2026-12-10T03:20:00.673011"
  },
  {
   "id": 66,
@@ -2437,11 +2437,11 @@
   "local_id": 7,
   "organizador_id": null,
   "coletado_em": "2026-11-21T07:24:13.833835",
-  "visto_em": "2026-12-08T18:45:38.291930",
+  "visto_em": "2026-12-10T03:22:06.860750",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-08T18:45:38.293230"
+  "atualizado_em": "2026-12-10T03:22:06.860982"
  },
  {
   "id": 67,
@@ -2475,11 +2475,11 @@
   "local_id": 5,
   "organizador_id": null,
   "coletado_em": "2026-11-21T07:24:16.016488",
-  "visto_em": "2026-12-08T18:45:40.513359",
+  "visto_em": "2026-12-10T03:20:09.537476",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-08T18:45:40.513784"
+  "atualizado_em": "2026-12-10T03:20:09.537727"
  },
  {
   "id": 68,
@@ -2665,11 +2665,11 @@
   "local_id": 7,
   "organizador_id": null,
   "coletado_em": "2026-11-22T19:50:57.230516",
-  "visto_em": "2026-12-08T18:46:23.396745",
+  "visto_em": "2026-12-10T03:20:16.599064",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-08T18:46:23.396900"
+  "atualizado_em": "2026-12-10T03:20:16.599281"
  },
  {
   "id": 73,
@@ -2688,7 +2688,7 @@
   "lugar_fonte_id": "",
   "categoria": "shows",
   "imagem_url": "https://images.ticket360.com.br/images.ticket360/eventos/principal/34544-20261126145607.webp",
-  "preco_min": 60.0,
+  "preco_min": 96.0,
   "gratuito": false,
   "ingresso_url": "https://www.ticket360.com.br/evento/34544/ingressos-para-ultima-do-ano-com-xand-aviao-e-mari-fernandez",
   "nome_norm": "ultima do ano com xand aviao e mari fernandez",
@@ -2703,11 +2703,11 @@
   "local_id": 6,
   "organizador_id": null,
   "coletado_em": "2026-11-22T19:50:59.859246",
-  "visto_em": "2026-12-08T18:46:00.698531",
+  "visto_em": "2026-12-10T03:20:32.367525",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-08T18:46:00.698709"
+  "atualizado_em": "2026-12-10T03:20:32.368064"
  },
  {
   "id": 74,
@@ -2741,11 +2741,11 @@
   "local_id": 9,
   "organizador_id": null,
   "coletado_em": "2026-11-22T19:51:03.568204",
-  "visto_em": "2026-12-08T18:46:25.602750",
+  "visto_em": "2026-12-10T03:20:56.628708",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-08T18:46:25.602916"
+  "atualizado_em": "2026-12-10T03:20:56.628923"
  },
  {
   "id": 75,
@@ -3311,11 +3311,11 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": "2026-11-25T21:50:49.237860",
-  "visto_em": "2026-12-08T18:46:27.799174",
+  "visto_em": "2026-12-10T03:21:01.034580",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-08T18:46:27.799334"
+  "atualizado_em": "2026-12-10T03:21:01.034794"
  },
  {
   "id": 90,
@@ -3691,11 +3691,11 @@
   "local_id": 37,
   "organizador_id": null,
   "coletado_em": "2026-11-28T20:19:15.743031",
-  "visto_em": "2026-12-08T18:46:29.999057",
+  "visto_em": "2026-12-10T03:21:03.630009",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-08T18:46:29.999224"
+  "atualizado_em": "2026-12-10T03:21:03.630222"
  },
  {
   "id": 100,
@@ -3729,11 +3729,11 @@
   "local_id": 5,
   "organizador_id": null,
   "coletado_em": "2026-11-28T20:19:18.130300",
-  "visto_em": "2026-12-08T18:46:32.177637",
+  "visto_em": "2026-12-10T03:21:06.055156",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-08T18:46:32.177820"
+  "atualizado_em": "2026-12-10T03:21:06.055375"
  },
  {
   "id": 101,
@@ -3767,11 +3767,11 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": "2026-11-28T20:19:20.416781",
-  "visto_em": "2026-12-08T18:46:34.363842",
+  "visto_em": "2026-12-10T03:21:08.229413",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-08T18:46:34.364279"
+  "atualizado_em": "2026-12-10T03:21:08.229661"
  },
  {
   "id": 102,
@@ -3790,7 +3790,7 @@
   "lugar_fonte_id": "5e87afae7224f74e",
   "categoria": "shows",
   "imagem_url": "https://images.ticket360.com.br/images.ticket360/eventos/principal/34572-20261125140216.webp",
-  "preco_min": 60.0,
+  "preco_min": 78.0,
   "gratuito": false,
   "ingresso_url": "https://www.ticket360.com.br/evento/34572/ingressos-para-sorriso-maroto",
   "nome_norm": "sorriso maroto",
@@ -3805,11 +3805,11 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": "2026-11-28T20:19:22.720017",
-  "visto_em": "2026-12-08T18:46:36.582726",
+  "visto_em": "2026-12-10T03:21:10.454731",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-08T18:46:36.582990"
+  "atualizado_em": "2026-12-10T03:21:10.455255"
  },
  {
   "id": 103,
@@ -3843,11 +3843,11 @@
   "local_id": 38,
   "organizador_id": null,
   "coletado_em": "2026-11-28T20:19:24.988867",
-  "visto_em": "2026-12-08T18:46:38.806232",
+  "visto_em": "2026-12-10T03:21:12.602267",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-08T18:46:38.806393"
+  "atualizado_em": "2026-12-10T03:21:12.602503"
  },
  {
   "id": 104,
@@ -3881,11 +3881,11 @@
   "local_id": 39,
   "organizador_id": null,
   "coletado_em": "2026-11-28T20:19:27.284563",
-  "visto_em": "2026-12-08T18:46:40.972037",
+  "visto_em": "2026-12-10T03:21:14.762306",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-08T18:46:40.972204"
+  "atualizado_em": "2026-12-10T03:21:14.762568"
  },
  {
   "id": 105,
@@ -3919,11 +3919,11 @@
   "local_id": 40,
   "organizador_id": null,
   "coletado_em": "2026-11-29T20:41:50.089137",
-  "visto_em": "2026-12-08T18:46:43.250760",
+  "visto_em": "2026-12-10T03:21:16.997381",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-08T18:46:43.250924"
+  "atualizado_em": "2026-12-10T03:21:16.997637"
  },
  {
   "id": 106,
@@ -3957,11 +3957,11 @@
   "local_id": 5,
   "organizador_id": null,
   "coletado_em": "2026-11-29T20:41:52.349660",
-  "visto_em": "2026-12-08T18:46:45.427859",
+  "visto_em": "2026-12-10T03:21:19.168855",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-08T18:46:45.428025"
+  "atualizado_em": "2026-12-10T03:21:19.169071"
  },
  {
   "id": 107,
@@ -3995,11 +3995,11 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": "2026-11-29T20:41:54.528125",
-  "visto_em": "2026-12-08T18:45:58.328910",
+  "visto_em": "2026-12-10T03:20:30.131942",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-08T18:45:58.329073"
+  "atualizado_em": "2026-12-10T03:20:30.132161"
  },
  {
   "id": 108,
@@ -4033,11 +4033,11 @@
   "local_id": 5,
   "organizador_id": null,
   "coletado_em": "2026-11-29T20:41:56.679287",
-  "visto_em": "2026-12-08T18:46:47.600622",
+  "visto_em": "2026-12-10T03:21:21.329205",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-08T18:46:47.600811"
+  "atualizado_em": "2026-12-10T03:21:21.329423"
  },
  {
   "id": 109,
@@ -4299,11 +4299,11 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": "2026-12-02T02:59:10.735344",
-  "visto_em": "2026-12-08T18:46:18.955873",
+  "visto_em": "2026-12-10T03:20:50.021371",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-08T18:46:18.956294"
+  "atualizado_em": "2026-12-10T03:20:50.021604"
  },
  {
   "id": 116,
@@ -4641,11 +4641,11 @@
   "local_id": 8,
   "organizador_id": null,
   "coletado_em": "2026-12-04T08:02:58.161811",
-  "visto_em": "2026-12-08T18:46:12.251046",
+  "visto_em": "2026-12-10T03:20:43.441225",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-08T18:46:12.251216"
+  "atualizado_em": "2026-12-10T03:20:43.441453"
  },
  {
   "id": 125,
@@ -4831,11 +4831,11 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": "2026-12-05T20:42:09.567290",
-  "visto_em": "2026-12-08T18:46:21.169365",
+  "visto_em": "2026-12-10T03:20:52.207819",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-08T18:46:21.169531"
+  "atualizado_em": "2026-12-10T03:20:52.208029"
  },
  {
   "id": 130,
@@ -5010,7 +5010,7 @@
   "gratuito": false,
   "ingresso_url": "",
   "nome_norm": "latin american symposia on nuclear physics and applications",
-  "status": "agendado",
+  "status": "encerrado",
   "fuso": "",
   "data_incerta": false,
   "preco_max": null,
@@ -5025,7 +5025,7 @@
   "extra": {
    "prioridade": 40
   },
-  "atualizado_em": "2026-12-07T08:33:18.045590"
+  "atualizado_em": "2026-12-10T03:22:12.208836"
  },
  {
   "id": 135,
@@ -5048,7 +5048,7 @@
   "gratuito": false,
   "ingresso_url": "",
   "nome_norm": "latin american symposium on nuclear physics and applications",
-  "status": "agendado",
+  "status": "encerrado",
   "fuso": "",
   "data_incerta": false,
   "preco_max": null,
@@ -5063,7 +5063,7 @@
   "extra": {
    "prioridade": 40
   },
-  "atualizado_em": "2026-12-07T18:30:01.236071"
+  "atualizado_em": "2026-12-10T03:22:12.208838"
  },
  {
   "id": 136,
@@ -5173,11 +5173,11 @@
   "local_id": 57,
   "organizador_id": null,
   "coletado_em": "2026-12-07T11:14:39.164959",
-  "visto_em": "2026-12-08T18:45:13.171797",
+  "visto_em": "2026-12-10T03:19:45.131695",
   "extra": {
    "prioridade": 60
   },
-  "atualizado_em": "2026-12-08T18:45:13.172311"
+  "atualizado_em": "2026-12-10T03:19:45.132331"
  },
  {
   "id": 139,
@@ -5211,11 +5211,11 @@
   "local_id": 5,
   "organizador_id": null,
   "coletado_em": "2026-12-08T18:46:49.825443",
-  "visto_em": "2026-12-08T18:46:49.826741",
+  "visto_em": "2026-12-10T03:21:23.486825",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-08T18:49:45.933398"
+  "atualizado_em": "2026-12-10T03:21:23.487047"
  },
  {
   "id": 140,
@@ -5238,7 +5238,7 @@
   "gratuito": false,
   "ingresso_url": "",
   "nome_norm": "forum brasileiro de moda circular",
-  "status": "agendado",
+  "status": "encerrado",
   "fuso": "",
   "data_incerta": false,
   "preco_max": null,
@@ -5253,7 +5253,7 @@
   "extra": {
    "prioridade": 40
   },
-  "atualizado_em": "2026-12-08T18:47:03.863947"
+  "atualizado_em": "2026-12-10T03:22:12.208839"
  },
  {
   "id": 141,
@@ -5330,5 +5330,157 @@
    "prioridade": 40
   },
   "atualizado_em": "2026-12-08T18:47:29.081552"
+ },
+ {
+  "id": 143,
+  "fonte": "ticket360",
+  "fonte_id": "deae92d3eb8036a926c9",
+  "titulo": "Feijoada de Jorge 3 Edição by Frimesa",
+  "descricao": "FEIJOADA DE JORGE Frimesa apresenta Comida, cultura e devoção num caldeirão só. No dia 20 de dezembro, o Varanda Estaiada recebe a Feijoada de Jorge, um domingo de sol que junta feijoada de verdade, samba de raiz e a fé de São Jorge. A Feijoada de Jorge é um encontro: mesa farta, roda de samba e gente reunida para…",
+  "inicio": "2026-12-20T00:00:00",
+  "fim": "2026-12-20T00:00:00",
+  "local_nome": "Varanda Estaiada",
+  "endereco": "Av. Doutor Chucri Zaidan, 155, São Paulo",
+  "lat": -23.614236391731495,
+  "lon": -46.69566603887531,
+  "url": "https://www.ticket360.com.br/evento/34681/ingressos-para-feijoada-de-jorge-3-edicao-by-frimesa",
+  "lugar_fonte": "",
+  "lugar_fonte_id": "",
+  "categoria": "shows",
+  "imagem_url": "https://images.ticket360.com.br/images.ticket360/eventos/principal/34681-20261207142834.webp",
+  "preco_min": 92.0,
+  "gratuito": false,
+  "ingresso_url": "https://www.ticket360.com.br/evento/34681/ingressos-para-feijoada-de-jorge-3-edicao-by-frimesa",
+  "nome_norm": "feijoada de jorge 3 edicao by frimesa",
+  "status": "agendado",
+  "fuso": "",
+  "data_incerta": false,
+  "preco_max": null,
+  "moeda": "",
+  "classificacao_indicativa": "",
+  "acessibilidade": "",
+  "url_oficial": "https://www.ticket360.com.br/evento/34681/ingressos-para-feijoada-de-jorge-3-edicao-by-frimesa",
+  "local_id": 2,
+  "organizador_id": null,
+  "coletado_em": "2026-12-10T03:20:58.802845",
+  "visto_em": "2026-12-10T03:20:58.804447",
+  "extra": {
+   "prioridade": 50
+  },
+  "atualizado_em": "2026-12-10T03:20:58.809074"
+ },
+ {
+  "id": 144,
+  "fonte": "visitesaopaulo",
+  "fonte_id": "bb9ab59a1a0d575616ff",
+  "titulo": "VegFest Brasil 2026",
+  "descricao": "Um dos maiores eventos veganos das Américas reúne pessoas curiosas, especialistas, artistas, chefs, atletas, marcas e movimentos em uma imersão no universo plant-based.\n\nNa 13ª edição, o VegFest ocupa a Bienal do Parque Ibirapuera com feira, congresso, gastronomia, cultura, esporte e conexões que transformam.",
+  "inicio": "2026-12-10T00:00:00",
+  "fim": "2026-12-13T00:00:00",
+  "local_nome": "Bienal do Ibirapuera",
+  "endereco": "Av. Pedro Álvares Cabral, s/n - Ibirapuera, São Paulo - SP, 04094-000, São Paulo",
+  "lat": null,
+  "lon": null,
+  "url": "https://visitesaopaulo.com/evento/vegfest-brasil-2026-2026/",
+  "lugar_fonte": "",
+  "lugar_fonte_id": "",
+  "categoria": "feiras",
+  "imagem_url": "",
+  "preco_min": null,
+  "gratuito": false,
+  "ingresso_url": "",
+  "nome_norm": "vegfest brasil 2026",
+  "status": "agendado",
+  "fuso": "",
+  "data_incerta": false,
+  "preco_max": null,
+  "moeda": "",
+  "classificacao_indicativa": "",
+  "acessibilidade": "",
+  "url_oficial": "https://visitesaopaulo.com/evento/vegfest-brasil-2026-2026/",
+  "local_id": 60,
+  "organizador_id": null,
+  "coletado_em": "2026-12-10T03:21:36.735255",
+  "visto_em": "2026-12-10T03:21:36.735870",
+  "extra": {
+   "prioridade": 40
+  },
+  "atualizado_em": "2026-12-10T03:21:36.738899"
+ },
+ {
+  "id": 145,
+  "fonte": "visitesaopaulo",
+  "fonte_id": "e3e96f9ea1c7cb8c5f8c",
+  "titulo": "Charlotte Wessels",
+  "descricao": "Para abrir o fim de semana do Liberation Festival 2026, confirmamos um side show da CHARLOTTE WESSELS com a sua nova banda THE OBSESSION, no dia 11/12, no Carioca Club!\nMais uma oportunidade para os fãs de metal sintônico testemunharem ao vivo a execução do incrível último álbum lançado por essa vocalista, compositora e produtora holandesa famosa por sua voz única e por uma abordagem moderna aplicada ao metal sinfônico, caracterizada por uma mistura de gêneros.",
+  "inicio": "2026-12-11T00:00:00",
+  "fim": "2026-12-11T00:00:00",
+  "local_nome": "Carioca Club Pinheiros",
+  "endereco": "Rua Cardeal Arcoverde, 2899 - Pinheiros - São Paulo, São Paulo",
+  "lat": null,
+  "lon": null,
+  "url": "https://visitesaopaulo.com/evento/charlotte-wessels-2026/",
+  "lugar_fonte": "",
+  "lugar_fonte_id": "",
+  "categoria": "festivais",
+  "imagem_url": "",
+  "preco_min": null,
+  "gratuito": false,
+  "ingresso_url": "",
+  "nome_norm": "charlotte wessels",
+  "status": "agendado",
+  "fuso": "",
+  "data_incerta": false,
+  "preco_max": null,
+  "moeda": "",
+  "classificacao_indicativa": "",
+  "acessibilidade": "",
+  "url_oficial": "https://visitesaopaulo.com/evento/charlotte-wessels-2026/",
+  "local_id": 16,
+  "organizador_id": null,
+  "coletado_em": "2026-12-10T03:21:46.626364",
+  "visto_em": "2026-12-10T03:21:46.627079",
+  "extra": {
+   "prioridade": 40
+  },
+  "atualizado_em": "2026-12-10T03:21:46.629909"
+ },
+ {
+  "id": 146,
+  "fonte": "visitesaopaulo",
+  "fonte_id": "5ea926d2e68a6ac0467c",
+  "titulo": "Festa do Branco com Joelma",
+  "descricao": "",
+  "inicio": "2026-12-11T00:00:00",
+  "fim": "2026-12-11T00:00:00",
+  "local_nome": "CTN - Centro de Tradições Nordestinas",
+  "endereco": "Rua Jacofer, 615 - Bairro do Limão - São Paulo - SP, São Paulo",
+  "lat": null,
+  "lon": null,
+  "url": "https://visitesaopaulo.com/evento/festa-do-branco-com-joelma-2026/",
+  "lugar_fonte": "",
+  "lugar_fonte_id": "",
+  "categoria": "festas",
+  "imagem_url": "",
+  "preco_min": null,
+  "gratuito": false,
+  "ingresso_url": "",
+  "nome_norm": "festa do branco com joelma",
+  "status": "agendado",
+  "fuso": "",
+  "data_incerta": false,
+  "preco_max": null,
+  "moeda": "",
+  "classificacao_indicativa": "",
+  "acessibilidade": "",
+  "url_oficial": "https://visitesaopaulo.com/evento/festa-do-branco-com-joelma-2026/",
+  "local_id": 23,
+  "organizador_id": null,
+  "coletado_em": "2026-12-10T03:21:56.090424",
+  "visto_em": "2026-12-10T03:21:56.091266",
+  "extra": {
+   "prioridade": 40
+  },
+  "atualizado_em": "2026-12-10T03:21:56.094315"
  }
 ]
