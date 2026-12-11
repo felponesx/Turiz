@@ -427,9 +427,9 @@
   "local_id": 8,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-12-10T03:20:39.070751",
+  "visto_em": "2026-12-11T15:23:12.912507",
   "extra": {},
-  "atualizado_em": "2026-12-10T03:20:39.070976"
+  "atualizado_em": "2026-12-11T15:23:12.912679"
  },
  {
   "id": 13,
@@ -463,9 +463,9 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-12-10T03:20:41.262224",
+  "visto_em": "2026-12-11T15:23:15.400558",
   "extra": {},
-  "atualizado_em": "2026-12-10T03:20:41.262438"
+  "atualizado_em": "2026-12-11T15:23:15.400731"
  },
  {
   "id": 14,
@@ -535,9 +535,9 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-12-10T03:20:45.635306",
+  "visto_em": "2026-12-11T15:23:20.108752",
   "extra": {},
-  "atualizado_em": "2026-12-10T03:20:45.635545"
+  "atualizado_em": "2026-12-11T15:23:20.108926"
  },
  {
   "id": 16,
@@ -571,9 +571,9 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-12-10T03:21:25.684527",
+  "visto_em": "2026-12-11T15:24:02.165192",
   "extra": {},
-  "atualizado_em": "2026-12-10T03:21:25.684748"
+  "atualizado_em": "2026-12-11T15:24:02.165395"
  },
  {
   "id": 17,
@@ -664,7 +664,7 @@
   "lugar_fonte_id": "",
   "categoria": "musica",
   "imagem_url": "https://images.ticket360.com.br/images.ticket360/eventos/principal/34436-20261104162810.webp",
-  "preco_min": 172.5,
+  "preco_min": 195.5,
   "gratuito": false,
   "ingresso_url": "https://www.ticket360.com.br/evento/34436/ingressos-para-reimaginario-com-claudia-leitte",
   "nome_norm": "reimaginario com claudia leitte",
@@ -679,9 +679,9 @@
   "local_id": 2,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-12-10T03:20:05.047702",
+  "visto_em": "2026-12-11T15:22:39.361221",
   "extra": {},
-  "atualizado_em": "2026-12-10T03:20:05.047921"
+  "atualizado_em": "2026-12-11T15:22:39.361662"
  },
  {
   "id": 20,
@@ -715,9 +715,9 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-12-10T03:20:14.418188",
+  "visto_em": "2026-12-11T15:22:48.767683",
   "extra": {},
-  "atualizado_em": "2026-12-10T03:20:14.418410"
+  "atualizado_em": "2026-12-11T15:22:48.767850"
  },
  {
   "id": 21,
@@ -751,9 +751,9 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-12-10T03:20:47.830806",
+  "visto_em": "2026-12-11T15:23:22.561259",
   "extra": {},
-  "atualizado_em": "2026-12-10T03:20:47.831019"
+  "atualizado_em": "2026-12-11T15:23:22.561429"
  },
  {
   "id": 22,
@@ -2095,11 +2095,11 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": "2026-11-19T20:46:44.783824",
-  "visto_em": "2026-12-10T03:20:25.660201",
+  "visto_em": "2026-12-11T15:23:00.828326",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-10T03:20:25.660414"
+  "atualizado_em": "2026-12-11T15:23:00.828514"
  },
  {
   "id": 58,
@@ -2361,11 +2361,11 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": "2026-11-21T07:24:09.415626",
-  "visto_em": "2026-12-10T03:19:58.409832",
+  "visto_em": "2026-12-11T15:22:32.291907",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-10T03:19:58.410063"
+  "atualizado_em": "2026-12-11T15:22:32.292469"
  },
  {
   "id": 65,
@@ -2384,11 +2384,11 @@
   "lugar_fonte_id": "",
   "categoria": "shows",
   "imagem_url": "https://images.ticket360.com.br/images.ticket360/eventos/principal/34209-20261123150313.webp",
-  "preco_min": 134.4,
+  "preco_min": 144.0,
   "gratuito": false,
   "ingresso_url": "https://www.ticket360.com.br/evento/34209/ingressos-para-festa-do-branco-com-joelma",
   "nome_norm": "festa do branco com joelma",
-  "status": "agendado",
+  "status": "encerrado",
   "fuso": "",
   "data_incerta": false,
   "preco_max": null,
@@ -2399,25 +2399,25 @@
   "local_id": 6,
   "organizador_id": null,
   "coletado_em": "2026-11-21T07:24:11.651000",
-  "visto_em": "2026-12-10T03:20:00.671423",
+  "visto_em": "2026-12-11T15:22:34.665538",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-10T03:20:00.673011"
+  "atualizado_em": "2026-12-11T15:24:55.231236"
  },
  {
   "id": 66,
   "fonte": "ticket360",
   "fonte_id": "cba8b91778a069d17914",
   "titulo": "Armandinho Se o Tempo Passa",
-  "descricao": "ARMANDINHO Um dos artistas de maior sucesso no país, colecionador de hits, discos, DVDs, turnês, no Brasil e no exterior, Armandinho está na estrada com seu show que embala e enamora milhares de fãs pelo Brasil e no exterior. Chamado de poeta por seus fãs, sua música reflete suas influências, trazendo uma mistura de…",
+  "descricao": "Um dos artistas de maior sucesso no país, colecionador de hits, discos, DVDs, turnês, no Brasil e no exterior, Armandinho está na estrada com seu show que embala e enamora milhares de fãs pelo Brasil e no exterior. Chamado de poeta por seus fãs, sua música reflete suas influências, trazendo uma mistura de pop com reggae, rock, surf rock e pitadas de romantismo.\n\nEm mais de duas décadas de carreira, lançou 5 álbuns de estúdio e 2 DVD´s. Agora em fevereiro, lançou coletânea (\"Se o Tempo Passa\"), reunindo 15 músicas lançadas nos últimos 10 anos e que estavam \"soltas\", sem um álbum para chamar de seu, além de três inéditas.\n\nNo show, Armandinho (voz, violão e guitarra) está acompanhado por sua banda, formada por João Coiote (voz e violão), Lucio Dorfman (teclados), Pedro Porto (baixo), Vini Bondan (bateria), Luciano Granja (guitarra) e Renato Batista (trompete).\n\nNo repertório, as canções que o público ama, como Desenho de Deus,Outra Vida, Casinha e Ana Lua. ARMANDINHO Armando Antônio Silveira da Silveira, o Armandinho, nasceu em Porto Alegre em 22 de janeiro de 1970, numa família que cultuava a música.\n\nO pai, com quem conviveu pouco, tocava MPB no violão e cantava; sua mãe, além de lhe colocar na aula de violão quando ele tinha 8 anos, lhe apresentou os grandes artistas da MPB e do Rock; com a avó, aprendeu a gostar dos artistas populares dos programas de rádio e com o padrasto, ouvia música regional, incluindo os argentinos Mercedes Sosa e Atahualpa Yupanqui. Suas influências passam por Beatles, Caetano Veloso, Rolling Stone, Vinícius de Moraes, Elvis Presley, Chico Buarque, entre outros. Armandinho começou a compor ainda na infância.\n\nO canto ele descobriu na escola, como uma maneira de driblar sua gagueira: percebendo que quando cantava não gaguejava, passou a ler os textos cantando e acabou virando uma atração na sala. Aos 15 anos, formou com colegas sua primeira banda.\n\nAnos mais tarde, passou a tocar música brasileira e reggae nos bares porto-alegrenses. Foi num deles que, numa noite, Gerson Ponte, da Rd. Atlântida, lhe perguntou se ele tinha composições autorais. Entre as músicas enviadas e executadas na rádio, \"Folha de Bananeira\" ficou entre as mais pedidas em 2001. Em 2002, lançou seu álbum de estreia, Armandinho, com o selo gaúcho Orbeat Music, recebendo Disco de Ouro pelas mais de 100 mil cópias vendidas.\n\nEm 2003, participou de seu primeiro Planeta Atlântida. Em 2004, lançou o grande hit \"Desenho de Deus\", uma das faixas mais executadas nas rádios de todo o país e responsável por torná-lo um dos maiores nomes do cenário do reggae brasileiro.\n\nEm 2006, assinou com a Universal Music e lançou seu primeiro álbum ao vivo, Armandinho ao Vivo. Em 2009, criou seu próprio selo e editora para administrar a carreira e suas obras: Alba Music. Lançou seu primeiro DVD ao vivo em 2017 e teve uma canção mais recente, \"Outra Vida\", incluída na trilha sonora da novela \"Além do Tempo\", da Globo. Além do Brasil, Armandinho fez turnês pelos EUA, Peru, Argentina, Uruguai, Paraguai, Portugal e Inglaterra.\n\nEm 2023, além de estar na estrada por todo o Brasil, turnês na Nova Zelândia, Austrália, Inglaterra, Espanha e Portugal, o artista lançou em dezembro a música Sabe, composição sua que conta com a participação da cantora Ana Gabriela.\n\nA música, lançada em 2022 nas plataformas digitais, estreou em 2° na Crowley, igualando o número de plays do primeiro lugar, que foi de Miley Cyrus. Também participou do lançamento da composição em parceria com Gabriel o Pensador, Liberdade.\n\nEm 2024, lançou em junho, com o duo Benziê, a canção inédita Flor de Outono, que em uma semana já alcançava mais de 200 mil execuções.\n\nArmandinho gravou 5 álbuns de estúdio - Armandinho (2002), Casinha (2004), Semente (2007), Volume 5 (2009), Sol Loiro (2013), o álbum ao vivo Armandinho ao Vivo (2006), os DVD´s Armandinho ao Vivo em Buenos Aires (2012) e Armandinho Acústico (2019). Também lançou os singles Qual Que é? (2015), Eu Sou do Mar e Menina do Verão (ft. Bebeto) (2016), Amor Vem Cá (2019), Minha Mina, A Montanha e o Mar, Regueira Praiana e Vou Pro Mar Iemanjá (2020), Mas Eu Gosto Dela (2021) e Sabe (2022).",
   "inicio": "2026-12-12T00:00:00",
   "fim": "2026-12-12T00:00:00",
   "local_nome": "Audio",
   "endereco": "Av. Francisco Matarazzo, 694, São Paulo",
   "lat": -23.52827570365205,
   "lon": -46.66968615636964,
-  "url": "https://www.ticket360.com.br/evento/33222/ingressos-para-armandinho-se-o-tempo-passa",
+  "url": "https://visitesaopaulo.com/evento/armandinho-se-o-tempo-passa-2026/",
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/2981644654",
   "categoria": "shows",
@@ -2433,15 +2433,15 @@
   "moeda": "",
   "classificacao_indicativa": "",
   "acessibilidade": "",
-  "url_oficial": "https://www.ticket360.com.br/evento/33222/ingressos-para-armandinho-se-o-tempo-passa",
+  "url_oficial": "https://visitesaopaulo.com/evento/armandinho-se-o-tempo-passa-2026/",
   "local_id": 7,
   "organizador_id": null,
   "coletado_em": "2026-11-21T07:24:13.833835",
-  "visto_em": "2026-12-10T03:22:06.860750",
+  "visto_em": "2026-12-11T15:24:40.005332",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-10T03:22:06.860982"
+  "atualizado_em": "2026-12-11T15:24:40.006613"
  },
  {
   "id": 67,
@@ -2475,11 +2475,11 @@
   "local_id": 5,
   "organizador_id": null,
   "coletado_em": "2026-11-21T07:24:16.016488",
-  "visto_em": "2026-12-10T03:20:09.537476",
+  "visto_em": "2026-12-11T15:22:44.178147",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-10T03:20:09.537727"
+  "atualizado_em": "2026-12-11T15:22:44.178340"
  },
  {
   "id": 68,
@@ -2665,11 +2665,11 @@
   "local_id": 7,
   "organizador_id": null,
   "coletado_em": "2026-11-22T19:50:57.230516",
-  "visto_em": "2026-12-10T03:20:16.599064",
+  "visto_em": "2026-12-11T15:22:51.095140",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-10T03:20:16.599281"
+  "atualizado_em": "2026-12-11T15:22:51.095337"
  },
  {
   "id": 73,
@@ -2688,7 +2688,7 @@
   "lugar_fonte_id": "",
   "categoria": "shows",
   "imagem_url": "https://images.ticket360.com.br/images.ticket360/eventos/principal/34544-20261126145607.webp",
-  "preco_min": 96.0,
+  "preco_min": 60.0,
   "gratuito": false,
   "ingresso_url": "https://www.ticket360.com.br/evento/34544/ingressos-para-ultima-do-ano-com-xand-aviao-e-mari-fernandez",
   "nome_norm": "ultima do ano com xand aviao e mari fernandez",
@@ -2703,11 +2703,11 @@
   "local_id": 6,
   "organizador_id": null,
   "coletado_em": "2026-11-22T19:50:59.859246",
-  "visto_em": "2026-12-10T03:20:32.367525",
+  "visto_em": "2026-12-11T15:23:08.158122",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-10T03:20:32.368064"
+  "atualizado_em": "2026-12-11T15:23:08.158585"
  },
  {
   "id": 74,
@@ -2741,11 +2741,11 @@
   "local_id": 9,
   "organizador_id": null,
   "coletado_em": "2026-11-22T19:51:03.568204",
-  "visto_em": "2026-12-10T03:20:56.628708",
+  "visto_em": "2026-12-11T15:23:31.855355",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-10T03:20:56.628923"
+  "atualizado_em": "2026-12-11T15:23:31.855529"
  },
  {
   "id": 75,
@@ -3311,11 +3311,11 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": "2026-11-25T21:50:49.237860",
-  "visto_em": "2026-12-10T03:21:01.034580",
+  "visto_em": "2026-12-11T15:23:36.510680",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-10T03:21:01.034794"
+  "atualizado_em": "2026-12-11T15:23:36.510849"
  },
  {
   "id": 90,
@@ -3691,11 +3691,11 @@
   "local_id": 37,
   "organizador_id": null,
   "coletado_em": "2026-11-28T20:19:15.743031",
-  "visto_em": "2026-12-10T03:21:03.630009",
+  "visto_em": "2026-12-11T15:23:38.833837",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-10T03:21:03.630222"
+  "atualizado_em": "2026-12-11T15:23:38.834010"
  },
  {
   "id": 100,
@@ -3729,11 +3729,11 @@
   "local_id": 5,
   "organizador_id": null,
   "coletado_em": "2026-11-28T20:19:18.130300",
-  "visto_em": "2026-12-10T03:21:06.055156",
+  "visto_em": "2026-12-11T15:23:41.142103",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-10T03:21:06.055375"
+  "atualizado_em": "2026-12-11T15:23:41.142297"
  },
  {
   "id": 101,
@@ -3767,11 +3767,11 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": "2026-11-28T20:19:20.416781",
-  "visto_em": "2026-12-10T03:21:08.229413",
+  "visto_em": "2026-12-11T15:23:43.455381",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-10T03:21:08.229661"
+  "atualizado_em": "2026-12-11T15:23:43.455559"
  },
  {
   "id": 102,
@@ -3805,11 +3805,11 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": "2026-11-28T20:19:22.720017",
-  "visto_em": "2026-12-10T03:21:10.454731",
+  "visto_em": "2026-12-11T15:23:45.769434",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-10T03:21:10.455255"
+  "atualizado_em": "2026-12-11T15:23:45.769606"
  },
  {
   "id": 103,
@@ -3843,11 +3843,11 @@
   "local_id": 38,
   "organizador_id": null,
   "coletado_em": "2026-11-28T20:19:24.988867",
-  "visto_em": "2026-12-10T03:21:12.602267",
+  "visto_em": "2026-12-11T15:23:48.050634",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-10T03:21:12.602503"
+  "atualizado_em": "2026-12-11T15:23:48.050808"
  },
  {
   "id": 104,
@@ -3881,11 +3881,11 @@
   "local_id": 39,
   "organizador_id": null,
   "coletado_em": "2026-11-28T20:19:27.284563",
-  "visto_em": "2026-12-10T03:21:14.762306",
+  "visto_em": "2026-12-11T15:23:50.315314",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-10T03:21:14.762568"
+  "atualizado_em": "2026-12-11T15:23:50.315493"
  },
  {
   "id": 105,
@@ -3904,7 +3904,7 @@
   "lugar_fonte_id": "",
   "categoria": "festivais",
   "imagem_url": "https://images.ticket360.com.br/images.ticket360/eventos/principal/32943-20261205185818.webp",
-  "preco_min": 671.0,
+  "preco_min": 704.0,
   "gratuito": false,
   "ingresso_url": "https://www.ticket360.com.br/evento/32943/ingressos-para-reveillon-sampa-festival-2027",
   "nome_norm": "reveillon sampa festival 2027",
@@ -3919,11 +3919,11 @@
   "local_id": 40,
   "organizador_id": null,
   "coletado_em": "2026-11-29T20:41:50.089137",
-  "visto_em": "2026-12-10T03:21:16.997381",
+  "visto_em": "2026-12-11T15:23:52.845676",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-10T03:21:16.997637"
+  "atualizado_em": "2026-12-11T15:23:52.846116"
  },
  {
   "id": 106,
@@ -3957,11 +3957,11 @@
   "local_id": 5,
   "organizador_id": null,
   "coletado_em": "2026-11-29T20:41:52.349660",
-  "visto_em": "2026-12-10T03:21:19.168855",
+  "visto_em": "2026-12-11T15:23:55.178476",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-10T03:21:19.169071"
+  "atualizado_em": "2026-12-11T15:23:55.178650"
  },
  {
   "id": 107,
@@ -3995,11 +3995,11 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": "2026-11-29T20:41:54.528125",
-  "visto_em": "2026-12-10T03:20:30.131942",
+  "visto_em": "2026-12-11T15:23:05.756943",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-10T03:20:30.132161"
+  "atualizado_em": "2026-12-11T15:23:05.757114"
  },
  {
   "id": 108,
@@ -4033,11 +4033,11 @@
   "local_id": 5,
   "organizador_id": null,
   "coletado_em": "2026-11-29T20:41:56.679287",
-  "visto_em": "2026-12-10T03:21:21.329205",
+  "visto_em": "2026-12-11T15:23:57.450900",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-10T03:21:21.329423"
+  "atualizado_em": "2026-12-11T15:23:57.451070"
  },
  {
   "id": 109,
@@ -4299,11 +4299,11 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": "2026-12-02T02:59:10.735344",
-  "visto_em": "2026-12-10T03:20:50.021371",
+  "visto_em": "2026-12-11T15:23:24.903025",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-10T03:20:50.021604"
+  "atualizado_em": "2026-12-11T15:23:24.903190"
  },
  {
   "id": 116,
@@ -4337,11 +4337,11 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": "2026-12-02T02:59:48.782962",
-  "visto_em": "2026-12-08T18:46:54.249708",
+  "visto_em": "2026-12-11T15:24:04.930522",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-08T18:46:54.249884"
+  "atualizado_em": "2026-12-11T15:24:04.930694"
  },
  {
   "id": 117,
@@ -4641,11 +4641,11 @@
   "local_id": 8,
   "organizador_id": null,
   "coletado_em": "2026-12-04T08:02:58.161811",
-  "visto_em": "2026-12-10T03:20:43.441225",
+  "visto_em": "2026-12-11T15:23:17.730554",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-10T03:20:43.441453"
+  "atualizado_em": "2026-12-11T15:23:17.730734"
  },
  {
   "id": 125,
@@ -4831,11 +4831,11 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": "2026-12-05T20:42:09.567290",
-  "visto_em": "2026-12-10T03:20:52.207819",
+  "visto_em": "2026-12-11T15:23:27.225540",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-10T03:20:52.208029"
+  "atualizado_em": "2026-12-11T15:23:27.225721"
  },
  {
   "id": 130,
@@ -5086,7 +5086,7 @@
   "gratuito": false,
   "ingresso_url": "",
   "nome_norm": "semana de infraestrutura da internet no brasil",
-  "status": "agendado",
+  "status": "encerrado",
   "fuso": "",
   "data_incerta": false,
   "preco_max": null,
@@ -5101,7 +5101,7 @@
   "extra": {
    "prioridade": 40
   },
-  "atualizado_em": "2026-12-07T08:33:30.468327"
+  "atualizado_em": "2026-12-11T15:24:55.231238"
  },
  {
   "id": 137,
@@ -5211,11 +5211,11 @@
   "local_id": 5,
   "organizador_id": null,
   "coletado_em": "2026-12-08T18:46:49.825443",
-  "visto_em": "2026-12-10T03:21:23.486825",
+  "visto_em": "2026-12-11T15:23:59.798989",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-10T03:21:23.487047"
+  "atualizado_em": "2026-12-11T15:23:59.799157"
  },
  {
   "id": 140,
@@ -5314,7 +5314,7 @@
   "gratuito": false,
   "ingresso_url": "",
   "nome_norm": "visible evidence conference",
-  "status": "agendado",
+  "status": "encerrado",
   "fuso": "",
   "data_incerta": false,
   "preco_max": null,
@@ -5329,7 +5329,7 @@
   "extra": {
    "prioridade": 40
   },
-  "atualizado_em": "2026-12-08T18:47:29.081552"
+  "atualizado_em": "2026-12-11T15:24:55.231239"
  },
  {
   "id": 143,
@@ -5348,7 +5348,7 @@
   "lugar_fonte_id": "",
   "categoria": "shows",
   "imagem_url": "https://images.ticket360.com.br/images.ticket360/eventos/principal/34681-20261207142834.webp",
-  "preco_min": 92.0,
+  "preco_min": 115.0,
   "gratuito": false,
   "ingresso_url": "https://www.ticket360.com.br/evento/34681/ingressos-para-feijoada-de-jorge-3-edicao-by-frimesa",
   "nome_norm": "feijoada de jorge 3 edicao by frimesa",
@@ -5363,11 +5363,11 @@
   "local_id": 2,
   "organizador_id": null,
   "coletado_em": "2026-12-10T03:20:58.802845",
-  "visto_em": "2026-12-10T03:20:58.804447",
+  "visto_em": "2026-12-11T15:23:34.163006",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-10T03:20:58.809074"
+  "atualizado_em": "2026-12-11T15:23:34.163543"
  },
  {
   "id": 144,
@@ -5428,7 +5428,7 @@
   "gratuito": false,
   "ingresso_url": "",
   "nome_norm": "charlotte wessels",
-  "status": "agendado",
+  "status": "encerrado",
   "fuso": "",
   "data_incerta": false,
   "preco_max": null,
@@ -5439,11 +5439,11 @@
   "local_id": 16,
   "organizador_id": null,
   "coletado_em": "2026-12-10T03:21:46.626364",
-  "visto_em": "2026-12-10T03:21:46.627079",
+  "visto_em": "2026-12-11T15:24:20.085173",
   "extra": {
    "prioridade": 40
   },
-  "atualizado_em": "2026-12-10T03:21:46.629909"
+  "atualizado_em": "2026-12-11T15:24:55.231239"
  },
  {
   "id": 146,
@@ -5466,7 +5466,7 @@
   "gratuito": false,
   "ingresso_url": "",
   "nome_norm": "festa do branco com joelma",
-  "status": "agendado",
+  "status": "encerrado",
   "fuso": "",
   "data_incerta": false,
   "preco_max": null,
@@ -5477,10 +5477,48 @@
   "local_id": 23,
   "organizador_id": null,
   "coletado_em": "2026-12-10T03:21:56.090424",
-  "visto_em": "2026-12-10T03:21:56.091266",
+  "visto_em": "2026-12-11T15:24:30.298752",
   "extra": {
    "prioridade": 40
   },
-  "atualizado_em": "2026-12-10T03:21:56.094315"
+  "atualizado_em": "2026-12-11T15:24:55.231239"
+ },
+ {
+  "id": 147,
+  "fonte": "visitesaopaulo",
+  "fonte_id": "4f74796a7691b5f882b2",
+  "titulo": "Djavan : 50 anos",
+  "descricao": "DJAVAN CELEBRA 50 ANOS DE CARREIRA COM TURNÊ NACIONAL\nApresentado por Banco do Brasil, espetáculo “Djavanear 50 anos. Só sucessos” percorrerá estádios e arenas de várias regiões do país com os maiores sucessos de todas as fases da discografia do cantor alagoano a partir do dia 9 de maio de 2026\n\nClientes com cartões BB têm benefícios exclusivos, com pré-venda entre os dias 1 e 2 de dezembro, além de 20% de desconto em ingressos inteiros durante esse período. Já a venda para o público geral começa no dia 03 de dezembro\n\nIngressos estarão disponíveis online somente na ticketmaster.com.br/event/djavan e nas bilheterias oficiais\n\nEm 1976, Djavan iniciou sua trajetória com o lançamento de “A Voz, o Violão, a Música de Djavan” sem imaginar que se tornaria um dos maiores ícones da música popular brasileira. A partir do dia 9 de maio de 2026, o cantor alagoano celebra a carreira de cinco décadas com a turnê “Djavanear 50 anos. Só Sucessos”, que se iniciará em São Paulo, no Allianz Parque, antes de passar por estádios e arenas pelo país em um espetáculo formado exclusivamente por seus maiores hits.\n\nAlém da capital paulista, outras dez cidades estão confirmadas até o momento: Salvador, Fortaleza, Curitiba, Brasília, Belo Horizonte, Rio de Janeiro, Florianópolis, Belém, Recife e Maceió. O repertório será composto por pelo menos 25 canções que atravessam toda a sua discografia, incluindo clássicos como “Sina”, “Oceano”, “Um Amor Puro”, “Se…”, “Eu Te Devoro”, “Samurai”, “Flor de Lis” e “Açaí”.\n\nIngressos: Clientes com cartões BB contam com benefícios exclusivos, começando com pré-venda exclusiva entre os dias 01 e 02 dezembro, começando às 10h online e 11h nas bilheterias oficiais, e possuem 20% de desconto nos ingressos “inteira” (apenas durante a pré-venda). Para o público geral, a venda começa no dia 03 de dezembro a partir das 11h online e ao meio-dia nas bilheterias oficiais. Os ingressos estarão disponíveis online somente na https://www.ticketmaster.com.br/event/djavan e nas bilheterias oficiais (sem taxa de serviço). Clientes com cartões BB poderão parcelar em até 6x sem juros, enquanto os demais poderão parcelar em até 3x. A turnê é apresentada pelo Banco do Brasil e conta com Eletromidia como media partner. Realização Live Nation Brasil e Luanda Promoções. Para obter mais informações, visite www.livenation.lat.\n\nCom direção artística de Gringo Cardia, a turnê conta ainda com os olhares de Césio Lima (lighting designer e diretor de fotografia), Mari Pitta (diretora de iluminação) e Sérgio Almeida (programação e operação de luz). No palco, Djavan (voz, violão e guitarra) se apresenta com Felipe Alves (bateria), Marcelo Mariano (baixo), Torcuato Mariano (guitarra e violão), Paulo Calasans (piano e teclado), Renato Fonseca (teclado), Jessé Sadoc (trompete e fluguelhorn), Marcelo Martins (sax tenor e flauta) e Rafael Rocha (trombone).",
+  "inicio": "2026-12-12T00:00:00",
+  "fim": "2026-12-13T00:00:00",
+  "local_nome": "Mercado Livre Arena Pacaembu",
+  "endereco": "R. Capivari - Pacaembu, São Paulo - SP, 01246-020, São Paulo",
+  "lat": null,
+  "lon": null,
+  "url": "https://visitesaopaulo.com/evento/djavan-50-anos-2026/",
+  "lugar_fonte": "",
+  "lugar_fonte_id": "",
+  "categoria": "shows",
+  "imagem_url": "",
+  "preco_min": null,
+  "gratuito": false,
+  "ingresso_url": "",
+  "nome_norm": "djavan 50 anos",
+  "status": "agendado",
+  "fuso": "",
+  "data_incerta": false,
+  "preco_max": null,
+  "moeda": "",
+  "classificacao_indicativa": "",
+  "acessibilidade": "",
+  "url_oficial": "https://visitesaopaulo.com/evento/djavan-50-anos-2026/",
+  "local_id": 61,
+  "organizador_id": null,
+  "coletado_em": "2026-12-11T15:24:49.943514",
+  "visto_em": "2026-12-11T15:24:49.944618",
+  "extra": {
+   "prioridade": 40
+  },
+  "atualizado_em": "2026-12-11T15:24:49.947247"
  }
 ]
