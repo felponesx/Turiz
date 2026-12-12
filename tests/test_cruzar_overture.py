@@ -77,3 +77,16 @@ def test_saida_so_tem_contagens_e_exige_colunas(tmp_path, monkeypatch):
     ruim.write_text("id,lat\n1,2\n", encoding="utf-8")
     with pytest.raises(SystemExit):
         C.ler_overture(ruim)
+
+
+def test_amostra_estratificada_deterministica_so_sem_par(tmp_path):
+    linhas = [[f"id{i}", -46.0 - i * 0.01, -23.0, f"Lugar {i}", "restaurant", "0.9" if i % 2 else "0.3", "false", "false",
+               "3550308" if i % 3 else "3509502"] for i in range(60)]
+    linhas.append(["padaria", -46.0, -23.0, "Padaria", "bakery", "0.9", "false", "false", "3550308"])    # fora da ampla
+    ov = C.ler_overture(_csv(tmp_path, linhas))
+    base = C.ler_base(_base(tmp_path, [reg("Lugar 0", -23.0, -46.0)]))                                       # id0 tem par
+    a = C.amostra_sem_par(ov, base, n=12)
+    assert len(a) == 12 and len({x["id_overture"] for x in a}) == 12
+    assert "id0" not in {x["id_overture"] for x in a} and "padaria" not in {x["id_overture"] for x in a}
+    assert {x["recorte"] for x in a} == {"capital", "estado_sem_capital"}
+    assert a == C.amostra_sem_par(ov, base, n=12)

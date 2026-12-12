@@ -14,6 +14,7 @@ has_website, cd_mun.  A base é data/lugares_front.json (esquema posicional do f
 """
 import argparse
 import csv
+import hashlib
 import json
 import math
 import re
@@ -85,7 +86,8 @@ def ler_overture(caminho: Path) -> list[dict]:
                 lat, lng = float(r["lat"]), float(r["lon"])
             except ValueError:
                 continue
-            linhas.append({"lat": lat, "lng": lng, "nome": tokens(r["name_primary"]), "cat": r["basic_category"],
+            linhas.append({"id": r["id"], "nome_txt": r["name_primary"], "cd_mun": str(r["cd_mun"]),
+                           "lat": lat, "lng": lng, "nome": tokens(r["name_primary"]), "cat": r["basic_category"],
                            "conf": r["confidence"], "tel": _bool(r["has_phone"]), "site": _bool(r["has_website"]),
                            "recorte": "capital" if str(r["cd_mun"]) == CAPITAL else "estado_sem_capital"})
     return linhas
@@ -182,6 +184,31 @@ def cruzar(overture: list[dict], base: list[dict], raio: float = RAIO_PADRAO_M) 
     return saida
 
 
+def amostra_sem_par(overture: list[dict], base: list[dict], n: int = 200, raio: float = RAIO_PADRAO_M) -> list[dict]:
+    """Amostra estratificada e determinística (hash do id) dos lugares do Overture sem par na base,
+    no agrupamento amplo: recorte (capital / resto do estado) x faixa de confiança. Para conferência manual."""
+    celula = raio / 100000.0
+    grade = indexar(base, celula)
+    celulas = defaultdict(list)
+    for o in overture:
+        if o["cat"] not in AMPLA:
+            continue
+        if melhor_par(o, base, grade, celula, raio)[0] == "sem_par":
+            celulas[(o["recorte"], faixa_confianca(o["conf"]))].append(o)
+    chaves = sorted(celulas)
+    escolhidos = []
+    for k, chave in enumerate(chaves):
+        cota = n // len(chaves) + (1 if k < n % len(chaves) else 0)
+        ordenados = sorted(celulas[chave], key=lambda o: hashlib.sha1(o["id"].encode()).hexdigest())
+        for o in ordenados[:cota]:
+            escolhidos.append({"recorte": chave[0], "faixa_confianca": chave[1], "id_overture": o["id"], "nome": o["nome_txt"],
+                               "categoria": o["cat"], "confianca": round(float(o["conf"]), 2), "cd_mun": o["cd_mun"],
+                               "tem_telefone": o["tel"], "tem_site": o["site"],
+                               "mapa_osm": f"https://www.openstreetmap.org/?mlat={o['lat']:.6f}&mlon={o['lng']:.6f}#map=19/{o['lat']:.6f}/{o['lng']:.6f}",
+                               "tamanho_do_estrato": len(celulas[chave])})
+    return escolhidos
+
+
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("--overture", required=True, type=Path, help="CSV do Overture em SP, sem contato")
@@ -189,9 +216,20 @@ def main() -> None:
     ap.add_argument("--raio", type=float, default=RAIO_PADRAO_M, help="metros para considerar o mesmo ponto")
     ap.add_argument("--release", default="", help="release do Overture, só para registrar")
     ap.add_argument("--saida", type=Path, default=ROOT / "data" / "overture_cruzamento.json")
+    ap.add_argument("--amostra", type=Path, help="grava aqui o CSV de amostra de conferência manual (lugares sem par)")
+    ap.add_argument("--tamanho-amostra", type=int, default=200)
     args = ap.parse_args()
 
     overture, base = ler_overture(args.overture), ler_base(args.base)
+    if args.amostra:
+        linhas = amostra_sem_par(overture, base, args.tamanho_amostra, args.raio)
+        campos = list(linhas[0]) + ["existe (sim/nao/fechado/duplicado/nao_sei)", "evidencia_ou_observacao"]
+        with args.amostra.open("w", encoding="utf-8", newline="") as f:
+            w = csv.DictWriter(f, fieldnames=campos)
+            w.writeheader()
+            w.writerows(linhas)
+        print(f"amostra de {len(linhas)} gravada em {args.amostra}")
+        return
     resultado = {"gerado_em": date.today().isoformat(), "release_overture": args.release, "raio_metros": args.raio,
                  "linhas_overture": len(overture), "linhas_base": len(base),
                  "limiar_nome": LIMIAR_NOME, "aviso": "contagens; 'sem_par' é candidato e não entra no total sem validação",
