@@ -1,0 +1,188 @@
+{
+ "gerado_em": "2026-12-12",
+ "release_overture": "2026-11-18.0",
+ "raio_metros": 50.0,
+ "linhas_overture": 216787,
+ "linhas_base": 159287,
+ "limiar_nome": 0.5,
+ "aviso": "contagens; 'sem_par' é candidato e não entra no total sem validação",
+ "cruzamento": {
+  "todos": {
+   "lugares_overture": 216787,
+   "por_recorte_e_classe": {
+    "estado_sem_capital": {
+     "sem_par": 89474,
+     "geo_nome_diferente": 45496,
+     "nome": 21703
+    },
+    "total": {
+     "sem_par": 108160,
+     "geo_nome_diferente": 74409,
+     "nome": 34218
+    },
+    "capital": {
+     "sem_par": 18686,
+     "geo_nome_diferente": 28913,
+     "nome": 12515
+    }
+   },
+   "sem_par_por_confianca": {
+    "estado_sem_capital": {
+     "<0,5": 26887,
+     "0,5-0,8": 31710,
+     ">=0,8": 30877
+    },
+    "total": {
+     "<0,5": 33354,
+     "0,5-0,8": 38986,
+     ">=0,8": 35820
+    },
+    "capital": {
+     "<0,5": 6467,
+     "0,5-0,8": 7276,
+     ">=0,8": 4943
+    }
+   },
+   "sem_par_com_contato": {
+    "estado_sem_capital": {
+     "com_telefone": 75173,
+     "com_site": 25478
+    },
+    "total": {
+     "com_telefone": 90285,
+     "com_site": 31502
+    },
+    "capital": {
+     "com_telefone": 15112,
+     "com_site": 6024
+    }
+   },
+   "base_com_par_no_overture": 66562,
+   "base_sem_par_no_overture": 92725,
+   "base_ganharia_telefone_se_nome_confere": 30325,
+   "base_ganharia_site_se_nome_confere": 14683,
+   "base_ganharia_telefone_mesmo_so_por_coordenada": 61330,
+   "base_ganharia_site_mesmo_so_por_coordenada": 30998,
+   "censo_confirmado_pelo_overture_por_nome": 8604,
+   "sem_par_pct_do_overture": 49.9
+  },
+  "ampla": {
+   "lugares_overture": 212176,
+   "por_recorte_e_classe": {
+    "estado_sem_capital": {
+     "sem_par": 87028,
+     "geo_nome_diferente": 44586,
+     "nome": 21439
+    },
+    "total": {
+     "sem_par": 105289,
+     "geo_nome_diferente": 73039,
+     "nome": 33848
+    },
+    "capital": {
+     "sem_par": 18261,
+     "geo_nome_diferente": 28453,
+     "nome": 12409
+    }
+   },
+   "sem_par_por_confianca": {
+    "estado_sem_capital": {
+     "<0,5": 26129,
+     "0,5-0,8": 30654,
+     ">=0,8": 30245
+    },
+    "total": {
+     "<0,5": 32433,
+     "0,5-0,8": 37745,
+     ">=0,8": 35111
+    },
+    "capital": {
+     "<0,5": 6304,
+     "0,5-0,8": 7091,
+     ">=0,8": 4866
+    }
+   },
+   "sem_par_com_contato": {
+    "estado_sem_capital": {
+     "com_telefone": 73146,
+     "com_site": 24740
+    },
+    "total": {
+     "com_telefone": 87946,
+     "com_site": 30630
+    },
+    "capital": {
+     "com_telefone": 14800,
+     "com_site": 5890
+    }
+   },
+   "base_com_par_no_overture": 65914,
+   "base_sem_par_no_overture": 93373,
+   "base_ganharia_telefone_se_nome_confere": 30022,
+   "base_ganharia_site_se_nome_confere": 14511,
+   "base_ganharia_telefone_mesmo_so_por_coordenada": 60725,
+   "base_ganharia_site_mesmo_so_por_coordenada": 30616,
+   "censo_confirmado_pelo_overture_por_nome": 8509,
+   "sem_par_pct_do_overture": 49.6
+  },
+  "nucleo": {
+   "lugares_overture": 146851,
+   "por_recorte_e_classe": {
+    "estado_sem_capital": {
+     "sem_par": 58840,
+     "geo_nome_diferente": 30633,
+     "nome": 14528
+    },
+    "total": {
+     "sem_par": 71703,
+     "geo_nome_diferente": 51051,
+     "nome": 24097
+    },
+    "capital": {
+     "sem_par": 12863,
+     "geo_nome_diferente": 20418,
+     "nome": 9569
+    }
+   },
+   "sem_par_por_confianca": {
+    "estado_sem_capital": {
+     "0,5-0,8": 21220,
+     ">=0,8": 20602,
+     "<0,5": 17018
+    },
+    "total": {
+     "0,5-0,8": 26450,
+     ">=0,8": 24110,
+     "<0,5": 21143
+    },
+    "capital": {
+     "<0,5": 4125,
+     "0,5-0,8": 5230,
+     ">=0,8": 3508
+    }
+   },
+   "sem_par_com_contato": {
+    "estado_sem_capital": {
+     "com_telefone": 49443,
+     "com_site": 16654
+    },
+    "total": {
+     "com_telefone": 59875,
+     "com_site": 20541
+    },
+    "capital": {
+     "com_telefone": 10432,
+     "com_site": 3887
+    }
+   },
+   "base_com_par_no_overture": 51678,
+   "base_sem_par_no_overture": 107609,
+   "base_ganharia_telefone_se_nome_confere": 21531,
+   "base_ganharia_site_se_nome_confere": 10654,
+   "base_ganharia_telefone_mesmo_so_por_coordenada": 47208,
+   "base_ganharia_site_mesmo_so_por_coordenada": 22727,
+   "censo_confirmado_pelo_overture_por_nome": 5806,
+   "sem_par_pct_do_overture": 48.8
+  }
+ }
+}

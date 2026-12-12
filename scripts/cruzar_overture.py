@@ -140,6 +140,7 @@ def cruzar(overture: list[dict], base: list[dict], raio: float = RAIO_PADRAO_M) 
         sem_par_faixa = defaultdict(lambda: defaultdict(int))   # recorte -> faixa -> n
         sem_par_contato = defaultdict(lambda: defaultdict(int))
         base_casada, ganho_tel, ganho_site, censo_confirmado = set(), set(), set(), set()
+        ganho_tel_nome, ganho_site_nome = set(), set()      # só onde o nome também confere (o seguro)
         for o in itens:
             classe, i = melhor_par(o, base, grade, celula, raio)
             classes[o["recorte"]][classe] += 1
@@ -156,6 +157,11 @@ def cruzar(overture: list[dict], base: list[dict], raio: float = RAIO_PADRAO_M) 
                 ganho_tel.add(i)
             if o["site"] and not b["site"]:
                 ganho_site.add(i)
+            if classe == "nome":
+                if o["tel"] and not b["tel"]:
+                    ganho_tel_nome.add(i)
+                if o["site"] and not b["site"]:
+                    ganho_site_nome.add(i)
             if b["censo"] and classe == "nome":
                 censo_confirmado.add(i)
         total = classes["total"]
@@ -166,8 +172,10 @@ def cruzar(overture: list[dict], base: list[dict], raio: float = RAIO_PADRAO_M) 
             "sem_par_com_contato": {r: dict(c) for r, c in sem_par_contato.items()},
             "base_com_par_no_overture": len(base_casada),
             "base_sem_par_no_overture": len(base) - len(base_casada),
-            "base_ganharia_telefone": len(ganho_tel),
-            "base_ganharia_site": len(ganho_site),
+            "base_ganharia_telefone_se_nome_confere": len(ganho_tel_nome),
+            "base_ganharia_site_se_nome_confere": len(ganho_site_nome),
+            "base_ganharia_telefone_mesmo_so_por_coordenada": len(ganho_tel),
+            "base_ganharia_site_mesmo_so_por_coordenada": len(ganho_site),
             "censo_confirmado_pelo_overture_por_nome": len(censo_confirmado),
             "sem_par_pct_do_overture": round(100.0 * total.get("sem_par", 0) / len(itens), 1) if itens else 0.0,
         }

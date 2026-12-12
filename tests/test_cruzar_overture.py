@@ -50,7 +50,8 @@ def test_classes_de_cruzamento_e_enriquecimento(tmp_path):
     assert r["ampla"]["sem_par_por_confianca"]["total"] == {"<0,5": 1}
     assert r["ampla"]["sem_par_com_contato"]["total"] == {"com_telefone": 1, "com_site": 1}
     assert r["ampla"]["base_com_par_no_overture"] == 3 and r["ampla"]["base_sem_par_no_overture"] == 1
-    assert r["ampla"]["base_ganharia_telefone"] == 2 and r["ampla"]["base_ganharia_site"] == 1
+    assert r["ampla"]["base_ganharia_telefone_mesmo_so_por_coordenada"] == 2 and r["ampla"]["base_ganharia_site_mesmo_so_por_coordenada"] == 1
+    assert r["ampla"]["base_ganharia_telefone_se_nome_confere"] == 1 and r["ampla"]["base_ganharia_site_se_nome_confere"] == 1
     assert r["ampla"]["censo_confirmado_pelo_overture_por_nome"] == 1
     assert r["nucleo"]["lugares_overture"] == 3          # sem cafe e sem bakery
 
