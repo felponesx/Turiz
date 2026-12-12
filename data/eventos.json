@@ -668,7 +668,7 @@
   "gratuito": false,
   "ingresso_url": "https://www.ticket360.com.br/evento/34436/ingressos-para-reimaginario-com-claudia-leitte",
   "nome_norm": "reimaginario com claudia leitte",
-  "status": "agendado",
+  "status": "encerrado",
   "fuso": "",
   "data_incerta": false,
   "preco_max": null,
@@ -681,7 +681,7 @@
   "coletado_em": null,
   "visto_em": "2026-12-11T15:22:39.361221",
   "extra": {},
-  "atualizado_em": "2026-12-11T15:22:39.361662"
+  "atualizado_em": "2026-12-12T09:45:17.455205"
  },
  {
   "id": 20,
@@ -2426,7 +2426,7 @@
   "gratuito": false,
   "ingresso_url": "https://www.ticket360.com.br/evento/33222/ingressos-para-armandinho-se-o-tempo-passa",
   "nome_norm": "armandinho se o tempo passa",
-  "status": "agendado",
+  "status": "encerrado",
   "fuso": "",
   "data_incerta": false,
   "preco_max": null,
@@ -2441,7 +2441,7 @@
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-11T15:24:40.006613"
+  "atualizado_em": "2026-12-12T09:45:17.455207"
  },
  {
   "id": 67,
