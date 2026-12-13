@@ -427,9 +427,9 @@
   "local_id": 8,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-12-11T15:23:12.912507",
+  "visto_em": "2026-12-13T04:40:34.282517",
   "extra": {},
-  "atualizado_em": "2026-12-11T15:23:12.912679"
+  "atualizado_em": "2026-12-13T04:40:34.282691"
  },
  {
   "id": 13,
@@ -463,9 +463,9 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-12-11T15:23:15.400558",
+  "visto_em": "2026-12-13T04:40:37.279787",
   "extra": {},
-  "atualizado_em": "2026-12-11T15:23:15.400731"
+  "atualizado_em": "2026-12-13T04:40:37.279961"
  },
  {
   "id": 14,
@@ -535,16 +535,16 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-12-11T15:23:20.108752",
+  "visto_em": "2026-12-13T04:40:41.865869",
   "extra": {},
-  "atualizado_em": "2026-12-11T15:23:20.108926"
+  "atualizado_em": "2026-12-13T04:40:41.866032"
  },
  {
   "id": 16,
   "fonte": "site",
   "fonte_id": "de072c64c3ed41518990",
   "titulo": "Baco Exu do Blues",
-  "descricao": "Ingresso Solidário Este show conta com a modalidade de Ingresso Solidário , o público pode adquirir esse ingresso com desconto mediante a entrega de 1 kg de alimento não perecível na entrada do evento, exceto sal e farinha. São Paulo, Espaço Unimed, Baco Exu do Blues, Rap/Hip-Hop São Paulo Apresentação: 22/01/2027…",
+  "descricao": "Setor Pista: Acesso à área da pista, com serviço de bar e banheiros masculino e feminino disponíveis para maior comodidade do público. Setor Camarote: Localizado no piso superior, com visão privilegiada do evento, atendimento de bar e capacidade para até 8 pessoas por camarote. Consumo de bebidas não incluso. O valor…",
   "inicio": "2027-01-23T02:00:00",
   "fim": "2027-01-23T14:00:00",
   "local_nome": "Espaço Unimed",
@@ -571,9 +571,9 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-12-11T15:24:02.165192",
+  "visto_em": "2026-12-13T04:40:27.360965",
   "extra": {},
-  "atualizado_em": "2026-12-11T15:24:02.165395"
+  "atualizado_em": "2026-12-13T04:40:27.361420"
  },
  {
   "id": 17,
@@ -715,16 +715,16 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-12-11T15:22:48.767683",
+  "visto_em": "2026-12-13T04:39:58.907024",
   "extra": {},
-  "atualizado_em": "2026-12-11T15:22:48.767850"
+  "atualizado_em": "2026-12-13T04:39:58.907183"
  },
  {
   "id": 21,
   "fonte": "site",
   "fonte_id": "814f2937673b93d85f39",
   "titulo": "Leonardo uma História sem Fim",
-  "descricao": "Leonardo, Espaço Unimed, São Paulo, Sertanejo & Country SETOR: TALISMÃ NÃO TERÁ MEIA ENTRADA, SEGUE O SERVIÇO: Ao adquirir um ingresso do Setor Talismã, você garante uma experiência única além dos benefícios exclusivos: - Entrada Exclusiva - Localização Privilegiada - 01 Caneca Personalizada - Ecobag Personalizada São…",
+  "descricao": "Leonardo, Espaço Unimed, São Paulo, Sertanejo & Country SETOR: TALISMÃ NÃO TERÁ MEIA ENTRADA, SEGUE O SERVIÇO: Ao adquirir um ingresso do Setor Talismã, você garante uma experiência única além dos benefícios exclusivos: - Entrada Exclusiva - Localização Privilegiada - 01 Caneca Personalizada - Ecobag Personalizada…",
   "inicio": "2027-04-18T01:00:00",
   "fim": "2027-04-18T13:00:00",
   "local_nome": "Espaço Unimed",
@@ -751,9 +751,9 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-12-11T15:23:22.561259",
+  "visto_em": "2026-12-13T04:40:44.166592",
   "extra": {},
-  "atualizado_em": "2026-12-11T15:23:22.561429"
+  "atualizado_em": "2026-12-13T04:40:44.167021"
  },
  {
   "id": 22,
@@ -2095,11 +2095,11 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": "2026-11-19T20:46:44.783824",
-  "visto_em": "2026-12-11T15:23:00.828326",
+  "visto_em": "2026-12-13T04:41:19.786777",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-11T15:23:00.828514"
+  "atualizado_em": "2026-12-13T04:41:19.786945"
  },
  {
   "id": 58,
@@ -2350,7 +2350,7 @@
   "gratuito": false,
   "ingresso_url": "https://www.ticket360.com.br/evento/34182/ingressos-para-fabio-jr",
   "nome_norm": "fabio jr",
-  "status": "agendado",
+  "status": "encerrado",
   "fuso": "",
   "data_incerta": false,
   "preco_max": null,
@@ -2365,7 +2365,7 @@
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-11T15:22:32.292469"
+  "atualizado_em": "2026-12-13T04:42:17.794886"
  },
  {
   "id": 65,
@@ -2475,11 +2475,11 @@
   "local_id": 5,
   "organizador_id": null,
   "coletado_em": "2026-11-21T07:24:16.016488",
-  "visto_em": "2026-12-11T15:22:44.178147",
+  "visto_em": "2026-12-13T04:39:54.279843",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-11T15:22:44.178340"
+  "atualizado_em": "2026-12-13T04:39:54.280408"
  },
  {
   "id": 68,
@@ -2665,11 +2665,11 @@
   "local_id": 7,
   "organizador_id": null,
   "coletado_em": "2026-11-22T19:50:57.230516",
-  "visto_em": "2026-12-11T15:22:51.095140",
+  "visto_em": "2026-12-13T04:40:01.224108",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-11T15:22:51.095337"
+  "atualizado_em": "2026-12-13T04:40:01.224294"
  },
  {
   "id": 73,
@@ -2688,7 +2688,7 @@
   "lugar_fonte_id": "",
   "categoria": "shows",
   "imagem_url": "https://images.ticket360.com.br/images.ticket360/eventos/principal/34544-20261126145607.webp",
-  "preco_min": 60.0,
+  "preco_min": 76.8,
   "gratuito": false,
   "ingresso_url": "https://www.ticket360.com.br/evento/34544/ingressos-para-ultima-do-ano-com-xand-aviao-e-mari-fernandez",
   "nome_norm": "ultima do ano com xand aviao e mari fernandez",
@@ -2703,11 +2703,11 @@
   "local_id": 6,
   "organizador_id": null,
   "coletado_em": "2026-11-22T19:50:59.859246",
-  "visto_em": "2026-12-11T15:23:08.158122",
+  "visto_em": "2026-12-13T04:40:06.691058",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-11T15:23:08.158585"
+  "atualizado_em": "2026-12-13T04:40:06.692342"
  },
  {
   "id": 74,
@@ -2741,11 +2741,11 @@
   "local_id": 9,
   "organizador_id": null,
   "coletado_em": "2026-11-22T19:51:03.568204",
-  "visto_em": "2026-12-11T15:23:31.855355",
+  "visto_em": "2026-12-13T04:40:08.977897",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-11T15:23:31.855529"
+  "atualizado_em": "2026-12-13T04:40:08.978065"
  },
  {
   "id": 75,
@@ -3311,11 +3311,11 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": "2026-11-25T21:50:49.237860",
-  "visto_em": "2026-12-11T15:23:36.510680",
+  "visto_em": "2026-12-13T04:40:51.028289",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-11T15:23:36.510849"
+  "atualizado_em": "2026-12-13T04:40:51.028466"
  },
  {
   "id": 90,
@@ -3691,11 +3691,11 @@
   "local_id": 37,
   "organizador_id": null,
   "coletado_em": "2026-11-28T20:19:15.743031",
-  "visto_em": "2026-12-11T15:23:38.833837",
+  "visto_em": "2026-12-13T04:40:53.308077",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-11T15:23:38.834010"
+  "atualizado_em": "2026-12-13T04:40:53.308265"
  },
  {
   "id": 100,
@@ -3729,11 +3729,11 @@
   "local_id": 5,
   "organizador_id": null,
   "coletado_em": "2026-11-28T20:19:18.130300",
-  "visto_em": "2026-12-11T15:23:41.142103",
+  "visto_em": "2026-12-13T04:40:55.576391",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-11T15:23:41.142297"
+  "atualizado_em": "2026-12-13T04:40:55.576560"
  },
  {
   "id": 101,
@@ -3767,11 +3767,11 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": "2026-11-28T20:19:20.416781",
-  "visto_em": "2026-12-11T15:23:43.455381",
+  "visto_em": "2026-12-13T04:40:57.836210",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-11T15:23:43.455559"
+  "atualizado_em": "2026-12-13T04:40:57.836402"
  },
  {
   "id": 102,
@@ -3805,11 +3805,11 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": "2026-11-28T20:19:22.720017",
-  "visto_em": "2026-12-11T15:23:45.769434",
+  "visto_em": "2026-12-13T04:40:31.970638",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-11T15:23:45.769606"
+  "atualizado_em": "2026-12-13T04:40:31.970780"
  },
  {
   "id": 103,
@@ -3843,11 +3843,11 @@
   "local_id": 38,
   "organizador_id": null,
   "coletado_em": "2026-11-28T20:19:24.988867",
-  "visto_em": "2026-12-11T15:23:48.050634",
+  "visto_em": "2026-12-13T04:41:00.409084",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-11T15:23:48.050808"
+  "atualizado_em": "2026-12-13T04:41:00.409295"
  },
  {
   "id": 104,
@@ -3881,11 +3881,11 @@
   "local_id": 39,
   "organizador_id": null,
   "coletado_em": "2026-11-28T20:19:27.284563",
-  "visto_em": "2026-12-11T15:23:50.315314",
+  "visto_em": "2026-12-13T04:41:02.651764",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-11T15:23:50.315493"
+  "atualizado_em": "2026-12-13T04:41:02.651932"
  },
  {
   "id": 105,
@@ -3919,18 +3919,18 @@
   "local_id": 40,
   "organizador_id": null,
   "coletado_em": "2026-11-29T20:41:50.089137",
-  "visto_em": "2026-12-11T15:23:52.845676",
+  "visto_em": "2026-12-13T04:41:05.006673",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-11T15:23:52.846116"
+  "atualizado_em": "2026-12-13T04:41:05.006844"
  },
  {
   "id": 106,
   "fonte": "ticket360",
   "fonte_id": "5e11f176ae495e5b3cee",
   "titulo": "João Gustavo & Murilo",
-  "descricao": "São Paulo, Sertanejo & Country, João Gustavo & Murilo, Villa Country São Paulo Apresentação: 14/01/2027 (Quinta) Abertura dos portões: 20h00 Horário do show: 23h00 Local: Villa Country Endereço: Av. Francisco Matarazzo, 774 - Água Branca, São Paulo - SP, 05001-000 Classificação: 18 Anos Vendas: TICKET360 - Compre pelo…",
+  "descricao": "A Casa Mais Temática do Brasil Inspirado na cultura dos cowboys do western, o Villa Country possui 12 mil metros quadrados divididos em vários ambientes que remetem ao visitante ao velho oeste americano. É muito mais do que uma casa de shows, pois concentra restaurante, pista de dança, camarotes e centro de…",
   "inicio": "2027-01-15T02:00:00",
   "fim": "2027-01-15T14:00:00",
   "local_nome": "Villa Country",
@@ -3957,18 +3957,18 @@
   "local_id": 5,
   "organizador_id": null,
   "coletado_em": "2026-11-29T20:41:52.349660",
-  "visto_em": "2026-12-11T15:23:55.178476",
+  "visto_em": "2026-12-13T04:41:07.269815",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-11T15:23:55.178650"
+  "atualizado_em": "2026-12-13T04:41:07.270265"
  },
  {
   "id": 107,
   "fonte": "ticket360",
   "fonte_id": "57b273587715f9955063",
   "titulo": "Bloco do Silva",
-  "descricao": "Ingresso Solidário Este show conta com a modalidade de Ingresso Solidário , o público pode adquirir esse ingresso com desconto mediante a entrega de 1 kg de alimento não perecível na entrada do evento, exceto sal e farinha. São Paulo, Espaço Unimed, Silva, MPB, Solidário São Paulo Apresentação: 17/01/2027 (Domingo)…",
+  "descricao": "Setor Pista: Acesso à área da pista, com serviço de bar e banheiros masculino e feminino disponíveis para maior comodidade do público. Setor Camarote: Localizado no piso superior, com visão privilegiada do evento, atendimento de bar e capacidade para até 8 pessoas por camarote. Consumo de bebidas não incluso. O valor…",
   "inicio": "2027-01-17T22:00:00",
   "fim": "2027-01-18T10:00:00",
   "local_nome": "Espaço Unimed",
@@ -3995,18 +3995,18 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": "2026-11-29T20:41:54.528125",
-  "visto_em": "2026-12-11T15:23:05.756943",
+  "visto_em": "2026-12-13T04:40:25.079411",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-11T15:23:05.757114"
+  "atualizado_em": "2026-12-13T04:40:25.080111"
  },
  {
   "id": 108,
   "fonte": "ticket360",
   "fonte_id": "a9e16b716bb217b586ee",
   "titulo": "Gravação do DVD Gino & Geno",
-  "descricao": "Prezados Clientes, este show será gravado, ao permanecerem nas áreas de gravação, você declara estar ciente de que sua imagem e som poderá ser captada pelos organizadores, sendo que sua presença implicará na autorização gratuita, definitiva e ilimitada para exibição de sua imagem e som gravados, a critério dos…",
+  "descricao": "A Casa Mais Temática do Brasil Inspirado na cultura dos cowboys do western, o Villa Country possui 12 mil metros quadrados divididos em vários ambientes que remetem ao visitante ao velho oeste americano. É muito mais do que uma casa de shows, pois concentra restaurante, pista de dança, camarotes e centro de…",
   "inicio": "2027-01-21T01:00:00",
   "fim": "2027-01-21T13:00:00",
   "local_nome": "Villa Country",
@@ -4033,11 +4033,11 @@
   "local_id": 5,
   "organizador_id": null,
   "coletado_em": "2026-11-29T20:41:56.679287",
-  "visto_em": "2026-12-11T15:23:57.450900",
+  "visto_em": "2026-12-13T04:41:09.536928",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-11T15:23:57.451070"
+  "atualizado_em": "2026-12-13T04:41:09.537381"
  },
  {
   "id": 109,
@@ -4272,7 +4272,7 @@
   "fonte": "ticket360",
   "fonte_id": "02961d7b443591232b25",
   "titulo": "Luísa Sonza Brutal Paraíso Tour",
-  "descricao": "Ingresso Solidário Este show conta com a modalidade de Ingresso Solidário , o público pode adquirir esse ingresso com desconto mediante a entrega de 1 kg de alimento não perecível na entrada do evento, exceto sal e farinha. Luísa Sonza, São Paulo, Pop, Espaço Unimed São Paulo Apresentação: 10/04/2027 (Sábado) Abertura…",
+  "descricao": "Setor Pista: Acesso à área da pista, com serviço de bar e banheiros masculino e feminino disponíveis para maior comodidade do público. Pista Premium: Localizada em área privilegiada, próxima ao palco, proporcionando uma experiência diferenciada. Conta com atendimento de bar e banheiros masculino e feminino disponíveis…",
   "inicio": "2027-04-11T01:00:00",
   "fim": "2027-04-11T13:00:00",
   "local_nome": "Espaço Unimed",
@@ -4299,11 +4299,11 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": "2026-12-02T02:59:10.735344",
-  "visto_em": "2026-12-11T15:23:24.903025",
+  "visto_em": "2026-12-13T04:40:46.476500",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-11T15:23:24.903190"
+  "atualizado_em": "2026-12-13T04:40:46.476920"
  },
  {
   "id": 116,
@@ -4337,11 +4337,11 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": "2026-12-02T02:59:48.782962",
-  "visto_em": "2026-12-11T15:24:04.930522",
+  "visto_em": "2026-12-13T04:41:14.390475",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-11T15:24:04.930694"
+  "atualizado_em": "2026-12-13T04:41:14.390645"
  },
  {
   "id": 117,
@@ -4641,11 +4641,11 @@
   "local_id": 8,
   "organizador_id": null,
   "coletado_em": "2026-12-04T08:02:58.161811",
-  "visto_em": "2026-12-11T15:23:17.730554",
+  "visto_em": "2026-12-13T04:40:39.581958",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-11T15:23:17.730734"
+  "atualizado_em": "2026-12-13T04:40:39.582126"
  },
  {
   "id": 125,
@@ -4804,7 +4804,7 @@
   "fonte": "ticket360",
   "fonte_id": "91f807eff61e0e1ef96f",
   "titulo": "Menos é Mais",
-  "descricao": "Ingresso Solidário Este show conta com a modalidade de Ingresso Solidário , o público pode adquirir esse ingresso com desconto mediante a entrega de 1 kg de alimento não perecível na entrada do evento, exceto sal e farinha. São Paulo, Espaço Unimed, Samba/Pagode, Grupo Menos é Mais, Solidário São Paulo Apresentação:…",
+  "descricao": "Setor Pista: Acesso à área da pista, com serviço de bar e banheiros masculino e feminino disponíveis para maior comodidade do público. Pista Premium: Localizada em área privilegiada, próxima ao palco, proporcionando uma experiência diferenciada. Conta com atendimento de bar e banheiros masculino e feminino disponíveis…",
   "inicio": "2027-03-13T01:30:00",
   "fim": "2027-03-13T13:30:00",
   "local_nome": "Espaço Unimed",
@@ -4831,11 +4831,11 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": "2026-12-05T20:42:09.567290",
-  "visto_em": "2026-12-11T15:23:27.225540",
+  "visto_em": "2026-12-13T04:40:48.753155",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-11T15:23:27.225721"
+  "atualizado_em": "2026-12-13T04:40:48.753634"
  },
  {
   "id": 130,
@@ -5124,7 +5124,7 @@
   "gratuito": false,
   "ingresso_url": "",
   "nome_norm": "campeonato mundial de clubes feminino de volei 2026",
-  "status": "agendado",
+  "status": "encerrado",
   "fuso": "",
   "data_incerta": false,
   "preco_max": null,
@@ -5139,7 +5139,7 @@
   "extra": {
    "prioridade": 40
   },
-  "atualizado_em": "2026-12-08T18:47:17.010864"
+  "atualizado_em": "2026-12-13T04:42:17.794888"
  },
  {
   "id": 138,
@@ -5211,11 +5211,11 @@
   "local_id": 5,
   "organizador_id": null,
   "coletado_em": "2026-12-08T18:46:49.825443",
-  "visto_em": "2026-12-11T15:23:59.798989",
+  "visto_em": "2026-12-13T04:41:11.793355",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-11T15:23:59.799157"
+  "atualizado_em": "2026-12-13T04:41:11.793531"
  },
  {
   "id": 140,
@@ -5363,11 +5363,11 @@
   "local_id": 2,
   "organizador_id": null,
   "coletado_em": "2026-12-10T03:20:58.802845",
-  "visto_em": "2026-12-11T15:23:34.163006",
+  "visto_em": "2026-12-13T04:40:11.261669",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-11T15:23:34.163543"
+  "atualizado_em": "2026-12-13T04:40:11.261839"
  },
  {
   "id": 144,
@@ -5390,7 +5390,7 @@
   "gratuito": false,
   "ingresso_url": "",
   "nome_norm": "vegfest brasil 2026",
-  "status": "agendado",
+  "status": "encerrado",
   "fuso": "",
   "data_incerta": false,
   "preco_max": null,
@@ -5405,7 +5405,7 @@
   "extra": {
    "prioridade": 40
   },
-  "atualizado_em": "2026-12-10T03:21:36.738899"
+  "atualizado_em": "2026-12-13T04:42:17.794889"
  },
  {
   "id": 145,
@@ -5504,7 +5504,7 @@
   "gratuito": false,
   "ingresso_url": "",
   "nome_norm": "djavan 50 anos",
-  "status": "agendado",
+  "status": "encerrado",
   "fuso": "",
   "data_incerta": false,
   "preco_max": null,
@@ -5519,6 +5519,310 @@
   "extra": {
    "prioridade": 40
   },
-  "atualizado_em": "2026-12-11T15:24:49.947247"
+  "atualizado_em": "2026-12-13T04:42:17.794889"
+ },
+ {
+  "id": 148,
+  "fonte": "ticket360",
+  "fonte_id": "5039f80b9e8c3271e09b",
+  "titulo": "Monobloco Ensaio com Bateria Completa",
+  "descricao": "Audio, Monobloco, São Paulo, Samba/Pagode, Solidário São Paulo Apresentação: 23/01/2027 (Sábado) Abertura dos portões: 21h00 Horário do show: 23h00 Local: Audio Endereço: Av. Francisco Matarazzo, 694 - Barra Funda, São Paulo - SP, 05001-000 Classificação: 18 Anos Vendas: TICKET360 - Compre pelo site ou aplicativo!…",
+  "inicio": "2027-01-24T02:00:00",
+  "fim": "2027-01-24T14:00:00",
+  "local_nome": "Audio",
+  "endereco": "Av. Francisco Matarazzo, 694, São Paulo",
+  "lat": -23.52827570365205,
+  "lon": -46.66968615636964,
+  "url": "https://www.ticket360.com.br/evento/34754/ingressos-para-monobloco-ensaio-com-bateria-completa",
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/2981644654",
+  "categoria": "shows",
+  "imagem_url": "https://images.ticket360.com.br/images.ticket360/eventos/principal/34754-20261210174020.webp",
+  "preco_min": 72.0,
+  "gratuito": false,
+  "ingresso_url": "https://www.ticket360.com.br/evento/34754/ingressos-para-monobloco-ensaio-com-bateria-completa",
+  "nome_norm": "monobloco ensaio com bateria completa",
+  "status": "agendado",
+  "fuso": "",
+  "data_incerta": false,
+  "preco_max": null,
+  "moeda": "",
+  "classificacao_indicativa": "",
+  "acessibilidade": "",
+  "url_oficial": "https://www.ticket360.com.br/evento/34754/ingressos-para-monobloco-ensaio-com-bateria-completa",
+  "local_id": 7,
+  "organizador_id": null,
+  "coletado_em": "2026-12-13T04:41:17.488504",
+  "visto_em": "2026-12-13T04:41:17.489621",
+  "extra": {
+   "prioridade": 50
+  },
+  "atualizado_em": "2026-12-13T04:44:43.899344"
+ },
+ {
+  "id": 149,
+  "fonte": "ticket360",
+  "fonte_id": "eef8e990a78df0152e8d",
+  "titulo": "Festival Villa Country com Luan Pereira, Ayala & Julio Cesar e mais",
+  "descricao": "A Casa Mais Temática do Brasil Inspirado na cultura dos cowboys do western, o Villa Country possui 12 mil metros quadrados divididos em vários ambientes que remetem ao visitante ao velho oeste americano. É muito mais do que uma casa de shows, pois concentra restaurante, pista de dança, camarotes e centro de…",
+  "inicio": "2027-01-25T01:30:00",
+  "fim": "2027-01-25T13:30:00",
+  "local_nome": "Villa Country",
+  "endereco": "Av. Francisco Matarazzo, 774, São Paulo",
+  "lat": -23.52717019356943,
+  "lon": -46.670425873930924,
+  "url": "https://www.ticket360.com.br/evento/34555/ingressos-para-festival-villa-country-com-luan-pereira-ayala-e-julio-cesar-e-mais",
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/5075597941",
+  "categoria": "shows",
+  "imagem_url": "https://images.ticket360.com.br/images.ticket360/eventos/principal/34555-20261119173757.webp",
+  "preco_min": 60.0,
+  "gratuito": false,
+  "ingresso_url": "https://www.ticket360.com.br/evento/34555/ingressos-para-festival-villa-country-com-luan-pereira-ayala-e-julio-cesar-e-mais",
+  "nome_norm": "festival villa country com luan pereira ayala julio cesar e mais",
+  "status": "agendado",
+  "fuso": "",
+  "data_incerta": false,
+  "preco_max": null,
+  "moeda": "",
+  "classificacao_indicativa": "",
+  "acessibilidade": "",
+  "url_oficial": "https://www.ticket360.com.br/evento/34555/ingressos-para-festival-villa-country-com-luan-pereira-ayala-e-julio-cesar-e-mais",
+  "local_id": 5,
+  "organizador_id": null,
+  "coletado_em": "2026-12-13T04:41:22.513670",
+  "visto_em": "2026-12-13T04:41:22.514281",
+  "extra": {
+   "prioridade": 50
+  },
+  "atualizado_em": "2026-12-13T04:44:43.899350"
+ },
+ {
+  "id": 150,
+  "fonte": "ticket360",
+  "fonte_id": "ab3ed462b611bd0202f4",
+  "titulo": "Muido & Desmanttelo com Nattan e Zé Vaqueiro",
+  "descricao": "MUIDO & DESMANTTELO COM NATTAN E ZÉ VAQUEIRO Prepare-se para uma noite de muita música, animação e sofrência! O evento Muido & Desmanttelo promete agitar o público com grandes sucessos do forró e piseiro, reunindo dois grandes nomes da música nordestina: Nattan e Zé Vaqueiro. Com um repertório repleto de hits, muita…",
+  "inicio": "2027-01-24T00:00:00",
+  "fim": "2027-01-24T00:00:00",
+  "local_nome": "CTN",
+  "endereco": "Rua Jacofer, 615, São Paulo",
+  "lat": -23.51020876209002,
+  "lon": -46.6788143625433,
+  "url": "https://www.ticket360.com.br/evento/34407/ingressos-para-muido-desmanttelo-com-nattan-e-ze-vaqueiro",
+  "lugar_fonte": "",
+  "lugar_fonte_id": "",
+  "categoria": "shows",
+  "imagem_url": "https://images.ticket360.com.br/images.ticket360/eventos/principal/34407-20261102115340.webp",
+  "preco_min": 115.2,
+  "gratuito": false,
+  "ingresso_url": "https://www.ticket360.com.br/evento/34407/ingressos-para-muido-desmanttelo-com-nattan-e-ze-vaqueiro",
+  "nome_norm": "muido desmanttelo com nattan e ze vaqueiro",
+  "status": "agendado",
+  "fuso": "",
+  "data_incerta": false,
+  "preco_max": null,
+  "moeda": "",
+  "classificacao_indicativa": "",
+  "acessibilidade": "",
+  "url_oficial": "https://www.ticket360.com.br/evento/34407/ingressos-para-muido-desmanttelo-com-nattan-e-ze-vaqueiro",
+  "local_id": 6,
+  "organizador_id": null,
+  "coletado_em": "2026-12-13T04:41:24.825799",
+  "visto_em": "2026-12-13T04:41:24.826409",
+  "extra": {
+   "prioridade": 50
+  },
+  "atualizado_em": "2026-12-13T04:41:24.828435"
+ },
+ {
+  "id": 151,
+  "fonte": "ticket360",
+  "fonte_id": "a5369c9d848d63daaa3a",
+  "titulo": "Swingueira da Bahia com É O Tchan, Papazoni e Filhos do Sol",
+  "descricao": "São Paulo, Juventus Live Hall, É o Tchan, Filhos do Sol, Axé Setores Piso inferior: PISTA – PISTA PREMIUM (em frente ao palco) Piso superior: CAMAROTE PRIVATIVO (para até 10 pessoas) MEZANINO Obs.: Todos os setores são em pé e não possuem mesas ou cadeiras. Ingresso Duplo A promoção inclui dois ingressos - um ingresso…",
+  "inicio": "2027-01-25T20:00:00",
+  "fim": "2027-01-26T08:00:00",
+  "local_nome": "Juventus Live Hall",
+  "endereco": "Rua Juventus, 690, São Paulo",
+  "lat": -23.5721551484822,
+  "lon": -46.58899952548829,
+  "url": "https://www.ticket360.com.br/evento/34662/ingressos-para-swingueira-da-bahia-com-e-o-tchan-papazoni-e-filhos-do-sol",
+  "lugar_fonte": "receita",
+  "lugar_fonte_id": "5e87afae7224f74e",
+  "categoria": "shows",
+  "imagem_url": "https://images.ticket360.com.br/images.ticket360/eventos/principal/34662-20261202171410.webp",
+  "preco_min": 54.0,
+  "gratuito": false,
+  "ingresso_url": "https://www.ticket360.com.br/evento/34662/ingressos-para-swingueira-da-bahia-com-e-o-tchan-papazoni-e-filhos-do-sol",
+  "nome_norm": "swingueira da bahia com e o tchan papazoni e filhos do sol",
+  "status": "agendado",
+  "fuso": "",
+  "data_incerta": false,
+  "preco_max": null,
+  "moeda": "",
+  "classificacao_indicativa": "",
+  "acessibilidade": "",
+  "url_oficial": "https://www.ticket360.com.br/evento/34662/ingressos-para-swingueira-da-bahia-com-e-o-tchan-papazoni-e-filhos-do-sol",
+  "local_id": 3,
+  "organizador_id": null,
+  "coletado_em": "2026-12-13T04:41:27.131711",
+  "visto_em": "2026-12-13T04:41:27.132307",
+  "extra": {
+   "prioridade": 50
+  },
+  "atualizado_em": "2026-12-13T04:44:43.899351"
+ },
+ {
+  "id": 152,
+  "fonte": "visitesaopaulo",
+  "fonte_id": "fc5e658d07db7c79e216",
+  "titulo": "Verão Caos",
+  "descricao": "\"Verão do Caos\" é uma turnê que une as poderosas bandas Aeternus e Centinex em um giro destruidor com 10 datas pelo Sul e Sudeste brasileiro, mostrando que o Metal vive nas mais diversas localidades deste país. \n\nE aos 13/12/2026, a escuridão da noite presenciará as duas bandas na cidade de São Paulo para uma noite especial, que além de celebrar o encerramento da turnê, contará com a presença da horda colombiana/estadunidense Thy Antichrist, que a quase três décadas assombra o necro underground com seu Black Metal e pela primeira vez realiza um culto no Brasil, e da veterana Mortal Profecia, representando a força de nossa cena e a resiliência do Death Metal.",
+  "inicio": "2026-12-13T00:00:00",
+  "fim": "2026-12-13T00:00:00",
+  "local_nome": "Hangar 110",
+  "endereco": "Rua Rodolfo Miranda, 110, 01121-010, Bom Retiro, São Paulo, SP, São Paulo",
+  "lat": null,
+  "lon": null,
+  "url": "https://visitesaopaulo.com/evento/verao-caos-2026/",
+  "lugar_fonte": "",
+  "lugar_fonte_id": "",
+  "categoria": "shows",
+  "imagem_url": "",
+  "preco_min": null,
+  "gratuito": false,
+  "ingresso_url": "",
+  "nome_norm": "verao caos",
+  "status": "encerrado",
+  "fuso": "",
+  "data_incerta": false,
+  "preco_max": null,
+  "moeda": "",
+  "classificacao_indicativa": "",
+  "acessibilidade": "",
+  "url_oficial": "https://visitesaopaulo.com/evento/verao-caos-2026/",
+  "local_id": 48,
+  "organizador_id": null,
+  "coletado_em": "2026-12-13T04:41:41.818565",
+  "visto_em": "2026-12-13T04:41:41.819173",
+  "extra": {
+   "prioridade": 40
+  },
+  "atualizado_em": "2026-12-13T04:42:17.794890"
+ },
+ {
+  "id": 153,
+  "fonte": "visitesaopaulo",
+  "fonte_id": "b2feba310417db31c32f",
+  "titulo": "Noite do Branco",
+  "descricao": "",
+  "inicio": "2026-12-13T00:00:00",
+  "fim": "2026-12-13T00:00:00",
+  "local_nome": "Carioca Club Pinheiros",
+  "endereco": "Rua Cardeal Arcoverde, 2899 - Pinheiros - São Paulo, São Paulo",
+  "lat": null,
+  "lon": null,
+  "url": "https://visitesaopaulo.com/evento/noite-do-branco-2026/",
+  "lugar_fonte": "",
+  "lugar_fonte_id": "",
+  "categoria": "",
+  "imagem_url": "",
+  "preco_min": null,
+  "gratuito": false,
+  "ingresso_url": "",
+  "nome_norm": "noite do branco",
+  "status": "encerrado",
+  "fuso": "",
+  "data_incerta": false,
+  "preco_max": null,
+  "moeda": "",
+  "classificacao_indicativa": "",
+  "acessibilidade": "",
+  "url_oficial": "https://visitesaopaulo.com/evento/noite-do-branco-2026/",
+  "local_id": 16,
+  "organizador_id": null,
+  "coletado_em": "2026-12-13T04:41:51.807743",
+  "visto_em": "2026-12-13T04:41:51.808325",
+  "extra": {
+   "prioridade": 40
+  },
+  "atualizado_em": "2026-12-13T04:42:17.794890"
+ },
+ {
+  "id": 154,
+  "fonte": "visitesaopaulo",
+  "fonte_id": "5515fac64bfff3f67e81",
+  "titulo": "São Paulo Film Festival",
+  "descricao": "Festival anual de cinema independente realizado na cidade de São Paulo, com foco em curtas-metragens nacionais e internacionais. O São Paulo Film Festival apresenta uma curadoria diversa, reunindo produções de diferentes países e gêneros, promovendo novas narrativas, vozes autorais e a valorização do cinema contemporâneo. A edição de 2026 acontece de forma híbrida, com exibições presenciais no Cine Belas Artes e programação online.",
+  "inicio": "2026-12-13T00:00:00",
+  "fim": "2026-12-15T00:00:00",
+  "local_nome": "Cine Belas Artes",
+  "endereco": "R. da Consolação, 2423 - Consolação, São Paulo - SP, 01301-100, São Paulo",
+  "lat": null,
+  "lon": null,
+  "url": "https://visitesaopaulo.com/evento/sao-paulo-film-festival-2026/",
+  "lugar_fonte": "",
+  "lugar_fonte_id": "",
+  "categoria": "festivais",
+  "imagem_url": "",
+  "preco_min": null,
+  "gratuito": false,
+  "ingresso_url": "",
+  "nome_norm": "sao paulo film festival",
+  "status": "agendado",
+  "fuso": "",
+  "data_incerta": false,
+  "preco_max": null,
+  "moeda": "",
+  "classificacao_indicativa": "",
+  "acessibilidade": "",
+  "url_oficial": "https://visitesaopaulo.com/evento/sao-paulo-film-festival-2026/",
+  "local_id": 62,
+  "organizador_id": null,
+  "coletado_em": "2026-12-13T04:42:01.729360",
+  "visto_em": "2026-12-13T04:42:01.729832",
+  "extra": {
+   "prioridade": 40
+  },
+  "atualizado_em": "2026-12-13T04:42:01.731669"
+ },
+ {
+  "id": 155,
+  "fonte": "visitesaopaulo",
+  "fonte_id": "b9a663802ba1f6adaa9a",
+  "titulo": "Legião Urbana Tributo",
+  "descricao": "LEGIÃO URBANA TRIBUTO\n\n \n\nSão Paulo recebe show em tributo ao Legião Urbana: uma viagem inesquecível no tempo. Prepare-se para uma noite única de música e emoção!\n\nNo dia 08 de Setembro, o Teatro Claro Mais, em São Paulo, será palco de um espetáculo imperdível: Legião Urbana, a principal banda tributo ao comando do ntérprete Nathã Mariani com quase 20 anos de estrada. Com uma performance impecável, o grupo traz ao público a sensação de estar diante de um show do Legião, revivendo os maiores sucessos da banda que marcou gerações.\n\nAclamado pela crítica, o Legiao Urbana Cover é considerado o melhor tributo à icônica banda, graças à impressionante fidelidade vocal e física. O espetáculo executa os grandes clássicos, proporcionando uma experiência rara e emocionante para os fãs e admiradores dos Legião Urbana.\n\nNão perca a chance de reviver os maiores hits e viver uma noite que celebrará a eterna magia do Legião Urbana!",
+  "inicio": "2026-12-15T00:00:00",
+  "fim": "2026-12-15T00:00:00",
+  "local_nome": "Teatro Claro MAIS SP",
+  "endereco": "R. Olimpíadas, 360 - Vila Olímpia, São Paulo - SP, 04551-000, São Paulo",
+  "lat": null,
+  "lon": null,
+  "url": "https://visitesaopaulo.com/evento/legiao-urbana-tributo-2026/",
+  "lugar_fonte": "",
+  "lugar_fonte_id": "",
+  "categoria": "shows",
+  "imagem_url": "",
+  "preco_min": null,
+  "gratuito": false,
+  "ingresso_url": "",
+  "nome_norm": "legiao urbana tributo",
+  "status": "agendado",
+  "fuso": "",
+  "data_incerta": false,
+  "preco_max": null,
+  "moeda": "",
+  "classificacao_indicativa": "",
+  "acessibilidade": "",
+  "url_oficial": "https://visitesaopaulo.com/evento/legiao-urbana-tributo-2026/",
+  "local_id": 63,
+  "organizador_id": null,
+  "coletado_em": "2026-12-13T04:42:12.619258",
+  "visto_em": "2026-12-13T04:42:12.619695",
+  "extra": {
+   "prioridade": 40
+  },
+  "atualizado_em": "2026-12-13T04:42:12.621596"
  }
 ]
