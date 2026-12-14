@@ -62,7 +62,9 @@ def _opcional(f, *a, **kw):
     try:
         return f(*a, **kw)
     except (base.Indisponivel, ValueError) as exc:
-        return {"indisponivel": str(exc)}
+        # o detalhe (que pode trazer pedaços da resposta do provedor) fica só no log; o cliente recebe um aviso fixo
+        logging.getLogger(__name__).warning("integração indisponível em %s: %s", getattr(f, "__name__", "?"), exc)
+        return {"indisponivel": "serviço indisponível agora"}
 
 
 # ------------------------------------------------------------------ status

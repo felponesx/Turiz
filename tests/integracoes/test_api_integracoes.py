@@ -5,6 +5,7 @@ from fastapi.testclient import TestClient
 from app.main import app
 from app.db import SessionLocal
 from app.models import Evento, Lugar
+from app.integracoes import api
 from app.conta import email
 from app.eventos.conectores import seatgeek
 from app.eventos.conectores.base import Contexto, Estatisticas, Requisitor, SemCredencial
@@ -198,3 +199,20 @@ def test_proximos_esconde_censo_e_nomes_genericos(rede):
         from sqlalchemy import delete
         db.execute(delete(Lugar).where(Lugar.fonte == "ibge", Lugar.fonte_id == "gen-ibge-teste"))
         db.commit()
+
+
+def test_contexto_nao_expoe_detalhe_do_erro(rede, monkeypatch):
+    """Erro de um provedor vira aviso genérico na resposta; o detalhe fica só no log."""
+    lid = _lugar(fid="ctx-erro", lat=-23.5, lon=-46.6, extra={})
+    rede.respostas["brasilapi.com.br"] = lambda r: (200, [])
+
+    def quebra(*a, **kw):
+        raise ValueError("could not convert string to float: 'detalhe-interno-xyz'")
+
+    monkeypatch.setattr(api.contexto, "clima", quebra)
+    monkeypatch.setattr(api.contexto, "sol", lambda *a, **kw: (_ for _ in ()).throw(api.base.Indisponivel("Provedor X: detalhe-interno-xyz")))
+    r = c.get(f"/lugares/{lid}/contexto")
+    assert r.status_code == 200
+    d = r.json()
+    assert d["clima"] == {"indisponivel": "serviço indisponível agora"} and d["sol"] == {"indisponivel": "serviço indisponível agora"}
+    assert "detalhe-interno-xyz" not in r.text
