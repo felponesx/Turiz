@@ -3,12 +3,13 @@ package com.turiz.app
 import android.os.Bundle
 import android.text.Editable
 import android.text.TextWatcher
+import android.util.JsonReader
 import android.widget.ArrayAdapter
 import android.widget.EditText
 import android.widget.ListView
 import android.widget.TextView
 import androidx.appcompat.app.AppCompatActivity
-import org.json.JSONArray
+import java.io.InputStreamReader
 import java.util.zip.GZIPInputStream
 
 /**
@@ -47,10 +48,10 @@ class MainActivity : AppCompatActivity() {
         lista = findViewById(R.id.lista)
         busca = findViewById(R.id.busca)
 
-        adaptador = ArrayAdapter(this, android.R.layout.simple_list_item_1, mutableListOf())
+        adaptador = ArrayAdapter(this, android.R.layout.simple_list_item_1, ArrayList<String>())
         lista.adapter = adaptador
         lista.setOnItemClickListener { _, _, posicao, _ ->
-            val lugar = mostrados[posicao]
+            val lugar = mostrados.getOrNull(posicao) ?: return@setOnItemClickListener
             status.text = listOf(lugar.nome, lugar.endereco, lugar.horario, lugar.telefone, lugar.site)
                 .filter { it.isNotBlank() }
                 .joinToString("\n")
@@ -63,32 +64,58 @@ class MainActivity : AppCompatActivity() {
         })
 
         Thread {
-            val lidos = carregar()
-            runOnUiThread {
-                todos = lidos
-                status.text = "${lidos.size} lugares"
-                filtrar(busca.text.toString())
+            try {
+                val lidos = carregar()
+                runOnUiThread {
+                    todos = lidos
+                    status.text = "${lidos.size} lugares"
+                    filtrar(busca.text.toString())
+                }
+            } catch (e: Exception) {
+                runOnUiThread { status.text = "Erro ao carregar os lugares: ${e.message}" }
             }
         }.start()
     }
 
+    private fun texto(json: JsonReader): String =
+        if (json.peek() == JsonReader.Token.NULL) {
+            json.nextNull(); ""
+        } else {
+            when (json.peek()) {
+                JsonReader.Token.STRING -> json.nextString()
+                JsonReader.Token.NUMBER -> json.nextString()
+                else -> { json.skipValue(); "" }
+            }
+        }
+
     private fun carregar(): List<Lugar> {
-        val texto = GZIPInputStream(assets.open("lugares_front.json.gz")).bufferedReader(Charsets.UTF_8).use { it.readText() }
-        val linhas = JSONArray(texto)
-        val saida = ArrayList<Lugar>(linhas.length())
-        for (i in 0 until linhas.length()) {
-            val r = linhas.getJSONArray(i)
-            saida.add(
-                Lugar(
-                    nome = r.optString(2),
-                    categoria = r.optString(3).substringBefore('|'),
-                    bairro = r.optString(7),
-                    endereco = r.optString(6),
-                    horario = r.optString(8),
-                    telefone = r.optString(9),
-                    site = r.optString(10),
-                )
-            )
+        val saida = ArrayList<Lugar>(170000)
+        GZIPInputStream(assets.open("lugares_front.json.gz")).use { fluxo ->
+            JsonReader(InputStreamReader(fluxo, Charsets.UTF_8)).use { json ->
+                json.beginArray()
+                while (json.hasNext()) {
+                    json.beginArray()
+                    var nome = ""; var categoria = ""; var endereco = ""; var bairro = ""
+                    var horario = ""; var telefone = ""; var site = ""
+                    var posicao = 0
+                    while (json.hasNext()) {
+                        when (posicao) {
+                            2 -> nome = texto(json)
+                            3 -> categoria = texto(json).substringBefore('|')
+                            6 -> endereco = texto(json)
+                            7 -> bairro = texto(json)
+                            8 -> horario = texto(json)
+                            9 -> telefone = texto(json)
+                            10 -> site = texto(json)
+                            else -> json.skipValue()
+                        }
+                        posicao++
+                    }
+                    json.endArray()
+                    saida.add(Lugar(nome, categoria, bairro, endereco, horario, telefone, site))
+                }
+                json.endArray()
+            }
         }
         return saida
     }
