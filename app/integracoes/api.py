@@ -15,7 +15,9 @@ from ..models import Evento, Lugar
 from ..seguranca.chaves import exigir_escopo
 from ..seguranca.entrada import IdPositivo
 from ..sources import horarios as hor
-from . import base, brasil, contexto, conteudo, geo, notificacoes, transporte
+import threading
+import time
+from . import base, brasil, contexto, conteudo, geo, notificacoes, pacote, transporte
 
 router = APIRouter()
 
@@ -81,6 +83,29 @@ def disponiveis():
     return {"contexto": ok, "rota_carro": tem(geo.TOMTOM, geo.ORS), "rota_a_pe": tem(geo.ORS, geo.TOMTOM), "isocrona": tem(geo.ORS),
             "autocompletar": tem(geo.GEOAPIFY), "buscar_endereco": ok, "onibus": tem(transporte.SPTRANS),
             "fotos_ilustrativas": tem(conteudo.PEXELS, conteudo.UNSPLASH), "busca_ia": tem(ia.GEMINI)}
+
+
+_PACOTE: dict = {}
+_PACOTE_LOCK = threading.Lock()
+
+
+@router.get("/integracoes/pacote")
+def pacote_do_app(db: Session = Depends(get_db)):
+    """Público: tudo o que o Turiz visual mostra das integrações, montado de uma vez no servidor (clima de 16 dias, sol, feriados,
+    Wikipedia dos lugares, links suspeitos e quais recursos ao vivo existem). Mesmo formato do bloco embutido na página publicada.
+    Cache de 30 minutos: várias pessoas abrindo o app não multiplicam as chamadas aos provedores."""
+    with _PACOTE_LOCK:
+        hit = _PACOTE.get("p")
+        if hit and time.monotonic() - hit[0] < 1800:
+            return hit[1]
+        lugares = db.execute(select(Lugar.id, Lugar.fonte, Lugar.extra, Lugar.lat).where(Lugar.fonte == "osm")).mappings().all()
+        p = pacote.montar(pacote.wikidata_dos_lugares(lugares), recursos=disponiveis())
+        _PACOTE["p"] = (time.monotonic(), p)
+        return p
+
+
+def limpar_cache_pacote():
+    _PACOTE.clear()
 
 
 # ------------------------------------------------------------------ contexto

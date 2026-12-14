@@ -29,7 +29,26 @@ def bloco(html, nome, ident, payload):
     assert html.count("<!--/API-DATA-->") == 1
     return html.replace("<!--/API-DATA-->", "<!--/API-DATA-->\n" + novo), len(blob)
 
+def suspeitos(pasta):
+    """URLs marcadas pelo Google Safe Browsing (scripts/verificar_links.py): o app não mostra esses links."""
+    p = f"{pasta}/links_suspeitos.json"
+    try:
+        return {s["url"] for s in json.load(open(p, encoding="utf-8")).get("suspeitas", [])} if os.path.exists(p) else set()
+    except (ValueError, KeyError, TypeError):
+        return set()
+
+def contexto(pasta):
+    """Pacote das integrações (scripts/gerar_pacote_app.py): clima, sol, feriados, Wikipedia. Sem o arquivo, o bloco sai vazio e o app
+    simplesmente não mostra essas partes."""
+    p = f"{pasta}/contexto_app.json"
+    try:
+        d = json.load(open(p, encoding="utf-8")) if os.path.exists(p) else {}
+    except ValueError:
+        d = {}
+    return {k: d[k] for k in ("versao", "gerado", "hoje", "dias", "feriados", "wikipedia", "links_suspeitos", "fontes") if k in d}
+
 def main(pasta, dst):
+    ruins = suspeitos(pasta)
     osm = json.load(open(f"{pasta}/lugares.json", encoding="utf-8"))
     rec = json.load(gzip.open(f"{pasta}/lugares_receita.json.gz", "rt", encoding="utf-8")) if os.path.exists(f"{pasta}/lugares_receita.json.gz") else []
     rows, chave, vistos = [], {}, set()
@@ -58,7 +77,7 @@ def main(pasta, dst):
         prio = prioridade_nova(ex) if rec_ else None
         linha = [rid, 1 if r["tipo"] == "bar" else 0, nome, (r.get("culinaria") or "") if rec_ else B.cuisine(r.get("culinaria")), round(r["lat"], 5), round(r["lon"], 5),
                      (r.get("endereco") or "").strip(), (r.get("bairro") or "").strip(), "" if rec_ else B.hours(r.get("horario")), "" if rec_ else B.tel(r.get("telefone")),
-                     "" if rec_ else B.site(r.get("site")), 1 if rec_ else 0, 1 if (rec_ and (r.get("extra") or {}).get("coordenada_aproximada")) else 0]
+                     "" if rec_ or r.get("site") in ruins else B.site(r.get("site")), 1 if rec_ else 0, 1 if (rec_ and (r.get("extra") or {}).get("coordenada_aproximada")) else 0]
         if prio is None:
             rows.append(linha)
         else:
@@ -109,6 +128,10 @@ def main(pasta, dst):
                     fex.setdefault(tema, []).append([data_uri(a, 400, 250, 58), f.get("autor", ""), f.get("licenca", ""), f.get("pagina", "")])
     html, n5 = bloco(html, "API-FOTOS-EX", "api-fotos-ex", fex)
     print(f"{sum(len(v) for v in fex.values())} fotos ilustrativas em {len(fex)} temas ({n5//1024} KB)")
+    ctx = contexto(pasta)
+    html, n6 = bloco(html, "API-CONTEXTO", "api-contexto", ctx)
+    print(f"contexto: {len(ctx.get('dias', {}))} dias, {len(ctx.get('feriados', []))} feriados, {len(ctx.get('wikipedia', {}))} resumos da Wikipedia, "
+          f"{len(ruins)} links suspeitos ocultos ({n6//1024} KB)")
     open(dst, "w", encoding="utf-8").write(html)
     print(f"{sum(len(v) for v in card.values())} cardápios em {len(card)} lugares;", f"{len(rows) + len(rows2)} lugares ({n1//1024} KB; {len(rec)} da Receita; {len(rows2)} das inclusões novas), {sum(len(v) for v in imgs.values())} imagens em {len(imgs)} lugares, {sum(len(v) for v in redes.values())} redes em {len(redes)} lugares")
     EV.main(pasta, dst)

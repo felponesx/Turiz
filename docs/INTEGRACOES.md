@@ -16,7 +16,30 @@ A página que a API serve usa tudo isso. Ela pergunta a `GET /integracoes/dispon
 - **Perto de mim**: localização do aparelho ou endereço digitado, raio, "aberto agora" e "até onde dá para ir a pé em 10/15/20 min" (isócrona, com os lugares dentro da área).
 - **Mapa**: botão "Distritos" (contornos do IBGE) e "Limpar rota".
 As listas de "perto de mim" seguem a regra do app publicado: sem Censo IBGE, nomes genéricos e lugares encerrados (`todos=true` na API mostra todos).
-O app publicado como artefato (dados embutidos, sem servidor) não usa estas integrações, porque as chaves não podem ir para o navegador.
+
+## No Turiz visual (o app publicado)
+
+As chaves não podem ir para o navegador, então a API roda as integrações **juntas, no servidor**, e entrega o resultado pronto:
+
+```
+GitHub Actions (pacote-app.yml, 09:43)          tarefa diária "Atualizar app Turiz" (11:07)
+  scripts/gerar_pacote_app.py                     scripts/atualizar_app_turiz.py
+    app/integracoes/pacote.py  ──► data/contexto_app.json ──► frontend/build_api_all.py ──► bloco <!--API-CONTEXTO--> da página
+    (clima 16 dias, sol, feriados,                            + frontend/patch_contexto.py (uma vez) ──► telas do visual
+     Wikipedia, links suspeitos)
+```
+
+- `GET /integracoes/pacote` (público, cache de 30 min) devolve o mesmo pacote ao vivo. Servido pela API (`PROTO=false`), o visual busca
+  esse endereço ao abrir e troca o pacote embutido pelo do momento.
+- O que aparece no visual: **Início** com a faixa "Hoje em São Paulo" (temperatura, mínima e máxima, chuva, sugestão, pôr do sol, feriado
+  de hoje ou o próximo); **Festas** com a previsão do dia escolhido (Hoje, Amanhã, Fim de semana); **Evento** com "No dia do evento"
+  (previsão até 16 dias antes, pôr do sol e hora dourada, feriado); **Lugar** com "Na Wikipedia" (resumo, crédito e licença).
+- Links marcados pelo Google Safe Browsing (`data/links_suspeitos.json`) saem do site dos lugares e dos links de eventos na montagem.
+- Ficam **só na API** (página em `/`): rota desenhada, isócrona, ônibus ao vivo, autocompletar endereço e busca com IA. Elas dependem da
+  posição de quem usa, e o visual promete não usar a localização do aparelho nem desenhar trajeto (os links de Google Maps, Waze e
+  Apple Maps continuam lá).
+- Cada parte falha sozinha. Se a página mudar e `patch_contexto.py` não achar o trecho esperado, a atualização diária avisa e publica
+  só os dados, como antes.
 
 ## Funcionando sem chave
 

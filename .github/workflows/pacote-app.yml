@@ -1,0 +1,31 @@
+name: Pacote do app (integracoes para o Turiz visual)
+# Roda as integracoes juntas no servidor (com as chaves dos secrets) e grava data/contexto_app.json: clima de 16 dias, sol,
+# feriados, Wikipedia dos lugares e links suspeitos. A atualizacao diaria do app (11:07 Brasilia) embute o arquivo no bloco
+# <!--API-CONTEXTO--> da pagina publicada. Nao precisa de banco: le os lugares de data/lugares.json.
+on:
+  schedule:
+    - cron: "43 12 * * *"       # diario 09:43 Brasilia, antes da atualizacao do app (11:07)
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: dados
+  cancel-in-progress: false
+jobs:
+  pacote:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -r requirements.txt
+      - name: Gerar pacote
+        env:
+          OPEN_METEO_API_KEY: ${{ secrets.OPEN_METEO_API_KEY }}
+          HGBRASIL_KEY: ${{ secrets.HGBRASIL_KEY }}
+          CALENDARIFIC_API_KEY: ${{ secrets.CALENDARIFIC_API_KEY }}
+        run: python scripts/gerar_pacote_app.py
+      - name: Commitar
+        run: |
+          scripts/commitar_dados.sh "dados: pacote do app $(date -u +%F)" data/contexto_app.json
