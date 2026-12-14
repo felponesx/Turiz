@@ -45,6 +45,7 @@ def main(argv=None):
     ap.add_argument("atual")
     ap.add_argument("nova")
     ap.add_argument("--dados", default=os.path.join(RAIZ, "data"))
+    ap.add_argument("--mais", help="pasta onde gerar os arquivos extras mais/ (estado + Censo); liga o carregador em segundo plano na página")
     a = ap.parse_args(argv)
     try:
         import PIL.Image  # noqa: F401
@@ -58,6 +59,17 @@ def main(argv=None):
         print("ERRO: a página não tem os blocos de dados esperados:", faltam)
         return 2
     shutil.copyfile(a.atual, a.nova)
+    if a.mais:
+        # a página atual pode ainda não ter o carregador: compara-se contra a versão remendada dela (idempotente)
+        base_cmp = a.nova + ".base"
+        shutil.copyfile(a.atual, base_cmp)
+        for alvo in (a.nova, base_cmp):
+            rp = subprocess.run([sys.executable, os.path.join(RAIZ, "frontend", "patch_mais_lugares.py"), alvo, alvo], capture_output=True, text=True, cwd=RAIZ)
+            if rp.returncode not in (0, 3):
+                print("ERRO ao ligar o carregador de mais lugares:", (rp.stdout + rp.stderr)[-400:])
+                return 2
+        antes = open(base_cmp, encoding="utf-8").read()
+        os.remove(base_cmp)
     r = subprocess.run([sys.executable, os.path.join(RAIZ, "frontend", "build_api_all.py"), a.dados, a.nova], capture_output=True, text=True, cwd=RAIZ)
     if r.returncode != 0:
         print("ERRO no builder:", r.stderr[-600:])
@@ -88,6 +100,13 @@ def main(argv=None):
             print(f"ERRO: {k} caiu de {antes_t[k]} para {v}; não publicar")
             return 2
     print(f"tamanho_mb={len(depois.encode('utf-8'))/1048576:.1f}")
+    if a.mais:
+        rx = subprocess.run([sys.executable, os.path.join(RAIZ, "frontend", "build_api_extra.py"), a.dados, a.mais, "--censo"], capture_output=True, text=True, cwd=RAIZ)
+        print((rx.stdout + rx.stderr).strip()[-600:])
+        if rx.returncode != 0:
+            print("ERRO ao gerar os arquivos extras mais/")
+            return 2
+        return 0  # os extras mudam todo dia: sempre publicar a pasta junto
     # o bloco de eventos carrega a hora de geração ("gerado"); ela muda a cada execução e não é dado novo
     sem_hora = lambda t: re.sub(r'"gerado":"[^"]*"', '"gerado":""', t)
     if sem_hora(depois) == sem_hora(antes):

@@ -118,3 +118,9 @@ global.fetch=async u=>({json:async()=>{const f=String(u).replace(/^mais\//,"");r
     assert o["n"] == 5 and o["fim"] is True and o["ids"] == ["api-1", "api-cx1", "api-cx3", "api-re1", "api-re5"] and o["ordenado"]
     assert o["kpi"] == {"all": 5, "rest": 3, "bar": 2, "pad": 0, "tem": 0}      # embutido (bar) + re1/cx1/cx3 restaurantes + re5 bar
     assert o["censo"] == "censo" and o["bar"] == "Bar" and o["aprox"] is True and o["cuis"] == ["Pizzaria"] and o["renders"] >= 1
+
+
+def test_atualizar_app_aceita_flag_mais():
+    import re
+    src = open("scripts/atualizar_app_turiz.py", encoding="utf-8").read()
+    assert '"--mais"' in src and "patch_mais_lugares.py" in src and "build_api_extra.py" in src
