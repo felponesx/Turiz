@@ -427,9 +427,9 @@
   "local_id": 8,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-12-13T04:40:34.282517",
+  "visto_em": "2026-12-14T14:29:21.536255",
   "extra": {},
-  "atualizado_em": "2026-12-13T04:40:34.282691"
+  "atualizado_em": "2026-12-14T14:29:21.536422"
  },
  {
   "id": 13,
@@ -463,9 +463,9 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-12-13T04:40:37.279787",
+  "visto_em": "2026-12-14T14:29:45.174100",
   "extra": {},
-  "atualizado_em": "2026-12-13T04:40:37.279961"
+  "atualizado_em": "2026-12-14T14:29:45.174262"
  },
  {
   "id": 14,
@@ -571,9 +571,9 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-12-13T04:40:27.360965",
+  "visto_em": "2026-12-14T14:29:14.102119",
   "extra": {},
-  "atualizado_em": "2026-12-13T04:40:27.361420"
+  "atualizado_em": "2026-12-14T14:29:14.102286"
  },
  {
   "id": 17,
@@ -715,9 +715,9 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-12-13T04:39:58.907024",
+  "visto_em": "2026-12-14T14:28:43.806938",
   "extra": {},
-  "atualizado_em": "2026-12-13T04:39:58.907183"
+  "atualizado_em": "2026-12-14T14:28:43.807106"
  },
  {
   "id": 21,
@@ -751,9 +751,9 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-12-13T04:40:44.166592",
+  "visto_em": "2026-12-14T14:29:26.518184",
   "extra": {},
-  "atualizado_em": "2026-12-13T04:40:44.167021"
+  "atualizado_em": "2026-12-14T14:29:26.518351"
  },
  {
   "id": 22,
@@ -2095,11 +2095,11 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": "2026-11-19T20:46:44.783824",
-  "visto_em": "2026-12-13T04:41:19.786777",
+  "visto_em": "2026-12-14T14:30:08.707741",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-13T04:41:19.786945"
+  "atualizado_em": "2026-12-14T14:30:08.707906"
  },
  {
   "id": 58,
@@ -2475,11 +2475,11 @@
   "local_id": 5,
   "organizador_id": null,
   "coletado_em": "2026-11-21T07:24:16.016488",
-  "visto_em": "2026-12-13T04:39:54.279843",
+  "visto_em": "2026-12-14T14:28:36.671126",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-13T04:39:54.280408"
+  "atualizado_em": "2026-12-14T14:28:36.671296"
  },
  {
   "id": 68,
@@ -2665,11 +2665,11 @@
   "local_id": 7,
   "organizador_id": null,
   "coletado_em": "2026-11-22T19:50:57.230516",
-  "visto_em": "2026-12-13T04:40:01.224108",
+  "visto_em": "2026-12-14T14:28:46.203595",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-13T04:40:01.224294"
+  "atualizado_em": "2026-12-14T14:28:46.203777"
  },
  {
   "id": 73,
@@ -2703,11 +2703,11 @@
   "local_id": 6,
   "organizador_id": null,
   "coletado_em": "2026-11-22T19:50:59.859246",
-  "visto_em": "2026-12-13T04:40:06.691058",
+  "visto_em": "2026-12-14T14:28:48.639617",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-13T04:40:06.692342"
+  "atualizado_em": "2026-12-14T14:28:48.639808"
  },
  {
   "id": 74,
@@ -2741,11 +2741,11 @@
   "local_id": 9,
   "organizador_id": null,
   "coletado_em": "2026-11-22T19:51:03.568204",
-  "visto_em": "2026-12-13T04:40:08.977897",
+  "visto_em": "2026-12-14T14:28:53.408475",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-13T04:40:08.978065"
+  "atualizado_em": "2026-12-14T14:28:53.408642"
  },
  {
   "id": 75,
@@ -3311,11 +3311,11 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": "2026-11-25T21:50:49.237860",
-  "visto_em": "2026-12-13T04:40:51.028289",
+  "visto_em": "2026-12-14T14:29:35.514655",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-13T04:40:51.028466"
+  "atualizado_em": "2026-12-14T14:29:35.514837"
  },
  {
   "id": 90,
@@ -3691,11 +3691,11 @@
   "local_id": 37,
   "organizador_id": null,
   "coletado_em": "2026-11-28T20:19:15.743031",
-  "visto_em": "2026-12-13T04:40:53.308077",
+  "visto_em": "2026-12-14T14:29:37.963901",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-13T04:40:53.308265"
+  "atualizado_em": "2026-12-14T14:29:37.964068"
  },
  {
   "id": 100,
@@ -3729,11 +3729,11 @@
   "local_id": 5,
   "organizador_id": null,
   "coletado_em": "2026-11-28T20:19:18.130300",
-  "visto_em": "2026-12-13T04:40:55.576391",
+  "visto_em": "2026-12-14T14:29:40.423817",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-13T04:40:55.576560"
+  "atualizado_em": "2026-12-14T14:29:40.423983"
  },
  {
   "id": 101,
@@ -3767,11 +3767,11 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": "2026-11-28T20:19:20.416781",
-  "visto_em": "2026-12-13T04:40:57.836210",
+  "visto_em": "2026-12-14T14:29:42.766464",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-13T04:40:57.836402"
+  "atualizado_em": "2026-12-14T14:29:42.766630"
  },
  {
   "id": 102,
@@ -3805,11 +3805,11 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": "2026-11-28T20:19:22.720017",
-  "visto_em": "2026-12-13T04:40:31.970638",
+  "visto_em": "2026-12-14T14:29:19.057833",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-13T04:40:31.970780"
+  "atualizado_em": "2026-12-14T14:29:19.057997"
  },
  {
   "id": 103,
@@ -3843,11 +3843,11 @@
   "local_id": 38,
   "organizador_id": null,
   "coletado_em": "2026-11-28T20:19:24.988867",
-  "visto_em": "2026-12-13T04:41:00.409084",
+  "visto_em": "2026-12-14T14:29:47.441614",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-13T04:41:00.409295"
+  "atualizado_em": "2026-12-14T14:29:47.441794"
  },
  {
   "id": 104,
@@ -3881,11 +3881,11 @@
   "local_id": 39,
   "organizador_id": null,
   "coletado_em": "2026-11-28T20:19:27.284563",
-  "visto_em": "2026-12-13T04:41:02.651764",
+  "visto_em": "2026-12-14T14:29:49.701696",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-13T04:41:02.651932"
+  "atualizado_em": "2026-12-14T14:29:49.701861"
  },
  {
   "id": 105,
@@ -3919,11 +3919,11 @@
   "local_id": 40,
   "organizador_id": null,
   "coletado_em": "2026-11-29T20:41:50.089137",
-  "visto_em": "2026-12-13T04:41:05.006673",
+  "visto_em": "2026-12-14T14:29:54.172152",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-13T04:41:05.006844"
+  "atualizado_em": "2026-12-14T14:29:54.172323"
  },
  {
   "id": 106,
@@ -3957,11 +3957,11 @@
   "local_id": 5,
   "organizador_id": null,
   "coletado_em": "2026-11-29T20:41:52.349660",
-  "visto_em": "2026-12-13T04:41:07.269815",
+  "visto_em": "2026-12-14T14:29:56.510244",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-13T04:41:07.270265"
+  "atualizado_em": "2026-12-14T14:29:56.510411"
  },
  {
   "id": 107,
@@ -3995,11 +3995,11 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": "2026-11-29T20:41:54.528125",
-  "visto_em": "2026-12-13T04:40:25.079411",
+  "visto_em": "2026-12-14T14:29:11.502346",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-13T04:40:25.080111"
+  "atualizado_em": "2026-12-14T14:29:11.502511"
  },
  {
   "id": 108,
@@ -4033,11 +4033,11 @@
   "local_id": 5,
   "organizador_id": null,
   "coletado_em": "2026-11-29T20:41:56.679287",
-  "visto_em": "2026-12-13T04:41:09.536928",
+  "visto_em": "2026-12-14T14:29:59.071016",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-13T04:41:09.537381"
+  "atualizado_em": "2026-12-14T14:29:59.071171"
  },
  {
   "id": 109,
@@ -4299,11 +4299,11 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": "2026-12-02T02:59:10.735344",
-  "visto_em": "2026-12-13T04:40:46.476500",
+  "visto_em": "2026-12-14T14:29:30.702119",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-13T04:40:46.476920"
+  "atualizado_em": "2026-12-14T14:29:30.702286"
  },
  {
   "id": 116,
@@ -4337,11 +4337,11 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": "2026-12-02T02:59:48.782962",
-  "visto_em": "2026-12-13T04:41:14.390475",
+  "visto_em": "2026-12-14T14:30:03.970658",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-13T04:41:14.390645"
+  "atualizado_em": "2026-12-14T14:30:03.970842"
  },
  {
   "id": 117,
@@ -4641,11 +4641,11 @@
   "local_id": 8,
   "organizador_id": null,
   "coletado_em": "2026-12-04T08:02:58.161811",
-  "visto_em": "2026-12-13T04:40:39.581958",
+  "visto_em": "2026-12-14T14:29:23.910467",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-13T04:40:39.582126"
+  "atualizado_em": "2026-12-14T14:29:23.910638"
  },
  {
   "id": 125,
@@ -5173,11 +5173,11 @@
   "local_id": 57,
   "organizador_id": null,
   "coletado_em": "2026-12-07T11:14:39.164959",
-  "visto_em": "2026-12-10T03:19:45.131695",
+  "visto_em": "2026-12-14T14:28:17.572736",
   "extra": {
    "prioridade": 60
   },
-  "atualizado_em": "2026-12-10T03:19:45.132331"
+  "atualizado_em": "2026-12-14T14:28:17.573227"
  },
  {
   "id": 139,
@@ -5211,11 +5211,11 @@
   "local_id": 5,
   "organizador_id": null,
   "coletado_em": "2026-12-08T18:46:49.825443",
-  "visto_em": "2026-12-13T04:41:11.793355",
+  "visto_em": "2026-12-14T14:30:01.463094",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-13T04:41:11.793531"
+  "atualizado_em": "2026-12-14T14:30:01.463263"
  },
  {
   "id": 140,
@@ -5363,11 +5363,11 @@
   "local_id": 2,
   "organizador_id": null,
   "coletado_em": "2026-12-10T03:20:58.802845",
-  "visto_em": "2026-12-13T04:40:11.261669",
+  "visto_em": "2026-12-14T14:28:55.772456",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-13T04:40:11.261839"
+  "atualizado_em": "2026-12-14T14:28:55.772623"
  },
  {
   "id": 144,
@@ -5553,11 +5553,11 @@
   "local_id": 7,
   "organizador_id": null,
   "coletado_em": "2026-12-13T04:41:17.488504",
-  "visto_em": "2026-12-13T04:41:17.489621",
+  "visto_em": "2026-12-14T14:30:06.343445",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-13T04:44:43.899344"
+  "atualizado_em": "2026-12-14T14:30:06.343606"
  },
  {
   "id": 149,
@@ -5591,11 +5591,11 @@
   "local_id": 5,
   "organizador_id": null,
   "coletado_em": "2026-12-13T04:41:22.513670",
-  "visto_em": "2026-12-13T04:41:22.514281",
+  "visto_em": "2026-12-14T14:30:11.000159",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-13T04:44:43.899350"
+  "atualizado_em": "2026-12-14T14:30:11.000326"
  },
  {
   "id": 150,
@@ -5629,11 +5629,11 @@
   "local_id": 6,
   "organizador_id": null,
   "coletado_em": "2026-12-13T04:41:24.825799",
-  "visto_em": "2026-12-13T04:41:24.826409",
+  "visto_em": "2026-12-14T14:30:13.448684",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-13T04:41:24.828435"
+  "atualizado_em": "2026-12-14T14:30:13.448852"
  },
  {
   "id": 151,
@@ -5667,11 +5667,11 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": "2026-12-13T04:41:27.131711",
-  "visto_em": "2026-12-13T04:41:27.132307",
+  "visto_em": "2026-12-14T14:30:15.929772",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-13T04:44:43.899351"
+  "atualizado_em": "2026-12-14T14:30:15.929941"
  },
  {
   "id": 152,
@@ -5819,10 +5819,162 @@
   "local_id": 63,
   "organizador_id": null,
   "coletado_em": "2026-12-13T04:42:12.619258",
-  "visto_em": "2026-12-13T04:42:12.619695",
+  "visto_em": "2026-12-14T14:30:32.568581",
   "extra": {
    "prioridade": 40
   },
-  "atualizado_em": "2026-12-13T04:42:12.621596"
+  "atualizado_em": "2026-12-14T14:30:32.568765"
+ },
+ {
+  "id": 156,
+  "fonte": "ticket360",
+  "fonte_id": "c7d4b1289aabbde97e19",
+  "titulo": "Sampagode Gravação de DVD Alexandre Pires",
+  "descricao": "Pista Premium: Localizada em área privilegiada, próxima ao palco, proporcionando uma experiência diferenciada. Conta com atendimento de bar e banheiros masculino e feminino disponíveis para maior comodidade do público. Setor Camarote: Localizado no piso superior, com visão privilegiada do evento, atendimento de bar e…",
+  "inicio": "2027-01-28T01:00:00",
+  "fim": "2027-01-28T13:00:00",
+  "local_nome": "Espaço Unimed",
+  "endereco": "Rua Tagipuru, 795, São Paulo",
+  "lat": -23.527600841437025,
+  "lon": -46.667878583035034,
+  "url": "https://www.ticket360.com.br/evento/34499/ingressos-para-sampagode-gravacao-de-dvd-alexandre-pires",
+  "lugar_fonte": "",
+  "lugar_fonte_id": "",
+  "categoria": "shows",
+  "imagem_url": "https://images.ticket360.com.br/images.ticket360/eventos/principal/34499-20261113165813.webp",
+  "preco_min": 132.0,
+  "gratuito": false,
+  "ingresso_url": "https://www.ticket360.com.br/evento/34499/ingressos-para-sampagode-gravacao-de-dvd-alexandre-pires",
+  "nome_norm": "sampagode gravacao de dvd alexandre pires",
+  "status": "agendado",
+  "fuso": "",
+  "data_incerta": false,
+  "preco_max": null,
+  "moeda": "",
+  "classificacao_indicativa": "",
+  "acessibilidade": "",
+  "url_oficial": "https://www.ticket360.com.br/evento/34499/ingressos-para-sampagode-gravacao-de-dvd-alexandre-pires",
+  "local_id": 1,
+  "organizador_id": null,
+  "coletado_em": "2026-12-14T14:30:18.289832",
+  "visto_em": "2026-12-14T14:30:18.292481",
+  "extra": {
+   "prioridade": 50
+  },
+  "atualizado_em": "2026-12-14T14:30:18.296216"
+ },
+ {
+  "id": 157,
+  "fonte": "visitesaopaulo",
+  "fonte_id": "e030e28d1276b1aae5c6",
+  "titulo": "Slayer",
+  "descricao": "Slayer faz show único em São Paulo para celebrar os 40 anos da obra-prima “Reign In Blood 40th Anniversary 2026”\n\nLendária banda de thrash metal apresentará álbum icônico na íntegra em uma performance realizada pela 30e em parceria com a Move Concerts, no dia 17 de dezembro, no Nubank Parque, em São Paulo\n\nA venda geral começa na quarta-feira, 3 de junho, às 11h. Haverá pré-venda para clientes Itaú Unibanco a partir de de 1º de junho, às 10h, no site da Livepass.\n\nUm dos pioneiros da história mundial do thrash metal, o Slayer desembarca no Brasil para uma única apresentação no Nubank Parque, em São Paulo em 17 de dezembro de 2026. Celebrando os 40 anos de seu álbum seminal, Reign in Blood, a banda apresentará o disco na íntegra.\n\nEsta será a única apresentação no Brasil do show especial de aniversário, em que os fãs poderão assistir ao Reign in Blood executado integralmente. As apresentações em festivais ao longo do ano contarão com repertórios diferentes.\n\nINGRESSOS: Os ingressos estarão disponíveis a partir de segunda-feira, 1º de junho, em pré-vendas para clientes Itaú (veja detalhes em SERVIÇO abaixo). A venda geral começa na quarta-feira, 3 de junho, às 11h, ambos pelo site Livepass.com.br.\n\nO show no Brasil é mais uma realização da Move Concerts em parceria com a 30e, apresentado por ITAÚ LIVE, plataforma proprietária de música do Itaú Unibanco. O concerto contará ainda com dois convidados especiais: Korzus, um dos nomes mais importantes do thrash metal brasileiro, e Kreator, uma das bandas mais influentes da história do thrash metal alemão.",
+  "inicio": "2026-12-17T00:00:00",
+  "fim": "2026-12-17T00:00:00",
+  "local_nome": "Nubank Parque",
+  "endereco": "Av. Francisco Matarazzo, 1705 - Água Branca, 05001200 São Paulo, São Paulo",
+  "lat": null,
+  "lon": null,
+  "url": "https://visitesaopaulo.com/evento/slayer-2026/",
+  "lugar_fonte": "",
+  "lugar_fonte_id": "",
+  "categoria": "shows",
+  "imagem_url": "",
+  "preco_min": null,
+  "gratuito": false,
+  "ingresso_url": "",
+  "nome_norm": "slayer",
+  "status": "agendado",
+  "fuso": "",
+  "data_incerta": false,
+  "preco_max": null,
+  "moeda": "",
+  "classificacao_indicativa": "",
+  "acessibilidade": "",
+  "url_oficial": "https://visitesaopaulo.com/evento/slayer-2026/",
+  "local_id": 53,
+  "organizador_id": null,
+  "coletado_em": "2026-12-14T14:30:42.183766",
+  "visto_em": "2026-12-14T14:30:42.184364",
+  "extra": {
+   "prioridade": 40
+  },
+  "atualizado_em": "2026-12-14T14:30:42.187075"
+ },
+ {
+  "id": 158,
+  "fonte": "visitesaopaulo",
+  "fonte_id": "1bb638527f64a4115649",
+  "titulo": "Oeste Reggae Festival",
+  "descricao": "reggae vai tomar conta do Carioca Club!\nO Oeste Reggae Festival está chegando para celebrar a força, a energia e a diversidade do reggae nacional em uma noite dedicada à música, à cultura e às boas vibrações.\n\nO evento contará com um line-up especial, reunindo apresentações de:\nVentania\nNazireu Rupestre\nFilosofia Reggae\nSolano Jacob\nLug Smith \nCambodjah\nDJ Cleiton Rasta\nDiscotecagem Thiago DJ (89fm)\n\nUma experiência preparada para os apreciadores da música e da cultura reggae.",
+  "inicio": "2026-12-18T00:00:00",
+  "fim": "2026-12-18T00:00:00",
+  "local_nome": "Carioca Club Pinheiros",
+  "endereco": "Rua Cardeal Arcoverde, 2899 - Pinheiros - São Paulo, São Paulo",
+  "lat": null,
+  "lon": null,
+  "url": "https://visitesaopaulo.com/evento/oeste-reggae-festival-2026/",
+  "lugar_fonte": "",
+  "lugar_fonte_id": "",
+  "categoria": "festivais",
+  "imagem_url": "",
+  "preco_min": null,
+  "gratuito": false,
+  "ingresso_url": "",
+  "nome_norm": "oeste reggae festival",
+  "status": "agendado",
+  "fuso": "",
+  "data_incerta": false,
+  "preco_max": null,
+  "moeda": "",
+  "classificacao_indicativa": "",
+  "acessibilidade": "",
+  "url_oficial": "https://visitesaopaulo.com/evento/oeste-reggae-festival-2026/",
+  "local_id": 16,
+  "organizador_id": null,
+  "coletado_em": "2026-12-14T14:30:51.846863",
+  "visto_em": "2026-12-14T14:30:51.847446",
+  "extra": {
+   "prioridade": 40
+  },
+  "atualizado_em": "2026-12-14T14:30:51.849456"
+ },
+ {
+  "id": 159,
+  "fonte": "visitesaopaulo",
+  "fonte_id": "018ffa013a61ef1611c6",
+  "titulo": "Noite de Festa",
+  "descricao": "Concerto especial com Orquestra Sinfônica Municipal, Coral Paulistano e Coro Lírico Municipal, regido por Roberto Minczuk, com obras de Mignone, Beethoven, Unsuk Chin e William Walton.",
+  "inicio": "2026-12-18T00:00:00",
+  "fim": "2026-12-19T00:00:00",
+  "local_nome": "Theatro Municipal de São Paulo",
+  "endereco": "Praça Ramos de Azevedo, s/n – República, São Paulo – SP, CEP 01037-010, São Paulo",
+  "lat": null,
+  "lon": null,
+  "url": "https://visitesaopaulo.com/evento/noite-de-festa-2026/",
+  "lugar_fonte": "",
+  "lugar_fonte_id": "",
+  "categoria": "concertos",
+  "imagem_url": "",
+  "preco_min": null,
+  "gratuito": false,
+  "ingresso_url": "",
+  "nome_norm": "noite de festa",
+  "status": "agendado",
+  "fuso": "",
+  "data_incerta": false,
+  "preco_max": null,
+  "moeda": "",
+  "classificacao_indicativa": "",
+  "acessibilidade": "",
+  "url_oficial": "https://visitesaopaulo.com/evento/noite-de-festa-2026/",
+  "local_id": 64,
+  "organizador_id": null,
+  "coletado_em": "2026-12-14T14:31:02.107580",
+  "visto_em": "2026-12-14T14:31:02.108081",
+  "extra": {
+   "prioridade": 40
+  },
+  "atualizado_em": "2026-12-14T14:31:02.109767"
  }
 ]
