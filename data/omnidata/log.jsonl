@@ -362,3 +362,15 @@
 {"quando": "2026-12-13T09:42:33+00:00", "nivel": "info", "modulo": "motor", "evento": "etapa mudancas concluída", "duracao_s": 1.47}
 {"quando": "2026-12-13T09:42:33+00:00", "nivel": "info", "modulo": "motor", "evento": "etapa monitoramento concluída", "duracao_s": 0.0}
 {"quando": "2026-12-13T09:42:33+00:00", "nivel": "info", "modulo": "motor", "evento": "etapa insights concluída", "duracao_s": 0.01}
+{"quando": "2026-12-14T02:00:18+00:00", "nivel": "info", "modulo": "enriquecimento", "evento": "execução", "visitados": 37, "oficiais": 21, "nao_confirmados": 9, "agregadores": 10, "bloqueados_robots": 3, "erros": 8, "campos_extraidos": 19, "mudancas": 0, "dominios_inexistentes": 8}
+{"quando": "2026-12-14T02:01:56+00:00", "nivel": "info", "modulo": "descoberta_sites", "evento": "execução", "alvos": 1500, "dominios_testados": 408, "dns_sem_resposta": 0, "dominios_existentes": 16, "minutos": 1.6, "adiados": 890, "paginas_visitadas": 1200, "oficiais": 0, "redes": 0, "provaveis": 0, "campos_extraidos": 0, "eventos": 0, "redes_sociais": 0, "observacoes_retiradas": 0, "observacoes_rebaixadas": 0, "eventos_exportados": 0}
+{"quando": "2026-12-14T02:02:15+00:00", "nivel": "info", "modulo": "wikidata", "evento": "execução", "itens": 45, "casados": 26, "candidatos": 19, "com_site": 18, "com_redes": 20, "premiados": 12, "fechados": 0, "campos": 53, "consultas_ok": 1, "consultas_com_falha": []}
+{"quando": "2026-12-14T02:02:29+00:00", "nivel": "info", "modulo": "social", "evento": "execução", "links_publicados": 1205, "youtube_sem_chave_novos": 6}
+{"quando": "2026-12-14T02:02:36+00:00", "nivel": "info", "modulo": "motor", "evento": "etapa fontes concluída", "duracao_s": 2.52}
+{"quando": "2026-12-14T02:02:39+00:00", "nivel": "info", "modulo": "motor", "evento": "etapa entidades concluída", "duracao_s": 2.76}
+{"quando": "2026-12-14T02:02:43+00:00", "nivel": "info", "modulo": "motor", "evento": "etapa proveniencia concluída", "duracao_s": 3.31}
+{"quando": "2026-12-14T02:02:44+00:00", "nivel": "info", "modulo": "motor", "evento": "etapa qualidade concluída", "duracao_s": 1.58}
+{"quando": "2026-12-14T02:02:47+00:00", "nivel": "info", "modulo": "motor", "evento": "etapa base concluída", "duracao_s": 2.97}
+{"quando": "2026-12-14T02:02:49+00:00", "nivel": "info", "modulo": "motor", "evento": "etapa mudancas concluída", "duracao_s": 1.49}
+{"quando": "2026-12-14T02:02:49+00:00", "nivel": "info", "modulo": "motor", "evento": "etapa monitoramento concluída", "duracao_s": 0.0}
+{"quando": "2026-12-14T02:02:49+00:00", "nivel": "info", "modulo": "motor", "evento": "etapa insights concluída", "duracao_s": 0.02}
