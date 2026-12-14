@@ -91,6 +91,12 @@ const remendar = (nome, pac) => {
   await p.goto('file://' + semPacote);
   const vazio = await p.evaluate(() => [ver('home'), ver('parties', null, { parties: 'hoje' }), ver('event', 'e1'), ver('place', 'api-7', { place: 'sobre' })].join(''));
   ok(!/ctx-|No dia do evento|Na Wikipedia|Hoje em São Paulo/.test(vazio), 'sem pacote: telas exatamente como eram');
+  // PROTO declarado só depois do trecho inserido: o resto da página tem de continuar rodando
+  const tardio = path.join(tmp, 'tardio.html'), tardioR = path.join(tmp, 'tardio-r.html');
+  fs.writeFileSync(tardio, pagina(pacote).replace('const PROTO=true;', '').replace('function render(){', 'const PROTO=false;window.chegou=1;function render(){'));
+  execFileSync('python3', [path.join(__dirname, 'patch_contexto.py'), tardio, tardioR]);
+  await p.goto('file://' + tardioR);
+  ok(await p.evaluate(() => window.chegou === 1 && ver('home').includes('Hoje em São Paulo')), 'PROTO declarado depois: página segue funcionando');
   ok(!erros.length, 'sem erros na página ' + erros.join(' | '));
   await b.close();
   console.log(falhas ? `${falhas} falha(s)` : 'tudo certo');

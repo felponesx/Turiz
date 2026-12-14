@@ -93,11 +93,12 @@ V.parties=()=>{const h=_ctxParties();try{return ctxAntes(h,'<p class="m-count" s
 V.event=()=>{const h=_ctxEvent();try{const e=EM[S.route.id];return e&&e.real?ctxAntes(h,'<h2 style="font-size:1.05rem;margin:16px 0 8px">Fonte dos dados</h2>',ctxSecEvento(e)):h}catch(x){return h}};
 V.place=()=>{const h=_ctxPlace();try{const p=PM[S.route.id];return S.tab.place==="sobre"?ctxAntes(h,'<p class="note" style="margin-top:12px">',ctxSecLugar(p),true):h}catch(x){return h}};
 window.TURIZ_CTX=()=>CTX;
-if(!PROTO&&/^https?:$/.test(location.protocol)){
+/* PROTO pode ser declarado depois deste trecho: o try impede que isso pare o resto da página */
+try{if(!PROTO&&/^https?:$/.test(location.protocol)){
   fetch("/integracoes/pacote",{headers:{Accept:"application/json"},credentials:"same-origin"}).then(r=>r.ok?r.json():null).then(j=>{
     if(!j||j.versao!==1||typeof j.dias!=="object")return;CTX=j;
     const a=document.activeElement,digitando=a&&(a.tagName==="INPUT"||a.tagName==="TEXTAREA"||a.tagName==="SELECT");
-    if(!digitando&&S&&S.route&&["home","parties","event","place"].includes(S.route.n))render()}).catch(()=>{})}
+    if(!digitando&&S&&S.route&&["home","parties","event","place"].includes(S.route.n))render()}).catch(()=>{})}}catch(x){}
 })();
 '''
 
