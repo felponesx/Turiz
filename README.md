@@ -132,6 +132,7 @@ Módulo `app/integracoes/`. Detalhes, rotas e onde criar cada chave: [docs/INTEG
 - **Com chave**: rotas com trânsito (TomTom), rotas a pé e isócronas (OpenRouteService), autocompletar endereço (Geoapify), ônibus de SP (SPTrans),
   fotos ilustrativas (Pexels/Unsplash), eventos do SeatGeek, push (OneSignal), busca com IA (Gemini), links suspeitos (Safe Browsing), e-mail (SendGrid).
 - Por lugar/evento: `GET /lugares/{id}/contexto`, `/lugares/{id}/rota`, `/lugares/{id}/wikipedia`, `GET /eventos/{id}/contexto`.
+- **No app servido em `/`**: abas Lugares, Eventos e Perto de mim, com clima, feriado, rotas no mapa, ônibus, isócrona e distritos (detalhes em docs/INTEGRACOES.md).
 
 ## Segurança
 Auditoria completa, correções e status: [docs/seguranca/RELATORIO.md](docs/seguranca/RELATORIO.md). Política de reporte: [SECURITY.md](SECURITY.md).

@@ -8,6 +8,16 @@ Regras: chave só em variável de ambiente (local: `.env`; GitHub: *Settings →
 Há cache em memória por provedor para economizar cota. `TURIZ_INTEGRACOES=0` desliga todas as chamadas externas.
 As rotas que chamam terceiros ficam na classe de limite "cara" (`app/seguranca/limites.py`). A query string delas não vai para o log de acesso.
 
+## No app (`app/static/index.html`, servido em `/`)
+A página que a API serve usa tudo isso. Ela pergunta a `GET /integracoes/disponiveis` (público, só sim/não) quais recursos estão ligados e esconde os botões dos que faltam.
+- **Topo**: clima de São Paulo agora, chance de chuva, pôr do sol e o feriado de hoje (ou o próximo).
+- **Lugares**: busca e filtros; o detalhe traz clima e sugestão, pôr do sol e hora dourada, feriado, resumo da Wikipedia, foto (do lugar ou ilustrativa, marcada como tal), "Como chegar" (a pé, bicicleta ou carro, com a linha no mapa e links para Google Maps e Waze) e ônibus da SPTrans com previsão de chegada.
+- **Eventos**: categorias com contagem, busca em linguagem natural ("Entendi: 19/12 a 20/12 · grátis"; marca quando a IA interpretou) e, no detalhe, clima no dia do evento, feriado, pôr do sol e rota até o local.
+- **Perto de mim**: localização do aparelho ou endereço digitado, raio, "aberto agora" e "até onde dá para ir a pé em 10/15/20 min" (isócrona, com os lugares dentro da área).
+- **Mapa**: botão "Distritos" (contornos do IBGE) e "Limpar rota".
+As listas de "perto de mim" seguem a regra do app publicado: sem Censo IBGE, nomes genéricos e lugares encerrados (`todos=true` na API mostra todos).
+O app publicado como artefato (dados embutidos, sem servidor) não usa estas integrações, porque as chaves não podem ir para o navegador.
+
 ## Funcionando sem chave
 
 | API | Rota no Turiz | O que faz |

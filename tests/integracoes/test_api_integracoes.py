@@ -173,3 +173,28 @@ def test_log_de_acesso_sem_coordenadas():
     r2 = logging.LogRecord("uvicorn.access", logging.INFO, "", 0, '%s - "%s %s HTTP/%s" %d', ("1.2.3.4:1", "GET", "/eventos?q=rock", "1.1", 200), None)
     SemCoordenadasNoLog().filter(r2)
     assert "q=rock" in r2.getMessage()
+
+
+def test_disponiveis_publico_so_booleanos(rede, monkeypatch):
+    monkeypatch.setenv("ORS_API_KEY", "segredo-ors")
+    r = c.get("/integracoes/disponiveis")
+    assert r.status_code == 200 and "segredo-ors" not in r.text and "ORS_API_KEY" not in r.text
+    d = r.json()
+    assert d["rota_a_pe"] and d["isocrona"] and not d["onibus"] and not d["busca_ia"]
+    assert all(isinstance(v, bool) for v in d.values())
+
+
+def test_proximos_esconde_censo_e_nomes_genericos(rede):
+    _lugar(fid="gen-ok", nome="Bar Real", lat=-21.30001, lon=-44.30001)
+    _lugar(fid="gen-tipo", nome="Bar (sem nome comercial registrado)", lat=-21.30002, lon=-44.30002, extra={"sem_nome_comercial": True})
+    _lugar(fid="gen-fechado", nome="Bar Fechado", lat=-21.30003, lon=-44.30003, extra={"ativo": False})
+    with SessionLocal() as db:
+        db.add(Lugar(fonte="ibge", fonte_id="gen-ibge-teste", tipo="bar", nome="Bar Censo", lat=-21.30004, lon=-44.30004))
+        db.commit()
+    p = {"lat": -21.3, "lon": -44.3, "raio_m": 200}
+    assert [i["nome"] for i in c.get("/geo/proximos", params=p).json()["itens"]] == ["Bar Real"]
+    assert c.get("/geo/proximos", params={**p, "todos": "true"}).json()["total"] == 4
+    with SessionLocal() as db:
+        from sqlalchemy import delete
+        db.execute(delete(Lugar).where(Lugar.fonte == "ibge", Lugar.fonte_id == "gen-ibge-teste"))
+        db.commit()

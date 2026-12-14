@@ -72,6 +72,17 @@ def status_integracoes():
             "aguardando_chave": [i["id"] for i in itens if not i["configurado"]], "provedores": itens}
 
 
+@router.get("/integracoes/disponiveis")
+def disponiveis():
+    """Público: só diz ao app quais recursos mostrar (sim/não). Não revela nomes de variáveis nem valores."""
+    from . import ia
+    ok = not base.desligadas()
+    tem = lambda *ps: ok and any(p.configurado() for p in ps)  # noqa: E731
+    return {"contexto": ok, "rota_carro": tem(geo.TOMTOM, geo.ORS), "rota_a_pe": tem(geo.ORS, geo.TOMTOM), "isocrona": tem(geo.ORS),
+            "autocompletar": tem(geo.GEOAPIFY), "buscar_endereco": ok, "onibus": tem(transporte.SPTRANS),
+            "fotos_ilustrativas": tem(conteudo.PEXELS, conteudo.UNSPLASH), "busca_ia": tem(ia.GEMINI)}
+
+
 # ------------------------------------------------------------------ contexto
 @router.get("/contexto/clima")
 def clima(lat: Lat, lon: Lon, dias: int = Query(3, ge=1, le=16)):
@@ -134,10 +145,18 @@ def geo_rota(de_lat: Lat, de_lon: Lon, para_lat: Lat, para_lon: Lon, modo: str =
     return _rodar(geo.rota, (de_lat, de_lon), (para_lat, para_lon), modo)
 
 
+def exibivel(l: Lugar) -> bool:
+    """Mesma regra do app publicado (frontend/build_api_all.py): Censo IBGE, nomes que só dizem o tipo e lugares encerrados
+    ficam no banco e no painel, mas não na lista para o público."""
+    ex = l.extra or {}
+    return bool((l.nome or "").strip()) and l.fonte != "ibge" and not ex.get("sem_nome_comercial") and not ex.get("nome_generico") \
+        and ex.get("ativo") is not False
+
+
 def _lugares_resumo(itens, origem=None):
     out = []
     for l in itens:
-        d = {"id": l.id, "nome": l.nome, "tipo": l.tipo, "bairro": l.bairro, "culinaria": l.culinaria, "lat": l.lat, "lon": l.lon,
+        d = {"id": l.id, "nome": l.nome, "tipo": l.tipo, "endereco": l.endereco, "bairro": l.bairro, "culinaria": l.culinaria, "lat": l.lat, "lon": l.lon,
              "aberto_agora": hor.aberto_agora(hor.parse(l.horario)) if l.horario else None}
         if origem:
             d["distancia_m"] = round(geo.distancia_m(origem[0], origem[1], l.lat, l.lon))
@@ -148,7 +167,7 @@ def _lugares_resumo(itens, origem=None):
 @router.get("/geo/isocrona")
 def geo_isocrona(lat: Lat, lon: Lon, minutos: int = Query(15, ge=1, le=60), modo: str = Query("a_pe", pattern=MODO),
                  com_lugares: bool = True, tipo: str | None = Query(None, pattern="^(restaurante|bar)$"), limit: int = Query(200, ge=1, le=1000),
-                 db: Session = Depends(get_db)):
+                 todos: bool = Query(False, description="inclui Censo IBGE e nomes genéricos"), db: Session = Depends(get_db)):
     """Área alcançável em X minutos e (opcional) os lugares do Turiz dentro dela."""
     iso = _rodar(geo.isocrona, lat, lon, minutos, modo)
     if com_lugares and iso.get("geometria"):
@@ -158,7 +177,7 @@ def geo_isocrona(lat: Lat, lon: Lon, minutos: int = Query(15, ge=1, le=60), modo
             st = select(Lugar).where(Lugar.lat.between(cx[0], cx[2]), Lugar.lon.between(cx[1], cx[3]))
             if tipo:
                 st = st.where(Lugar.tipo == tipo)
-            dentro = [l for l in db.scalars(st) if geo.ponto_no_poligono(l.lat, l.lon, iso["geometria"])]
+            dentro = [l for l in db.scalars(st) if (todos or exibivel(l)) and geo.ponto_no_poligono(l.lat, l.lon, iso["geometria"])]
             dentro.sort(key=lambda l: geo.distancia_m(lat, lon, l.lat, l.lon))
         iso["total_lugares"] = len(dentro)
         iso["lugares"] = _lugares_resumo(dentro[:limit], (lat, lon))
@@ -168,14 +187,15 @@ def geo_isocrona(lat: Lat, lon: Lon, minutos: int = Query(15, ge=1, le=60), modo
 @router.get("/geo/proximos")
 def geo_proximos(lat: Lat, lon: Lon, raio_m: int = Query(1000, ge=50, le=10000),
                  tipo: str | None = Query(None, pattern="^(restaurante|bar)$"), aberto_agora: bool | None = None,
-                 limit: int = Query(50, ge=1, le=200), db: Session = Depends(get_db)):
+                 limit: int = Query(50, ge=1, le=200), todos: bool = Query(False, description="inclui Censo IBGE e nomes genéricos"),
+                 db: Session = Depends(get_db)):
     """"Perto de mim": lugares do Turiz num raio, do mais perto ao mais longe. Não chama API externa."""
     dlat = raio_m / 111_320
     dlon = raio_m / (111_320 * max(0.01, math.cos(math.radians(lat))))
     st = select(Lugar).where(Lugar.lat.between(lat - dlat, lat + dlat), Lugar.lon.between(lon - dlon, lon + dlon))
     if tipo:
         st = st.where(Lugar.tipo == tipo)
-    perto = [(geo.distancia_m(lat, lon, l.lat, l.lon), l) for l in db.scalars(st)]
+    perto = [(geo.distancia_m(lat, lon, l.lat, l.lon), l) for l in db.scalars(st) if todos or exibivel(l)]
     perto = sorted([x for x in perto if x[0] <= raio_m], key=lambda x: x[0])
     itens = _lugares_resumo([l for _, l in perto], (lat, lon))
     if aberto_agora is not None:
