@@ -124,7 +124,7 @@ def test_remendo_do_visual_e_idempotente_e_recusa_pagina_diferente(tmp_path):
     import patch_contexto as pc
     base = ("<style>a{}</style><script>V.event=()=>{};" + "".join(pc.TRECHOS.values()) + pc.ANCORA + "render()</script>")
     novo, st = pc.remendar(base)
-    assert st == "ok" and novo.count(pc.MARCA) == 1 and novo.index(pc.MARCA) < novo.index(pc.ANCORA) and ".ctx-hoje{" in novo
+    assert st == "ok" and novo.count(pc.MARCA) == 1 and novo.index(pc.MARCA) < novo.index(pc.ANCORA) and ".ctx-hoje{" in novo and "</style>" not in novo.split(pc.MARCA)[1]
     assert pc.remendar(novo) == (novo, "ja")
     sem_ancora, st = pc.remendar(base.replace(pc.ANCORA, ""))
     assert st.startswith("falta") and sem_ancora == base.replace(pc.ANCORA, "")
@@ -135,9 +135,10 @@ def test_remendo_do_visual_e_idempotente_e_recusa_pagina_diferente(tmp_path):
     assert r.returncode == 0 and (tmp_path / "y.html").exists()
 
 
-def test_remendo_recusa_pagina_que_ja_usa_os_nomes():
+
+def test_remendo_nao_cria_nomes_globais():
     sys.path.insert(0, os.path.join(RAIZ, "frontend"))
     import patch_contexto as pc
-    base = "<style>a{}</style><script>V.event=()=>{};let CTX=1;" + "".join(pc.TRECHOS.values()) + pc.ANCORA + "</script>"
-    _, st = pc.remendar(base)
-    assert st.startswith("falta:nomes livres")
+    b = pc.bloco()
+    corpo = b[b.index("(()=>{"):]
+    assert corpo.rstrip().endswith("})();") and "let CTX" in corpo

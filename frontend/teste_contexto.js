@@ -60,6 +60,7 @@ const remendar = (nome, pac) => {
   const erros = []; p.on('pageerror', e => erros.push(e.message)); p.on('dialog', d => { erros.push('dialog'); d.dismiss(); });
   await p.goto('file://' + comPacote);
   const home = await p.evaluate(() => ver('home'));
+  ok(await p.evaluate(() => !!document.getElementById('ctx-css') && typeof window.CTX === 'undefined' && typeof window.ctxHoje === 'undefined'), 'CSS aplicado e nenhum nome global novo');
   ok(home.includes('Hoje em São Paulo') && home.includes('24°') && home.includes('<b>19°</b> a <b>28°</b>') && home.includes('chuva <b>70%</b>'), 'início: clima de hoje');
   ok(home.includes('Pôr do sol <b>18:58</b>'), 'início: pôr do sol');
   ok(home.includes('Próximo feriado') && home.includes('Feriado &lt;b&gt;de teste&lt;/b&gt;'), 'início: próximo feriado, escapado');

@@ -10,10 +10,10 @@ O que aparece (só quando o pacote traz o dado; sem ele, a tela fica exatamente 
   Lugar    "Na Wikipedia": resumo com crédito e licença, para os lugares que têm artigo
 Servido pela própria API (PROTO=false), o app busca o pacote atualizado em /integracoes/pacote; publicado como artefato, usa o embutido.
 
-Mexe só em dois pontos: insere o bloco "CONTEXTO DA CIDADE" antes de `/* ---------- shell + render ---------- */` (quando V.home,
-V.place, V.parties e V.event já existem e são embrulhados) e acrescenta o CSS antes do último </style>. Todo texto vindo do pacote passa
-por esc(). Idempotente. Códigos de saída: 0 = remendado, 3 = já estava remendado, 2 = trecho esperado não achado."""
-import re
+Mexe num ponto só: insere o bloco "CONTEXTO DA CIDADE" antes de `/* ---------- shell + render ---------- */` (quando V.home,
+V.place, V.parties e V.event já existem e são embrulhados). O bloco roda dentro de uma função (não cria nomes globais) e aplica o
+próprio CSS. Todo texto vindo do pacote passa por esc(). Idempotente. Códigos de saída: 0 = remendado, 3 = já estava remendado, 2 = trecho esperado não achado."""
+import json
 import sys
 
 MARCA = "/* ===== CONTEXTO DA CIDADE"
@@ -39,7 +39,10 @@ CSS = """.ctx-hoje{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px
 
 BLOCO = r'''/* ===== CONTEXTO DA CIDADE: clima, sol, feriados e Wikipedia montados pela API (app/integracoes/pacote.py) =====
    O pacote vem embutido no bloco api-contexto; servido pela API (PROTO=false), o app busca a versão do momento em /integracoes/pacote.
-   Sem pacote ou sem um dado, a tela fica como era: nada é estimado nem inventado aqui. */
+   Sem pacote ou sem um dado, a tela fica como era: nada é estimado nem inventado aqui.
+   Tudo fica dentro desta função: nenhum nome novo no escopo global da página (só V.home/V.parties/V.event/V.place são embrulhados). */
+(()=>{
+try{const st=document.createElement("style");st.id="ctx-css";st.textContent=__CSS__;document.head.appendChild(st)}catch(x){}
 let CTX=(()=>{try{const d=JSON.parse(document.getElementById("api-contexto").textContent);return d&&typeof d==="object"?d:{}}catch(x){return{}}})();
 const ctxYmd=d=>new Intl.DateTimeFormat("en-CA",{timeZone:"America/Sao_Paulo"}).format(d);
 const ctxHoje=()=>ctxYmd(new Date());
@@ -95,6 +98,7 @@ if(!PROTO&&/^https?:$/.test(location.protocol)){
     if(!j||j.versao!==1||typeof j.dias!=="object")return;CTX=j;
     const a=document.activeElement,digitando=a&&(a.tagName==="INPUT"||a.tagName==="TEXTAREA"||a.tagName==="SELECT");
     if(!digitando&&S&&S.route&&["home","parties","event","place"].includes(S.route.n))render()}).catch(()=>{})}
+})();
 '''
 
 
@@ -107,15 +111,14 @@ def remendar(html):
     for nome, trecho in TRECHOS.items():
         if trecho not in html:
             return html, f"falta:{nome}"
-    if re.search(r"\b(CTX|ctx[A-Z]\w*|_ctx\w*)\b", html):        # nomes que o bloco declara: repetir um deles quebraria o script todo
-        return html, "falta:nomes livres (CTX/ctx* já usados na página)"
     if html.index(TRECHOS["V.event"]) > html.index(ANCORA):
         return html, "falta:V.event antes da âncora"
-    if "</style>" not in html:
-        return html, "falta:</style>"
-    html = html.replace(ANCORA, BLOCO + ANCORA, 1)
-    i = html.rindex("</style>")
-    return html[:i] + CSS + html[i:], "ok"
+    return html.replace(ANCORA, bloco() + ANCORA, 1), "ok"
+
+
+def bloco():
+    """O código a inserir (o CSS vai junto, aplicado pelo próprio script: uma única inserção na página)."""
+    return BLOCO.replace("__CSS__", json.dumps(CSS))
 
 
 def main(argv):
