@@ -43,11 +43,19 @@ jobs:
       - name: Coletar eventos
         env:
           TICKETMASTER_API_KEY: ${{ secrets.TICKETMASTER_API_KEY }}
+          SEATGEEK_CLIENT_ID: ${{ secrets.SEATGEEK_CLIENT_ID }}
         run: |
           args=""
           if [ -n "${{ inputs.fontes }}" ]; then args="--fonte ${{ inputs.fontes }}"; fi
           if [ "${{ inputs.forcar }}" = "true" ]; then args="$args --forcar"; fi
           python coletar_eventos.py rodar $args
+      - name: Alertas push de eventos novos (OneSignal)
+        if: ${{ success() && vars.TURIZ_ALERTAS_PUSH == '1' }}
+        env:
+          ONESIGNAL_APP_ID: ${{ secrets.ONESIGNAL_APP_ID }}
+          ONESIGNAL_API_KEY: ${{ secrets.ONESIGNAL_API_KEY }}
+          TURIZ_URL_APP: ${{ vars.TURIZ_URL_APP }}
+        run: python scripts/alertar_eventos.py --desde-minutos 120
       - name: Commitar dados
         if: always()
         run: |

@@ -20,6 +20,19 @@ fontes:
       quota_minima: 100
     observacao: "Cobertura no Brasil só é conhecida após uma consulta real (veja `python coletar_eventos.py validar-ticketmaster`)."
 
+  # API oficial. Sem SEATGEEK_CLIENT_ID a fonte fica "aguardando_credencial". Cobertura no Brasil: só se sabe com uma consulta real.
+  - slug: seatgeek
+    nome: SeatGeek (Platform API v2)
+    conector: seatgeek
+    ativo: true
+    intervalo_horas: 24
+    prioridade: 60
+    autorizacao: nao_requer      # acesso via client_id próprio, conforme os termos da API
+    config:
+      chave_env: SEATGEEK_CLIENT_ID
+      tamanho_pagina: 100
+      max_paginas: 20
+
   - slug: ticket360
     nome: Ticket360
     conector: jsonld

@@ -88,11 +88,14 @@ def reiniciar_todos():
 
 # rotas caras: o custo está na consulta, não no verbo HTTP
 ROTAS_CARAS = ("/lugares/geo", "/eventos/busca")
+# rotas que consultam APIs externas (gastam cota de terceiros): também na classe cara
+PREFIXOS_CAROS = ("/contexto/", "/geo/", "/transporte/")
+SUFIXOS_CAROS = ("/contexto", "/wikipedia", "/rota")
 
 
 def classe_da_rota(metodo: str, caminho: str, tem_busca: bool) -> Limitador:
     if metodo in ("POST", "PUT", "PATCH", "DELETE"):
         return ESCRITA
-    if caminho in ROTAS_CARAS or tem_busca:
+    if caminho in ROTAS_CARAS or tem_busca or caminho.startswith(PREFIXOS_CAROS) or caminho.endswith(SUFIXOS_CAROS):
         return CARA
     return LEITURA
