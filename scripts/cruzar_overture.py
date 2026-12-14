@@ -199,7 +199,7 @@ def amostra_sem_par(overture: list[dict], base: list[dict], n: int = 200, raio: 
     escolhidos = []
     for k, chave in enumerate(chaves):
         cota = n // len(chaves) + (1 if k < n % len(chaves) else 0)
-        ordenados = sorted(celulas[chave], key=lambda o: hashlib.sha1(o["id"].encode()).hexdigest())
+        ordenados = sorted(celulas[chave], key=lambda o: hashlib.sha1(o["id"].encode(), usedforsecurity=False).hexdigest())
         for o in ordenados[:cota]:
             escolhidos.append({"recorte": chave[0], "faixa_confianca": chave[1], "id_overture": o["id"], "nome": o["nome_txt"],
                                "categoria": o["cat"], "confianca": round(float(o["conf"]), 2), "cd_mun": o["cd_mun"],
