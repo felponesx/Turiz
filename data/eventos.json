@@ -5770,7 +5770,7 @@
   "gratuito": false,
   "ingresso_url": "",
   "nome_norm": "sao paulo film festival",
-  "status": "agendado",
+  "status": "encerrado",
   "fuso": "",
   "data_incerta": false,
   "preco_max": null,
@@ -5785,7 +5785,7 @@
   "extra": {
    "prioridade": 40
   },
-  "atualizado_em": "2026-12-13T04:42:01.731669"
+  "atualizado_em": "2026-12-15T00:42:49.428619"
  },
  {
   "id": 155,
@@ -5808,7 +5808,7 @@
   "gratuito": false,
   "ingresso_url": "",
   "nome_norm": "legiao urbana tributo",
-  "status": "agendado",
+  "status": "encerrado",
   "fuso": "",
   "data_incerta": false,
   "preco_max": null,
@@ -5823,7 +5823,7 @@
   "extra": {
    "prioridade": 40
   },
-  "atualizado_em": "2026-12-14T14:30:32.568765"
+  "atualizado_em": "2026-12-15T00:42:49.428622"
  },
  {
   "id": 156,
