@@ -17,6 +17,8 @@ def foto_ev(pasta, e):
 
 def main(pasta, dst):
     snap = json.load(gzip.open(f"{pasta}/eventos_v2.json.gz", "rt", encoding="utf-8"))
+    from build_api_all import suspeitos
+    ruins = suspeitos(pasta)          # links marcados pelo Google Safe Browsing não vão para o app
     lugares = {(l["fonte"], l["fonte_id"]): l["id"] for l in json.load(open(f"{pasta}/lugares.json", encoding="utf-8"))}
     locais = {x["id"]: x for x in snap["locais"]}
     cats = {x["id"]: x for x in snap["categorias"]}
@@ -49,7 +51,8 @@ def main(pasta, dst):
             "ad": L.get("endereco") or e.get("endereco", ""), "la": L.get("lat") if L.get("lat") is not None else e.get("lat"), "lo": L.get("lon") if L.get("lon") is not None else e.get("lon"),
             "cs": [cats[r["categoria_id"]]["slug"] for r in cl], "k": cats[cl[0]["categoria_id"]]["nome"] if cl else "Evento",
             "im": foto_ev(pasta, e), "p0": e.get("preco_min"), "p1": e.get("preco_max"), "mo": e.get("moeda", ""), "g": bool(e.get("gratuito")),
-            "tk": e.get("ingresso_url", ""), "u": e.get("url_oficial") or e.get("url", ""),
+            "tk": "" if e.get("ingresso_url", "") in ruins else e.get("ingresso_url", ""),
+            "u": "" if (e.get("url_oficial") or e.get("url", "")) in ruins else (e.get("url_oficial") or e.get("url", "")),
             "fs": sorted({fontes.get(r["fonte"], r["fonte"]) for r in f_l.get(e["id"], [])}), "d": (e.get("descricao") or "")[:3000],
             "ar": [artistas[r["artista_id"]] for r in sorted(a_l.get(e["id"], []), key=lambda r: r["ordem"])][:8],
             "pl": ("api-%s" % lugares[(e["lugar_fonte"], e["lugar_fonte_id"])]) if e.get("lugar_fonte_id") and (e["lugar_fonte"], e["lugar_fonte_id"]) in lugares else "",

@@ -125,6 +125,15 @@ Limites: "ativo na Receita" não garante que o lugar esteja aberto (pode ser só
 
 `python sondar_receita.py` (workflow *Sondagem Receita e IBGE*) mostra o formato dos arquivos sem imprimir nenhum dado real.
 
+## Integrações externas (clima, feriados, CEP, rotas, ônibus, fotos, push, IA)
+Módulo `app/integracoes/`. Detalhes, rotas e onde criar cada chave: [docs/INTEGRACOES.md](docs/INTEGRACOES.md). Status: `GET /admin/integracoes`.
+- **Sem chave**: clima (Open-Meteo), pôr do sol, feriados (BrasilAPI/Nager.Date + feriados de SP), CEP (ViaCEP/BrasilAPI), IBGE (distritos e contornos),
+  geocodificação (Nominatim), Wikipedia (via Wikidata do OSM) e "perto de mim" (`/geo/proximos`, só o banco do Turiz).
+- **Com chave**: rotas com trânsito (TomTom), rotas a pé e isócronas (OpenRouteService), autocompletar endereço (Geoapify), ônibus de SP (SPTrans),
+  fotos ilustrativas (Pexels/Unsplash), eventos do SeatGeek, push (OneSignal), busca com IA (Gemini), links suspeitos (Safe Browsing), e-mail (SendGrid).
+- Por lugar/evento: `GET /lugares/{id}/contexto`, `/lugares/{id}/rota`, `/lugares/{id}/wikipedia`, `GET /eventos/{id}/contexto`.
+- **No app servido em `/`**: abas Lugares, Eventos e Perto de mim, com clima, feriado, rotas no mapa, ônibus, isócrona e distritos (detalhes em docs/INTEGRACOES.md).
+
 ## Segurança
 Auditoria completa, correções e status: [docs/seguranca/RELATORIO.md](docs/seguranca/RELATORIO.md). Política de reporte: [SECURITY.md](SECURITY.md).
 - **API**: cabeçalhos de segurança, limites por IP e por classe de rota com bloqueio progressivo (nunca permanente), limite de corpo, timeout, erros sem vazamento, `/docs` desligado por padrão, chaves de API com escopo (`ingest` < `moderacao` < `admin`) e trilha de auditoria. Variáveis em `.env.example`.
@@ -141,4 +150,5 @@ Auditoria completa, correções e status: [docs/seguranca/RELATORIO.md](docs/seg
 - **Cadeia semanal**: Coleta → Endereços → Imagens → Redes → Cardápios → Fotos → Google. Cada bot dispara o próximo no último passo (`gh workflow run`), mesmo se ele falhou (só não dispara se foi cancelado). Não use `workflow_run` para isso: o GitHub corta encadeamentos com mais de 3 níveis (foi o que impediu Cardápios/Fotos/Google de rodarem). Eventos: a cada 6 h. Receita: dia 20.
 - **Sem aprovação**: tudo que é captado entra direto. Os status das imagens (`aprovada`/`pendente`) são só rótulo de origem/licença.
 - **App Turiz**: uma tarefa agendada diária (11:07 Brasília) roda `scripts/atualizar_app_turiz.py` sobre a página publicada, troca **só** os blocos de dados e republica no mesmo link; recusa se algo fora dos dados mudar ou se algum total despencar. Status no card "App Turiz".
+- **Pacote do app**: `pacote-app.yml` (diário, 09:43 Brasília) roda as integrações juntas (`scripts/gerar_pacote_app.py`) e grava `data/contexto_app.json`; a atualização do app embute no bloco `API-CONTEXTO` e o visual mostra clima, sol, feriados e Wikipedia (veja `docs/INTEGRACOES.md`).
 - **Redes sociais**: só vínculos publicados pelo próprio lugar (tag do OSM, links do site) e, com credenciais, a API oficial. Não se raspa Instagram/TikTok/Facebook.

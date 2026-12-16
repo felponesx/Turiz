@@ -12,7 +12,7 @@ Princípios: **minimização** (só o necessário), **pseudonimização** (IP e 
 | Favoritos | Personalização | Contrato | `favoritos_usuario` | Dono vem da sessão (sem IDOR) | Até excluir a conta |
 | Trilha de auditoria | Prevenção a fraudes, segurança | Legítimo interesse | `auditoria` | Sem segredos, sem IP puro; ator = `usuario:<id>` | **12 meses** (job de limpeza: ver pendências) |
 | Tokens de recuperação/verificação | Fluxos de e-mail | Contrato | `tokens_conta` | Só hash; expiram em 1–48 h; uso único | Apagados com a conta |
-| **Localização** | Mostrar o que está perto | Consentimento (permissão do navegador) | **Somente no aparelho** | Nunca enviada nem guardada no servidor | — |
+| **Localização** | Mostrar o que está perto | Consentimento (permissão do navegador) | No aparelho; vai ao servidor **só** quando a pessoa pede rota, "perto de mim", clima ou endereço do ponto | Nunca gravada no banco nem na trilha de auditoria (que guarda a rota sem a query). Repassada só ao provedor necessário: rota/isócrona → TomTom ou OpenRouteService; endereço do ponto → Geoapify/LocationIQ/OpenCage/Nominatim; clima e sol vão **arredondados a ~100 m** ao Open-Meteo/HG Brasil/Sunrise-Sunset | Cache só em memória (5 min a 24 h) para não repetir a consulta |
 | **Câmera / QR da nota** | Validar experiência | Consentimento | Só no aparelho (leitura do QR) | O servidor recebe a chave e guarda apenas **hash** (`notas.py`) | Hash enquanto a conta existir |
 | **Nota fiscal / CNPJ do estabelecimento** | — | — | **Não guardamos** | A chave de acesso contém o CNPJ: nunca é gravada nem logada | — |
 | Fotos de perfil/experiência (futuro) | Perfil | Consentimento | Armazenamento isolado | `uploads.py`: reencoda e remove EXIF/GPS | Até excluir |
@@ -28,6 +28,13 @@ Princípios: **minimização** (só o necessário), **pseudonimização** (IP e 
 
 ## Notas fiscais — política de retenção
 O app lê o QR **no aparelho**. O servidor deve receber só a URL/chave; `app/seguranca/notas.py` valida o dígito verificador e devolve dois HMACs (nota e emitente) — **a nota completa, o PDF e o CNPJ não são armazenados**. Se algum dia for preciso guardar o arquivo (disputa), apague/anonimize após o prazo legal aplicável (decisão do jurídico/contador) e registre a base legal.
+
+## Integrações externas (docs/INTEGRACOES.md)
+- **Busca com IA (Gemini)**: só o texto digitado na busca de eventos vai ao Google, e só se `GEMINI_API_KEY` existir.
+- **Push (OneSignal)**: o Turiz manda só o texto do aviso e o filtro por tag; a inscrição do aparelho é feita pelo SDK no app, com consentimento.
+- **E-mail (SendGrid)**: o endereço da pessoa e o código do fluxo vão ao SendGrid (operador), com rastreamento de clique e abertura desligado.
+- **Safe Browsing**: só URLs públicas de sites e ingressos.
+- Atualizar o texto da política de privacidade do app antes de ligar rota, push e e-mail em produção.
 
 ## Pendências de privacidade
 1. Preencher no build: razão social, CNPJ **da empresa TURIZ**, endereço, contato, encarregado e prazo de remoção (o build de produção recusa se faltar).

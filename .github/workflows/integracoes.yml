@@ -1,0 +1,39 @@
+name: Integracoes (links e desempenho)
+on:
+  schedule:
+    - cron: "17 7 * * 3"        # quarta 04:17 Brasília
+  workflow_dispatch:
+    inputs:
+      url_pagespeed:
+        description: "URL https da página para medir no PageSpeed (vazio = pula)"
+        default: ""
+permissions:
+  contents: write
+concurrency:
+  group: dados
+  cancel-in-progress: false
+jobs:
+  verificar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -r requirements.txt
+      - name: Restaurar banco a partir do snapshot
+        run: python restaurar.py
+      - name: Links suspeitos (Google Safe Browsing)
+        env:
+          GOOGLE_SAFE_BROWSING_KEY: ${{ secrets.GOOGLE_SAFE_BROWSING_KEY }}
+        run: python scripts/verificar_links.py
+      - name: PageSpeed Insights
+        if: ${{ inputs.url_pagespeed != '' || vars.TURIZ_URL_APP != '' }}
+        env:
+          PAGESPEED_API_KEY: ${{ secrets.PAGESPEED_API_KEY }}
+          URL_ALVO: ${{ inputs.url_pagespeed || vars.TURIZ_URL_APP }}
+        run: python scripts/pagespeed.py "$URL_ALVO"
+      - name: Commitar relatório de links
+        if: always()
+        run: |
+          if [ -f data/links_suspeitos.json ]; then scripts/commitar_dados.sh "dados: links verificados $(date -u +%F)" data/links_suspeitos.json; fi

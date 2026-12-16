@@ -2,90 +2,702 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#e8590c">
 <title>Turiz</title>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css" integrity="sha384-c6Rcwz4e4CITMbu/NBmnNS8yN2sC3cUElMEMfP3vqqKFp7GOYaaBBCqmaWBjmkjb" crossorigin="anonymous" referrerpolicy="no-referrer">
 <style>
-:root{--bg:#fff;--fg:#1c1c1e;--mut:#6b6b73;--card:#f4f4f6;--acc:#e8590c;--bd:#e2e2e6}
-@media (prefers-color-scheme:dark){:root{--bg:#121214;--fg:#f2f2f4;--mut:#9a9aa3;--card:#1e1e22;--bd:#2c2c32}}
-*{box-sizing:border-box}body{margin:0;font:15px/1.4 system-ui,sans-serif;background:var(--bg);color:var(--fg)}
-header{padding:14px 16px;border-bottom:1px solid var(--bd);display:flex;gap:10px;align-items:center;flex-wrap:wrap}
-h1{margin:0;font-size:20px;color:var(--acc)}
-input,select{padding:9px 11px;border:1px solid var(--bd);border-radius:8px;background:var(--card);color:var(--fg);font:inherit}
-input{flex:1;min-width:160px}
-nav{display:flex;gap:6px}nav button{padding:8px 14px;border:1px solid var(--bd);background:none;color:var(--fg);border-radius:8px;cursor:pointer;font:inherit}
-nav button.on{background:var(--acc);border-color:var(--acc);color:#fff}
-main{display:grid;grid-template-columns:minmax(300px,420px) 1fr;height:calc(100vh - 66px)}
-#lista{overflow:auto;padding:12px;display:flex;flex-direction:column;gap:8px}
-.item{background:var(--card);border-radius:10px;padding:11px 13px;cursor:pointer}
-.item b{display:block}.item small{color:var(--mut)}
-.tag{display:inline-block;font-size:12px;padding:1px 8px;border-radius:99px;background:var(--acc);color:#fff;margin-right:6px}
-#mapa{height:100%}#total{color:var(--mut);padding:0 4px}
-button.mais{padding:10px;border-radius:8px;border:1px solid var(--bd);background:none;color:var(--fg);cursor:pointer}
-@media(max-width:760px){main{grid-template-columns:1fr;grid-template-rows:45vh 1fr}#mapa{order:-1}}
+:root{--bg:#fff;--fg:#1c1c1e;--mut:#62626b;--card:#f4f4f6;--card2:#ebebef;--acc:#e8590c;--acc-fg:#fff;--acc-soft:#fdeee5;--bd:#e2e2e6;--ok:#2b8a3e;--ok-soft:#e6f4ea;--no:#c92a2a;--bar:#6741d9;--sombra:0 8px 30px rgba(0,0,0,.14);--r:12px}
+@media (prefers-color-scheme:dark){:root{--bg:#121214;--fg:#f2f2f4;--mut:#a3a3ad;--card:#1e1e22;--card2:#26262b;--acc-soft:#3a2416;--bd:#2c2c32;--ok:#69db7c;--ok-soft:#1d3323;--no:#ff8787;--bar:#9775fa;--sombra:0 8px 30px rgba(0,0,0,.5)}}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html,body{height:100%}
+body{margin:0;font:15px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--fg);display:flex;flex-direction:column}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* topo */
+header{display:flex;align-items:center;gap:12px;padding:10px 16px;border-bottom:1px solid var(--bd);flex-wrap:wrap}
+h1{margin:0;font-size:21px;letter-spacing:-.3px;color:var(--acc)}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin-left:auto}
+.chip{display:inline-flex;align-items:center;gap:6px;padding:4px 10px;border-radius:99px;background:var(--card);font-size:13px;color:var(--mut);white-space:nowrap}
+.chip b{color:var(--fg);font-weight:600}
+.chip.alerta{background:var(--acc-soft);color:var(--fg)}
+nav.abas{display:flex;gap:4px;padding:8px 16px 0;border-bottom:1px solid var(--bd)}
+nav.abas button{background:none;border:0;padding:9px 14px;border-bottom:2px solid transparent;color:var(--mut);font-weight:600}
+nav.abas button[aria-selected=true]{color:var(--fg);border-color:var(--acc)}
+
+/* corpo */
+main{flex:1;min-height:0;display:grid;grid-template-columns:minmax(320px,430px) 1fr;position:relative}
+.painel{display:flex;flex-direction:column;min-height:0;border-right:1px solid var(--bd)}
+.painel[hidden]{display:none}
+.filtros{display:flex;flex-wrap:wrap;gap:8px;padding:12px;border-bottom:1px solid var(--bd)}
+.filtros input[type=search],.filtros input[type=text]{flex:1 1 180px;min-width:0}
+input[type=search],input[type=text],select{padding:9px 11px;border:1px solid var(--bd);border-radius:9px;background:var(--card)}
+label.check{display:inline-flex;align-items:center;gap:6px;font-size:14px;color:var(--mut)}
+.lista{flex:1;overflow:auto;padding:10px 12px 20px;display:flex;flex-direction:column;gap:8px}
+.info{color:var(--mut);font-size:13px;padding:2px 4px}
+.item{display:block;width:100%;text-align:left;background:var(--card);border:1px solid transparent;border-radius:var(--r);padding:11px 13px}
+.item:hover{border-color:var(--bd)}
+.item[aria-current=true]{border-color:var(--acc)}
+.item b{display:block;font-size:15px}
+.item small{display:block;color:var(--mut);margin-top:2px}
+.linha{display:flex;gap:6px;align-items:center;flex-wrap:wrap;margin-top:6px}
+.tag{font-size:12px;padding:1px 8px;border-radius:99px;background:var(--card2);color:var(--mut)}
+.tag.bar{background:var(--bar);color:#fff}.tag.restaurante{background:var(--acc);color:#fff}
+.tag.aberto{background:var(--ok-soft);color:var(--ok)}.tag.fechado{color:var(--no)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:9px 14px;border-radius:9px;border:1px solid var(--bd);background:var(--bg);font-weight:600;text-decoration:none;color:var(--fg)}
+.btn.prim{background:var(--acc);border-color:var(--acc);color:var(--acc-fg)}
+.btn:disabled{opacity:.5;cursor:default}
+.btn.peq{padding:6px 10px;font-size:13px}
+.seg{display:inline-flex;border:1px solid var(--bd);border-radius:9px;overflow:hidden}
+.seg button{border:0;background:none;padding:7px 12px;font-size:14px}
+.seg button[aria-pressed=true]{background:var(--acc);color:var(--acc-fg)}
+.mais{margin-top:4px}
+
+/* mapa */
+#mapa{min-height:0}
+.ctl-mapa{position:absolute;right:12px;top:12px;z-index:500;display:flex;flex-direction:column;gap:6px}
+.ctl-mapa .btn{box-shadow:var(--sombra)}
+.leaflet-container{font:inherit;background:var(--card)}
+
+/* detalhe */
+#detalhe{position:absolute;z-index:1100;top:0;bottom:0;left:min(430px,100%);width:min(420px,100%);background:var(--bg);border-right:1px solid var(--bd);box-shadow:var(--sombra);display:flex;flex-direction:column}
+#detalhe[hidden]{display:none}
+.det-topo{display:flex;align-items:flex-start;gap:10px;padding:14px 16px 10px;border-bottom:1px solid var(--bd)}
+.det-topo h2{margin:0;font-size:19px;line-height:1.25;flex:1}
+.fechar{border:0;background:var(--card);border-radius:99px;width:34px;height:34px;font-size:18px;line-height:1;flex:none}
+.det-corpo{overflow:auto;padding:12px 16px 28px;display:flex;flex-direction:column;gap:14px}
+.secao{background:var(--card);border-radius:var(--r);padding:12px 14px}
+.secao h3{margin:0 0 8px;font-size:13px;text-transform:uppercase;letter-spacing:.4px;color:var(--mut)}
+.secao p{margin:4px 0}
+.grade{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:8px}
+.num{font-size:22px;font-weight:700;line-height:1.1}
+.num small{font-size:13px;font-weight:500;color:var(--mut)}
+.sug{margin-top:8px;padding:8px 10px;border-radius:9px;background:var(--bg);font-size:14px}
+.credito{font-size:12px;color:var(--mut)}
+.credito a{color:inherit}
+.foto{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:var(--r);background:var(--card2);display:block}
+.fig{margin:0;position:relative}
+.fig figcaption{font-size:12px;color:var(--mut);margin-top:4px}
+.selo{position:absolute;left:8px;top:8px;background:rgba(0,0,0,.65);color:#fff;font-size:12px;padding:2px 8px;border-radius:99px}
+.vazio{color:var(--mut);font-size:14px}
+.erro{color:var(--no);font-size:14px}
+.origem{display:flex;flex-direction:column;gap:8px}
+.sugestoes{list-style:none;margin:0;padding:0;border:1px solid var(--bd);border-radius:9px;background:var(--bg);max-height:220px;overflow:auto}
+.sugestoes[hidden]{display:none}
+.sugestoes button{display:block;width:100%;text-align:left;border:0;background:none;padding:8px 10px;font-size:14px}
+.sugestoes button:hover,.sugestoes button:focus{background:var(--card)}
+.res-rota{display:flex;gap:16px;flex-wrap:wrap;align-items:baseline;margin-top:8px}
+.links{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+.paradas{display:flex;flex-direction:column;gap:6px;margin-top:8px}
+.paradas .item{background:var(--bg)}
+.chegada{display:flex;justify-content:space-between;gap:8px;padding:6px 0;border-top:1px solid var(--bd);font-size:14px}
+.chegada:first-child{border-top:0}
+.carregando{color:var(--mut);font-size:14px}
+.carregando::after{content:"";display:inline-block;width:12px;height:12px;margin-left:8px;border:2px solid var(--bd);border-top-color:var(--acc);border-radius:50%;animation:gira .8s linear infinite;vertical-align:-2px}
+@keyframes gira{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){.carregando::after{animation:none}}
+.interp{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:13px;color:var(--mut)}
+.cats{display:flex;gap:6px;overflow-x:auto;padding:0 12px 10px;border-bottom:1px solid var(--bd)}
+.cats button{flex:none;border:1px solid var(--bd);background:none;border-radius:99px;padding:5px 12px;font-size:13px}
+.cats button[aria-pressed=true]{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+.data-ev{font-weight:600;color:var(--acc);font-size:13px}
+.campo-raio{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--mut);flex:1 1 100%}
+.campo-raio input{flex:1}
+
+@media (max-width:820px){
+  header{padding:8px 12px}.chips{margin-left:0;width:100%;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
+  .painel{overflow:auto}.painel .lista{flex:none;overflow:visible}
+  nav.abas{padding:4px 8px 0}
+  main{grid-template-columns:1fr;grid-template-rows:38vh 1fr}
+  #mapa{grid-row:1}.painel{grid-row:2;border-right:0;border-top:1px solid var(--bd)}
+  #detalhe{left:0;width:100%;top:auto;height:82%;border-radius:16px 16px 0 0;border-right:0}
+}
 </style>
 </head>
 <body>
 <header>
   <h1>Turiz</h1>
-  <input id="q" type="search" placeholder="Buscar por nome…" aria-label="Buscar">
-  <select id="tipo" aria-label="Tipo"><option value="">Todos</option><option value="restaurante">Restaurantes</option><option value="bar">Bares</option></select>
-  <input id="culinaria" placeholder="Culinária (pizza, japanese…)" aria-label="Culinária">
+  <div class="chips" id="chips" aria-live="polite"></div>
 </header>
+<nav class="abas" role="tablist" aria-label="Seções">
+  <button role="tab" id="aba-lugares" aria-controls="p-lugares" aria-selected="true">Lugares</button>
+  <button role="tab" id="aba-eventos" aria-controls="p-eventos" aria-selected="false" tabindex="-1">Eventos</button>
+  <button role="tab" id="aba-perto" aria-controls="p-perto" aria-selected="false" tabindex="-1">Perto de mim</button>
+</nav>
 <main>
-  <section id="lista" aria-live="polite"></section>
-  <div id="mapa"></div>
+  <section class="painel" id="p-lugares" role="tabpanel" aria-labelledby="aba-lugares">
+    <div class="filtros">
+      <input id="q" type="search" placeholder="Buscar por nome ou bairro" aria-label="Buscar lugares">
+      <select id="tipo" aria-label="Tipo"><option value="">Todos</option><option value="restaurante">Restaurantes</option><option value="bar">Bares</option></select>
+      <input id="culinaria" type="text" placeholder="Culinária (pizza, japonesa…)" aria-label="Culinária">
+      <label class="check"><input id="aberto" type="checkbox"> Aberto agora</label>
+    </div>
+    <div class="lista" id="l-lugares" aria-live="polite"></div>
+  </section>
+
+  <section class="painel" id="p-eventos" role="tabpanel" aria-labelledby="aba-eventos" hidden>
+    <form class="filtros" id="f-eventos" role="search">
+      <input id="q-ev" type="search" placeholder="Ex.: samba grátis no sábado, show de rock até 100 reais" aria-label="Buscar eventos">
+      <button class="btn prim" type="submit">Buscar</button>
+    </form>
+    <div class="cats" id="cats" aria-label="Categorias"></div>
+    <div class="lista" id="l-eventos" aria-live="polite"></div>
+  </section>
+
+  <section class="painel" id="p-perto" role="tabpanel" aria-labelledby="aba-perto" hidden>
+    <div class="filtros">
+      <div class="origem" style="flex:1 1 100%" id="origem-perto"></div>
+      <select id="tipo-perto" aria-label="Tipo"><option value="">Todos</option><option value="restaurante">Restaurantes</option><option value="bar">Bares</option></select>
+      <label class="check"><input id="aberto-perto" type="checkbox"> Aberto agora</label>
+      <label class="campo-raio">Raio <input id="raio" type="range" min="200" max="5000" step="100" value="1000" aria-describedby="raio-v"> <span id="raio-v">1,0 km</span></label>
+      <div id="iso-ctl" hidden style="flex:1 1 100%;display:flex;gap:8px;align-items:center;flex-wrap:wrap">
+        <span class="info" style="padding:0">Até onde dá para ir a pé em</span>
+        <div class="seg" id="iso-min" role="group" aria-label="Minutos a pé">
+          <button type="button" data-v="10" aria-pressed="false">10 min</button><button type="button" data-v="15" aria-pressed="false">15 min</button><button type="button" data-v="20" aria-pressed="false">20 min</button>
+        </div>
+      </div>
+    </div>
+    <div class="lista" id="l-perto" aria-live="polite"></div>
+  </section>
+
+  <div id="mapa" aria-label="Mapa"></div>
+  <div class="ctl-mapa">
+    <button class="btn peq" id="b-distritos" aria-pressed="false" type="button">Distritos</button>
+    <button class="btn peq" id="b-limpar" type="button" hidden>Limpar rota</button>
+  </div>
+
+  <aside id="detalhe" hidden aria-labelledby="det-titulo" role="dialog" aria-modal="false">
+    <div class="det-topo">
+      <h2 id="det-titulo" tabindex="-1"></h2>
+      <button class="fechar" id="det-fechar" aria-label="Fechar detalhes" type="button">×</button>
+    </div>
+    <div class="det-corpo" id="det-corpo"></div>
+  </aside>
 </main>
+
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js" integrity="sha384-NElt3Op+9NBMCYaef5HxeJmU4Xeard/Lku8ek6hoPTvYkQPh3zLIrJP7KiRocsxO" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
 <script>
-const $ = s => document.querySelector(s);
-const esc = t => String(t ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-let offset = 0, mapa, camada;
-const LIMIT = 40;
+"use strict";
+const $ = (s, r = document) => r.querySelector(s);
+const esc = t => String(t ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const urlSegura = u => /^https:\/\//i.test(String(u || "")) ? String(u) : "";
+const SP = [-23.5505, -46.6333];
+const FUSO = "America/Sao_Paulo";
+let disp = {};               // recursos ligados no servidor (/integracoes/disponiveis)
+let origem = null;           // {lat, lon, rotulo}
+let mapa, cPontos, cDestaque, cRota, cIso, cDistritos, cOrigem;
 
+// ------------------------------------------------------------- API
+class ErroApi extends Error { constructor(status, msg) { super(msg); this.status = status; } }
+async function api(caminho, params) {
+  const qs = params ? "?" + new URLSearchParams(Object.entries(params).filter(([, v]) => v !== "" && v != null && v !== false)) : "";
+  let r;
+  try { r = await fetch(caminho + qs, {headers: {Accept: "application/json"}}); }
+  catch { throw new ErroApi(0, "Sem conexão com o servidor."); }
+  const j = await r.json().catch(() => ({}));
+  if (!r.ok) throw new ErroApi(r.status, typeof j.detail === "string" ? j.detail : "");
+  return j;
+}
+function msgErro(e) {
+  if (e.status === 503 && /credencial/i.test(e.message)) return "Este recurso ainda não foi ativado no servidor.";
+  if (e.status === 503) return "Serviço externo indisponível agora. Tente de novo em instantes.";
+  if (e.status === 429) return "Muitas consultas seguidas. Aguarde alguns segundos.";
+  if (e.status === 404) return "Não encontrado.";
+  return e.message && e.status === 0 ? e.message : "Não foi possível carregar agora.";
+}
+const el = (tag, attrs = {}, html = "") => { const x = document.createElement(tag); for (const [k, v] of Object.entries(attrs)) x.setAttribute(k, v); x.innerHTML = html; return x; };
+const carregando = (txt = "Carregando") => `<p class="carregando">${esc(txt)}</p>`;
+
+// ------------------------------------------------------------- formatação
+const fmtKm = m => m == null ? "" : m < 1000 ? `${Math.round(m)} m` : `${(m / 1000).toFixed(1).replace(".", ",")} km`;
+const fmtMin = s => s == null ? "" : s < 3600 ? `${Math.max(1, Math.round(s / 60))} min` : `${Math.floor(s / 3600)} h ${Math.round((s % 3600) / 60)} min`;
+const fmtGrau = t => t == null ? "–" : `${Math.round(t)}°`;
+const fmtData = iso => iso ? new Intl.DateTimeFormat("pt-BR", {timeZone: FUSO, weekday: "short", day: "2-digit", month: "short", hour: "2-digit", minute: "2-digit"}).format(new Date(iso)).replace(".", "") : "Data a definir";
+const fmtDia = iso => new Intl.DateTimeFormat("pt-BR", {timeZone: "UTC", day: "2-digit", month: "2-digit"}).format(new Date(iso + "T12:00:00Z"));
+const hojeSP = () => new Intl.DateTimeFormat("en-CA", {timeZone: FUSO}).format(new Date());
+const preco = e => e.gratuito ? "Grátis" : e.preco_min != null ? `a partir de ${new Intl.NumberFormat("pt-BR", {style: "currency", currency: e.moeda || "BRL"}).format(e.preco_min)}` : "";
+
+// ------------------------------------------------------------- mapa
 function iniciarMapa() {
-  if (!window.L) { $("#mapa").textContent = "Mapa indisponível (sem acesso ao Leaflet)."; return; }
-  mapa = L.map("mapa").setView([-23.5505, -46.6333], 11);
+  if (!window.L) { $("#mapa").innerHTML = `<p class="info" style="padding:16px">Mapa indisponível (não foi possível carregar o Leaflet).</p>`; return; }
+  mapa = L.map("mapa", {preferCanvas: true, zoomControl: true}).setView(SP, 12);
   L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {maxZoom: 19, attribution: "© OpenStreetMap"}).addTo(mapa);
-  camada = L.layerGroup().addTo(mapa);
+  cDistritos = L.layerGroup().addTo(mapa); cIso = L.layerGroup().addTo(mapa); cPontos = L.layerGroup().addTo(mapa);
+  cRota = L.layerGroup().addTo(mapa); cDestaque = L.layerGroup().addTo(mapa); cOrigem = L.layerGroup().addTo(mapa);
 }
-async function desenharMapa() {
+const corTipo = t => t === "bar" ? getComputedStyle(document.documentElement).getPropertyValue("--bar").trim() || "#6741d9" : "#e8590c";
+async function desenharPontos() {
   if (!mapa) return;
-  const tipo = $("#tipo").value;
-  const pts = await (await fetch("/lugares/geo" + (tipo ? "?tipo=" + tipo : ""))).json();
-  camada.clearLayers();
-  for (const [id, nome, t, lat, lon] of pts)
-    L.circleMarker([lat, lon], {radius: 4, color: t === "bar" ? "#6741d9" : "#e8590c", weight: 1, fillOpacity: .7})
-      .bindPopup(esc(nome)).addTo(camada);
+  try {
+    const tipo = $("#tipo").value;
+    const pts = await api("/lugares/geo", tipo ? {tipo} : null);
+    cPontos.clearLayers();
+    for (const [id, nome, t, lat, lon] of pts)
+      L.circleMarker([lat, lon], {radius: 3.5, color: corTipo(t), weight: 1, fillOpacity: .65})
+        .on("click", () => abrirLugar(id)).bindTooltip(esc(nome)).addTo(cPontos);
+  } catch { /* o mapa segue sem os pontos */ }
 }
-function params() {
-  const p = new URLSearchParams({limit: LIMIT, offset});
-  for (const [k, id] of [["q","q"],["tipo","tipo"],["culinaria","culinaria"]]) if ($("#"+id).value) p.set(k, $("#"+id).value);
-  return p;
-}
-async function carregar(reset) {
-  if (reset) { offset = 0; $("#lista").innerHTML = ""; }
-  const d = await (await fetch("/lugares?" + params())).json();
-  $("#lista").querySelector("#total")?.remove();
-  $("#lista").querySelector(".mais")?.remove();
-  for (const l of d.itens) {
-    const el = document.createElement("div");
-    el.className = "item";
-    el.innerHTML = `<b>${esc(l.nome)}</b><span class="tag">${esc(l.tipo)}</span><small>${esc([l.culinaria, l.endereco, l.bairro].filter(Boolean).join(" · "))}</small>`;
-    el.onclick = () => l.lat && mapa && mapa.setView([l.lat, l.lon], 17);
-    $("#lista").append(el);
-  }
-  offset += d.itens.length;
-  const t = document.createElement("div"); t.id = "total"; t.textContent = `${d.total} locais`;
-  $("#lista").prepend(t);
-  if (offset < d.total) {
-    const b = document.createElement("button"); b.className = "mais"; b.textContent = "Carregar mais";
-    b.onclick = () => carregar(false); $("#lista").append(b);
+function destacar(lat, lon, rotulo, zoom = 16) {
+  if (!mapa || lat == null) return;
+  cDestaque.clearLayers();
+  L.circleMarker([lat, lon], {radius: 9, color: "#fff", weight: 3, fillColor: "#e8590c", fillOpacity: 1}).bindTooltip(esc(rotulo), {permanent: false}).addTo(cDestaque);
+  mapa.setView([lat, lon], Math.max(mapa.getZoom(), zoom), {animate: false});
+  if (!det.hidden) {                       // o ponto fica no centro da parte visível do mapa, não atrás do painel
+    const r = det.getBoundingClientRect(), m = $("#mapa").getBoundingClientRect();
+    if (innerWidth <= 820) mapa.panBy([0, Math.max(0, m.bottom - r.top) / 2], {animate: false});
+    else mapa.panBy([-Math.max(0, r.right - m.left) / 2, 0], {animate: false});
   }
 }
-let timer;
-for (const id of ["q","tipo","culinaria"]) $("#"+id).addEventListener("input", () => { clearTimeout(timer); timer = setTimeout(() => { carregar(true); if (id === "tipo") desenharMapa(); }, 250); });
-iniciarMapa(); carregar(true); desenharMapa();
+function marcarOrigem() {
+  if (!mapa) return;
+  cOrigem.clearLayers();
+  if (origem) L.circleMarker([origem.lat, origem.lon], {radius: 8, color: "#fff", weight: 3, fillColor: "#1971c2", fillOpacity: 1}).bindTooltip("Você / ponto de partida").addTo(cOrigem);
+}
+function margemMapa() {
+  // no computador o painel de detalhe cobre parte do mapa; no celular cobre a parte de baixo
+  const r = det.hidden ? null : det.getBoundingClientRect(), m = $("#mapa").getBoundingClientRect();
+  if (!r) return {padding: [40, 40]};
+  if (innerWidth <= 820) return {paddingTopLeft: [30, 30], paddingBottomRight: [30, Math.max(30, m.bottom - r.top + 20)]};
+  return {paddingTopLeft: [Math.max(40, r.right - m.left + 30), 40], paddingBottomRight: [40, 40]};
+}
+function limparRota() { cRota?.clearLayers(); $("#b-limpar").hidden = true; }
+$("#b-limpar").onclick = limparRota;
+
+let distritosCarregados = false;
+$("#b-distritos").onclick = async () => {
+  const b = $("#b-distritos"), ligar = b.getAttribute("aria-pressed") !== "true";
+  b.setAttribute("aria-pressed", ligar); b.classList.toggle("prim", ligar);
+  if (!mapa) return;
+  if (!ligar) { mapa.removeLayer(cDistritos); return; }
+  mapa.addLayer(cDistritos);
+  if (distritosCarregados) return;
+  b.disabled = true; b.textContent = "Carregando…";
+  try {
+    const g = await api("/contexto/malha");
+    L.geoJSON(g, {style: {color: "#495057", weight: 1, fillOpacity: .03}, onEachFeature: (f, ly) => f.properties?.nome && ly.bindTooltip(esc(f.properties.nome), {sticky: true})}).addTo(cDistritos);
+    distritosCarregados = true;
+  } catch (e) { alert(msgErro(e)); b.setAttribute("aria-pressed", "false"); b.classList.remove("prim"); }
+  b.disabled = false; b.textContent = "Distritos";
+};
+
+// ------------------------------------------------------------- topo: clima de SP e feriado
+async function topo() {
+  const box = $("#chips");
+  const partes = [];
+  try {
+    const c = await api("/contexto/clima", {lat: SP[0], lon: SP[1], dias: 1});
+    const a = c.agora || {}, d = (c.dias || [])[0] || {};
+    partes.push(`<span class="chip" title="${esc(d.sugestao || "")}">São Paulo <b>${fmtGrau(a.temperatura)}</b> ${esc(a.descricao || d.descricao || "")}</span>`);
+    if (d.chuva_prob != null) partes.push(`<span class="chip${d.chuva_prob >= 60 ? " alerta" : ""}">Chuva <b>${d.chuva_prob}%</b></span>`);
+    if (d.por_sol) partes.push(`<span class="chip">Pôr do sol <b>${esc(d.por_sol)}</b></span>`);
+  } catch { /* sem clima: o topo fica só com o nome */ }
+  try {
+    const f = await api("/contexto/feriados");
+    const hoje = hojeSP(), lista = f.feriados || [];
+    const h = lista.find(x => x.data === hoje), prox = lista.find(x => x.data > hoje);
+    if (h) partes.push(`<span class="chip alerta">Hoje é feriado: <b>${esc(h.nome)}</b></span>`);
+    else if (prox) partes.push(`<span class="chip">Próximo feriado <b>${fmtDia(prox.data)}</b> ${esc(prox.nome)}</span>`);
+  } catch { }
+  box.innerHTML = partes.join("");
+}
+
+// ------------------------------------------------------------- abas
+const ABAS = ["lugares", "eventos", "perto"];
+function mostrarAba(nome) {
+  for (const a of ABAS) {
+    const b = $("#aba-" + a), ativo = a === nome;
+    b.setAttribute("aria-selected", ativo); b.tabIndex = ativo ? 0 : -1;
+    $("#p-" + a).hidden = !ativo;
+  }
+  if (nome === "eventos" && !eventosIniciados) iniciarEventos();
+  if (nome === "perto") iniciarPerto();
+  setTimeout(() => mapa?.invalidateSize(), 0);
+}
+for (const a of ABAS) {
+  const b = $("#aba-" + a);
+  b.onclick = () => mostrarAba(a);
+  b.onkeydown = e => {
+    const i = ABAS.indexOf(a), d = e.key === "ArrowRight" ? 1 : e.key === "ArrowLeft" ? -1 : 0;
+    if (d) { const n = ABAS[(i + d + ABAS.length) % ABAS.length]; mostrarAba(n); $("#aba-" + n).focus(); }
+  };
+}
+
+// ------------------------------------------------------------- lista de lugares
+let offLug = 0;
+const LIMIT = 40;
+function cartaoLugar(l) {
+  const b = el("button", {class: "item", type: "button"});
+  const aberto = l.aberto_agora === true ? `<span class="tag aberto">Aberto agora</span>` : l.aberto_agora === false ? `<span class="tag fechado">Fechado</span>` : "";
+  const dist = l.distancia_m != null ? `<span class="tag">${fmtKm(l.distancia_m)}</span>` : "";
+  b.innerHTML = `<b>${esc(l.nome || "Sem nome")}</b><small>${esc([l.culinaria, l.endereco, l.bairro].filter(Boolean).join(" · "))}</small>
+    <span class="linha"><span class="tag ${esc(l.tipo)}">${l.tipo === "bar" ? "Bar" : "Restaurante"}</span>${aberto}${dist}</span>`;
+  b.onclick = () => { marcarAtual(b); abrirLugar(l.id); };
+  return b;
+}
+function marcarAtual(b) { document.querySelectorAll(".item[aria-current]").forEach(x => x.removeAttribute("aria-current")); b?.setAttribute("aria-current", "true"); }
+async function carregarLugares(reset) {
+  const box = $("#l-lugares");
+  if (reset) { offLug = 0; box.innerHTML = carregando(); }
+  try {
+    const d = await api("/lugares", {limit: LIMIT, offset: offLug, q: $("#q").value.trim(), tipo: $("#tipo").value, culinaria: $("#culinaria").value.trim(),
+                                     aberto_agora: $("#aberto").checked ? "true" : ""});
+    if (reset) box.innerHTML = `<p class="info">${d.total.toLocaleString("pt-BR")} lugares</p>`;
+    box.querySelector(".mais")?.remove();
+    if (!d.total) box.innerHTML = `<p class="vazio">Nenhum lugar com esses filtros.</p>`;
+    for (const l of d.itens) box.append(cartaoLugar(l));
+    offLug += d.itens.length;
+    if (offLug < d.total) {
+      const m = el("button", {class: "btn mais", type: "button"}, "Carregar mais");
+      m.onclick = () => carregarLugares(false); box.append(m);
+    }
+  } catch (e) { box.innerHTML = `<p class="erro">${esc(msgErro(e))}</p>`; }
+}
+let tLug;
+for (const id of ["q", "tipo", "culinaria", "aberto"])
+  $("#" + id).addEventListener(id === "aberto" || id === "tipo" ? "change" : "input", () => {
+    clearTimeout(tLug); tLug = setTimeout(() => { carregarLugares(true); if (id === "tipo") desenharPontos(); }, 250);
+  });
+
+// ------------------------------------------------------------- painel de detalhe
+const det = $("#detalhe");
+function abrirDetalhe(titulo) {
+  det.hidden = false; $("#det-titulo").textContent = titulo; $("#det-corpo").innerHTML = carregando(); $("#det-titulo").focus();
+}
+function fecharDetalhe() { det.hidden = true; marcarAtual(null); limparRota(); }
+$("#det-fechar").onclick = fecharDetalhe;
+document.addEventListener("keydown", e => { if (e.key === "Escape" && !det.hidden) fecharDetalhe(); });
+function semFotosQuebradas(raiz) { raiz.querySelectorAll("img").forEach(i => i.addEventListener("error", () => (i.closest("figure") || i).remove(), {once: true})); }
+const secao = (titulo, corpo, id = "") => `<section class="secao"${id ? ` id="${id}"` : ""}><h3>${esc(titulo)}</h3>${corpo}</section>`;
+
+function blocoClima(c, rotulo = "Hoje") {
+  if (!c || c.indisponivel) return secao("Clima", `<p class="vazio">${c?.indisponivel ? "Previsão indisponível agora." : "Sem previsão para esta data."}</p>`);
+  const d = c.dias ? c.dias[0] || {} : c;
+  const agora = c.agora ? `<div><div class="num">${fmtGrau(c.agora.temperatura)}</div><small>${esc(c.agora.descricao)}</small></div>` : "";
+  return secao(`Clima · ${rotulo}`, `<div class="grade">${agora}
+      <div><div class="num">${fmtGrau(d.min)}<small> / </small>${fmtGrau(d.max)}</div><small>mín / máx${!c.agora && d.descricao ? " · " + esc(d.descricao) : ""}</small></div>
+      <div><div class="num">${d.chuva_prob ?? "–"}<small>%</small></div><small>chance de chuva</small></div></div>
+    ${d.sugestao ? `<p class="sug">${esc(d.sugestao)}</p>` : ""}`);
+}
+function blocoSol(s) {
+  if (!s || s.indisponivel) return "";
+  return secao("Sol", `<div class="grade"><div><div class="num">${esc(s.por)}</div><small>pôr do sol</small></div>
+     <div><div class="num">${esc(s.hora_dourada_inicio)}</div><small>começa a hora dourada</small></div>
+     <div><div class="num">${esc(s.nascer)}</div><small>nascer do sol</small></div></div>
+     <p class="credito">Dados de <a href="https://sunrise-sunset.org/" target="_blank" rel="noopener">sunrise-sunset.org</a></p>`);
+}
+function blocoFeriado(f, rotulo) {
+  return f ? `<section class="secao" style="background:var(--acc-soft)"><h3>Feriado</h3><p><b>${esc(f.nome)}</b> (${esc(rotulo)}). Horários podem mudar: confirme antes de ir.</p></section>` : "";
+}
+
+// origem (ponto de partida): localização do aparelho ou endereço digitado
+function componenteOrigem(alvo, aoEscolher) {
+  alvo.innerHTML = `<div style="display:flex;gap:8px;flex-wrap:wrap">
+      <button class="btn peq" type="button" data-loc>Usar minha localização</button>
+      <input type="text" data-end placeholder="ou digite um endereço de partida" aria-label="Endereço de partida" autocomplete="off" style="flex:1 1 200px;min-width:0">
+    </div>
+    <ul class="sugestoes" data-sug hidden></ul>
+    <p class="info" data-st aria-live="polite" style="padding:0">${origem ? "Partida: " + esc(origem.rotulo) : ""}</p>`;
+  const st = $("[data-st]", alvo), sug = $("[data-sug]", alvo), inp = $("[data-end]", alvo);
+  const escolher = o => { origem = o; marcarOrigem(); st.textContent = "Partida: " + o.rotulo; sug.hidden = true; aoEscolher(o); };
+  $("[data-loc]", alvo).onclick = () => {
+    if (!navigator.geolocation) { st.textContent = "Este navegador não informa a localização."; return; }
+    st.textContent = "Pedindo sua localização…";
+    navigator.geolocation.getCurrentPosition(
+      p => escolher({lat: p.coords.latitude, lon: p.coords.longitude, rotulo: "sua localização"}),
+      () => { st.textContent = "Não foi possível obter a localização. Digite um endereço."; },
+      {enableHighAccuracy: true, timeout: 10000, maximumAge: 60000});
+  };
+  let t;
+  const buscar = async (final) => {
+    const q = inp.value.trim();
+    if (q.length < 3) { sug.hidden = true; return; }
+    if (!final && !disp.autocompletar) return;            // sem Geoapify, busca só ao apertar Enter (política do Nominatim)
+    try {
+      const r = await api(final || !disp.autocompletar ? "/geo/buscar" : "/geo/autocompletar", {q: q + (/s[ãa]o paulo/i.test(q) ? "" : ", São Paulo")});
+      sug.innerHTML = "";
+      for (const i of r.itens) {
+        const li = el("li"), b = el("button", {type: "button"}, esc(i.endereco));
+        b.onclick = () => { inp.value = i.endereco; escolher({lat: i.lat, lon: i.lon, rotulo: i.endereco}); };
+        li.append(b); sug.append(li);
+      }
+      sug.hidden = !r.itens.length;
+      if (!r.itens.length) st.textContent = "Endereço não encontrado.";
+    } catch (e) { st.textContent = msgErro(e); }
+  };
+  inp.addEventListener("input", () => { clearTimeout(t); t = setTimeout(() => buscar(false), 300); });
+  inp.addEventListener("keydown", e => { if (e.key === "Enter") { e.preventDefault(); buscar(true); } });
+}
+
+function blocoRota(destino, caminhoRota) {
+  if (destino.lat == null) return "";
+  const modos = [["a_pe", "A pé", disp.rota_a_pe], ["bicicleta", "Bicicleta", disp.rota_a_pe], ["carro", "Carro", disp.rota_carro]].filter(m => m[2]);
+  const externo = `<div class="links"><a class="btn peq" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=${destino.lat},${destino.lon}">Abrir no Google Maps</a>
+     <a class="btn peq" target="_blank" rel="noopener" href="https://waze.com/ul?ll=${destino.lat},${destino.lon}&navigate=yes">Abrir no Waze</a></div>`;
+  if (!modos.length) return secao("Como chegar", externo);
+  return secao("Como chegar", `<div id="rota-origem" class="origem"></div>
+     <div class="seg" role="group" aria-label="Meio de transporte" id="rota-modo" style="margin-top:8px">${modos.map((m, i) => `<button type="button" data-m="${m[0]}" aria-pressed="${i === 0}">${m[1]}</button>`).join("")}</div>
+     <div id="rota-res" aria-live="polite"></div>${externo}`, "sec-rota");
+}
+function ligarRota(destino, caminhoRota) {
+  const box = $("#rota-origem");
+  if (!box) return;
+  let modo = $("#rota-modo button[aria-pressed=true]")?.dataset.m || "a_pe";
+  const calcular = async () => {
+    const res = $("#rota-res");
+    if (!origem) { res.innerHTML = `<p class="info" style="padding:8px 0 0">Escolha o ponto de partida para ver tempo e distância.</p>`; return; }
+    res.innerHTML = carregando("Calculando rota");
+    try {
+      const r = await api(caminhoRota, {...(caminhoRota === "/geo/rota" ? {para_lat: destino.lat, para_lon: destino.lon} : {}), de_lat: origem.lat, de_lon: origem.lon, modo});
+      const atraso = r.atraso_transito_s ? `<div><div class="num">+${fmtMin(r.atraso_transito_s)}</div><small>por trânsito</small></div>` : "";
+      res.innerHTML = `<div class="res-rota"><div><div class="num">${fmtMin(r.duracao_s)}</div><small>tempo</small></div>
+         <div><div class="num">${fmtKm(r.distancia_m)}</div><small>distância</small></div>${atraso}</div>
+         <p class="credito">Rota: ${r.fonte === "tomtom" ? "TomTom" : "OpenRouteService"}</p>`;
+      if (mapa && r.pontos?.length) {
+        cRota.clearLayers();
+        const linha = L.polyline(r.pontos, {color: "#1971c2", weight: 5, opacity: .85}).addTo(cRota);
+        mapa.fitBounds(linha.getBounds(), margemMapa());
+        $("#b-limpar").hidden = false;
+      }
+    } catch (e) { res.innerHTML = `<p class="erro">${esc(msgErro(e))}</p>`; }
+  };
+  componenteOrigem(box, calcular);
+  for (const b of document.querySelectorAll("#rota-modo button"))
+    b.onclick = () => { document.querySelectorAll("#rota-modo button").forEach(x => x.setAttribute("aria-pressed", x === b)); modo = b.dataset.m; calcular(); };
+  if (origem) calcular();
+}
+
+function blocoOnibus(rua) {
+  if (!disp.onibus || !rua) return "";
+  return secao("Ônibus (SPTrans)", `<p class="info" style="padding:0">Paradas na ${esc(rua)}</p>
+     <button class="btn peq" type="button" id="b-paradas" style="margin-top:6px">Ver paradas e próximos ônibus</button><div id="paradas" class="paradas" aria-live="polite"></div>`);
+}
+function ligarOnibus(rua) {
+  const b = $("#b-paradas");
+  if (!b) return;
+  b.onclick = async () => {
+    const box = $("#paradas"); box.innerHTML = carregando();
+    try {
+      const ps = (await api("/transporte/paradas", {termo: rua})).slice(0, 6);
+      box.innerHTML = ps.length ? "" : `<p class="vazio">Nenhuma parada encontrada nessa rua.</p>`;
+      for (const p of ps) {
+        const it = el("button", {class: "item", type: "button"}, `<b>${esc(p.nome)}</b><small>${esc(p.endereco)}</small><div class="prev"></div>`);
+        it.onclick = async () => {
+          const prev = $(".prev", it); prev.innerHTML = carregando("Consultando chegadas");
+          try {
+            const r = await api(`/transporte/previsao/${encodeURIComponent(p.codigo)}`);
+            prev.innerHTML = r.linhas.length ? r.linhas.map(l => `<div class="chegada"><span><b>${esc(l.linha)}</b> ${esc(l.destino)}</span><span>${esc(l.chegadas.join(" · "))}</span></div>`).join("")
+                                             : `<p class="vazio">Sem ônibus previstos agora.</p>`;
+          } catch (e) { prev.innerHTML = `<p class="erro">${esc(msgErro(e))}</p>`; }
+          if (p.lat != null) destacar(p.lat, p.lon, p.nome, 17);
+        };
+        box.append(it);
+      }
+    } catch (e) { box.innerHTML = `<p class="erro">${esc(msgErro(e))}</p>`; }
+  };
+}
+const ruaDe = endereco => String(endereco || "").split(",")[0].replace(/\s+\d+.*$/, "").trim();
+
+async function blocoFoto(l) {
+  try {
+    const imgs = await api(`/lugares/${l.id}/imagens`);
+    const i = (imgs.itens || imgs || []).find(x => urlSegura(x.url));
+    if (i) return `<figure class="fig"><img class="foto" src="${esc(i.url)}" alt="${esc(l.nome)}" loading="lazy">${i.autor || i.licenca ? `<figcaption>${esc([i.autor, i.licenca].filter(Boolean).join(" · "))}</figcaption>` : ""}</figure>`;
+  } catch { }
+  if (!disp.fotos_ilustrativas) return "";
+  try {
+    const f = await api("/contexto/fotos", {categoria: l.tipo === "bar" ? "bar" : "restaurante", n: 6});
+    const i = f.itens[l.id % f.itens.length];
+    if (!i || !urlSegura(i.url)) return "";
+    return `<figure class="fig"><img class="foto" src="${esc(i.url)}" alt="${esc(i.descricao || "Foto ilustrativa")}" loading="lazy"><span class="selo">Foto ilustrativa</span>
+      <figcaption>Não é deste lugar. <a href="${esc(urlSegura(i.pagina))}" target="_blank" rel="noopener">${esc(i.credito)}</a></figcaption></figure>`;
+  } catch { return ""; }
+}
+
+async function abrirLugar(id) {
+  abrirDetalhe("Carregando…");
+  let l;
+  try { l = await api(`/lugares/${id}`); }
+  catch (e) { $("#det-corpo").innerHTML = `<p class="erro">${esc(msgErro(e))}</p>`; return; }
+  $("#det-titulo").textContent = l.nome || "Sem nome";
+  destacar(l.lat, l.lon, l.nome);
+  const aberto = l.aberto_agora === true ? `<span class="tag aberto">Aberto agora</span>` : l.aberto_agora === false ? `<span class="tag fechado">Fechado agora</span>` : "";
+  const site = urlSegura(l.site);
+  const corpo = $("#det-corpo");
+  corpo.innerHTML = `<div id="d-foto"></div>
+    <div><span class="linha" style="margin-top:0"><span class="tag ${esc(l.tipo)}">${l.tipo === "bar" ? "Bar" : "Restaurante"}</span>${aberto}${l.culinaria ? `<span class="tag">${esc(l.culinaria)}</span>` : ""}</span>
+      <p style="margin:8px 0 0">${esc([l.endereco, l.bairro].filter(Boolean).join(" · ") || "Endereço não informado")}</p>
+      ${l.horario ? `<p class="info" style="padding:0">Horário: ${esc(l.horario)}</p>` : ""}
+      <div class="links">${site ? `<a class="btn peq" href="${esc(site)}" target="_blank" rel="noopener">Site</a>` : ""}${l.telefone ? `<a class="btn peq" href="tel:${esc(l.telefone.replace(/[^\d+]/g, ""))}">Ligar</a>` : ""}</div></div>
+    <div id="d-ctx">${carregando("Clima e contexto")}</div>
+    ${blocoRota(l, `/lugares/${l.id}/rota`)}
+    ${blocoOnibus(ruaDe(l.endereco))}`;
+  ligarRota(l, `/lugares/${l.id}/rota`);
+  ligarOnibus(ruaDe(l.endereco));
+  blocoFoto(l).then(h => { const x = $("#d-foto"); if (x) { x.innerHTML = h; semFotosQuebradas(x); } });
+  try {
+    const c = await api(`/lugares/${l.id}/contexto`);
+    if (det.hidden || $("#det-titulo").textContent !== (l.nome || "Sem nome")) return;
+    const w = c.wikipedia && !c.wikipedia.indisponivel ? secao("Sobre", `<p>${esc(c.wikipedia.resumo)}</p>
+       <p class="credito">Texto da <a href="${esc(urlSegura(c.wikipedia.url))}" target="_blank" rel="noopener">${esc(c.wikipedia.credito)}</a> · ${esc(c.wikipedia.licenca)}</p>`) : "";
+    $("#d-ctx").innerHTML = blocoFeriado(c.feriado_hoje, "hoje") + (c.clima ? blocoClima(c.clima) : "") + blocoSol(c.sol) + w;
+  } catch { $("#d-ctx").innerHTML = ""; }
+}
+
+// ------------------------------------------------------------- eventos
+let eventosIniciados = false, catAtual = "", offEv = 0;
+function cartaoEvento(e) {
+  const b = el("button", {class: "item", type: "button"});
+  const cat = (e.categorias || []).find(c => c.primaria) || (e.categorias || [])[0];
+  b.innerHTML = `<span class="data-ev">${esc(fmtData(e.inicio))}</span><b>${esc(e.titulo)}</b>
+    <small>${esc([e.local?.nome, e.local?.cidade].filter(Boolean).join(" · "))}</small>
+    <span class="linha">${cat ? `<span class="tag">${esc(cat.nome)}</span>` : ""}${preco(e) ? `<span class="tag">${esc(preco(e))}</span>` : ""}${e.status !== "agendado" ? `<span class="tag fechado">${esc(e.status)}</span>` : ""}</span>`;
+  b.onclick = () => { marcarAtual(b); abrirEvento(e.id); };
+  return b;
+}
+function mostrarEventos(d, interp, reset) {
+  const box = $("#l-eventos");
+  if (reset) {
+    box.innerHTML = "";
+    if (interp) {
+      const partes = [];
+      if (interp.categoria) partes.push(`categoria <b>${esc(interp.categoria)}</b>`);
+      if (interp.quando) partes.push(`<b>${esc(String(interp.quando).replace(/(\d{4})-(\d{2})-(\d{2})/g, "$3/$2"))}</b>`);
+      if (interp.gratuito) partes.push("<b>grátis</b>");
+      if (interp.preco_max) partes.push(`até <b>R$ ${esc(interp.preco_max)}</b>`);
+      if (interp.cidade) partes.push(`em <b>${esc(interp.cidade)}</b>`);
+      if (interp.texto_livre) partes.push(`“${esc(interp.texto_livre)}”`);
+      box.append(el("p", {class: "interp"}, `Entendi: ${partes.join(" · ") || "busca livre"}${interp.interpretado_por === "gemini" ? ` <span class="tag">interpretado com IA</span>` : ""}`));
+    }
+    box.append(el("p", {class: "info"}, `${d.total.toLocaleString("pt-BR")} eventos`));
+  }
+  box.querySelector(".mais")?.remove();
+  if (!d.total) box.append(el("p", {class: "vazio"}, "Nenhum evento encontrado. Tente outra data ou categoria."));
+  for (const e of d.itens) box.append(cartaoEvento(e));
+}
+async function carregarEventos(reset) {
+  const box = $("#l-eventos");
+  if (reset) { offEv = 0; box.innerHTML = carregando(); }
+  try {
+    const d = await api("/eventos", {limit: 30, offset: offEv, categoria: catAtual});
+    mostrarEventos(d, null, reset);
+    offEv += d.itens.length;
+    if (offEv < d.total) { const m = el("button", {class: "btn mais", type: "button"}, "Carregar mais"); m.onclick = () => carregarEventos(false); box.append(m); }
+  } catch (e) { box.innerHTML = `<p class="erro">${esc(msgErro(e))}</p>`; }
+}
+async function iniciarEventos() {
+  eventosIniciados = true;
+  $("#q-ev").placeholder = disp.busca_ia ? "Pergunte do seu jeito: “samba grátis no sábado”" : $("#q-ev").placeholder;
+  carregarEventos(true);
+  try {
+    const cats = (await api("/eventos/categorias")).filter(c => c.total > 0).sort((a, b) => b.total - a.total).slice(0, 14);
+    if (!cats.length) { $("#cats").hidden = true; return; }
+    const box = $("#cats");
+    const botao = (slug, nome) => {
+      const b = el("button", {type: "button", "aria-pressed": slug === catAtual}, esc(nome));
+      b.onclick = () => { catAtual = slug; box.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", x === b)); $("#q-ev").value = ""; carregarEventos(true); };
+      return b;
+    };
+    box.append(botao("", "Todos"));
+    for (const c of cats) box.append(botao(c.slug, `${c.nome} (${c.total})`));
+  } catch { $("#cats").hidden = true; }
+}
+$("#f-eventos").onsubmit = async ev => {
+  ev.preventDefault();
+  const q = $("#q-ev").value.trim();
+  if (q.length < 2) { catAtual = ""; return carregarEventos(true); }
+  const box = $("#l-eventos"); box.innerHTML = carregando(disp.busca_ia ? "Interpretando a busca" : "Buscando");
+  $("#cats").querySelectorAll("button").forEach((x, i) => x.setAttribute("aria-pressed", i === 0)); catAtual = "";
+  try { const d = await api("/eventos/busca", {q, limit: 50}); mostrarEventos(d, d.interpretacao, true); }
+  catch (e) { box.innerHTML = `<p class="erro">${esc(msgErro(e))}</p>`; }
+};
+
+async function abrirEvento(id) {
+  abrirDetalhe("Carregando…");
+  let e;
+  try { e = await api(`/eventos/${id}`); }
+  catch (x) { $("#det-corpo").innerHTML = `<p class="erro">${esc(msgErro(x))}</p>`; return; }
+  $("#det-titulo").textContent = e.titulo;
+  const L_ = e.local || {};
+  destacar(L_.lat, L_.lon, L_.nome || e.titulo);
+  const img = urlSegura(e.imagem?.url) || urlSegura((e.imagens || [])[0]?.url);
+  const ingresso = urlSegura(e.ingresso_url) || urlSegura(e.url);
+  const corpo = $("#det-corpo");
+  corpo.innerHTML = `${img ? `<img class="foto" src="${esc(img)}" alt="" loading="lazy">` : ""}
+    <div><p class="data-ev" style="margin:0;font-size:15px">${esc(fmtData(e.inicio))}</p>
+      <p style="margin:6px 0 0"><b>${esc(L_.nome || "Local a definir")}</b>${L_.endereco ? "<br>" + esc(L_.endereco) : ""}</p>
+      <span class="linha">${(e.categorias || []).map(c => `<span class="tag">${esc(c.nome)}</span>`).join("")}${preco(e) ? `<span class="tag">${esc(preco(e))}</span>` : ""}</span>
+      ${e.artistas?.length ? `<p class="info" style="padding:6px 0 0">Com ${esc(e.artistas.map(a => a.nome).join(", "))}</p>` : ""}
+      <div class="links">${ingresso ? `<a class="btn prim peq" href="${esc(ingresso)}" target="_blank" rel="noopener">Ingressos e detalhes</a>` : ""}
+        ${e.lugar ? `<button class="btn peq" type="button" id="b-lugar-ev">Ver ${esc(e.lugar.nome)}</button>` : ""}</div></div>
+    <div id="d-ctx">${carregando("Clima no dia")}</div>
+    ${e.descricao ? secao("Descrição", `<p style="white-space:pre-line">${esc(e.descricao.slice(0, 1500))}</p>`) : ""}
+    ${blocoRota({lat: L_.lat, lon: L_.lon}, "/geo/rota")}`;
+  semFotosQuebradas(corpo);
+  if (e.lugar) $("#b-lugar-ev").onclick = () => abrirLugar(e.lugar.id);
+  ligarRota({lat: L_.lat, lon: L_.lon}, "/geo/rota");
+  try {
+    const c = await api(`/eventos/${e.id}/contexto`);
+    if (det.hidden || $("#det-titulo").textContent !== e.titulo) return;
+    const clima = c.clima ? blocoClima(c.clima, "no dia do evento") : e.inicio ? secao("Clima", `<p class="vazio">A previsão aparece até 16 dias antes do evento.</p>`) : "";
+    $("#d-ctx").innerHTML = blocoFeriado(c.feriado, "no dia do evento") + clima + blocoSol(c.sol);
+  } catch { $("#d-ctx").innerHTML = ""; }
+}
+
+// ------------------------------------------------------------- perto de mim
+let pertoIniciado = false, isoMin = 0;
+function iniciarPerto() {
+  if (pertoIniciado) return;
+  pertoIniciado = true;
+  $("#iso-ctl").hidden = !disp.isocrona;
+  componenteOrigem($("#origem-perto"), () => { isoMin = 0; atualizarSegIso(); buscarPerto(); });
+  if (!origem) $("#l-perto").innerHTML = `<p class="vazio">Use sua localização ou digite um endereço para ver bares e restaurantes por perto.</p>`;
+  else buscarPerto();
+}
+const atualizarSegIso = () => document.querySelectorAll("#iso-min button").forEach(b => b.setAttribute("aria-pressed", Number(b.dataset.v) === isoMin));
+async function buscarPerto() {
+  if (!origem) return;
+  const box = $("#l-perto"); box.innerHTML = carregando();
+  cIso?.clearLayers();
+  try {
+    let itens, total, titulo;
+    if (isoMin) {
+      const r = await api("/geo/isocrona", {lat: origem.lat, lon: origem.lon, minutos: isoMin, modo: "a_pe", tipo: $("#tipo-perto").value, limit: 200});
+      if (mapa && r.geometria) { const g = L.geoJSON(r.geometria, {style: {color: "#1971c2", weight: 2, fillOpacity: .08}}).addTo(cIso); mapa.fitBounds(g.getBounds(), {padding: [30, 30]}); }
+      itens = r.lugares; total = r.total_lugares; titulo = `${total.toLocaleString("pt-BR")} lugares a até ${isoMin} min a pé`;
+      if ($("#aberto-perto").checked) itens = itens.filter(i => i.aberto_agora === true);
+    } else {
+      const raio = Number($("#raio").value);
+      const r = await api("/geo/proximos", {lat: origem.lat, lon: origem.lon, raio_m: raio, tipo: $("#tipo-perto").value, aberto_agora: $("#aberto-perto").checked ? "true" : "", limit: 100});
+      itens = r.itens; total = r.total; titulo = `${total.toLocaleString("pt-BR")} lugares em ${fmtKm(raio)}`;
+      if (mapa) { L.circle([origem.lat, origem.lon], {radius: raio, color: "#1971c2", weight: 1, fillOpacity: .04}).addTo(cIso); mapa.fitBounds(L.latLng(origem.lat, origem.lon).toBounds(raio * 2.2)); }
+    }
+    box.innerHTML = `<p class="info">${esc(titulo)}</p>`;
+    if (!itens.length) box.append(el("p", {class: "vazio"}, "Nada por aqui com esses filtros. Aumente o raio ou tire o filtro de horário."));
+    cDestaque?.clearLayers();
+    for (const l of itens) {
+      box.append(cartaoLugar(l));
+      if (mapa) L.circleMarker([l.lat, l.lon], {radius: 6, color: "#fff", weight: 2, fillColor: corTipo(l.tipo), fillOpacity: 1}).bindTooltip(esc(l.nome)).on("click", () => abrirLugar(l.id)).addTo(cDestaque);
+    }
+  } catch (e) { box.innerHTML = `<p class="erro">${esc(msgErro(e))}</p>`; }
+}
+$("#raio").oninput = () => { $("#raio-v").textContent = fmtKm(Number($("#raio").value)); };
+$("#raio").onchange = () => { isoMin = 0; atualizarSegIso(); buscarPerto(); };
+$("#tipo-perto").onchange = buscarPerto;
+$("#aberto-perto").onchange = buscarPerto;
+for (const b of document.querySelectorAll("#iso-min button"))
+  b.onclick = () => { isoMin = isoMin === Number(b.dataset.v) ? 0 : Number(b.dataset.v); atualizarSegIso(); if (!origem) { $("#l-perto").innerHTML = `<p class="vazio">Escolha primeiro o ponto de partida.</p>`; return; } buscarPerto(); };
+
+// ------------------------------------------------------------- início
+(async () => {
+  iniciarMapa();
+  try { disp = await api("/integracoes/disponiveis"); } catch { disp = {}; }
+  carregarLugares(true); desenharPontos();
+  if (disp.contexto) topo();
+})();
 </script>
 </body>
 </html>
