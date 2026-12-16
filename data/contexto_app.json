@@ -1,0 +1,442 @@
+{
+ "versao": 1,
+ "gerado": "2026-12-16T11:24+00:00",
+ "hoje": "2026-12-16",
+ "cidade": "São Paulo",
+ "dias": {
+  "2026-12-16": {
+   "clima": {
+    "codigo": 80,
+    "descricao": "pancadas fracas",
+    "min": 21.0,
+    "max": 27.4,
+    "chuva_prob": 100,
+    "sugestao": "Chance alta de chuva: prefira lugares fechados ou com cobertura."
+   },
+   "sol": {
+    "nascer": "05:14",
+    "por": "18:49",
+    "hora_dourada": "17:49"
+   },
+   "agora": {
+    "temperatura": 23.5,
+    "descricao": "garoa"
+   }
+  },
+  "2026-12-17": {
+   "clima": {
+    "codigo": 53,
+    "descricao": "garoa",
+    "min": 18.6,
+    "max": 23.7,
+    "chuva_prob": 90,
+    "sugestao": "Chance alta de chuva: prefira lugares fechados ou com cobertura."
+   },
+   "sol": {
+    "nascer": "05:15",
+    "por": "18:50",
+    "hora_dourada": "17:50"
+   }
+  },
+  "2026-12-18": {
+   "clima": {
+    "codigo": 53,
+    "descricao": "garoa",
+    "min": 17.8,
+    "max": 28.0,
+    "chuva_prob": 82,
+    "sugestao": "Chance alta de chuva: prefira lugares fechados ou com cobertura."
+   },
+   "sol": {
+    "nascer": "05:15",
+    "por": "18:50",
+    "hora_dourada": "17:50"
+   }
+  },
+  "2026-12-19": {
+   "clima": {
+    "codigo": 96,
+    "descricao": "trovoadas com granizo",
+    "min": 20.2,
+    "max": 29.8,
+    "chuva_prob": 95,
+    "sugestao": "Chance alta de chuva: prefira lugares fechados ou com cobertura."
+   },
+   "sol": {
+    "nascer": "05:16",
+    "por": "18:51",
+    "hora_dourada": "17:51"
+   }
+  },
+  "2026-12-20": {
+   "clima": {
+    "codigo": 95,
+    "descricao": "trovoadas",
+    "min": 20.4,
+    "max": 29.6,
+    "chuva_prob": 73,
+    "sugestao": "Chance alta de chuva: prefira lugares fechados ou com cobertura."
+   },
+   "sol": {
+    "nascer": "05:16",
+    "por": "18:51",
+    "hora_dourada": "17:51"
+   }
+  },
+  "2026-12-21": {
+   "clima": {
+    "codigo": 95,
+    "descricao": "trovoadas",
+    "min": 20.6,
+    "max": 30.4,
+    "chuva_prob": 69,
+    "sugestao": "Chance alta de chuva: prefira lugares fechados ou com cobertura."
+   },
+   "sol": {
+    "nascer": "05:16",
+    "por": "18:52",
+    "hora_dourada": "17:52"
+   }
+  },
+  "2026-12-22": {
+   "clima": {
+    "codigo": 96,
+    "descricao": "trovoadas com granizo",
+    "min": 21.6,
+    "max": 31.3,
+    "chuva_prob": 67,
+    "sugestao": "Chance alta de chuva: prefira lugares fechados ou com cobertura."
+   },
+   "sol": {
+    "nascer": "05:17",
+    "por": "18:52",
+    "hora_dourada": "17:52"
+   }
+  },
+  "2026-12-23": {
+   "clima": {
+    "codigo": 95,
+    "descricao": "trovoadas",
+    "min": 21.1,
+    "max": 30.7,
+    "chuva_prob": 68,
+    "sugestao": "Chance alta de chuva: prefira lugares fechados ou com cobertura."
+   },
+   "sol": {
+    "nascer": "05:17",
+    "por": "18:53",
+    "hora_dourada": "17:53"
+   }
+  },
+  "2026-12-24": {
+   "clima": {
+    "codigo": 3,
+    "descricao": "nublado",
+    "min": 21.0,
+    "max": 30.8,
+    "chuva_prob": 61,
+    "sugestao": "Chance alta de chuva: prefira lugares fechados ou com cobertura."
+   },
+   "sol": {
+    "nascer": "05:18",
+    "por": "18:53",
+    "hora_dourada": "17:53"
+   }
+  },
+  "2026-12-25": {
+   "clima": {
+    "codigo": 95,
+    "descricao": "trovoadas",
+    "min": 21.7,
+    "max": 31.6,
+    "chuva_prob": 52,
+    "sugestao": "Chance alta de chuva: prefira lugares fechados ou com cobertura."
+   },
+   "sol": {
+    "nascer": "05:19",
+    "por": "18:54",
+    "hora_dourada": "17:54"
+   },
+   "feriado": {
+    "nome": "Natal",
+    "tipo": "nacional"
+   }
+  },
+  "2026-12-26": {
+   "clima": {
+    "codigo": 95,
+    "descricao": "trovoadas",
+    "min": 22.7,
+    "max": 32.2,
+    "chuva_prob": 72,
+    "sugestao": "Chance alta de chuva: prefira lugares fechados ou com cobertura."
+   },
+   "sol": {
+    "nascer": "05:19",
+    "por": "18:54",
+    "hora_dourada": "17:54"
+   }
+  },
+  "2026-12-27": {
+   "clima": {
+    "codigo": 95,
+    "descricao": "trovoadas",
+    "min": 22.4,
+    "max": 32.8,
+    "chuva_prob": 74,
+    "sugestao": "Chance alta de chuva: prefira lugares fechados ou com cobertura."
+   },
+   "sol": {
+    "nascer": "05:20",
+    "por": "18:54",
+    "hora_dourada": "17:54"
+   }
+  },
+  "2026-12-28": {
+   "clima": {
+    "codigo": 51,
+    "descricao": "garoa fraca",
+    "min": 22.1,
+    "max": 33.6,
+    "chuva_prob": 65,
+    "sugestao": "Chance alta de chuva: prefira lugares fechados ou com cobertura."
+   },
+   "sol": {
+    "nascer": "05:20",
+    "por": "18:55",
+    "hora_dourada": "17:55"
+   }
+  },
+  "2026-12-29": {
+   "clima": {
+    "codigo": 51,
+    "descricao": "garoa fraca",
+    "min": 21.5,
+    "max": 33.2,
+    "chuva_prob": 52,
+    "sugestao": "Chance alta de chuva: prefira lugares fechados ou com cobertura."
+   },
+   "sol": {
+    "nascer": "05:21",
+    "por": "18:55",
+    "hora_dourada": "17:55"
+   }
+  },
+  "2026-12-30": {
+   "clima": {
+    "codigo": 51,
+    "descricao": "garoa fraca",
+    "min": 21.3,
+    "max": 33.0,
+    "chuva_prob": 64,
+    "sugestao": "Chance alta de chuva: prefira lugares fechados ou com cobertura."
+   },
+   "sol": {
+    "nascer": "05:21",
+    "por": "18:55",
+    "hora_dourada": "17:55"
+   }
+  },
+  "2026-12-31": {
+   "clima": {
+    "codigo": null,
+    "descricao": "",
+    "min": null,
+    "max": null,
+    "chuva_prob": 66,
+    "sugestao": "Chance alta de chuva: prefira lugares fechados ou com cobertura."
+   },
+   "sol": {
+    "nascer": "05:22",
+    "por": "18:56",
+    "hora_dourada": "17:56"
+   }
+  }
+ },
+ "feriados": [
+  {
+   "data": "2026-12-25",
+   "nome": "Natal",
+   "tipo": "nacional"
+  },
+  {
+   "data": "2027-01-01",
+   "nome": "Confraternização mundial",
+   "tipo": "nacional"
+  },
+  {
+   "data": "2027-01-25",
+   "nome": "Aniversário da cidade de São Paulo",
+   "tipo": "municipal"
+  },
+  {
+   "data": "2027-02-08",
+   "nome": "Carnaval",
+   "tipo": "nacional"
+  },
+  {
+   "data": "2027-02-09",
+   "nome": "Carnaval",
+   "tipo": "nacional"
+  },
+  {
+   "data": "2027-03-26",
+   "nome": "Sexta-feira Santa",
+   "tipo": "nacional"
+  },
+  {
+   "data": "2027-03-28",
+   "nome": "Páscoa",
+   "tipo": "nacional"
+  },
+  {
+   "data": "2027-04-21",
+   "nome": "Tiradentes",
+   "tipo": "nacional"
+  },
+  {
+   "data": "2027-05-01",
+   "nome": "Dia do trabalho",
+   "tipo": "nacional"
+  },
+  {
+   "data": "2027-05-27",
+   "nome": "Corpus Christi",
+   "tipo": "nacional"
+  },
+  {
+   "data": "2027-07-09",
+   "nome": "Revolução Constitucionalista",
+   "tipo": "estadual"
+  },
+  {
+   "data": "2027-09-07",
+   "nome": "Independência do Brasil",
+   "tipo": "nacional"
+  },
+  {
+   "data": "2027-10-12",
+   "nome": "Nossa Senhora Aparecida",
+   "tipo": "nacional"
+  },
+  {
+   "data": "2027-11-02",
+   "nome": "Finados",
+   "tipo": "nacional"
+  },
+  {
+   "data": "2027-11-15",
+   "nome": "Proclamação da República",
+   "tipo": "nacional"
+  },
+  {
+   "data": "2027-11-20",
+   "nome": "Dia da consciência negra",
+   "tipo": "nacional"
+  }
+ ],
+ "wikipedia": {
+  "api-185": {
+   "titulo": "Sukiya",
+   "resumo": "Sukiya (すき家) é uma rede japonesa de restaurantes da empresa Zensho, que oferecem como prato principal o gyūdon. Possui mais de 2,000 estabelecimentos no Japão e cerca de 2,500 no total. Seu slogan é \"Economize tempo e dinheiro\". A decoração dos restaurantes costuma homenagear Yokohama, onde o primeiro restaurante foi aberto.",
+   "url": "https://pt.wikipedia.org/wiki/Sukiya",
+   "idioma": "pt",
+   "credito": "Wikipedia (pt)",
+   "licenca": "CC BY-SA 4.0"
+  },
+  "api-737": {
+   "titulo": "Cantina Roperto",
+   "resumo": "A Cantina Roperto é uma tradicional cantina italiana localizada na cidade de São Paulo e que foi fundada em 1942 pelo filho de imigrantes Umberto Roperto. Apesar de ter se mudado de endereço ao longo de sua história, como por exemplo quando a cantina se mudou para a avenida Brigadeiro Luís Antônio no ano de 1945, ela voltou para a rua original em 1954 - à rua 13 de Maio - e posteriormente se moveu alguns metros, no mesmo lado da calçada, em 1971. Atualmente, tem à frente os três filhos do fundador: Afonso, Ronaldo e Humberto.",
+   "url": "https://pt.wikipedia.org/wiki/Cantina_Roperto",
+   "idioma": "pt",
+   "credito": "Wikipedia (pt)",
+   "licenca": "CC BY-SA 4.0"
+  },
+  "api-796": {
+   "titulo": "D.O.M.",
+   "resumo": "D.O.M. é um restaurante brasileiro fundado em 1999 especialista em cozinha contemporânea. Localizado na cidade de São Paulo.",
+   "url": "https://pt.wikipedia.org/wiki/D.O.M.",
+   "idioma": "pt",
+   "credito": "Wikipedia (pt)",
+   "licenca": "CC BY-SA 4.0"
+  },
+  "api-842": {
+   "titulo": "Paribar",
+   "resumo": "Paribar foi um bar localizado na cidade de São Paulo, na Praça Dom José Gaspar inaugurado em 1949 e que se tornou um ponto de efervescência cultural nas décadas de 1950, 1960 e 1970, onde circularam diversos intelectuais, políticos, jornalistas e poetas.",
+   "url": "https://pt.wikipedia.org/wiki/Paribar",
+   "idioma": "pt",
+   "credito": "Wikipedia (pt)",
+   "licenca": "CC BY-SA 4.0"
+  },
+  "api-874": {
+   "titulo": "Bar Estadão",
+   "resumo": "O Bar Estadão é um estabelecimento comercial da cidade de São Paulo, notório no contexto turístico da capital como ícone da cidade, clássico do fim de noi­te paulistano e até mesmo como ponto de referência geográfica. O bar recebe esse nome pois se localiza ao lado da antiga sede do jornal O Estado de S. Paulo, onde atualmente se encontra o hotel Novotel Jaraguá. Dentre os prêmios já recebidos, o bar figura no concurso \"O Melhor de São Paulo\", promovido pelo jornal Folha de S.Paulo. O bar funciona 24 horas por dia e 363 dias por ano e seu sanduíche de pernil é considerado como o mais famoso da cidade.",
+   "url": "https://pt.wikipedia.org/wiki/Bar_Estad%C3%A3o",
+   "idioma": "pt",
+   "credito": "Wikipedia (pt)",
+   "licenca": "CC BY-SA 4.0"
+  },
+  "api-1401": {
+   "titulo": "Terraço Itália",
+   "resumo": "O Terraço Itália é um restaurante especializado na culinária italiana que funciona no 41.° andar e cobertura do Edifício Itália, o segundo maior edifício da cidade de São Paulo e décimo terceiro maior do Brasil. A sua fama está no amplo panorama da capital paulista em todas as direções que a sua posição elevada proporciona, tornando-o um dos maiores pontos turísticos paulistanos.",
+   "url": "https://pt.wikipedia.org/wiki/Terra%C3%A7o_It%C3%A1lia",
+   "idioma": "pt",
+   "credito": "Wikipedia (pt)",
+   "licenca": "CC BY-SA 4.0"
+  },
+  "api-1548": {
+   "titulo": "Bar das Batidas",
+   "resumo": "O Bar das Batidas é um tradicional bar da cidade de São Paulo desde a década de 1950, situado no Largo da Batata, aos fundos da Igreja Nossa Senhora do Monte Serrat, fato pelo qual é conhecido popularmente por \"Cu do Padre\".",
+   "url": "https://pt.wikipedia.org/wiki/Bar_das_Batidas",
+   "idioma": "pt",
+   "credito": "Wikipedia (pt)",
+   "licenca": "CC BY-SA 4.0"
+  },
+  "api-3120": {
+   "titulo": "Ponto Chic",
+   "resumo": "Ponto Chic é um bar e lanchonete situado em São Paulo, no Largo do Paiçandu, fundado por Odílio Cecchini e Antônio Milanese, em 24 de março de 1922.",
+   "url": "https://pt.wikipedia.org/wiki/Ponto_Chic",
+   "idioma": "pt",
+   "credito": "Wikipedia (pt)",
+   "licenca": "CC BY-SA 4.0"
+  },
+  "api-3398": {
+   "titulo": "Segunda Residência de Vilanova Artigas",
+   "resumo": "A Segunda Residência de Vilanova Artigas é a principal casa construída pelo arquiteto João Batista Vilanova Artigas para a sua família em 1949, no bairro do Campo Belo, distrito homônimo, na zona sul de São Paulo. O terreno de 1.000 m² conta com duas construções que permanecem de pé até os dias atuais – a primeira, de 1942, conhecida como casinha, e a segunda, de 1949, uma construção maior e moderna para a época, que tem caráter mais racional e linhas geometrizadas.",
+   "url": "https://pt.wikipedia.org/wiki/Segunda_Resid%C3%AAncia_de_Vilanova_Artigas",
+   "idioma": "pt",
+   "credito": "Wikipedia (pt)",
+   "licenca": "CC BY-SA 4.0"
+  },
+  "api-4392": {
+   "titulo": "Ragazzo",
+   "resumo": "Ragazzo é uma rede brasileira de fast food que serve comida italiana, pertencente ao mesmo grupo do empresário e dono do Habib's, o empresário luso-brasileiro Antônio Alberto Saraiva, do grupo AlSaraiva, que além de ambas as redes de fast food, detém a Promilat (laticínios), a Ice Lips (sorvetes), a Vox Line, a PPM Vector 7 (imobiliária) e a Franconsult (franquias), no qual atende-se exclusivamente a ambas redes de fast food como construtor e fornecedor da franquia das mesmas redes. O Ragazzo é um restaurante que contém a mesma estrutura do Habib's, e serve coxinhas, massas, lasanhas, pizzas e um prato de entrada, que é servido com molhos, verduras e acompanhamentos (pão), que só são pagos…",
+   "url": "https://pt.wikipedia.org/wiki/Ragazzo",
+   "idioma": "pt",
+   "credito": "Wikipedia (pt)",
+   "licenca": "CC BY-SA 4.0"
+  }
+ },
+ "links_suspeitos": [],
+ "recursos": {
+  "contexto": true,
+  "rota_carro": false,
+  "rota_a_pe": false,
+  "isocrona": false,
+  "autocompletar": false,
+  "buscar_endereco": true,
+  "onibus": false,
+  "fotos_ilustrativas": false,
+  "busca_ia": false
+ },
+ "fontes": {
+  "clima": "open_meteo",
+  "sol": "open_meteo",
+  "feriados": [
+   "brasilapi",
+   "turiz_local"
+  ],
+  "wikipedia": "Wikipedia (CC BY-SA 4.0)"
+ },
+ "avisos": []
+}
