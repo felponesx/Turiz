@@ -23,7 +23,9 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: pip install -r requirements.txt
-      - name: Baixar miniaturas das fotos aprovadas
+      - name: Baixar as fotos aprovadas e adaptar ao bloco do app (4:3)
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}     # opcional: a IA acha o assunto e confirma foto x logotipo
         run: python coletar_fotos.py
       - name: Commitar dados
         if: always()

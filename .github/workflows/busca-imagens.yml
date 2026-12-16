@@ -1,0 +1,47 @@
+name: Robô de pesquisa de imagens
+on:
+  schedule:
+    - cron: "17 7 * * *"          # 04:17 (Brasília), antes do bot de fotos e da atualização do app (11:07)
+  workflow_dispatch:
+    inputs:
+      fontes:
+        description: "Fontes (commons openverse eventos)"
+        default: "commons openverse eventos"
+      limite:
+        description: "Máximo de lugares pesquisados nesta rodada"
+        default: "400"
+permissions:
+  contents: write
+  actions: write      # para disparar o bot de fotos, que baixa e adapta o que foi achado
+concurrency:
+  group: dados
+  cancel-in-progress: false
+jobs:
+  busca:
+    runs-on: ubuntu-latest
+    env:
+      TURIZ_STATUS_PUBLICAR: "1"            # painel de bots: publica o progresso no branch bot-status
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -r requirements.txt
+      - name: Pesquisar fotos de lugares e eventos sem foto
+        env:
+          FONTES: ${{ inputs.fontes || 'commons openverse eventos' }}
+          LIMITE: ${{ inputs.limite || '400' }}
+        run: |
+          [[ "$FONTES" =~ ^(commons|openverse|eventos)( (commons|openverse|eventos))*$ ]] || { echo "fontes inválidas"; exit 1; }
+          [[ "$LIMITE" =~ ^[0-9]{1,5}$ ]] || { echo "limite inválido"; exit 1; }
+          python coletar_busca_imagens.py $FONTES --limite "$LIMITE"
+      - name: Commitar dados
+        if: always()
+        run: |
+          scripts/commitar_dados.sh "dados: pesquisa de imagens $(date -u +%F)" data/imagens.json data/busca_imagens.json data/eventos_v2.json.gz data/eventos.json data/lugares.json
+      - name: Baixar e adaptar ao bloco o que foi achado (bot de fotos)
+        if: success()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run fotos.yml --ref main -f encadear=false || echo "não consegui disparar o bot de fotos"
