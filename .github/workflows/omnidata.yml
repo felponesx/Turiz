@@ -38,7 +38,7 @@ jobs:
       TURIZ_IA_MODELO_OPENAI: ${{ vars.TURIZ_IA_MODELO_OPENAI }}
       TURIZ_IA_PROVEDOR: ${{ vars.TURIZ_IA_PROVEDOR }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           ref: main      # a versão mais nova (com os dados do bot que acabou de rodar no mesmo grupo), não a do momento do disparo
       - uses: actions/setup-python@v5
