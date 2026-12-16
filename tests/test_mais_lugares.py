@@ -45,7 +45,8 @@ def _dados(tmp_path):
     return d
 
 
-def test_extras_seguem_as_regras_do_app_e_nao_repetem(tmp_path):
+def test_extras_seguem_as_regras_do_app_e_nao_repetem(tmp_path, monkeypatch):
+    monkeypatch.setenv("TURIZ_SO_COM_FOTO", "0")     # aqui o assunto são as outras regras; a de foto tem teste próprio
     receita, censo = X.coletar(str(_dados(tmp_path)), censo=True)
     assert sorted(l[0] for l in receita) == ["re1", "re5"]
     assert sorted(l[0] for l in censo) == ["cx1", "cx3"]          # Censo da capital (x1) entra: a página nunca embute o Censo; x2 é genérico
@@ -84,7 +85,8 @@ def test_remendo_idempotente_e_exige_as_ancoras():
 
 
 @pytest.mark.skipif(shutil.which("node") is None, reason="node não instalado")
-def test_comportamento_do_bloco_no_node(tmp_path):
+def test_comportamento_do_bloco_no_node(tmp_path, monkeypatch):
+    monkeypatch.setenv("TURIZ_SO_COM_FOTO", "0")     # aqui o assunto são as outras regras; a de foto tem teste próprio
     receita, censo = X.coletar(str(_dados(tmp_path)), censo=True)
     mais = tmp_path / "mais"
     X.gravar({"receita": receita, "censo": censo}, str(mais), max_bytes=100000)

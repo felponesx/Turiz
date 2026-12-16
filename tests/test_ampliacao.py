@@ -186,7 +186,8 @@ def test_descricoes_do_ibge():
     assert ampliacao.tipo_da_descricao("BAR DO ZE") == ("bar", "") and ampliacao.tipo_da_descricao("PIZZARIA BELLA") == ("restaurante", "Pizzaria")
 
 
-def test_app_recebe_so_nomes_reais_e_respeita_o_limite_de_tamanho(tmp_path):
+def test_app_recebe_so_nomes_reais_e_respeita_o_limite_de_tamanho(tmp_path, monkeypatch):
+    monkeypatch.setenv("TURIZ_SO_COM_FOTO", "0")     # aqui o assunto são as outras regras; a de foto tem teste próprio
     import re
     import sys
     sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "frontend"))

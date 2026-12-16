@@ -135,13 +135,28 @@ window.BOTS_REGISTRY = {
    ]
   },
   {
+   "id": "busca_imagens",
+   "nome": "Pesquisa de imagens",
+   "fonte": "Wikimedia Commons, Openverse e páginas dos eventos",
+   "grupo": "Enriquecimento",
+   "icone": "image",
+   "descricao": "Procura fotos para os lugares e eventos que ainda não têm foto própria (o app só publica quem tem): Commons pela posição e pelo nome, Openverse (só fotografias de licença aberta) e a capa da página oficial do evento.",
+   "workflow": "busca-imagens.yml",
+   "agenda": "diário 04:17 (Brasília)",
+   "requer": [],
+   "saidas": [
+    "data/imagens.json",
+    "data/busca_imagens.json"
+   ]
+  },
+  {
    "id": "fotos",
    "encadeia": true,
    "nome": "Fotos (miniaturas)",
    "fonte": "Imagens captadas",
    "grupo": "Enriquecimento",
    "icone": "photo",
-   "descricao": "Baixa e reduz as fotos de lugares e eventos para o app não depender do site de origem.",
+   "descricao": "Baixa as fotos de lugares e eventos e adapta cada uma ao bloco do app (4:3): corta tarjas, enquadra no assunto, põe logotipo inteiro sobre fundo próprio. Nenhuma é descartada.",
    "workflow": "fotos.yml",
    "agenda": "depois dos cardápios",
    "requer": [],

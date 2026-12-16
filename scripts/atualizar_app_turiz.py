@@ -103,6 +103,11 @@ def main(argv=None):
         print("ERRO: bloco de dados inválido:", type(exc).__name__)
         return 2
     antes_t = contar(antes)
+    if "so_com_foto_propria=1" in r.stdout.splitlines():
+        # política "só com foto própria" (politicas.yml): a base de comparação dos lugares é quantos já tinham foto. Na primeira vez a
+        # queda é grande e proposital; depois disso, perder metade dos lugares COM foto continua barrando a publicação.
+        if "lugares_com_imagem" in antes_t and "lugares" in antes_t:
+            antes_t["lugares"] = min(antes_t["lugares"], antes_t["lugares_com_imagem"])
     for k, v in tot.items():
         print(f"{k}={v}")
         if antes_t.get(k, 0) > 0 and v < 0.5 * antes_t[k]:

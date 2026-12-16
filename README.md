@@ -40,6 +40,20 @@ Endpoints: `GET /lugares` (filtros `tipo`, `q`, `bairro`, `culinaria`, `aberto_a
 `GET /lugares/{id}/imagens` devolve só as `aprovada` por padrão (`?status=todas`). `PATCH /imagens/{id}?status=aprovada|rejeitada` (header `x-api-key`) modera. Mostre sempre autor e licença ao exibir imagens do Commons. Fotos do Google Places têm termos próprios (não armazenar), por isso ficam de fora por enquanto.
 Workflow: `.github/workflows/imagens.yml` (terças, ou manual).
 
+## Pesquisa de imagens, fotos adaptadas e "só com foto"
+- **Só publica quem tem foto própria** (`politicas.yml` → `publicacao.so_com_foto_propria`): lugar ou evento sem foto própria aprovada fica
+  no banco, mas não vai para o app. Foto ilustrativa não conta. A atualização diária do app passa a comparar o total de lugares com quantos
+  já tinham foto, então a queda proposital passa e a perda acidental de fotos continua barrando a publicação.
+- **Robô de pesquisa** (`python coletar_busca_imagens.py [commons openverse eventos] --limite 400`, workflow `busca-imagens.yml`, diário
+  04:17): procura foto para quem ainda não tem, os lugares mais completos primeiro. Commons: foto a até 150 m com o nome do lugar no título
+  ou na descrição. Openverse: só fotografias, médias ou grandes, de licença com uso comercial; aprovada quando o texto traz o nome e São
+  Paulo (ou o bairro). Eventos futuros sem imagem: a capa da página oficial do evento (robots.txt respeitado). Quem foi pesquisado sem
+  sucesso volta à fila em 30 dias (`data/busca_imagens.json`). Não usa busca do Google/Bing nem raspa redes sociais.
+- **Fotos adaptadas ao bloco** (`app/sources/qualidade_foto.py`, usado pelo bot de fotos): nenhuma foto é descartada. Cada uma vira um JPEG
+  4:3 (640x480): tarjas cortadas, foto enquadrada no assunto, logotipo ou cartaz inteiro sobre um fundo da própria imagem, foto pequena
+  ampliada com cuidado. Uma nota (resolução, foto x arte, nitidez) põe a melhor foto na capa. Com `GEMINI_API_KEY`, a IA confirma se é
+  foto ou arte e aponta o assunto (só a imagem reduzida vai para o Google). Análises em `data/fotos/qualidade.json`.
+
 ## Automação (pipeline semanal)
 Toda segunda 06:00 UTC: **Coleta agendada** (OSM + sites) → **Bot de enderecos** (bairro/CEP/rua) → **Bot de imagens**, encadeados e sem sobreposição (`concurrency: dados`). Cada etapa commita seus arquivos em `data/`. Depois, uma tarefa agendada do Claude sincroniza `data/` com o banco do app e avisa por push.
 Qualquer etapa também roda manualmente em Actions → *Run workflow*.
@@ -146,7 +160,7 @@ Auditoria completa, correções e status: [docs/seguranca/RELATORIO.md](docs/seg
 ## Central de bots (painel no celular)
 `painel/` é um app estático (PWA) que mostra **cada bot separadamente**: porcentagem captada, o que está captando agora, contagens, total já guardado no sistema, avisos, log e histórico. Use a pasta como app (veja `painel/LEIA-ME.txt`); com um token do GitHub ele também roda/cancela bots e adiciona sites de eventos.
 - **Como funciona**: cada bot usa `bots/status.py` (`with bot("osm") as rep:`) e publica o andamento em `status/<bot>.json` no branch órfão `bot-status` (a cada ~20 s). Só publica com `TURIZ_STATUS_PUBLICAR=1` + token (os workflows já passam). Segredos são mascarados; falha de publicação nunca derruba o bot.
-- **Bots** (registro em `bots/registry.py`; regenere o painel com `python -m bots.registry > painel/bots.json` e `--js > painel/bots.js`): osm, receita, sites, google, enderecos, imagens, instagram (redes), cardapios, fotos, fotos_exemplo, eventos (uma linha por fonte) e turiz_app.
+- **Bots** (registro em `bots/registry.py`; regenere o painel com `python -m bots.registry > painel/bots.json` e `--js > painel/bots.js`): osm, receita, sites, google, enderecos, imagens, busca_imagens, instagram (redes), cardapios, fotos, fotos_exemplo, eventos (uma linha por fonte) e turiz_app.
 - **Cadeia semanal**: Coleta → Endereços → Imagens → Redes → Cardápios → Fotos → Google. Cada bot dispara o próximo no último passo (`gh workflow run`), mesmo se ele falhou (só não dispara se foi cancelado). Não use `workflow_run` para isso: o GitHub corta encadeamentos com mais de 3 níveis (foi o que impediu Cardápios/Fotos/Google de rodarem). Eventos: a cada 6 h. Receita: dia 20.
 - **Sem aprovação**: tudo que é captado entra direto. Os status das imagens (`aprovada`/`pendente`) são só rótulo de origem/licença.
 - **App Turiz**: uma tarefa agendada diária (11:07 Brasília) roda `scripts/atualizar_app_turiz.py` sobre a página publicada, troca **só** os blocos de dados e republica no mesmo link; recusa se algo fora dos dados mudar ou se algum total despencar. Status no card "App Turiz".

@@ -54,8 +54,18 @@ def linha(r):
             src, 1 if ex.get("coordenada_aproximada") else 0]
 
 
+def com_foto(pasta):
+    """{(fonte, fonte_id)} com foto própria APROVADA, ou None se a política não exige foto (politicas.yml)."""
+    from build_api_all import so_com_foto
+    if not so_com_foto():
+        return None
+    return {(i["lugar_fonte"], str(i["lugar_fonte_id"])) for i in _json(f"{pasta}/imagens.json", []) if i.get("status") == "aprovada"}
+
+
 def coletar(pasta, censo=False):
-    """-> (linhas_receita, linhas_censo), sem repetir o que a página já embute nem fusões confirmadas."""
+    """-> (linhas_receita, linhas_censo), sem repetir o que a página já embute nem fusões confirmadas.
+    Com a política de foto própria, só entra quem tem foto aprovada."""
+    fotos = com_foto(pasta)
     ja = set()      # o que a página já embute: OSM e Receita da capital (o Censo nunca vai embutido, por isso não conta aqui)
     for r in _json(f"{pasta}/lugares.json", []) + _json(f"{pasta}/lugares_receita.json.gz", []):
         if r.get("fonte") != "ibge":
@@ -70,7 +80,7 @@ def coletar(pasta, censo=False):
     for arq in fontes:
         for r in _json(arq, []):
             k = (r.get("fonte"), str(r.get("fonte_id")))
-            if k in ja or k in vistos or not elegivel(r, censo):
+            if k in ja or k in vistos or not elegivel(r, censo) or (fotos is not None and k not in fotos):
                 continue
             vistos.add(k)
             if f"{k[0]}:{k[1]}" in fusoes:

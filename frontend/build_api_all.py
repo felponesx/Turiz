@@ -29,6 +29,26 @@ def bloco(html, nome, ident, payload):
     assert html.count("<!--/API-DATA-->") == 1
     return html.replace("<!--/API-DATA-->", "<!--/API-DATA-->\n" + novo), len(blob)
 
+def so_com_foto():
+    """politicas.yml -> publicacao.so_com_foto_propria (decisão do dono do projeto em 2026-12-16): lugar ou evento sem foto
+    própria aprovada não é publicado. Foto ilustrativa não conta. TURIZ_SO_COM_FOTO=0/1 tem prioridade (testes, rodadas locais)."""
+    if os.getenv("TURIZ_SO_COM_FOTO") in ("0", "1"):
+        return os.getenv("TURIZ_SO_COM_FOTO") == "1"
+    try:
+        import yaml
+        cfg = yaml.safe_load(open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "politicas.yml"), encoding="utf-8")) or {}
+    except (OSError, ImportError):
+        return True
+    return bool((cfg.get("publicacao") or {}).get("so_com_foto_propria", True))
+
+def notas_fotos(pasta):
+    """{url: nota 0-100} das análises de data/fotos/qualidade.json (veja app/sources/qualidade_foto.py)."""
+    try:
+        d = json.load(open(f"{pasta}/fotos/qualidade.json", encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+    return {u: (v.get("nota") or 0) for u, v in (d.get("urls") or {}).items() if isinstance(v, dict)}
+
 def suspeitos(pasta):
     """URLs marcadas pelo Google Safe Browsing (scripts/verificar_links.py): o app não mostra esses links."""
     p = f"{pasta}/links_suspeitos.json"
@@ -89,24 +109,43 @@ def main(pasta, dst):
         if can in chave: chave[k] = chave[can]
     rows2 = [x for _, x in sorted(rows2, key=lambda t: (t[0], t[1][12], t[1][2], t[1][0]))]   # se faltar espaço, sai o fim da fila
     html = open(dst, encoding="utf-8").read()
-    html, n1 = bloco(html, "API-DATA", "api-lugares", rows + rows2)
-    import base64
     idx = json.load(open(f"{pasta}/fotos/indice.json", encoding="utf-8")) if os.path.exists(f"{pasta}/fotos/indice.json") else {}
+    nota = notas_fotos(pasta)
     imgs = {}
     for i in json.load(open(f"{pasta}/imagens.json", encoding="utf-8")):
         k = chave.get((i["lugar_fonte"], i["lugar_fonte_id"]))
+        if k is None and i["lugar_fonte"] in ("receita", "ibge"):      # lugar dos arquivos extras (mais/): mesmo id do app
+            k = {"receita": "r", "ibge": "c"}[i["lugar_fonte"]] + str(i["lugar_fonte_id"])
         i["url"] = re.sub(r"^http://", "https://", (i.get("url") or "").strip()).replace(" ", "%20")   # a página é https: imagem http seria bloqueada
         if k is None or i.get("status") == "rejeitada" or not re.match(r"^https://[^\s\"'<>]+$", i["url"]): continue
         th = idx.get(str(i["id"]))
         src = i["url"]
         if th and os.path.exists(f"{pasta}/fotos/{th['arquivo']}"):       # miniatura local embutida: não depende do site de origem nem de CSP
             src = data_uri(f"{pasta}/fotos/{th['arquivo']}")
-        imgs.setdefault("api-%s" % k, []).append([src, i.get("licenca", ""), i.get("autor", ""), i.get("creditos_url", ""), i.get("status", "pendente")])
+        imgs.setdefault("api-%s" % k, []).append([src, i.get("licenca", ""), i.get("autor", ""), i.get("creditos_url", ""), i.get("status", "pendente"),
+                                                  (i.get("status") == "aprovada", bool(th), nota.get(i["url"], 0))])
+    for k, l in imgs.items():          # a melhor foto vai para a capa: aprovada, já adaptada ao bloco, maior nota
+        l.sort(key=lambda x: x[5], reverse=True)
+        for x in l:
+            x.pop()
+    sem_foto, publicados = 0, None
+    if so_com_foto():
+        com = {k for k, l in imgs.items() if any(x[4] == "aprovada" for x in l)}
+        antes_n = len(rows) + len(rows2)
+        rows = [r for r in rows if "api-%s" % r[0] in com]
+        rows2 = [r for r in rows2 if "api-%s" % r[0] in com]
+        sem_foto = antes_n - len(rows) - len(rows2)
+        publicados = {"api-%s" % r[0] for r in rows + rows2}
+        imgs = {k: v for k, v in imgs.items() if k in com}    # publicados + extras (mais/), que também só entram com foto aprovada
+        print("so_com_foto_propria=1")
+        print(f"lugares_sem_foto_fora_do_app={sem_foto}")
+    html, n1 = bloco(html, "API-DATA", "api-lugares", rows + rows2)
     html, n2 = bloco(html, "API-IMAGENS", "api-imagens", imgs)
     redes = {}
     for r in json.load(open(f"{pasta}/redes_sociais.json", encoding="utf-8")):
         k = chave.get((r["lugar_fonte"], r["lugar_fonte_id"]))
         if k is None or r.get("status") == "rejeitado" or not re.match(r"^https://[^\s\"'<>]+$", r.get("url") or ""): continue
+        if publicados is not None and "api-%s" % k not in publicados: continue
         redes.setdefault("api-%s" % k, []).append([r["rede"], r["url"], r.get("usuario", ""), r.get("status", "provavel")])
     html, n3 = bloco(html, "API-REDES", "api-redes", redes)
     card = {}
@@ -115,6 +154,7 @@ def main(pasta, dst):
         for c in json.load(open(pc, encoding="utf-8")):
             k = chave.get((c["lugar_fonte"], c["lugar_fonte_id"]))
             if k is None or c.get("status") == "rejeitado" or not re.match(r"^https?://[^\s\"'<>]+$", c.get("url") or ""): continue
+            if publicados is not None and "api-%s" % k not in publicados: continue
             card.setdefault("api-%s" % k, []).append([c["url"], c.get("plataforma", ""), c.get("status", "provavel"), [[i.get("secao", ""), i.get("nome", ""), i.get("descricao", ""), i.get("preco")] for i in (c.get("itens") or [])]])
     html, n4 = bloco(html, "API-CARDAPIOS", "api-cardapios", card)
     fex = {}

@@ -32,6 +32,8 @@ def main(pasta, dst):
     c_l, f_l, a_l = agrupa("categoria_links"), agrupa("fonte_links"), agrupa("artista_links")
     artistas = {x["id"]: x["nome"] for x in snap["artistas"]}
     agora = datetime.now(timezone.utc) - timedelta(hours=3)
+    from build_api_all import so_com_foto
+    exigir_foto, sem_foto = so_com_foto(), 0      # evento sem foto própria não é publicado (politicas.yml)
     out = []
     for e in snap["eventos"]:
         if e["status"] not in ("agendado", "adiado", "remarcado", "cancelado") or not e.get("inicio"):
@@ -43,6 +45,10 @@ def main(pasta, dst):
         e["fim"] = fim.isoformat() if fim else None
         if ini < agora and not (fim and fim >= agora):
             continue
+        im = foto_ev(pasta, e)
+        if exigir_foto and not (im.startswith("data:image/") or re.match(r"^https?://[^\s\"'<>]+$", im or "")):
+            sem_foto += 1
+            continue
         L = locais.get(e.get("local_id")) or {}
         cl = sorted(c_l.get(e["id"], []), key=lambda r: not r["primaria"])
         out.append({
@@ -50,7 +56,7 @@ def main(pasta, dst):
             "ci": L.get("cidade", ""), "uf": L.get("estado", ""), "pa": L.get("pais", ""), "ln": L.get("nome") or e.get("local_nome", ""),
             "ad": L.get("endereco") or e.get("endereco", ""), "la": L.get("lat") if L.get("lat") is not None else e.get("lat"), "lo": L.get("lon") if L.get("lon") is not None else e.get("lon"),
             "cs": [cats[r["categoria_id"]]["slug"] for r in cl], "k": cats[cl[0]["categoria_id"]]["nome"] if cl else "Evento",
-            "im": foto_ev(pasta, e), "p0": e.get("preco_min"), "p1": e.get("preco_max"), "mo": e.get("moeda", ""), "g": bool(e.get("gratuito")),
+            "im": im, "p0": e.get("preco_min"), "p1": e.get("preco_max"), "mo": e.get("moeda", ""), "g": bool(e.get("gratuito")),
             "tk": "" if e.get("ingresso_url", "") in ruins else e.get("ingresso_url", ""),
             "u": "" if (e.get("url_oficial") or e.get("url", "")) in ruins else (e.get("url_oficial") or e.get("url", "")),
             "fs": sorted({fontes.get(r["fonte"], r["fonte"]) for r in f_l.get(e["id"], [])}), "d": (e.get("descricao") or "")[:3000],
@@ -69,6 +75,8 @@ def main(pasta, dst):
         html = html.replace("<!--/API-DATA-->", "<!--/API-DATA-->\n" + block)
     open(dst, "w", encoding="utf-8").write(html)
     print(f"{len(out)} eventos reais embutidos ({len(blob)//1024} KB)")
+    if exigir_foto:
+        print(f"eventos_sem_foto_fora_do_app={sem_foto}")
 
 if __name__ == "__main__":
     main(sys.argv[1], sys.argv[2])

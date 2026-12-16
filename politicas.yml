@@ -4,3 +4,14 @@ imagens:
   # Decisão do dono do projeto em 2026-11-14: a autorização formal de uso de imagem ainda será providenciada com os estabelecimentos.
   # Se algum estabelecimento pedir a remoção, marque a imagem como "rejeitada" (ela deixa de aparecer).
   aprovar_direitos_estabelecimento: true
+  # Nenhuma foto é descartada por qualidade: o bot de fotos adapta cada uma ao bloco do app (app/sources/qualidade_foto.py).
+  # Os limites abaixo só mudam como a foto é tratada (foto x arte gráfica) e a nota que decide a capa.
+  qualidade: {}
+  #   liso_max: 0.70            # acima disso é arte gráfica (logotipo, cartaz, anúncio): entra inteira sobre fundo, sem corte
+  #   nitidez_boa: 400
+  #   lado_bom: 900
+
+publicacao:
+  # Decisão do dono do projeto em 2026-12-16: nenhum lugar ou evento é publicado no app sem foto PRÓPRIA aprovada
+  # (foto ilustrativa não conta). Os demais continuam no banco e aparecem assim que o robô de pesquisa ou outro bot achar a foto.
+  so_com_foto_propria: true
