@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-16T08:49:41+00:00",
+ "gerado_em": "2026-12-16T15:10:31+00:00",
  "timezone": "America/Sao_Paulo",
  "bots": [
   {
@@ -393,13 +393,60 @@
    }
   },
   {
+   "id": "busca_imagens",
+   "nome": "Pesquisa de imagens",
+   "fonte": "Wikimedia Commons, Openverse e páginas dos eventos",
+   "grupo": "Enriquecimento",
+   "icone": "image",
+   "descricao": "Procura fotos para os lugares e eventos que ainda não têm foto própria (o app só publica quem tem): Commons pela posição e pelo nome, Openverse (só fotografias de licença aberta) e a capa da página oficial do evento.",
+   "workflow": "busca-imagens.yml",
+   "agenda": "diário 04:17 (Brasília)",
+   "requer": [],
+   "config": {
+    "ativo": true,
+    "gerenciado": false,
+    "prioridade": "normal",
+    "agenda": {
+     "tipo": "manual"
+    },
+    "depende_de": [],
+    "max_tentativas": 3,
+    "limites": {
+     "max_minutos": 180,
+     "lote": null
+    },
+    "parametros": {},
+    "regiao": null,
+    "categorias": [],
+    "reprocessar": "ignorar_existentes",
+    "regras_revisao": {}
+   },
+   "agenda_texto": "Só manual",
+   "proxima_execucao": null,
+   "ativas": 0,
+   "estatisticas": {
+    "execucoes": 0,
+    "sucessos": 0,
+    "falhas": 0,
+    "duracao_media_s": null,
+    "contagens": {
+     "captados": 0,
+     "novos": 0,
+     "atualizados": 0,
+     "duplicados": 0,
+     "rejeitados": 0
+    },
+    "ultima": null
+   }
+  },
+  {
    "id": "fotos",
    "encadeia": true,
    "nome": "Fotos (miniaturas)",
    "fonte": "Imagens captadas",
    "grupo": "Enriquecimento",
    "icone": "photo",
-   "descricao": "Baixa e reduz as fotos de lugares e eventos para o app não depender do site de origem.",
+   "descricao": "Baixa as fotos de lugares e eventos e adapta cada uma ao bloco do app (4:3): corta tarjas, enquadra no assunto, põe logotipo inteiro sobre fundo próprio. Nenhuma é descartada.",
    "workflow": "fotos.yml",
    "agenda": "depois dos cardápios",
    "requer": [],
