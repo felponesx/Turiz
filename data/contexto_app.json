@@ -1,15 +1,15 @@
 {
  "versao": 1,
- "gerado": "2026-12-16T11:24+00:00",
+ "gerado": "2026-12-16T21:25+00:00",
  "hoje": "2026-12-16",
  "cidade": "São Paulo",
  "dias": {
   "2026-12-16": {
    "clima": {
-    "codigo": 80,
-    "descricao": "pancadas fracas",
-    "min": 21.0,
-    "max": 27.4,
+    "codigo": 95,
+    "descricao": "trovoadas",
+    "min": 20.5,
+    "max": 26.4,
     "chuva_prob": 100,
     "sugestao": "Chance alta de chuva: prefira lugares fechados ou com cobertura."
    },
@@ -19,17 +19,17 @@
     "hora_dourada": "17:49"
    },
    "agora": {
-    "temperatura": 23.5,
-    "descricao": "garoa"
+    "temperatura": 21.8,
+    "descricao": "chuva fraca"
    }
   },
   "2026-12-17": {
    "clima": {
     "codigo": 53,
     "descricao": "garoa",
-    "min": 18.6,
-    "max": 23.7,
-    "chuva_prob": 90,
+    "min": 18.4,
+    "max": 24.1,
+    "chuva_prob": 63,
     "sugestao": "Chance alta de chuva: prefira lugares fechados ou com cobertura."
    },
    "sol": {
@@ -40,11 +40,11 @@
   },
   "2026-12-18": {
    "clima": {
-    "codigo": 53,
-    "descricao": "garoa",
-    "min": 17.8,
-    "max": 28.0,
-    "chuva_prob": 82,
+    "codigo": 81,
+    "descricao": "pancadas de chuva",
+    "min": 17.5,
+    "max": 29.1,
+    "chuva_prob": 93,
     "sugestao": "Chance alta de chuva: prefira lugares fechados ou com cobertura."
    },
    "sol": {
@@ -55,11 +55,11 @@
   },
   "2026-12-19": {
    "clima": {
-    "codigo": 96,
-    "descricao": "trovoadas com granizo",
-    "min": 20.2,
-    "max": 29.8,
-    "chuva_prob": 95,
+    "codigo": 95,
+    "descricao": "trovoadas",
+    "min": 20.1,
+    "max": 29.6,
+    "chuva_prob": 92,
     "sugestao": "Chance alta de chuva: prefira lugares fechados ou com cobertura."
    },
    "sol": {
@@ -73,8 +73,8 @@
     "codigo": 95,
     "descricao": "trovoadas",
     "min": 20.4,
-    "max": 29.6,
-    "chuva_prob": 73,
+    "max": 30.2,
+    "chuva_prob": 74,
     "sugestao": "Chance alta de chuva: prefira lugares fechados ou com cobertura."
    },
    "sol": {
@@ -85,11 +85,11 @@
   },
   "2026-12-21": {
    "clima": {
-    "codigo": 95,
-    "descricao": "trovoadas",
-    "min": 20.6,
-    "max": 30.4,
-    "chuva_prob": 69,
+    "codigo": 3,
+    "descricao": "nublado",
+    "min": 20.7,
+    "max": 29.0,
+    "chuva_prob": 73,
     "sugestao": "Chance alta de chuva: prefira lugares fechados ou com cobertura."
    },
    "sol": {
@@ -100,9 +100,9 @@
   },
   "2026-12-22": {
    "clima": {
-    "codigo": 96,
-    "descricao": "trovoadas com granizo",
-    "min": 21.6,
+    "codigo": 51,
+    "descricao": "garoa fraca",
+    "min": 21.1,
     "max": 31.3,
     "chuva_prob": 67,
     "sugestao": "Chance alta de chuva: prefira lugares fechados ou com cobertura."
@@ -118,7 +118,7 @@
     "codigo": 95,
     "descricao": "trovoadas",
     "min": 21.1,
-    "max": 30.7,
+    "max": 29.9,
     "chuva_prob": 68,
     "sugestao": "Chance alta de chuva: prefira lugares fechados ou com cobertura."
    },
@@ -130,9 +130,9 @@
   },
   "2026-12-24": {
    "clima": {
-    "codigo": 3,
-    "descricao": "nublado",
-    "min": 21.0,
+    "codigo": 95,
+    "descricao": "trovoadas",
+    "min": 21.1,
     "max": 30.8,
     "chuva_prob": 61,
     "sugestao": "Chance alta de chuva: prefira lugares fechados ou com cobertura."
@@ -147,8 +147,8 @@
    "clima": {
     "codigo": 95,
     "descricao": "trovoadas",
-    "min": 21.7,
-    "max": 31.6,
+    "min": 21.0,
+    "max": 30.9,
     "chuva_prob": 52,
     "sugestao": "Chance alta de chuva: prefira lugares fechados ou com cobertura."
    },
@@ -164,10 +164,10 @@
   },
   "2026-12-26": {
    "clima": {
-    "codigo": 95,
-    "descricao": "trovoadas",
-    "min": 22.7,
-    "max": 32.2,
+    "codigo": 53,
+    "descricao": "garoa",
+    "min": 20.6,
+    "max": 32.1,
     "chuva_prob": 72,
     "sugestao": "Chance alta de chuva: prefira lugares fechados ou com cobertura."
    },
@@ -179,10 +179,10 @@
   },
   "2026-12-27": {
    "clima": {
-    "codigo": 95,
-    "descricao": "trovoadas",
-    "min": 22.4,
-    "max": 32.8,
+    "codigo": 96,
+    "descricao": "trovoadas com granizo",
+    "min": 21.5,
+    "max": 31.0,
     "chuva_prob": 74,
     "sugestao": "Chance alta de chuva: prefira lugares fechados ou com cobertura."
    },
@@ -194,10 +194,10 @@
   },
   "2026-12-28": {
    "clima": {
-    "codigo": 51,
-    "descricao": "garoa fraca",
-    "min": 22.1,
-    "max": 33.6,
+    "codigo": 95,
+    "descricao": "trovoadas",
+    "min": 21.1,
+    "max": 32.0,
     "chuva_prob": 65,
     "sugestao": "Chance alta de chuva: prefira lugares fechados ou com cobertura."
    },
@@ -209,10 +209,10 @@
   },
   "2026-12-29": {
    "clima": {
-    "codigo": 51,
-    "descricao": "garoa fraca",
-    "min": 21.5,
-    "max": 33.2,
+    "codigo": 95,
+    "descricao": "trovoadas",
+    "min": 20.7,
+    "max": 33.4,
     "chuva_prob": 52,
     "sugestao": "Chance alta de chuva: prefira lugares fechados ou com cobertura."
    },
@@ -224,12 +224,12 @@
   },
   "2026-12-30": {
    "clima": {
-    "codigo": 51,
-    "descricao": "garoa fraca",
-    "min": 21.3,
-    "max": 33.0,
-    "chuva_prob": 64,
-    "sugestao": "Chance alta de chuva: prefira lugares fechados ou com cobertura."
+    "codigo": 1,
+    "descricao": "predomínio de sol",
+    "min": 21.9,
+    "max": 34.9,
+    "chuva_prob": 56,
+    "sugestao": "Pode chover: vale levar guarda-chuva."
    },
    "sol": {
     "nascer": "05:21",
@@ -239,11 +239,11 @@
   },
   "2026-12-31": {
    "clima": {
-    "codigo": null,
-    "descricao": "",
-    "min": null,
-    "max": null,
-    "chuva_prob": 66,
+    "codigo": 53,
+    "descricao": "garoa",
+    "min": 20.8,
+    "max": 30.3,
+    "chuva_prob": 68,
     "sugestao": "Chance alta de chuva: prefira lugares fechados ou com cobertura."
    },
    "sol": {
