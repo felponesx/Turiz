@@ -414,3 +414,12 @@
 {"quando": "2026-12-16T04:48:55+00:00", "nivel": "info", "modulo": "motor", "evento": "etapa mudancas concluída", "duracao_s": 1.11}
 {"quando": "2026-12-16T04:48:55+00:00", "nivel": "info", "modulo": "motor", "evento": "etapa monitoramento concluída", "duracao_s": 0.0}
 {"quando": "2026-12-16T04:48:55+00:00", "nivel": "info", "modulo": "motor", "evento": "etapa insights concluída", "duracao_s": 0.01}
+{"quando": "2026-12-16T09:52:42+00:00", "nivel": "aviso", "modulo": "editorial", "evento": "feed falhou", "veiculo": "Prazeres da Mesa", "erro": "HTTPStatusError"}
+{"quando": "2026-12-16T09:53:02+00:00", "nivel": "info", "modulo": "motor", "evento": "etapa fontes concluída", "duracao_s": 3.05}
+{"quando": "2026-12-16T09:53:05+00:00", "nivel": "info", "modulo": "motor", "evento": "etapa entidades concluída", "duracao_s": 2.55}
+{"quando": "2026-12-16T09:53:08+00:00", "nivel": "info", "modulo": "motor", "evento": "etapa proveniencia concluída", "duracao_s": 3.17}
+{"quando": "2026-12-16T09:53:10+00:00", "nivel": "info", "modulo": "motor", "evento": "etapa qualidade concluída", "duracao_s": 1.6}
+{"quando": "2026-12-16T09:53:13+00:00", "nivel": "info", "modulo": "motor", "evento": "etapa base concluída", "duracao_s": 3.08}
+{"quando": "2026-12-16T09:53:14+00:00", "nivel": "info", "modulo": "motor", "evento": "etapa mudancas concluída", "duracao_s": 1.36}
+{"quando": "2026-12-16T09:53:14+00:00", "nivel": "info", "modulo": "motor", "evento": "etapa monitoramento concluída", "duracao_s": 0.0}
+{"quando": "2026-12-16T09:53:14+00:00", "nivel": "info", "modulo": "motor", "evento": "etapa insights concluída", "duracao_s": 0.01}
