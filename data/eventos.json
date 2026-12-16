@@ -5895,11 +5895,11 @@
   "local_id": 53,
   "organizador_id": null,
   "coletado_em": "2026-12-14T14:30:42.183766",
-  "visto_em": "2026-12-14T14:30:42.184364",
+  "visto_em": "2026-12-16T21:14:01.218640",
   "extra": {
    "prioridade": 40
   },
-  "atualizado_em": "2026-12-14T14:30:42.187075"
+  "atualizado_em": "2026-12-16T21:14:01.219122"
  },
  {
   "id": 158,
@@ -5933,11 +5933,11 @@
   "local_id": 16,
   "organizador_id": null,
   "coletado_em": "2026-12-14T14:30:51.846863",
-  "visto_em": "2026-12-14T14:30:51.847446",
+  "visto_em": "2026-12-16T21:14:13.977098",
   "extra": {
    "prioridade": 40
   },
-  "atualizado_em": "2026-12-14T14:30:51.849456"
+  "atualizado_em": "2026-12-16T21:14:13.977266"
  },
  {
   "id": 159,
@@ -5971,11 +5971,11 @@
   "local_id": 64,
   "organizador_id": null,
   "coletado_em": "2026-12-14T14:31:02.107580",
-  "visto_em": "2026-12-14T14:31:02.108081",
+  "visto_em": "2026-12-16T21:14:28.296687",
   "extra": {
    "prioridade": 40
   },
-  "atualizado_em": "2026-12-14T14:31:02.109767"
+  "atualizado_em": "2026-12-16T21:14:28.296845"
  },
  {
   "id": 160,
@@ -6356,5 +6356,43 @@
    "prioridade": 50
   },
   "atualizado_em": "2026-12-16T08:49:09.296634"
+ },
+ {
+  "id": 170,
+  "fonte": "visitesaopaulo",
+  "fonte_id": "f2b8bac631cc2bc6270d",
+  "titulo": "Mundo Psicodélico Festival",
+  "descricao": "",
+  "inicio": "2026-12-19T00:00:00",
+  "fim": "2026-12-19T00:00:00",
+  "local_nome": "Estádio do Canindé - Portuguesa",
+  "endereco": "Rua Comendador Nestor Pereira 33, São Paulo",
+  "lat": null,
+  "lon": null,
+  "url": "https://visitesaopaulo.com/evento/mundo-psicodelico-festival-2026/",
+  "lugar_fonte": "",
+  "lugar_fonte_id": "",
+  "categoria": "festivais",
+  "imagem_url": "",
+  "preco_min": null,
+  "gratuito": false,
+  "ingresso_url": "",
+  "nome_norm": "mundo psicodelico festival",
+  "status": "agendado",
+  "fuso": "",
+  "data_incerta": false,
+  "preco_max": null,
+  "moeda": "",
+  "classificacao_indicativa": "",
+  "acessibilidade": "",
+  "url_oficial": "https://visitesaopaulo.com/evento/mundo-psicodelico-festival-2026/",
+  "local_id": 65,
+  "organizador_id": null,
+  "coletado_em": "2026-12-16T21:14:42.493269",
+  "visto_em": "2026-12-16T21:14:42.494195",
+  "extra": {
+   "prioridade": 40
+  },
+  "atualizado_em": "2026-12-16T21:14:42.496585"
  }
 ]
