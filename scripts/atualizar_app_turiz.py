@@ -41,6 +41,13 @@ def contar(html):
     return t
 
 
+def chaves(html, ident) -> set:
+    """Chaves ("api-<id>") de um bloco JSON em forma de dicionário; vazio se o bloco não existir."""
+    m = re.search(rf'<script type="application/json" id="{ident}">(.*?)</script>', html, re.S)
+    d = json.loads(m.group(1).replace("<\\/", "</")) if m else {}
+    return set(d) if isinstance(d, dict) else set()
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("atual")
@@ -108,6 +115,11 @@ def main(argv=None):
         # queda é grande e proposital; depois disso, perder metade dos lugares COM foto continua barrando a publicação.
         if "lugares_com_imagem" in antes_t and "lugares" in antes_t:
             antes_t["lugares"] = min(antes_t["lugares"], antes_t["lugares_com_imagem"])
+        # redes e cardápios dos lugares sem foto saem junto com eles: a base passa a ser só os que já tinham foto
+        com_img = chaves(antes, "api-imagens")
+        for ident, k in (("api-redes", "lugares_com_rede"), ("api-cardapios", "lugares_com_cardapio")):
+            if k in antes_t:
+                antes_t[k] = len(chaves(antes, ident) & com_img)
     for k, v in tot.items():
         print(f"{k}={v}")
         if antes_t.get(k, 0) > 0 and v < 0.5 * antes_t[k]:
