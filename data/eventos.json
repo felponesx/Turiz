@@ -463,9 +463,9 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-12-14T14:29:45.174100",
+  "visto_em": "2026-12-16T08:43:29.468562",
   "extra": {},
-  "atualizado_em": "2026-12-14T14:29:45.174262"
+  "atualizado_em": "2026-12-16T08:43:29.468769"
  },
  {
   "id": 14,
@@ -544,7 +544,7 @@
   "fonte": "site",
   "fonte_id": "de072c64c3ed41518990",
   "titulo": "Baco Exu do Blues",
-  "descricao": "Setor Pista: Acesso à área da pista, com serviço de bar e banheiros masculino e feminino disponíveis para maior comodidade do público. Setor Camarote: Localizado no piso superior, com visão privilegiada do evento, atendimento de bar e capacidade para até 8 pessoas por camarote. Consumo de bebidas não incluso. O valor…",
+  "descricao": "Setor Pista: Acesso à área da pista, com serviço de bar e banheiros masculino e feminino disponíveis para maior comodidade do público. Setor sem assentos, com permanência em pé. Setor Camarote: Localizado no piso superior, com entrada exclusiva e visão privilegiada do evento, equipado com sofá, atendimento de bar e…",
   "inicio": "2027-01-23T02:00:00",
   "fim": "2027-01-23T14:00:00",
   "local_nome": "Espaço Unimed",
@@ -556,7 +556,7 @@
   "lugar_fonte_id": "",
   "categoria": "musica",
   "imagem_url": "https://images.ticket360.com.br/images.ticket360/eventos/principal/34394-20261028174559.webp",
-  "preco_min": 96.0,
+  "preco_min": 108.0,
   "gratuito": false,
   "ingresso_url": "https://www.ticket360.com.br/evento/34394/ingressos-para-baco-exu-do-blues",
   "nome_norm": "baco exu do blues",
@@ -571,9 +571,9 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-12-14T14:29:14.102119",
+  "visto_em": "2026-12-16T08:43:49.381059",
   "extra": {},
-  "atualizado_em": "2026-12-14T14:29:14.102286"
+  "atualizado_em": "2026-12-16T08:43:49.381748"
  },
  {
   "id": 17,
@@ -715,9 +715,9 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-12-14T14:28:43.806938",
+  "visto_em": "2026-12-16T08:43:04.923999",
   "extra": {},
-  "atualizado_em": "2026-12-14T14:28:43.807106"
+  "atualizado_em": "2026-12-16T08:43:04.924516"
  },
  {
   "id": 21,
@@ -2095,11 +2095,11 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": "2026-11-19T20:46:44.783824",
-  "visto_em": "2026-12-14T14:30:08.707741",
+  "visto_em": "2026-12-16T08:43:56.074935",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-14T14:30:08.707906"
+  "atualizado_em": "2026-12-16T08:43:56.075178"
  },
  {
   "id": 58,
@@ -2460,7 +2460,7 @@
   "lugar_fonte_id": "node/5075597941",
   "categoria": "shows",
   "imagem_url": "https://images.ticket360.com.br/images.ticket360/eventos/principal/34186-20260927102522.webp",
-  "preco_min": 96.0,
+  "preco_min": 108.0,
   "gratuito": false,
   "ingresso_url": "https://www.ticket360.com.br/evento/34186/ingressos-para-matheus-e-kauan",
   "nome_norm": "matheus kauan",
@@ -2475,11 +2475,11 @@
   "local_id": 5,
   "organizador_id": null,
   "coletado_em": "2026-11-21T07:24:16.016488",
-  "visto_em": "2026-12-14T14:28:36.671126",
+  "visto_em": "2026-12-16T08:43:02.679126",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-14T14:28:36.671296"
+  "atualizado_em": "2026-12-16T08:43:02.679984"
  },
  {
   "id": 68,
@@ -2665,18 +2665,18 @@
   "local_id": 7,
   "organizador_id": null,
   "coletado_em": "2026-11-22T19:50:57.230516",
-  "visto_em": "2026-12-14T14:28:46.203595",
+  "visto_em": "2026-12-16T08:43:07.131969",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-14T14:28:46.203777"
+  "atualizado_em": "2026-12-16T08:43:07.132204"
  },
  {
   "id": 73,
   "fonte": "ticket360",
   "fonte_id": "2876194f5b9ff571c52d",
   "titulo": "Última do ano com Xand Avião e Mari Fernandez",
-  "descricao": "Xand Avião, Mari Fernandez, CTN, São Paulo, Forró, Sertanejo & Country Promoção Black Friday Para garantir a oferta, basta selecionar a opção descrita como Unissex Black Friday O Setor compartilha o mesmo espaço que os demais. Não há divisões. São Paulo Apresentação: 19/12/2026 (Sábado) Abertura da casa: 20h00 Local:…",
+  "descricao": "CTN : O CTN (Centro de Tradições Nordestinas) é o maior ecossistema de cultura nordestina do Brasil, abrangendo uma área de 27 mil m². Aqui, os visitantes têm à disposição uma ampla gama de opções de entretenimento. Nossa infraestrutura é composta por 11 restaurantes e 10 quiosques, cada um destacando o melhor da…",
   "inicio": "2026-12-19T00:00:00",
   "fim": "2026-12-19T00:00:00",
   "local_nome": "CTN",
@@ -2688,7 +2688,7 @@
   "lugar_fonte_id": "",
   "categoria": "shows",
   "imagem_url": "https://images.ticket360.com.br/images.ticket360/eventos/principal/34544-20261126145607.webp",
-  "preco_min": 76.8,
+  "preco_min": 96.0,
   "gratuito": false,
   "ingresso_url": "https://www.ticket360.com.br/evento/34544/ingressos-para-ultima-do-ano-com-xand-aviao-e-mari-fernandez",
   "nome_norm": "ultima do ano com xand aviao e mari fernandez",
@@ -2703,11 +2703,11 @@
   "local_id": 6,
   "organizador_id": null,
   "coletado_em": "2026-11-22T19:50:59.859246",
-  "visto_em": "2026-12-14T14:28:48.639617",
+  "visto_em": "2026-12-16T08:43:09.409532",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-14T14:28:48.639808"
+  "atualizado_em": "2026-12-16T08:43:09.410999"
  },
  {
   "id": 74,
@@ -3311,11 +3311,11 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": "2026-11-25T21:50:49.237860",
-  "visto_em": "2026-12-14T14:29:35.514655",
+  "visto_em": "2026-12-16T08:43:22.765308",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-14T14:29:35.514837"
+  "atualizado_em": "2026-12-16T08:43:22.765526"
  },
  {
   "id": 90,
@@ -3691,11 +3691,11 @@
   "local_id": 37,
   "organizador_id": null,
   "coletado_em": "2026-11-28T20:19:15.743031",
-  "visto_em": "2026-12-14T14:29:37.963901",
+  "visto_em": "2026-12-16T08:43:20.531831",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-14T14:29:37.964068"
+  "atualizado_em": "2026-12-16T08:43:20.532047"
  },
  {
   "id": 100,
@@ -3729,11 +3729,11 @@
   "local_id": 5,
   "organizador_id": null,
   "coletado_em": "2026-11-28T20:19:18.130300",
-  "visto_em": "2026-12-14T14:29:40.423817",
+  "visto_em": "2026-12-16T08:43:24.980916",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-14T14:29:40.423983"
+  "atualizado_em": "2026-12-16T08:43:24.981150"
  },
  {
   "id": 101,
@@ -3767,11 +3767,11 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": "2026-11-28T20:19:20.416781",
-  "visto_em": "2026-12-14T14:29:42.766464",
+  "visto_em": "2026-12-16T08:43:27.173362",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-14T14:29:42.766630"
+  "atualizado_em": "2026-12-16T08:43:27.173576"
  },
  {
   "id": 102,
@@ -3805,18 +3805,18 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": "2026-11-28T20:19:22.720017",
-  "visto_em": "2026-12-14T14:29:19.057833",
+  "visto_em": "2026-12-16T08:43:31.695407",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-14T14:29:19.057997"
+  "atualizado_em": "2026-12-16T08:43:31.695617"
  },
  {
   "id": 103,
   "fonte": "ticket360",
   "fonte_id": "15f5926f49134f489f68",
   "titulo": "Camarote Paulista Réveillon 2027",
-  "descricao": "CAMAROTE PAULISTA RÉVEILLON 2027 Viva a virada do ano no melhor lugar da Paulista! O Camarote Paulista é o endereço certo para quem deseja celebrar a chegada de 2027 com conforto, diversão, gastronomia e uma vista privilegiada do maior Réveillon de São Paulo. Localizado na Avenida Paulista, 2230, em frente ao Metrô…",
+  "descricao": "CAMAROTE PAULISTA RÉVEILLON 2027 Viva a virada do ano com conforto, exclusividade e uma vista privilegiada da Avenida Paulista! Prepare-se para começar 2027 em grande estilo! O Camarote Paulista Réveillon 2027 oferece uma experiência especial para quem deseja celebrar a chegada do novo ano no coração de São Paulo, com…",
   "inicio": "2026-12-31T00:00:00",
   "fim": "2026-12-31T00:00:00",
   "local_nome": "Camarote Paulista",
@@ -3843,11 +3843,11 @@
   "local_id": 38,
   "organizador_id": null,
   "coletado_em": "2026-11-28T20:19:24.988867",
-  "visto_em": "2026-12-14T14:29:47.441614",
+  "visto_em": "2026-12-16T08:43:33.898163",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-14T14:29:47.441794"
+  "atualizado_em": "2026-12-16T08:43:33.898675"
  },
  {
   "id": 104,
@@ -3881,11 +3881,11 @@
   "local_id": 39,
   "organizador_id": null,
   "coletado_em": "2026-11-28T20:19:27.284563",
-  "visto_em": "2026-12-14T14:29:49.701696",
+  "visto_em": "2026-12-16T08:43:36.101931",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-14T14:29:49.701861"
+  "atualizado_em": "2026-12-16T08:43:36.102159"
  },
  {
   "id": 105,
@@ -3919,11 +3919,11 @@
   "local_id": 40,
   "organizador_id": null,
   "coletado_em": "2026-11-29T20:41:50.089137",
-  "visto_em": "2026-12-14T14:29:54.172152",
+  "visto_em": "2026-12-16T08:43:38.360790",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-14T14:29:54.172323"
+  "atualizado_em": "2026-12-16T08:43:38.361004"
  },
  {
   "id": 106,
@@ -3957,18 +3957,18 @@
   "local_id": 5,
   "organizador_id": null,
   "coletado_em": "2026-11-29T20:41:52.349660",
-  "visto_em": "2026-12-14T14:29:56.510244",
+  "visto_em": "2026-12-16T08:43:40.560117",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-14T14:29:56.510411"
+  "atualizado_em": "2026-12-16T08:43:40.560352"
  },
  {
   "id": 107,
   "fonte": "ticket360",
   "fonte_id": "57b273587715f9955063",
   "titulo": "Bloco do Silva",
-  "descricao": "Setor Pista: Acesso à área da pista, com serviço de bar e banheiros masculino e feminino disponíveis para maior comodidade do público. Setor Camarote: Localizado no piso superior, com visão privilegiada do evento, atendimento de bar e capacidade para até 8 pessoas por camarote. Consumo de bebidas não incluso. O valor…",
+  "descricao": "Setor Pista: Acesso à área da pista, com serviço de bar e banheiros masculino e feminino disponíveis para maior comodidade do público. Setor sem assentos, com permanência em pé. Setor Camarote: Localizado no piso superior, com entrada exclusiva e visão privilegiada do evento, equipado com sofá, atendimento de bar e…",
   "inicio": "2027-01-17T22:00:00",
   "fim": "2027-01-18T10:00:00",
   "local_nome": "Espaço Unimed",
@@ -3980,7 +3980,7 @@
   "lugar_fonte_id": "",
   "categoria": "shows",
   "imagem_url": "https://images.ticket360.com.br/images.ticket360/eventos/principal/34564-20261126154540.webp",
-  "preco_min": 108.0,
+  "preco_min": 132.0,
   "gratuito": false,
   "ingresso_url": "https://www.ticket360.com.br/evento/34564/ingressos-para-bloco-do-silva",
   "nome_norm": "bloco do silva",
@@ -3995,11 +3995,11 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": "2026-11-29T20:41:54.528125",
-  "visto_em": "2026-12-14T14:29:11.502346",
+  "visto_em": "2026-12-16T08:43:42.784281",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-14T14:29:11.502511"
+  "atualizado_em": "2026-12-16T08:43:42.784952"
  },
  {
   "id": 108,
@@ -4033,11 +4033,11 @@
   "local_id": 5,
   "organizador_id": null,
   "coletado_em": "2026-11-29T20:41:56.679287",
-  "visto_em": "2026-12-14T14:29:59.071016",
+  "visto_em": "2026-12-16T08:43:44.969241",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-14T14:29:59.071171"
+  "atualizado_em": "2026-12-16T08:43:44.969453"
  },
  {
   "id": 109,
@@ -4337,11 +4337,11 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": "2026-12-02T02:59:48.782962",
-  "visto_em": "2026-12-14T14:30:03.970658",
+  "visto_em": "2026-12-16T08:43:51.630209",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-14T14:30:03.970842"
+  "atualizado_em": "2026-12-16T08:43:51.630431"
  },
  {
   "id": 117,
@@ -5146,7 +5146,7 @@
   "fonte": "theatro-municipal",
   "fonte_id": "51ecb3bb2bb4f6bd2b6e",
   "titulo": "Noite de Festa",
-  "descricao": "No encerramento da temporada, a Orquestra Sinfônica Municipal se une aos corais Lírico e Paulistano , sob a regência de Roberto Minczuk , em um espetáculo grandioso. O programa abre com a Fantasia Brasileira nº 3 , de Francisco Mignone , que celebra ritmos e melodias da música popular brasileira, com Pablo Rossi ao piano. Segue a monumental Fantasia Coral , de Beethoven , precursora da Nona Sinfonia, reunindo orquestra, coro e solista em uma performance histórica. A contemporânea Frontispício , de Unsuk Chin , traz uma viagem pela história da música em moldes inovadores e envolventes. O espetáculo se encerra com a poderosa cantata A Festa de Belsazar , de William Walton , com o barítono Bongani J Kubheka , prometendo emoção e brilho até o último acorde.",
+  "descricao": "No encerramento da temporada, a Orquestra Sinfônica Municipal se une aos corais Lírico e Paulistano , sob a regência de Roberto Minczuk , em um espetáculo grandioso. O programa abre com a Fantasia Brasileira nº 3 , de Francisco Mignone , que celebra ritmos e melodias da música popular brasileira, com Pablo Rossi ao piano. Segue a monumental Fantasia Coral , de Beethoven , precursora da Nona Sinfonia, reunindo orquestra, coro e solista em uma performance histórica. A contemporânea Frontispício , de Unsuk Chin , traz uma viagem pela história da música em moldes inovadores e envolventes. O espetáculo se encerra com a poderosa cantata A Festa de Belsazar , de William Walton , com o barítono Michel de Souza , prometendo emoção e brilho até o último acorde.",
   "inicio": "2026-12-18T00:00:00",
   "fim": null,
   "local_nome": "Theatro Municipal",
@@ -5173,11 +5173,11 @@
   "local_id": 57,
   "organizador_id": null,
   "coletado_em": "2026-12-07T11:14:39.164959",
-  "visto_em": "2026-12-14T14:28:17.572736",
+  "visto_em": "2026-12-16T08:42:45.198601",
   "extra": {
    "prioridade": 60
   },
-  "atualizado_em": "2026-12-14T14:28:17.573227"
+  "atualizado_em": "2026-12-16T08:42:45.200342"
  },
  {
   "id": 139,
@@ -5211,11 +5211,11 @@
   "local_id": 5,
   "organizador_id": null,
   "coletado_em": "2026-12-08T18:46:49.825443",
-  "visto_em": "2026-12-14T14:30:01.463094",
+  "visto_em": "2026-12-16T08:43:47.160729",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-14T14:30:01.463263"
+  "atualizado_em": "2026-12-16T08:43:47.160944"
  },
  {
   "id": 140,
@@ -5363,11 +5363,11 @@
   "local_id": 2,
   "organizador_id": null,
   "coletado_em": "2026-12-10T03:20:58.802845",
-  "visto_em": "2026-12-14T14:28:55.772456",
+  "visto_em": "2026-12-16T08:43:16.094903",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-14T14:28:55.772623"
+  "atualizado_em": "2026-12-16T08:43:16.095122"
  },
  {
   "id": 144,
@@ -5526,7 +5526,7 @@
   "fonte": "ticket360",
   "fonte_id": "5039f80b9e8c3271e09b",
   "titulo": "Monobloco Ensaio com Bateria Completa",
-  "descricao": "Audio, Monobloco, São Paulo, Samba/Pagode, Solidário São Paulo Apresentação: 23/01/2027 (Sábado) Abertura dos portões: 21h00 Horário do show: 23h00 Local: Audio Endereço: Av. Francisco Matarazzo, 694 - Barra Funda, São Paulo - SP, 05001-000 Classificação: 18 Anos Vendas: TICKET360 - Compre pelo site ou aplicativo!…",
+  "descricao": "Setor Pista : Acesso a pista. Atendimento de bar, banheiro masculino e feminino com acesso direto à área de fumantes. Ingresso Solidário Este show conta com a modalidade de Ingresso Solidário, o público pode adquirir esse ingresso com desconto mediante a entrega de 1 kg de alimento não perecível na entrada do evento,…",
   "inicio": "2027-01-24T02:00:00",
   "fim": "2027-01-24T14:00:00",
   "local_nome": "Audio",
@@ -5553,11 +5553,11 @@
   "local_id": 7,
   "organizador_id": null,
   "coletado_em": "2026-12-13T04:41:17.488504",
-  "visto_em": "2026-12-14T14:30:06.343445",
+  "visto_em": "2026-12-16T08:43:53.845003",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-14T14:30:06.343606"
+  "atualizado_em": "2026-12-16T08:43:53.845541"
  },
  {
   "id": 149,
@@ -5591,11 +5591,11 @@
   "local_id": 5,
   "organizador_id": null,
   "coletado_em": "2026-12-13T04:41:22.513670",
-  "visto_em": "2026-12-14T14:30:11.000159",
+  "visto_em": "2026-12-16T08:43:58.272854",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-14T14:30:11.000326"
+  "atualizado_em": "2026-12-16T08:43:58.273080"
  },
  {
   "id": 150,
@@ -5614,7 +5614,7 @@
   "lugar_fonte_id": "",
   "categoria": "shows",
   "imagem_url": "https://images.ticket360.com.br/images.ticket360/eventos/principal/34407-20261102115340.webp",
-  "preco_min": 115.2,
+  "preco_min": 144.0,
   "gratuito": false,
   "ingresso_url": "https://www.ticket360.com.br/evento/34407/ingressos-para-muido-desmanttelo-com-nattan-e-ze-vaqueiro",
   "nome_norm": "muido desmanttelo com nattan e ze vaqueiro",
@@ -5629,11 +5629,11 @@
   "local_id": 6,
   "organizador_id": null,
   "coletado_em": "2026-12-13T04:41:24.825799",
-  "visto_em": "2026-12-14T14:30:13.448684",
+  "visto_em": "2026-12-16T08:44:00.563755",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-14T14:30:13.448852"
+  "atualizado_em": "2026-12-16T08:44:00.564312"
  },
  {
   "id": 151,
@@ -5667,11 +5667,11 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": "2026-12-13T04:41:27.131711",
-  "visto_em": "2026-12-14T14:30:15.929772",
+  "visto_em": "2026-12-16T08:44:02.763972",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-14T14:30:15.929941"
+  "atualizado_em": "2026-12-16T08:44:02.764207"
  },
  {
   "id": 152,
@@ -5830,7 +5830,7 @@
   "fonte": "ticket360",
   "fonte_id": "c7d4b1289aabbde97e19",
   "titulo": "Sampagode Gravação de DVD Alexandre Pires",
-  "descricao": "Pista Premium: Localizada em área privilegiada, próxima ao palco, proporcionando uma experiência diferenciada. Conta com atendimento de bar e banheiros masculino e feminino disponíveis para maior comodidade do público. Setor Camarote: Localizado no piso superior, com visão privilegiada do evento, atendimento de bar e…",
+  "descricao": "Setor Pista Premium: Localizada em área privilegiada, próxima ao palco, proporcionando uma experiência diferenciada. Conta com atendimento de bar e banheiros masculino e feminino disponíveis para maior comodidade do público. Setor sem assentos, com permanência em pé. Mesas e Cadeiras: A precificação varia conforme a…",
   "inicio": "2027-01-28T01:00:00",
   "fim": "2027-01-28T13:00:00",
   "local_nome": "Espaço Unimed",
@@ -5857,11 +5857,11 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": "2026-12-14T14:30:18.289832",
-  "visto_em": "2026-12-14T14:30:18.292481",
+  "visto_em": "2026-12-16T08:44:05.021556",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-14T14:30:18.296216"
+  "atualizado_em": "2026-12-16T08:44:05.022060"
  },
  {
   "id": 157,
@@ -5976,5 +5976,385 @@
    "prioridade": 40
   },
   "atualizado_em": "2026-12-14T14:31:02.109767"
+ },
+ {
+  "id": 160,
+  "fonte": "ticket360",
+  "fonte_id": "8b5856fd3bc33f255843",
+  "titulo": "Mari Fernandez e Val Pinheiro",
+  "descricao": "MARI FERNANDEZ EM SÃO PAULO! E A PERGUNTA É: QUEM VAI CANTAR TODAS COM VOCÊ? Dia 19 de dezembro, o Brasas SP (antigo Good Show) recebe Mari Fernandez, uma das artistas mais queridas do forró e do piseiro, para um show repleto de sucessos! Dona de hits como “Não, Não Vou”, “Eu Gosto Assim” e “Comunicação Falhou”, Mari…",
+  "inicio": "2026-12-19T00:00:00",
+  "fim": "2026-12-19T00:00:00",
+  "local_nome": "Brasas SP",
+  "endereco": "Av. Almirante Delamare, 3013, São Paulo",
+  "lat": -23.61050518499207,
+  "lon": -46.58272872884246,
+  "url": "https://www.ticket360.com.br/evento/34515/ingressos-para-mari-fernandez-e-val-pinheiro",
+  "lugar_fonte": "receita",
+  "lugar_fonte_id": "ea95e871004b995a",
+  "categoria": "shows",
+  "imagem_url": "https://images.ticket360.com.br/images.ticket360/eventos/principal/34515-20261125152258.webp",
+  "preco_min": 69.0,
+  "gratuito": false,
+  "ingresso_url": "https://www.ticket360.com.br/evento/34515/ingressos-para-mari-fernandez-e-val-pinheiro",
+  "nome_norm": "mari fernandez e val pinheiro",
+  "status": "agendado",
+  "fuso": "",
+  "data_incerta": false,
+  "preco_max": null,
+  "moeda": "",
+  "classificacao_indicativa": "",
+  "acessibilidade": "",
+  "url_oficial": "https://www.ticket360.com.br/evento/34515/ingressos-para-mari-fernandez-e-val-pinheiro",
+  "local_id": 9,
+  "organizador_id": null,
+  "coletado_em": "2026-12-16T08:43:13.845238",
+  "visto_em": "2026-12-16T08:43:13.846878",
+  "extra": {
+   "prioridade": 50
+  },
+  "atualizado_em": "2026-12-16T08:49:09.296626"
+ },
+ {
+  "id": 161,
+  "fonte": "ticket360",
+  "fonte_id": "30105e6ad769644eaa6b",
+  "titulo": "Guto & Nando",
+  "descricao": "A Casa Mais Temática do Brasil Inspirado na cultura dos cowboys do western, o Villa Country possui 12 mil metros quadrados divididos em vários ambientes que remetem ao visitante ao velho oeste americano. É muito mais do que uma casa de shows, pois concentra restaurante, pista de dança, camarotes e centro de…",
+  "inicio": "2027-01-30T02:30:00",
+  "fim": "2027-01-30T14:30:00",
+  "local_nome": "Villa Country",
+  "endereco": "Av. Francisco Matarazzo, 774, São Paulo",
+  "lat": -23.52717019356943,
+  "lon": -46.670425873930924,
+  "url": "https://www.ticket360.com.br/evento/34690/ingressos-para-guto-e-nando",
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/5075597941",
+  "categoria": "shows",
+  "imagem_url": "https://images.ticket360.com.br/images.ticket360/eventos/principal/34690-20261208173521.webp",
+  "preco_min": 48.0,
+  "gratuito": false,
+  "ingresso_url": "https://www.ticket360.com.br/evento/34690/ingressos-para-guto-e-nando",
+  "nome_norm": "guto nando",
+  "status": "agendado",
+  "fuso": "",
+  "data_incerta": false,
+  "preco_max": null,
+  "moeda": "",
+  "classificacao_indicativa": "",
+  "acessibilidade": "",
+  "url_oficial": "https://www.ticket360.com.br/evento/34690/ingressos-para-guto-e-nando",
+  "local_id": 5,
+  "organizador_id": null,
+  "coletado_em": "2026-12-16T08:44:07.243869",
+  "visto_em": "2026-12-16T08:44:07.244573",
+  "extra": {
+   "prioridade": 50
+  },
+  "atualizado_em": "2026-12-16T08:49:09.296630"
+ },
+ {
+  "id": 162,
+  "fonte": "ticket360",
+  "fonte_id": "87a537e8570aba3432f1",
+  "titulo": "Lauana Prado e Murilo Huff",
+  "descricao": "CTN : O CTN (Centro de Tradições Nordestinas) é o maior ecossistema de cultura nordestina do Brasil, abrangendo uma área de 27 mil m². Aqui, os visitantes têm à disposição uma ampla gama de opções de entretenimento. Nossa infraestrutura é composta por 11 restaurantes e 10 quiosques, cada um destacando o melhor da…",
+  "inicio": "2027-01-29T00:00:00",
+  "fim": "2027-01-29T00:00:00",
+  "local_nome": "CTN",
+  "endereco": "Rua Jacofer, 615, São Paulo",
+  "lat": -23.51020876209002,
+  "lon": -46.6788143625433,
+  "url": "https://www.ticket360.com.br/evento/34466/ingressos-para-lauana-prado-e-murilo-huff",
+  "lugar_fonte": "",
+  "lugar_fonte_id": "",
+  "categoria": "shows",
+  "imagem_url": "https://images.ticket360.com.br/images.ticket360/eventos/principal/34466-20261109181650.webp",
+  "preco_min": 72.0,
+  "gratuito": false,
+  "ingresso_url": "https://www.ticket360.com.br/evento/34466/ingressos-para-lauana-prado-e-murilo-huff",
+  "nome_norm": "lauana prado e murilo huff",
+  "status": "agendado",
+  "fuso": "",
+  "data_incerta": false,
+  "preco_max": null,
+  "moeda": "",
+  "classificacao_indicativa": "",
+  "acessibilidade": "",
+  "url_oficial": "https://www.ticket360.com.br/evento/34466/ingressos-para-lauana-prado-e-murilo-huff",
+  "local_id": 6,
+  "organizador_id": null,
+  "coletado_em": "2026-12-16T08:44:09.458802",
+  "visto_em": "2026-12-16T08:44:09.459498",
+  "extra": {
+   "prioridade": 50
+  },
+  "atualizado_em": "2026-12-16T08:44:09.462233"
+ },
+ {
+  "id": 163,
+  "fonte": "ticket360",
+  "fonte_id": "bf387822092b76a91acc",
+  "titulo": "Simone Mendes Intimidade",
+  "descricao": "Simone Mendes estreia no palco do Espaço Unimed com show em formato inédito Com bilhões de streams, presença dominante nas paradas e um repertório de hits, a estrela do sertanejo vive grande momento da carreira solo com o projeto \"Cantando Sua História 2\", que apresenta no dia 24 de janeiro Atualmente a sertaneja mais…",
+  "inicio": "2027-01-30T01:00:00",
+  "fim": "2027-01-30T13:00:00",
+  "local_nome": "Espaço Unimed",
+  "endereco": "Rua Tagipuru, 795, São Paulo",
+  "lat": -23.527600841437025,
+  "lon": -46.667878583035034,
+  "url": "https://www.ticket360.com.br/evento/33921/ingressos-para-simone-mendes-intimidade",
+  "lugar_fonte": "",
+  "lugar_fonte_id": "",
+  "categoria": "shows",
+  "imagem_url": "https://images.ticket360.com.br/images.ticket360/eventos/principal/33921-20261130170214.webp",
+  "preco_min": 168.0,
+  "gratuito": false,
+  "ingresso_url": "https://www.ticket360.com.br/evento/33921/ingressos-para-simone-mendes-intimidade",
+  "nome_norm": "simone mendes intimidade",
+  "status": "agendado",
+  "fuso": "",
+  "data_incerta": false,
+  "preco_max": null,
+  "moeda": "",
+  "classificacao_indicativa": "",
+  "acessibilidade": "",
+  "url_oficial": "https://www.ticket360.com.br/evento/33921/ingressos-para-simone-mendes-intimidade",
+  "local_id": 1,
+  "organizador_id": null,
+  "coletado_em": "2026-12-16T08:44:11.731552",
+  "visto_em": "2026-12-16T08:44:11.732260",
+  "extra": {
+   "prioridade": 50
+  },
+  "atualizado_em": "2026-12-16T08:44:11.735038"
+ },
+ {
+  "id": 164,
+  "fonte": "ticket360",
+  "fonte_id": "7633e7b1884fffcacf81",
+  "titulo": "Pipoca do Igor Kannário",
+  "descricao": "CTN : O CTN (Centro de Tradições Nordestinas) é o maior ecossistema de cultura nordestina do Brasil, abrangendo uma área de 27 mil m². Aqui, os visitantes têm à disposição uma ampla gama de opções de entretenimento. Nossa infraestrutura é composta por 11 restaurantes e 10 quiosques, cada um destacando o melhor da…",
+  "inicio": "2027-01-30T00:00:00",
+  "fim": "2027-01-30T00:00:00",
+  "local_nome": "CTN",
+  "endereco": "Rua Jacofer, 615, São Paulo",
+  "lat": -23.51020876209002,
+  "lon": -46.6788143625433,
+  "url": "https://www.ticket360.com.br/evento/34502/ingressos-para-pipoca-do-igor-kannario",
+  "lugar_fonte": "",
+  "lugar_fonte_id": "",
+  "categoria": "shows",
+  "imagem_url": "https://images.ticket360.com.br/images.ticket360/eventos/principal/34502-20261202120426.webp",
+  "preco_min": 48.0,
+  "gratuito": false,
+  "ingresso_url": "https://www.ticket360.com.br/evento/34502/ingressos-para-pipoca-do-igor-kannario",
+  "nome_norm": "pipoca do igor kannario",
+  "status": "agendado",
+  "fuso": "",
+  "data_incerta": false,
+  "preco_max": null,
+  "moeda": "",
+  "classificacao_indicativa": "",
+  "acessibilidade": "",
+  "url_oficial": "https://www.ticket360.com.br/evento/34502/ingressos-para-pipoca-do-igor-kannario",
+  "local_id": 6,
+  "organizador_id": null,
+  "coletado_em": "2026-12-16T08:44:13.932974",
+  "visto_em": "2026-12-16T08:44:13.933681",
+  "extra": {
+   "prioridade": 50
+  },
+  "atualizado_em": "2026-12-16T08:44:13.936383"
+ },
+ {
+  "id": 165,
+  "fonte": "ticket360",
+  "fonte_id": "4af47da07290b1d803a3",
+  "titulo": "Festa da Toco Matinê Para Adultos",
+  "descricao": "TOCO revive suas históricas matinês em edição especial na Audio, em São Paulo. A casa noturna mais icônica da história de São Paulo fechou suas portas há 29 anos, mas nunca saiu da memória de quem viveu sua época de ouro. Entre 1972 e 1997, a TOCO revolucionou a noite paulistana. Ditou tendências, criou conceitos e…",
+  "inicio": "2027-01-31T00:00:00",
+  "fim": "2027-01-31T00:00:00",
+  "local_nome": "Audio",
+  "endereco": "Av. Francisco Matarazzo, 694, São Paulo",
+  "lat": -23.52827570365205,
+  "lon": -46.66968615636964,
+  "url": "https://www.ticket360.com.br/evento/34215/ingressos-para-festa-da-toco-matine-para-adultos",
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/2981644654",
+  "categoria": "shows",
+  "imagem_url": "https://images.ticket360.com.br/images.ticket360/eventos/principal/34215-20260923123243.webp",
+  "preco_min": 72.0,
+  "gratuito": false,
+  "ingresso_url": "https://www.ticket360.com.br/evento/34215/ingressos-para-festa-da-toco-matine-para-adultos",
+  "nome_norm": "festa da toco matine para adultos",
+  "status": "agendado",
+  "fuso": "",
+  "data_incerta": false,
+  "preco_max": null,
+  "moeda": "",
+  "classificacao_indicativa": "",
+  "acessibilidade": "",
+  "url_oficial": "https://www.ticket360.com.br/evento/34215/ingressos-para-festa-da-toco-matine-para-adultos",
+  "local_id": 7,
+  "organizador_id": null,
+  "coletado_em": "2026-12-16T08:44:16.132574",
+  "visto_em": "2026-12-16T08:44:16.133272",
+  "extra": {
+   "prioridade": 50
+  },
+  "atualizado_em": "2026-12-16T08:49:09.296631"
+ },
+ {
+  "id": 166,
+  "fonte": "ticket360",
+  "fonte_id": "ed4f2bb7bd2cf22940e4",
+  "titulo": "Lucylla e Lucyana",
+  "descricao": "A Casa Mais Temática do Brasil Inspirado na cultura dos cowboys do western, o Villa Country possui 12 mil metros quadrados divididos em vários ambientes que remetem ao visitante ao velho oeste americano. É muito mais do que uma casa de shows, pois concentra restaurante, pista de dança, camarotes e centro de…",
+  "inicio": "2027-02-19T02:00:00",
+  "fim": "2027-02-19T14:00:00",
+  "local_nome": "Villa Country",
+  "endereco": "Av. Francisco Matarazzo, 774, São Paulo",
+  "lat": -23.52717019356943,
+  "lon": -46.670425873930924,
+  "url": "https://www.ticket360.com.br/evento/34654/ingressos-para-lucylla-e-lucyana",
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/5075597941",
+  "categoria": "shows",
+  "imagem_url": "https://images.ticket360.com.br/images.ticket360/eventos/principal/34654-20261202154758.webp",
+  "preco_min": 36.0,
+  "gratuito": false,
+  "ingresso_url": "https://www.ticket360.com.br/evento/34654/ingressos-para-lucylla-e-lucyana",
+  "nome_norm": "lucylla e lucyana",
+  "status": "agendado",
+  "fuso": "",
+  "data_incerta": false,
+  "preco_max": null,
+  "moeda": "",
+  "classificacao_indicativa": "",
+  "acessibilidade": "",
+  "url_oficial": "https://www.ticket360.com.br/evento/34654/ingressos-para-lucylla-e-lucyana",
+  "local_id": 5,
+  "organizador_id": null,
+  "coletado_em": "2026-12-16T08:44:22.777371",
+  "visto_em": "2026-12-16T08:44:22.778055",
+  "extra": {
+   "prioridade": 50
+  },
+  "atualizado_em": "2026-12-16T08:49:09.296632"
+ },
+ {
+  "id": 167,
+  "fonte": "ticket360",
+  "fonte_id": "b1774f97cc79eb062255",
+  "titulo": "Joelma na Ressaca do Villa",
+  "descricao": "A Casa Mais Temática do Brasil Inspirada na cultura dos cowboys do western, o Villa Country possui 12 mil metros quadrados divididos em vários ambientes que remetem o visitante ao velho oeste americano. É muito mais do que uma casa de shows, pois concentra restaurante, pista de dança, camarotes e centro de convenções.…",
+  "inicio": "2027-02-19T00:00:00",
+  "fim": "2027-02-19T00:00:00",
+  "local_nome": "Villa Country",
+  "endereco": "Av. Francisco Matarazzo, 774, São Paulo",
+  "lat": -23.52717019356943,
+  "lon": -46.670425873930924,
+  "url": "https://www.ticket360.com.br/evento/34697/ingressos-para-joelma-na-ressaca-do-villa",
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/5075597941",
+  "categoria": "shows",
+  "imagem_url": "https://images.ticket360.com.br/images.ticket360/eventos/principal/34697-20261211151011.webp",
+  "preco_min": 60.0,
+  "gratuito": false,
+  "ingresso_url": "https://www.ticket360.com.br/evento/34697/ingressos-para-joelma-na-ressaca-do-villa",
+  "nome_norm": "joelma na ressaca do villa",
+  "status": "agendado",
+  "fuso": "",
+  "data_incerta": false,
+  "preco_max": null,
+  "moeda": "",
+  "classificacao_indicativa": "",
+  "acessibilidade": "",
+  "url_oficial": "https://www.ticket360.com.br/evento/34697/ingressos-para-joelma-na-ressaca-do-villa",
+  "local_id": 5,
+  "organizador_id": null,
+  "coletado_em": "2026-12-16T08:44:25.030152",
+  "visto_em": "2026-12-16T08:44:25.030828",
+  "extra": {
+   "prioridade": 50
+  },
+  "atualizado_em": "2026-12-16T08:49:09.296632"
+ },
+ {
+  "id": 168,
+  "fonte": "ticket360",
+  "fonte_id": "b01d7b28f32db46ffa89",
+  "titulo": "Aventura Congelante O Legado In Concert",
+  "descricao": "AVENTURA CONGELANTE – O LEGADO IN CONCERT Elsa e Anna chegam à Mooca em um espetáculo musical repleto de magia e emoção Uma das histórias mais encantadoras dos últimos anos está de volta aos palcos! No dia 20 de fevereiro de 2027, o Juventus Live Hall, na Mooca, recebe o espetáculo musical “Aventura Congelante – O…",
+  "inicio": "2027-02-20T19:00:00",
+  "fim": "2027-02-21T07:00:00",
+  "local_nome": "Juventus Live Hall",
+  "endereco": "Rua Juventus, 690, São Paulo",
+  "lat": -23.5721551484822,
+  "lon": -46.58899952548829,
+  "url": "https://www.ticket360.com.br/evento/34619/ingressos-para-aventura-congelante-o-legado-in-concert",
+  "lugar_fonte": "receita",
+  "lugar_fonte_id": "5e87afae7224f74e",
+  "categoria": "teatro",
+  "imagem_url": "https://images.ticket360.com.br/images.ticket360/eventos/principal/34619-20261201150441.webp",
+  "preco_min": 72.0,
+  "gratuito": false,
+  "ingresso_url": "https://www.ticket360.com.br/evento/34619/ingressos-para-aventura-congelante-o-legado-in-concert",
+  "nome_norm": "aventura congelante o legado in concert",
+  "status": "agendado",
+  "fuso": "",
+  "data_incerta": false,
+  "preco_max": null,
+  "moeda": "",
+  "classificacao_indicativa": "",
+  "acessibilidade": "",
+  "url_oficial": "https://www.ticket360.com.br/evento/34619/ingressos-para-aventura-congelante-o-legado-in-concert",
+  "local_id": 3,
+  "organizador_id": null,
+  "coletado_em": "2026-12-16T08:44:27.236661",
+  "visto_em": "2026-12-16T08:44:27.237381",
+  "extra": {
+   "prioridade": 50
+  },
+  "atualizado_em": "2026-12-16T08:49:09.296633"
+ },
+ {
+  "id": 169,
+  "fonte": "ticket360",
+  "fonte_id": "980e17f434951f8e3cee",
+  "titulo": "Abba Experience In Concert",
+  "descricao": "Abba Experience In Concert chega ao Juventus Live Hall com espetáculo que celebra os grandes sucessos da banda sueca Apresentação acontece no dia 20 de fevereiro de 2027, na Mooca, em São Paulo, com 30 artistas no palco e uma superprodução que recria a atmosfera da era disco O universo musical de uma das bandas mais…",
+  "inicio": "2027-02-21T00:00:00",
+  "fim": "2027-02-21T12:00:00",
+  "local_nome": "Juventus Live Hall",
+  "endereco": "Rua Juventus, 690, São Paulo",
+  "lat": -23.5721551484822,
+  "lon": -46.58899952548829,
+  "url": "https://www.ticket360.com.br/evento/34589/ingressos-para-abba-experience-in-concert",
+  "lugar_fonte": "receita",
+  "lugar_fonte_id": "5e87afae7224f74e",
+  "categoria": "shows",
+  "imagem_url": "https://images.ticket360.com.br/images.ticket360/eventos/principal/34589-20261126131210.webp",
+  "preco_min": 78.0,
+  "gratuito": false,
+  "ingresso_url": "https://www.ticket360.com.br/evento/34589/ingressos-para-abba-experience-in-concert",
+  "nome_norm": "abba experience in concert",
+  "status": "agendado",
+  "fuso": "",
+  "data_incerta": false,
+  "preco_max": null,
+  "moeda": "",
+  "classificacao_indicativa": "",
+  "acessibilidade": "",
+  "url_oficial": "https://www.ticket360.com.br/evento/34589/ingressos-para-abba-experience-in-concert",
+  "local_id": 3,
+  "organizador_id": null,
+  "coletado_em": "2026-12-16T08:44:29.449008",
+  "visto_em": "2026-12-16T08:44:29.449701",
+  "extra": {
+   "prioridade": 50
+  },
+  "atualizado_em": "2026-12-16T08:49:09.296634"
  }
 ]
