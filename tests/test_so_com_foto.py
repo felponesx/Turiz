@@ -107,8 +107,9 @@ def _pagina(n_lugares, n_com_imagem):
     b = lambda nome, ident, c: f'<!--{nome}--><script type="application/json" id="{ident}">{c}</script><!--/{nome}-->'
     lug = json.dumps([[f"x{i}", 1, f"L{i}", "", -23.5, -46.6, "", "", "", "", "", 0, 0] for i in range(n_lugares)])
     ims = json.dumps({f"api-x{i}": [["https://x.com/a.jpg", "", "", "", "aprovada"]] for i in range(n_com_imagem)})
+    redes = json.dumps({f"api-x{i}": [["instagram", f"https://instagram.com/x{i}", "", "confirmado"]] for i in range(n_lugares)})   # todos com rede
     return ("<!doctype html><html><body>" + b("API-DATA", "api-lugares", lug) + b("API-IMAGENS", "api-imagens", ims)
-            + b("API-REDES", "api-redes", "{}") + b("API-CARDAPIOS", "api-cardapios", "{}") + b("API-FOTOS-EX", "api-fotos-ex", "{}")
+            + b("API-REDES", "api-redes", redes) + b("API-CARDAPIOS", "api-cardapios", "{}") + b("API-FOTOS-EX", "api-fotos-ex", "{}")
             + b("API-EVENTOS", "api-eventos", '{"gerado":"","itens":[]}') + "</body></html>")
 
 
