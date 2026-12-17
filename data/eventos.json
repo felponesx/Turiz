@@ -411,7 +411,7 @@
   "lugar_fonte": "",
   "lugar_fonte_id": "",
   "categoria": "musica",
-  "imagem_url": "https://images.ticket360.com.br/images.ticket360/eventos/principal/33174-20260710150054.webp",
+  "imagem_url": "https://images.ticket360.com.br/images.ticket360/eventos/principal/33174-20261216120129.webp",
   "preco_min": 103.5,
   "gratuito": false,
   "ingresso_url": "https://www.ticket360.com.br/evento/33174/ingressos-parafarraial-2027-com-ana-castela-simone-mendes-matheus-e-kauan-dennis-dj-e-mais",
@@ -427,9 +427,9 @@
   "local_id": 8,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-12-14T14:29:21.536255",
+  "visto_em": "2026-12-17T13:26:30.007272",
   "extra": {},
-  "atualizado_em": "2026-12-14T14:29:21.536422"
+  "atualizado_em": "2026-12-17T13:26:30.007701"
  },
  {
   "id": 13,
@@ -463,9 +463,9 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-12-16T08:43:29.468562",
+  "visto_em": "2026-12-17T13:26:32.332179",
   "extra": {},
-  "atualizado_em": "2026-12-16T08:43:29.468769"
+  "atualizado_em": "2026-12-17T13:26:32.332343"
  },
  {
   "id": 14,
@@ -535,9 +535,9 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-12-13T04:40:41.865869",
+  "visto_em": "2026-12-17T13:26:36.927087",
   "extra": {},
-  "atualizado_em": "2026-12-13T04:40:41.866032"
+  "atualizado_em": "2026-12-17T13:26:36.927245"
  },
  {
   "id": 16,
@@ -571,9 +571,9 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-12-16T08:43:49.381059",
+  "visto_em": "2026-12-17T13:26:23.070072",
   "extra": {},
-  "atualizado_em": "2026-12-16T08:43:49.381748"
+  "atualizado_em": "2026-12-17T13:26:23.070241"
  },
  {
   "id": 17,
@@ -715,9 +715,9 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-12-16T08:43:04.923999",
+  "visto_em": "2026-12-17T13:25:53.018298",
   "extra": {},
-  "atualizado_em": "2026-12-16T08:43:04.924516"
+  "atualizado_em": "2026-12-17T13:25:53.018461"
  },
  {
   "id": 21,
@@ -751,9 +751,9 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-12-14T14:29:26.518184",
+  "visto_em": "2026-12-17T13:26:39.284221",
   "extra": {},
-  "atualizado_em": "2026-12-14T14:29:26.518351"
+  "atualizado_em": "2026-12-17T13:26:39.284381"
  },
  {
   "id": 22,
@@ -2095,11 +2095,11 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": "2026-11-19T20:46:44.783824",
-  "visto_em": "2026-12-16T08:43:56.074935",
+  "visto_em": "2026-12-17T13:27:13.805087",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-16T08:43:56.075178"
+  "atualizado_em": "2026-12-17T13:27:13.805256"
  },
  {
   "id": 58,
@@ -2460,7 +2460,7 @@
   "lugar_fonte_id": "node/5075597941",
   "categoria": "shows",
   "imagem_url": "https://images.ticket360.com.br/images.ticket360/eventos/principal/34186-20260927102522.webp",
-  "preco_min": 108.0,
+  "preco_min": 120.0,
   "gratuito": false,
   "ingresso_url": "https://www.ticket360.com.br/evento/34186/ingressos-para-matheus-e-kauan",
   "nome_norm": "matheus kauan",
@@ -2475,11 +2475,11 @@
   "local_id": 5,
   "organizador_id": null,
   "coletado_em": "2026-11-21T07:24:16.016488",
-  "visto_em": "2026-12-16T08:43:02.679126",
+  "visto_em": "2026-12-17T13:25:50.418476",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-16T08:43:02.679984"
+  "atualizado_em": "2026-12-17T13:25:50.419812"
  },
  {
   "id": 68,
@@ -2665,11 +2665,11 @@
   "local_id": 7,
   "organizador_id": null,
   "coletado_em": "2026-11-22T19:50:57.230516",
-  "visto_em": "2026-12-16T08:43:07.131969",
+  "visto_em": "2026-12-17T13:25:55.305294",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-16T08:43:07.132204"
+  "atualizado_em": "2026-12-17T13:25:55.305460"
  },
  {
   "id": 73,
@@ -2703,11 +2703,11 @@
   "local_id": 6,
   "organizador_id": null,
   "coletado_em": "2026-11-22T19:50:59.859246",
-  "visto_em": "2026-12-16T08:43:09.409532",
+  "visto_em": "2026-12-17T13:25:57.601705",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-16T08:43:09.410999"
+  "atualizado_em": "2026-12-17T13:25:57.601872"
  },
  {
   "id": 74,
@@ -3311,11 +3311,11 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": "2026-11-25T21:50:49.237860",
-  "visto_em": "2026-12-16T08:43:22.765308",
+  "visto_em": "2026-12-17T13:26:48.445911",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-16T08:43:22.765526"
+  "atualizado_em": "2026-12-17T13:26:48.446087"
  },
  {
   "id": 90,
@@ -3691,11 +3691,11 @@
   "local_id": 37,
   "organizador_id": null,
   "coletado_em": "2026-11-28T20:19:15.743031",
-  "visto_em": "2026-12-16T08:43:20.531831",
+  "visto_em": "2026-12-17T13:26:09.165904",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-16T08:43:20.532047"
+  "atualizado_em": "2026-12-17T13:26:09.166084"
  },
  {
   "id": 100,
@@ -3714,7 +3714,7 @@
   "lugar_fonte_id": "node/5075597941",
   "categoria": "shows",
   "imagem_url": "https://images.ticket360.com.br/images.ticket360/eventos/principal/34367-20261104175701.webp",
-  "preco_min": 72.0,
+  "preco_min": 84.0,
   "gratuito": false,
   "ingresso_url": "https://www.ticket360.com.br/evento/34367/ingressos-para-festa-do-branco-com-leo-foguete",
   "nome_norm": "festa do branco com leo foguete",
@@ -3729,11 +3729,11 @@
   "local_id": 5,
   "organizador_id": null,
   "coletado_em": "2026-11-28T20:19:18.130300",
-  "visto_em": "2026-12-16T08:43:24.980916",
+  "visto_em": "2026-12-17T13:26:50.716846",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-16T08:43:24.981150"
+  "atualizado_em": "2026-12-17T13:26:50.717284"
  },
  {
   "id": 101,
@@ -3767,11 +3767,11 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": "2026-11-28T20:19:20.416781",
-  "visto_em": "2026-12-16T08:43:27.173362",
+  "visto_em": "2026-12-17T13:26:53.030742",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-16T08:43:27.173576"
+  "atualizado_em": "2026-12-17T13:26:53.030911"
  },
  {
   "id": 102,
@@ -3805,11 +3805,11 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": "2026-11-28T20:19:22.720017",
-  "visto_em": "2026-12-16T08:43:31.695407",
+  "visto_em": "2026-12-17T13:26:27.645553",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-16T08:43:31.695617"
+  "atualizado_em": "2026-12-17T13:26:27.645720"
  },
  {
   "id": 103,
@@ -3843,11 +3843,11 @@
   "local_id": 38,
   "organizador_id": null,
   "coletado_em": "2026-11-28T20:19:24.988867",
-  "visto_em": "2026-12-16T08:43:33.898163",
+  "visto_em": "2026-12-17T13:26:55.358216",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-16T08:43:33.898675"
+  "atualizado_em": "2026-12-17T13:26:55.358379"
  },
  {
   "id": 104,
@@ -3866,7 +3866,7 @@
   "lugar_fonte_id": "node/9709143834",
   "categoria": "",
   "imagem_url": "https://images.ticket360.com.br/images.ticket360/eventos/principal/33265-20260525141819.webp",
-  "preco_min": 1019.2,
+  "preco_min": 1086.4,
   "gratuito": false,
   "ingresso_url": "https://www.ticket360.com.br/evento/33265/ingressos-para-reveillon-hotel-sheraton-sp",
   "nome_norm": "reveillon hotel sheraton sp",
@@ -3881,11 +3881,11 @@
   "local_id": 39,
   "organizador_id": null,
   "coletado_em": "2026-11-28T20:19:27.284563",
-  "visto_em": "2026-12-16T08:43:36.101931",
+  "visto_em": "2026-12-17T13:26:57.647369",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-16T08:43:36.102159"
+  "atualizado_em": "2026-12-17T13:26:57.647795"
  },
  {
   "id": 105,
@@ -3903,7 +3903,7 @@
   "lugar_fonte": "",
   "lugar_fonte_id": "",
   "categoria": "festivais",
-  "imagem_url": "https://images.ticket360.com.br/images.ticket360/eventos/principal/32943-20261205185818.webp",
+  "imagem_url": "https://images.ticket360.com.br/images.ticket360/eventos/principal/32943-20261216175926.webp",
   "preco_min": 704.0,
   "gratuito": false,
   "ingresso_url": "https://www.ticket360.com.br/evento/32943/ingressos-para-reveillon-sampa-festival-2027",
@@ -3919,11 +3919,11 @@
   "local_id": 40,
   "organizador_id": null,
   "coletado_em": "2026-11-29T20:41:50.089137",
-  "visto_em": "2026-12-16T08:43:38.360790",
+  "visto_em": "2026-12-17T13:27:00.084533",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-16T08:43:38.361004"
+  "atualizado_em": "2026-12-17T13:27:00.084697"
  },
  {
   "id": 106,
@@ -3957,11 +3957,11 @@
   "local_id": 5,
   "organizador_id": null,
   "coletado_em": "2026-11-29T20:41:52.349660",
-  "visto_em": "2026-12-16T08:43:40.560117",
+  "visto_em": "2026-12-17T13:27:02.358808",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-16T08:43:40.560352"
+  "atualizado_em": "2026-12-17T13:27:02.358987"
  },
  {
   "id": 107,
@@ -3995,11 +3995,11 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": "2026-11-29T20:41:54.528125",
-  "visto_em": "2026-12-16T08:43:42.784281",
+  "visto_em": "2026-12-17T13:26:20.797803",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-16T08:43:42.784952"
+  "atualizado_em": "2026-12-17T13:26:20.797987"
  },
  {
   "id": 108,
@@ -4033,11 +4033,11 @@
   "local_id": 5,
   "organizador_id": null,
   "coletado_em": "2026-11-29T20:41:56.679287",
-  "visto_em": "2026-12-16T08:43:44.969241",
+  "visto_em": "2026-12-17T13:27:04.645834",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-16T08:43:44.969453"
+  "atualizado_em": "2026-12-17T13:27:04.646015"
  },
  {
   "id": 109,
@@ -4272,7 +4272,7 @@
   "fonte": "ticket360",
   "fonte_id": "02961d7b443591232b25",
   "titulo": "Luísa Sonza Brutal Paraíso Tour",
-  "descricao": "Setor Pista: Acesso à área da pista, com serviço de bar e banheiros masculino e feminino disponíveis para maior comodidade do público. Pista Premium: Localizada em área privilegiada, próxima ao palco, proporcionando uma experiência diferenciada. Conta com atendimento de bar e banheiros masculino e feminino disponíveis…",
+  "descricao": "Setor Pista: Acesso à área da pista, com serviço de bar e banheiros masculino e feminino disponíveis para maior comodidade do público. Setor sem assentos, com permanência em pé. Setor Pista Premium: Localizada em área privilegiada, próxima ao palco, proporcionando uma experiência diferenciada. Conta com atendimento de…",
   "inicio": "2027-04-11T01:00:00",
   "fim": "2027-04-11T13:00:00",
   "local_nome": "Espaço Unimed",
@@ -4299,11 +4299,11 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": "2026-12-02T02:59:10.735344",
-  "visto_em": "2026-12-14T14:29:30.702119",
+  "visto_em": "2026-12-17T13:26:41.589482",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-14T14:29:30.702286"
+  "atualizado_em": "2026-12-17T13:26:41.590183"
  },
  {
   "id": 116,
@@ -4337,11 +4337,11 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": "2026-12-02T02:59:48.782962",
-  "visto_em": "2026-12-16T08:43:51.630209",
+  "visto_em": "2026-12-17T13:27:09.194914",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-16T08:43:51.630431"
+  "atualizado_em": "2026-12-17T13:27:09.195103"
  },
  {
   "id": 117,
@@ -4804,7 +4804,7 @@
   "fonte": "ticket360",
   "fonte_id": "91f807eff61e0e1ef96f",
   "titulo": "Menos é Mais",
-  "descricao": "Setor Pista: Acesso à área da pista, com serviço de bar e banheiros masculino e feminino disponíveis para maior comodidade do público. Pista Premium: Localizada em área privilegiada, próxima ao palco, proporcionando uma experiência diferenciada. Conta com atendimento de bar e banheiros masculino e feminino disponíveis…",
+  "descricao": "Setor Pista: Acesso à área da pista, com serviço de bar e banheiros masculino e feminino disponíveis para maior comodidade do público. Setor sem assentos, com permanência em pé. Setor Pista Premium: Localizada em área privilegiada, próxima ao palco, proporcionando uma experiência diferenciada. Conta com atendimento de…",
   "inicio": "2027-03-13T01:30:00",
   "fim": "2027-03-13T13:30:00",
   "local_nome": "Espaço Unimed",
@@ -4816,7 +4816,7 @@
   "lugar_fonte_id": "",
   "categoria": "shows",
   "imagem_url": "https://images.ticket360.com.br/images.ticket360/eventos/principal/34592-20261203132639.webp",
-  "preco_min": 96.0,
+  "preco_min": 120.0,
   "gratuito": false,
   "ingresso_url": "https://www.ticket360.com.br/evento/34592/ingressos-para-menos-e-mais",
   "nome_norm": "menos e mais",
@@ -4831,11 +4831,11 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": "2026-12-05T20:42:09.567290",
-  "visto_em": "2026-12-13T04:40:48.753155",
+  "visto_em": "2026-12-17T13:26:43.910026",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-13T04:40:48.753634"
+  "atualizado_em": "2026-12-17T13:26:43.911191"
  },
  {
   "id": 130,
@@ -5173,11 +5173,11 @@
   "local_id": 57,
   "organizador_id": null,
   "coletado_em": "2026-12-07T11:14:39.164959",
-  "visto_em": "2026-12-16T08:42:45.198601",
+  "visto_em": "2026-12-17T13:25:32.689498",
   "extra": {
    "prioridade": 60
   },
-  "atualizado_em": "2026-12-16T08:42:45.200342"
+  "atualizado_em": "2026-12-17T13:25:32.690014"
  },
  {
   "id": 139,
@@ -5211,11 +5211,11 @@
   "local_id": 5,
   "organizador_id": null,
   "coletado_em": "2026-12-08T18:46:49.825443",
-  "visto_em": "2026-12-16T08:43:47.160729",
+  "visto_em": "2026-12-17T13:27:06.907252",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-16T08:43:47.160944"
+  "atualizado_em": "2026-12-17T13:27:06.907422"
  },
  {
   "id": 140,
@@ -5348,7 +5348,7 @@
   "lugar_fonte_id": "",
   "categoria": "shows",
   "imagem_url": "https://images.ticket360.com.br/images.ticket360/eventos/principal/34681-20261207142834.webp",
-  "preco_min": 115.0,
+  "preco_min": 126.5,
   "gratuito": false,
   "ingresso_url": "https://www.ticket360.com.br/evento/34681/ingressos-para-feijoada-de-jorge-3-edicao-by-frimesa",
   "nome_norm": "feijoada de jorge 3 edicao by frimesa",
@@ -5363,11 +5363,11 @@
   "local_id": 2,
   "organizador_id": null,
   "coletado_em": "2026-12-10T03:20:58.802845",
-  "visto_em": "2026-12-16T08:43:16.094903",
+  "visto_em": "2026-12-17T13:26:04.544245",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-16T08:43:16.095122"
+  "atualizado_em": "2026-12-17T13:26:04.544670"
  },
  {
   "id": 144,
@@ -5553,11 +5553,11 @@
   "local_id": 7,
   "organizador_id": null,
   "coletado_em": "2026-12-13T04:41:17.488504",
-  "visto_em": "2026-12-16T08:43:53.845003",
+  "visto_em": "2026-12-17T13:27:11.504256",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-16T08:43:53.845541"
+  "atualizado_em": "2026-12-17T13:27:11.504422"
  },
  {
   "id": 149,
@@ -5591,11 +5591,11 @@
   "local_id": 5,
   "organizador_id": null,
   "coletado_em": "2026-12-13T04:41:22.513670",
-  "visto_em": "2026-12-16T08:43:58.272854",
+  "visto_em": "2026-12-17T13:27:16.060618",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-16T08:43:58.273080"
+  "atualizado_em": "2026-12-17T13:27:16.060777"
  },
  {
   "id": 150,
@@ -5629,11 +5629,11 @@
   "local_id": 6,
   "organizador_id": null,
   "coletado_em": "2026-12-13T04:41:24.825799",
-  "visto_em": "2026-12-16T08:44:00.563755",
+  "visto_em": "2026-12-17T13:27:18.381166",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-16T08:44:00.564312"
+  "atualizado_em": "2026-12-17T13:27:18.381338"
  },
  {
   "id": 151,
@@ -6009,11 +6009,11 @@
   "local_id": 9,
   "organizador_id": null,
   "coletado_em": "2026-12-16T08:43:13.845238",
-  "visto_em": "2026-12-16T08:43:13.846878",
+  "visto_em": "2026-12-17T13:26:02.260003",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-16T08:49:09.296626"
+  "atualizado_em": "2026-12-17T13:26:02.260171"
  },
  {
   "id": 161,
@@ -6394,5 +6394,81 @@
    "prioridade": 40
   },
   "atualizado_em": "2026-12-16T21:14:42.496585"
+ },
+ {
+  "id": 171,
+  "fonte": "ticket360",
+  "fonte_id": "02485f634c05c8e4d869",
+  "titulo": "Samba Sampa 2027 com Ferrugem, Sorriso Maroto, Dilsinho e Belo",
+  "descricao": "SAMBA SAMPA SP – 15 ANOS O ritmo que move São Paulo! O Samba Sampa SP celebra 15 anos de história reafirmando sua paixão pelo samba e pelo pagode e sua conexão com o público paulistano. Uma trajetória construída com música, encontros, emoção e muitos momentos inesquecíveis. Ao longo dos anos, o festival se consolidou…",
+  "inicio": "2027-05-08T00:00:00",
+  "fim": "2027-05-08T00:00:00",
+  "local_nome": "Sambódromo do Anhembi",
+  "endereco": "Av. Olavo Fontoura, 1209, São Paulo",
+  "lat": -23.516032212148808,
+  "lon": -46.6432362288358,
+  "url": "https://www.ticket360.com.br/evento/33896/ingressos-para-samba-sampa-2027-com-ferrugem-sorriso-maroto-dilsinho-e-belo",
+  "lugar_fonte": "",
+  "lugar_fonte_id": "",
+  "categoria": "shows",
+  "imagem_url": "https://images.ticket360.com.br/images.ticket360/eventos/principal/33896-20260908235829.webp",
+  "preco_min": 108.0,
+  "gratuito": false,
+  "ingresso_url": "https://www.ticket360.com.br/evento/33896/ingressos-para-samba-sampa-2027-com-ferrugem-sorriso-maroto-dilsinho-e-belo",
+  "nome_norm": "samba sampa 2027 com ferrugem sorriso maroto dilsinho e belo",
+  "status": "agendado",
+  "fuso": "",
+  "data_incerta": false,
+  "preco_max": null,
+  "moeda": "",
+  "classificacao_indicativa": "",
+  "acessibilidade": "",
+  "url_oficial": "https://www.ticket360.com.br/evento/33896/ingressos-para-samba-sampa-2027-com-ferrugem-sorriso-maroto-dilsinho-e-belo",
+  "local_id": 8,
+  "organizador_id": null,
+  "coletado_em": "2026-12-17T13:26:34.617113",
+  "visto_em": "2026-12-17T13:26:34.618385",
+  "extra": {
+   "prioridade": 50
+  },
+  "atualizado_em": "2026-12-17T13:26:34.621513"
+ },
+ {
+  "id": 172,
+  "fonte": "ticket360",
+  "fonte_id": "47e82375302a89f0a156",
+  "titulo": "A Melhor Segunda do Mundo com Xanddy Harmonia",
+  "descricao": "XANDDY HARMONIA – A MELHOR SEGUNDA DO MUNDO Segunda-feira, 25 de janeiro de 2027 · Feriado em São Paulo · Varanda Estaiada Segunda-feira, feriado do aniversário de São Paulo, e o Xanddy Harmonia no Varanda Estaiada. Tem jeito melhor de começar a semana? Um dos maiores nomes do pagode baiano traz os sucessos que…",
+  "inicio": "2027-01-25T00:00:00",
+  "fim": "2027-01-25T00:00:00",
+  "local_nome": "Varanda Estaiada",
+  "endereco": "Av. Doutor Chucri Zaidan, 155, São Paulo",
+  "lat": -23.614236391731495,
+  "lon": -46.69566603887531,
+  "url": "https://www.ticket360.com.br/evento/34791/ingressos-para-a-melhor-segunda-do-mundo-com-xanddy-harmonia",
+  "lugar_fonte": "",
+  "lugar_fonte_id": "",
+  "categoria": "shows",
+  "imagem_url": "https://images.ticket360.com.br/images.ticket360/eventos/principal/34791-20261216182954.webp",
+  "preco_min": 103.5,
+  "gratuito": false,
+  "ingresso_url": "https://www.ticket360.com.br/evento/34791/ingressos-para-a-melhor-segunda-do-mundo-com-xanddy-harmonia",
+  "nome_norm": "a melhor segunda do mundo com xanddy harmonia",
+  "status": "agendado",
+  "fuso": "",
+  "data_incerta": false,
+  "preco_max": null,
+  "moeda": "",
+  "classificacao_indicativa": "",
+  "acessibilidade": "",
+  "url_oficial": "https://www.ticket360.com.br/evento/34791/ingressos-para-a-melhor-segunda-do-mundo-com-xanddy-harmonia",
+  "local_id": 2,
+  "organizador_id": null,
+  "coletado_em": "2026-12-17T13:27:20.692034",
+  "visto_em": "2026-12-17T13:27:20.692652",
+  "extra": {
+   "prioridade": 50
+  },
+  "atualizado_em": "2026-12-17T13:27:20.694789"
  }
 ]
