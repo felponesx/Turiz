@@ -12,7 +12,7 @@
   "autor": "",
   "creditos_url": "https://www.gopalarestaurante.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.544349"
+  "atualizado_em": "2026-12-17T14:23:40.964816"
  },
  {
   "id": 2,
@@ -27,7 +27,7 @@
   "autor": "",
   "creditos_url": "https://urbanitycoffee.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.545183"
+  "atualizado_em": "2026-12-17T14:23:40.965729"
  },
  {
   "id": 3,
@@ -42,7 +42,7 @@
   "autor": "",
   "creditos_url": "https://1900.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.545649"
+  "atualizado_em": "2026-12-17T14:23:40.966165"
  },
  {
   "id": 4,
@@ -57,7 +57,7 @@
   "autor": "",
   "creditos_url": "https://www.lacaballeriza.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.546092"
+  "atualizado_em": "2026-12-17T14:23:40.966558"
  },
  {
   "id": 5,
@@ -72,7 +72,7 @@
   "autor": "",
   "creditos_url": "https://cervejariadogma.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.546519"
+  "atualizado_em": "2026-12-17T14:23:40.966908"
  },
  {
   "id": 6,
@@ -87,7 +87,7 @@
   "autor": "",
   "creditos_url": "http://www.samosa.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.546933"
+  "atualizado_em": "2026-12-17T14:23:40.967225"
  },
  {
   "id": 7,
@@ -102,7 +102,7 @@
   "autor": "",
   "creditos_url": "https://www.nakato.com.br",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.547321"
+  "atualizado_em": "2026-12-17T14:23:40.967553"
  },
  {
   "id": 8,
@@ -117,7 +117,7 @@
   "autor": "",
   "creditos_url": "https://oburgues.com/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.547776"
+  "atualizado_em": "2026-12-17T14:23:40.967860"
  },
  {
   "id": 9,
@@ -132,7 +132,7 @@
   "autor": "",
   "creditos_url": "https://www.gateriacatcafe.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.548182"
+  "atualizado_em": "2026-12-17T14:23:40.968171"
  },
  {
   "id": 10,
@@ -147,7 +147,7 @@
   "autor": "",
   "creditos_url": "https://selvagemibirapuera.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.548597"
+  "atualizado_em": "2026-12-17T14:23:40.968513"
  },
  {
   "id": 11,
@@ -162,10 +162,10 @@
   "autor": "",
   "creditos_url": "https://www.primobasilico.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.548990"
+  "atualizado_em": "2026-12-17T14:23:40.968822"
  },
  {
-  "id": 201,
+  "id": 12,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/11221566726",
   "fonte": "openverse",
@@ -177,10 +177,10 @@
   "autor": "Vitor Nisida",
   "creditos_url": "https://www.flickr.com/photos/24061144@N06/54488328747",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:32:57.106474"
+  "atualizado_em": "2026-12-17T14:23:40.969146"
  },
  {
-  "id": 203,
+  "id": 13,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/11221566726",
   "fonte": "openverse",
@@ -192,10 +192,10 @@
   "autor": "Vitor Nisida",
   "creditos_url": "https://www.flickr.com/photos/24061144@N06/54927971204",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:32:57.107307"
+  "atualizado_em": "2026-12-17T14:23:40.969484"
  },
  {
-  "id": 202,
+  "id": 14,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/11221566726",
   "fonte": "openverse",
@@ -207,10 +207,10 @@
   "autor": "Vitor Nisida",
   "creditos_url": "https://www.flickr.com/photos/24061144@N06/54928028200",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:32:57.106891"
+  "atualizado_em": "2026-12-17T14:23:40.969786"
  },
  {
-  "id": 12,
+  "id": 15,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/11237064553",
   "fonte": "site",
@@ -222,10 +222,10 @@
   "autor": "",
   "creditos_url": "https://www.oakberry.com/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.549360"
+  "atualizado_em": "2026-12-17T14:23:40.970082"
  },
  {
-  "id": 13,
+  "id": 16,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/11281793604",
   "fonte": "site",
@@ -237,10 +237,10 @@
   "autor": "",
   "creditos_url": "https://bio.site/allsanduba",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.549766"
+  "atualizado_em": "2026-12-17T14:23:40.970551"
  },
  {
-  "id": 14,
+  "id": 17,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/11410165869",
   "fonte": "site",
@@ -252,10 +252,10 @@
   "autor": "",
   "creditos_url": "https://truecoffeeinc.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.550151"
+  "atualizado_em": "2026-12-17T14:23:40.970883"
  },
  {
-  "id": 15,
+  "id": 18,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/11410900569",
   "fonte": "site",
@@ -267,10 +267,10 @@
   "autor": "",
   "creditos_url": "https://comodoroburguer.com/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.550516"
+  "atualizado_em": "2026-12-17T14:23:40.971243"
  },
  {
-  "id": 16,
+  "id": 19,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/11412057269",
   "fonte": "site",
@@ -282,10 +282,10 @@
   "autor": "",
   "creditos_url": "https://patoreisp.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.551072"
+  "atualizado_em": "2026-12-17T14:23:40.971576"
  },
  {
-  "id": 17,
+  "id": 20,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/11780964655",
   "fonte": "commons",
@@ -297,10 +297,10 @@
   "autor": "いなり男",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Sukiya_Aioi_Kakiuchi.jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.551480"
+  "atualizado_em": "2026-12-17T14:23:40.971881"
  },
  {
-  "id": 18,
+  "id": 21,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/11810594906",
   "fonte": "site",
@@ -312,10 +312,10 @@
   "autor": "",
   "creditos_url": "https://alyahsweets.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.551908"
+  "atualizado_em": "2026-12-17T14:23:40.972186"
  },
  {
-  "id": 19,
+  "id": 22,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/11810594906",
   "fonte": "site",
@@ -327,10 +327,10 @@
   "autor": "",
   "creditos_url": "https://alyahsweets.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.552328"
+  "atualizado_em": "2026-12-17T14:23:40.972509"
  },
  {
-  "id": 20,
+  "id": 23,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/11885025890",
   "fonte": "site",
@@ -342,10 +342,25 @@
   "autor": "",
   "creditos_url": "https://www.dbresciachurrascaria.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.552788"
+  "atualizado_em": "2026-12-17T14:23:40.972808"
  },
  {
-  "id": 21,
+  "id": 224,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/12091678935",
+  "fonte": "busca_commons",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Famiglia_Mancini%2C_S%C3%A3o_Paulo%2C_Brazil.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Famiglia_Mancini%2C_S%C3%A3o_Paulo%2C_Brazil.jpg/1280px-Famiglia_Mancini%2C_S%C3%A3o_Paulo%2C_Brazil.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "largura": 5000,
+  "altura": 3532,
+  "licenca": "CC BY-SA 4.0",
+  "autor": "Wilfredo Rodríguez (Wilfredor)",
+  "creditos_url": "https://commons.wikimedia.org/wiki/File:Famiglia_Mancini,_S%C3%A3o_Paulo,_Brazil.jpg",
+  "status": "aprovada",
+  "atualizado_em": "2026-12-17T14:38:10.916383"
+ },
+ {
+  "id": 24,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/12409668701",
   "fonte": "site",
@@ -357,10 +372,10 @@
   "autor": "",
   "creditos_url": "https://tascadaesquina.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.553238"
+  "atualizado_em": "2026-12-17T14:23:40.973103"
  },
  {
-  "id": 22,
+  "id": 25,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/12469595301",
   "fonte": "site",
@@ -372,10 +387,10 @@
   "autor": "",
   "creditos_url": "https://www.fazendachurrascada.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.553668"
+  "atualizado_em": "2026-12-17T14:23:40.973412"
  },
  {
-  "id": 23,
+  "id": 26,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/12469626101",
   "fonte": "site",
@@ -387,10 +402,10 @@
   "autor": "",
   "creditos_url": "https://www.hotelunique.com/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.554080"
+  "atualizado_em": "2026-12-17T14:23:40.973704"
  },
  {
-  "id": 24,
+  "id": 27,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/12699068942",
   "fonte": "site",
@@ -402,10 +417,10 @@
   "autor": "",
   "creditos_url": "https://www.sukiya-brasil.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.554475"
+  "atualizado_em": "2026-12-17T14:23:40.973995"
  },
  {
-  "id": 25,
+  "id": 28,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/12750164559",
   "fonte": "site",
@@ -417,10 +432,10 @@
   "autor": "",
   "creditos_url": "https://www.lepainquotidien.com/br/pt/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.554918"
+  "atualizado_em": "2026-12-17T14:23:40.974301"
  },
  {
-  "id": 26,
+  "id": 29,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/12861662077",
   "fonte": "site",
@@ -432,10 +447,10 @@
   "autor": "",
   "creditos_url": "https://www.tamashiiramen.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.555361"
+  "atualizado_em": "2026-12-17T14:23:40.974602"
  },
  {
-  "id": 27,
+  "id": 30,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/13134879736",
   "fonte": "site",
@@ -447,10 +462,10 @@
   "autor": "",
   "creditos_url": "https://pediraqui.com/acaidomonge/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.555810"
+  "atualizado_em": "2026-12-17T14:23:40.974895"
  },
  {
-  "id": 28,
+  "id": 31,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/13186393184",
   "fonte": "site",
@@ -462,10 +477,10 @@
   "autor": "",
   "creditos_url": "https://www.pecorino.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.556221"
+  "atualizado_em": "2026-12-17T14:23:40.975184"
  },
  {
-  "id": 213,
+  "id": 32,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/13207211923",
   "fonte": "busca_commons",
@@ -477,10 +492,10 @@
   "autor": "Livros Resistem",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Lorena_Maria.jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:32:57.111900"
+  "atualizado_em": "2026-12-17T14:23:40.975492"
  },
  {
-  "id": 29,
+  "id": 33,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/13255955101",
   "fonte": "site",
@@ -492,10 +507,10 @@
   "autor": "",
   "creditos_url": "https://chestmaids.carrd.co/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.556649"
+  "atualizado_em": "2026-12-17T14:23:40.975783"
  },
  {
-  "id": 30,
+  "id": 34,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/13277367201",
   "fonte": "site",
@@ -507,10 +522,25 @@
   "autor": "",
   "creditos_url": "http://carlospizza.com.br",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.557082"
+  "atualizado_em": "2026-12-17T14:23:40.976067"
  },
  {
-  "id": 31,
+  "id": 221,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/13644329464",
+  "fonte": "busca_commons",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Avenida_Prestes_Maia_cruzando_a_cidade_de_SP._A_esquerda%2C_o_edif%C3%ADcio_Mirante_do_Vale%2C_no_centro_o_Mosteiro_de_S%C3%A3o_Bento_e_a_direita_o_edif%C3%ADcio_colorido_da_Galeria_Pag%C3%A9_vista_do_Edif%C3%ADcio_Altino_Arantes_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Avenida_Prestes_Maia_cruzando_a_cidade_de_SP._A_esquerda%2C_o_edif%C3%ADcio_Mirante_do_Vale%2C_no_centro_o_Mosteiro_de_S%C3%A3o_Bento_e_a_direita_o_edif%C3%ADcio_colorido_da_Galeria_Pag%C3%A9_vista_do_Edif%C3%ADcio_Altino_Arantes_-_panoramio.jpg/1280px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "largura": 4000,
+  "altura": 3000,
+  "licenca": "CC BY-SA 3.0",
+  "autor": "MARCO AURÉLIO ESPARZ…",
+  "creditos_url": "https://commons.wikimedia.org/wiki/File:Avenida_Prestes_Maia_cruzando_a_cidade_de_SP._A_esquerda,_o_edif%C3%ADcio_Mirante_do_Vale,_no_centro_o_Mosteiro_de_S%C3%A3o_Bento_e_a_direita_o_edif%C3%ADcio_colorido_da_Galeria_Pag%C3%A9_vista_do_Edif%C3%ADcio_Altino_Arantes_-_panoramio.jpg",
+  "status": "aprovada",
+  "atualizado_em": "2026-12-17T14:38:10.915301"
+ },
+ {
+  "id": 35,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/13869864806",
   "fonte": "site",
@@ -522,10 +552,10 @@
   "autor": "",
   "creditos_url": "https://www.lojalocal.com/amstel/08691819000154",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.557489"
+  "atualizado_em": "2026-12-17T14:23:40.976378"
  },
  {
-  "id": 32,
+  "id": 36,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/13897949011",
   "fonte": "site",
@@ -537,10 +567,10 @@
   "autor": "",
   "creditos_url": "https://www.parrillasecreta.com.br",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.557891"
+  "atualizado_em": "2026-12-17T14:23:40.976671"
  },
  {
-  "id": 33,
+  "id": 37,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/14165229975",
   "fonte": "site",
@@ -552,10 +582,10 @@
   "autor": "",
   "creditos_url": "https://restaurantepastissimo.com.br",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.558278"
+  "atualizado_em": "2026-12-17T14:23:40.976968"
  },
  {
-  "id": 34,
+  "id": 38,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/14232812863",
   "fonte": "site",
@@ -567,10 +597,10 @@
   "autor": "",
   "creditos_url": "https://bullguer.com/unidades/berrini",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.558667"
+  "atualizado_em": "2026-12-17T14:23:40.977255"
  },
  {
-  "id": 35,
+  "id": 39,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/1424327243",
   "fonte": "site",
@@ -582,10 +612,10 @@
   "autor": "",
   "creditos_url": "https://www.leiriense.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.559032"
+  "atualizado_em": "2026-12-17T14:23:40.977568"
  },
  {
-  "id": 36,
+  "id": 40,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/14345992701",
   "fonte": "site",
@@ -597,10 +627,10 @@
   "autor": "",
   "creditos_url": "https://www.gatopingado.com/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.559389"
+  "atualizado_em": "2026-12-17T14:23:40.977855"
  },
  {
-  "id": 37,
+  "id": 41,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/14355308546",
   "fonte": "site",
@@ -612,10 +642,10 @@
   "autor": "",
   "creditos_url": "https://1908coffeestation.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.559756"
+  "atualizado_em": "2026-12-17T14:23:40.978139"
  },
  {
-  "id": 38,
+  "id": 42,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/14384365101",
   "fonte": "site",
@@ -627,10 +657,10 @@
   "autor": "",
   "creditos_url": "https://www.sushinouveau.com.br",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.560127"
+  "atualizado_em": "2026-12-17T14:23:40.978449"
  },
  {
-  "id": 39,
+  "id": 43,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/14455330958",
   "fonte": "site",
@@ -642,10 +672,10 @@
   "autor": "",
   "creditos_url": "https://bullguer.com/unidades/jardins",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.560477"
+  "atualizado_em": "2026-12-17T14:23:40.978743"
  },
  {
-  "id": 40,
+  "id": 44,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/14455330960",
   "fonte": "site",
@@ -657,10 +687,10 @@
   "autor": "",
   "creditos_url": "https://bullguer.com/unidades/moema",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.560835"
+  "atualizado_em": "2026-12-17T14:23:40.979032"
  },
  {
-  "id": 41,
+  "id": 45,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/14455330962",
   "fonte": "site",
@@ -672,10 +702,10 @@
   "autor": "",
   "creditos_url": "https://bullguer.com/unidades/jardim-paulista",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.561203"
+  "atualizado_em": "2026-12-17T14:23:40.979342"
  },
  {
-  "id": 42,
+  "id": 46,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/14455330963",
   "fonte": "site",
@@ -687,10 +717,10 @@
   "autor": "",
   "creditos_url": "https://bullguer.com/unidades/paraiso",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.561565"
+  "atualizado_em": "2026-12-17T14:23:40.979649"
  },
  {
-  "id": 43,
+  "id": 47,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/14455330965",
   "fonte": "site",
@@ -702,10 +732,10 @@
   "autor": "",
   "creditos_url": "https://bullguer.com/unidades/republica",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.561945"
+  "atualizado_em": "2026-12-17T14:23:40.979937"
  },
  {
-  "id": 44,
+  "id": 48,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/14455330966",
   "fonte": "site",
@@ -717,10 +747,10 @@
   "autor": "",
   "creditos_url": "https://bullguer.com/unidades/santana",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.562304"
+  "atualizado_em": "2026-12-17T14:23:40.980226"
  },
  {
-  "id": 45,
+  "id": 49,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/14455330967",
   "fonte": "site",
@@ -732,10 +762,10 @@
   "autor": "",
   "creditos_url": "https://bullguer.com/unidades/shopping-light",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.562676"
+  "atualizado_em": "2026-12-17T14:23:40.980544"
  },
  {
-  "id": 46,
+  "id": 50,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/14455330970",
   "fonte": "site",
@@ -747,10 +777,10 @@
   "autor": "",
   "creditos_url": "https://bullguer.com/unidades/tatuape",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.563055"
+  "atualizado_em": "2026-12-17T14:23:40.980835"
  },
  {
-  "id": 47,
+  "id": 51,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/14455330972",
   "fonte": "site",
@@ -762,10 +792,10 @@
   "autor": "",
   "creditos_url": "https://bullguer.com/unidades/vila-nova-conceicao",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.563414"
+  "atualizado_em": "2026-12-17T14:23:40.981131"
  },
  {
-  "id": 48,
+  "id": 52,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/14455330973",
   "fonte": "site",
@@ -777,10 +807,10 @@
   "autor": "",
   "creditos_url": "https://bullguer.com/unidades/vila-olimpia",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.563807"
+  "atualizado_em": "2026-12-17T14:23:40.981437"
  },
  {
-  "id": 49,
+  "id": 53,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/14455331658",
   "fonte": "site",
@@ -792,10 +822,10 @@
   "autor": "",
   "creditos_url": "https://bullguer.com/unidades/vila-mariana",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.564222"
+  "atualizado_em": "2026-12-17T14:23:40.981729"
  },
  {
-  "id": 50,
+  "id": 54,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/14455331659",
   "fonte": "site",
@@ -807,10 +837,10 @@
   "autor": "",
   "creditos_url": "https://bullguer.com/unidades/mooca-plaza",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.564737"
+  "atualizado_em": "2026-12-17T14:23:40.982016"
  },
  {
-  "id": 51,
+  "id": 55,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/14455331660",
   "fonte": "site",
@@ -822,10 +852,10 @@
   "autor": "",
   "creditos_url": "https://bullguer.com/unidades/perdizes",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.565193"
+  "atualizado_em": "2026-12-17T14:23:40.982324"
  },
  {
-  "id": 52,
+  "id": 56,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/14455331661",
   "fonte": "site",
@@ -837,10 +867,10 @@
   "autor": "",
   "creditos_url": "https://bullguer.com/unidades/vila-gertrudes",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.565620"
+  "atualizado_em": "2026-12-17T14:23:40.982622"
  },
  {
-  "id": 53,
+  "id": 57,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/14455331665",
   "fonte": "site",
@@ -852,10 +882,10 @@
   "autor": "",
   "creditos_url": "https://bullguer.com/unidades/center-norte",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.566033"
+  "atualizado_em": "2026-12-17T14:23:40.982911"
  },
  {
-  "id": 54,
+  "id": 58,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/14455331667",
   "fonte": "site",
@@ -867,10 +897,10 @@
   "autor": "",
   "creditos_url": "https://bullguer.com/unidades/eldorado",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.566468"
+  "atualizado_em": "2026-12-17T14:23:40.983204"
  },
  {
-  "id": 55,
+  "id": 59,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/1654663498",
   "fonte": "site",
@@ -882,10 +912,10 @@
   "autor": "",
   "creditos_url": "https://www.cocobambu.com/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.566918"
+  "atualizado_em": "2026-12-17T14:23:40.983524"
  },
  {
-  "id": 56,
+  "id": 60,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/1722488734",
   "fonte": "site",
@@ -897,10 +927,10 @@
   "autor": "",
   "creditos_url": "https://choperiaopcao.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.567325"
+  "atualizado_em": "2026-12-17T14:23:40.983817"
  },
  {
-  "id": 57,
+  "id": 61,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/1738042648",
   "fonte": "site",
@@ -912,10 +942,10 @@
   "autor": "",
   "creditos_url": "https://www.baroriginal.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.567734"
+  "atualizado_em": "2026-12-17T14:23:40.984106"
  },
  {
-  "id": 58,
+  "id": 62,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/2283621582",
   "fonte": "site",
@@ -927,10 +957,10 @@
   "autor": "",
   "creditos_url": "https://thegarden.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.568183"
+  "atualizado_em": "2026-12-17T14:23:40.984441"
  },
  {
-  "id": 59,
+  "id": 63,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/2299038649",
   "fonte": "site",
@@ -942,10 +972,10 @@
   "autor": "",
   "creditos_url": "http://www.excelentissimo.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.568619"
+  "atualizado_em": "2026-12-17T14:23:40.984744"
  },
  {
-  "id": 60,
+  "id": 64,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/2312081049",
   "fonte": "site",
@@ -957,10 +987,10 @@
   "autor": "",
   "creditos_url": "http://www.cantinhonobremooca.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.569051"
+  "atualizado_em": "2026-12-17T14:23:40.985041"
  },
  {
-  "id": 61,
+  "id": 65,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/2360726173",
   "fonte": "site",
@@ -972,10 +1002,10 @@
   "autor": "",
   "creditos_url": "https://www.ibotiramabar.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.569464"
+  "atualizado_em": "2026-12-17T14:23:40.985359"
  },
  {
-  "id": 62,
+  "id": 66,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/2380731344",
   "fonte": "site",
@@ -987,10 +1017,10 @@
   "autor": "",
   "creditos_url": "https://www.coffeelab.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.569900"
+  "atualizado_em": "2026-12-17T14:23:40.985669"
  },
  {
-  "id": 63,
+  "id": 67,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/2558589778",
   "fonte": "site",
@@ -1002,10 +1032,10 @@
   "autor": "",
   "creditos_url": "https://subastor.com.br",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.570363"
+  "atualizado_em": "2026-12-17T14:23:40.985972"
  },
  {
-  "id": 64,
+  "id": 68,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/2637707882",
   "fonte": "site",
@@ -1017,10 +1047,10 @@
   "autor": "",
   "creditos_url": "https://www.sukiya-brasil.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.570809"
+  "atualizado_em": "2026-12-17T14:23:40.986276"
  },
  {
-  "id": 65,
+  "id": 69,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/2637739286",
   "fonte": "site",
@@ -1032,10 +1062,10 @@
   "autor": "",
   "creditos_url": "http://www.tollocos.com.br",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.571232"
+  "atualizado_em": "2026-12-17T14:23:40.986576"
  },
  {
-  "id": 66,
+  "id": 70,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/2637739286",
   "fonte": "site",
@@ -1047,10 +1077,10 @@
   "autor": "",
   "creditos_url": "http://www.tollocos.com.br",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.571719"
+  "atualizado_em": "2026-12-17T14:23:40.986875"
  },
  {
-  "id": 67,
+  "id": 71,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/2939956125",
   "fonte": "site",
@@ -1062,10 +1092,10 @@
   "autor": "",
   "creditos_url": "https://www.fundacaooscaramericano.org.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.572148"
+  "atualizado_em": "2026-12-17T14:23:40.987171"
  },
  {
-  "id": 68,
+  "id": 72,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/2972400179",
   "fonte": "site",
@@ -1077,10 +1107,10 @@
   "autor": "",
   "creditos_url": "https://www.reservacultural.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.572553"
+  "atualizado_em": "2026-12-17T14:23:40.987487"
  },
  {
-  "id": 69,
+  "id": 73,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/3107981695",
   "fonte": "site",
@@ -1092,10 +1122,10 @@
   "autor": "",
   "creditos_url": "https://jazznosfundos.net/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.572964"
+  "atualizado_em": "2026-12-17T14:23:40.987791"
  },
  {
-  "id": 70,
+  "id": 74,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/3355042933",
   "fonte": "site",
@@ -1107,10 +1137,55 @@
   "autor": "",
   "creditos_url": "https://www.kingofthefork.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.573342"
+  "atualizado_em": "2026-12-17T14:23:40.988080"
  },
  {
-  "id": 71,
+  "id": 223,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/3719540067",
+  "fonte": "busca_commons",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Famiglia_Mancini%2C_S%C3%A3o_Paulo%2C_Brazil.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Famiglia_Mancini%2C_S%C3%A3o_Paulo%2C_Brazil.jpg/1280px-Famiglia_Mancini%2C_S%C3%A3o_Paulo%2C_Brazil.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "largura": 5000,
+  "altura": 3532,
+  "licenca": "CC BY-SA 4.0",
+  "autor": "Wilfredo Rodríguez (Wilfredor)",
+  "creditos_url": "https://commons.wikimedia.org/wiki/File:Famiglia_Mancini,_S%C3%A3o_Paulo,_Brazil.jpg",
+  "status": "aprovada",
+  "atualizado_em": "2026-12-17T14:38:10.916022"
+ },
+ {
+  "id": 220,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/3841730580",
+  "fonte": "busca_commons",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Night_Panorama_-_Vila_Mariana%2C_S%C3%A3o_Paulo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Night_Panorama_-_Vila_Mariana%2C_S%C3%A3o_Paulo.jpg/1280px-Night_Panorama_-_Vila_Mariana%2C_S%C3%A3o_Paulo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "largura": 3264,
+  "altura": 2162,
+  "licenca": "CC BY 2.0",
+  "autor": "Adriano Makoto Suzuki",
+  "creditos_url": "https://commons.wikimedia.org/wiki/File:Night_Panorama_-_Vila_Mariana,_S%C3%A3o_Paulo.jpg",
+  "status": "aprovada",
+  "atualizado_em": "2026-12-17T14:38:10.914894"
+ },
+ {
+  "id": 219,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/3841730580",
+  "fonte": "busca_commons",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Night_Panorama_-_S%C3%A3o_Paulo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Night_Panorama_-_S%C3%A3o_Paulo.jpg/1280px-Night_Panorama_-_S%C3%A3o_Paulo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "largura": 4928,
+  "altura": 3264,
+  "licenca": "CC BY 2.0",
+  "autor": "Adriano Makoto Suzuki",
+  "creditos_url": "https://commons.wikimedia.org/wiki/File:Night_Panorama_-_S%C3%A3o_Paulo.jpg",
+  "status": "aprovada",
+  "atualizado_em": "2026-12-17T14:38:10.914460"
+ },
+ {
+  "id": 75,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/3873686200",
   "fonte": "site",
@@ -1122,10 +1197,25 @@
   "autor": "",
   "creditos_url": "http://www.cafepiupiu.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.573775"
+  "atualizado_em": "2026-12-17T14:23:40.988392"
  },
  {
-  "id": 72,
+  "id": 218,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/4004356862",
+  "fonte": "busca_commons",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Volkswagen_Beetle_%28Fusca%29_in_the_Bar%C3%A3o_de_Limeira_Street_%28Alameda_Bar%C3%A3o_de_Limeira%29_near_to_J%C3%BAlio_Mesquita_Square_%28Pra%C3%A7a_J%C3%BAlio_Mesquita%29_and_in_front_of_the_Biyou%27z_african_restaurant.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Volkswagen_Beetle_%28Fusca%29_in_the_Bar%C3%A3o_de_Limeira_Street_%28Alameda_Bar%C3%A3o_de_Limeira%29_near_to_J%C3%BAlio_Mesquita_Square_%28Pra%C3%A7a_J%C3%BAlio_Mesquita%29_and_in_front_of_the_Biyou%27z_african_restaurant.jpg/1280px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "largura": 4160,
+  "altura": 3120,
+  "licenca": "CC BY-SA 4.0",
+  "autor": "Daniel Steinman",
+  "creditos_url": "https://commons.wikimedia.org/wiki/File:Volkswagen_Beetle_(Fusca)_in_the_Bar%C3%A3o_de_Limeira_Street_(Alameda_Bar%C3%A3o_de_Limeira)_near_to_J%C3%BAlio_Mesquita_Square_(Pra%C3%A7a_J%C3%BAlio_Mesquita)_and_in_front_of_the_Biyou%27z_african_restaurant.jpg",
+  "status": "aprovada",
+  "atualizado_em": "2026-12-17T14:38:10.913760"
+ },
+ {
+  "id": 76,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4124598111",
   "fonte": "site",
@@ -1137,10 +1227,25 @@
   "autor": "",
   "creditos_url": "https://ogatoqueri.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.574176"
+  "atualizado_em": "2026-12-17T14:23:40.988685"
  },
  {
-  "id": 197,
+  "id": 226,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/4128370893",
+  "fonte": "busca_commons",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Look_at_us%21_%2845535630991%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Look_at_us%21_%2845535630991%29.jpg/1280px-Look_at_us%21_%2845535630991%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "largura": 3024,
+  "altura": 3024,
+  "licenca": "CC BY 2.0",
+  "autor": "Carlos Ebert from São Paulo, BrazilGRU",
+  "creditos_url": "https://commons.wikimedia.org/wiki/File:Look_at_us!_(45535630991).jpg",
+  "status": "aprovada",
+  "atualizado_em": "2026-12-17T14:38:10.917024"
+ },
+ {
+  "id": 77,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4128376190",
   "fonte": "openverse",
@@ -1152,10 +1257,10 @@
   "autor": "Governo do Estado de São Paulo",
   "creditos_url": "https://www.flickr.com/photos/38014693@N04/51558845766",
   "status": "pendente",
-  "atualizado_em": "2026-12-16T12:32:57.104751"
+  "atualizado_em": "2026-12-17T14:23:40.988976"
  },
  {
-  "id": 199,
+  "id": 78,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4128376190",
   "fonte": "openverse",
@@ -1167,10 +1272,10 @@
   "autor": "Governo do Estado de São Paulo",
   "creditos_url": "https://www.flickr.com/photos/38014693@N04/51558845826",
   "status": "pendente",
-  "atualizado_em": "2026-12-16T12:32:57.105637"
+  "atualizado_em": "2026-12-17T14:23:40.989277"
  },
  {
-  "id": 198,
+  "id": 79,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4128376190",
   "fonte": "openverse",
@@ -1182,10 +1287,10 @@
   "autor": "Governo do Estado de São Paulo",
   "creditos_url": "https://www.flickr.com/photos/38014693@N04/51860527744",
   "status": "pendente",
-  "atualizado_em": "2026-12-16T12:32:57.105175"
+  "atualizado_em": "2026-12-17T14:23:40.989580"
  },
  {
-  "id": 73,
+  "id": 80,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4150329895",
   "fonte": "site",
@@ -1197,10 +1302,10 @@
   "autor": "",
   "creditos_url": "https://www.lanchonetedacidade.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.574560"
+  "atualizado_em": "2026-12-17T14:23:40.989880"
  },
  {
-  "id": 74,
+  "id": 81,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4210898997",
   "fonte": "site",
@@ -1212,10 +1317,10 @@
   "autor": "",
   "creditos_url": "https://www.starbucks.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.574963"
+  "atualizado_em": "2026-12-17T14:23:40.990173"
  },
  {
-  "id": 75,
+  "id": 82,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4305213694",
   "fonte": "commons",
@@ -1227,10 +1332,10 @@
   "autor": "Unknown author Unknown author",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Paribar_and_S%C3%A3o_Paulo_city_downtown_area_10.jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.575347"
+  "atualizado_em": "2026-12-17T14:23:40.990485"
  },
  {
-  "id": 196,
+  "id": 83,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4339110864",
   "fonte": "busca_commons",
@@ -1242,10 +1347,10 @@
   "autor": "Slyronit",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Jamie%27s_Italian,_Itaim_Bibi,_Sao_Paulo.jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:32:57.104280"
+  "atualizado_em": "2026-12-17T14:23:40.990780"
  },
  {
-  "id": 76,
+  "id": 84,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4341891590",
   "fonte": "site",
@@ -1257,10 +1362,10 @@
   "autor": "",
   "creditos_url": "https://davvero.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.575757"
+  "atualizado_em": "2026-12-17T14:23:40.991074"
  },
  {
-  "id": 77,
+  "id": 85,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4369789880",
   "fonte": "site",
@@ -1272,10 +1377,10 @@
   "autor": "",
   "creditos_url": "https://www.apizzaria.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.576153"
+  "atualizado_em": "2026-12-17T14:23:40.991380"
  },
  {
-  "id": 78,
+  "id": 86,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4394024912",
   "fonte": "commons",
@@ -1287,10 +1392,10 @@
   "autor": "Webysther",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Webysther_20160305155145_-_Bar_e_Lanches_Estad%C3%A3o.jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.576521"
+  "atualizado_em": "2026-12-17T14:23:40.991683"
  },
  {
-  "id": 79,
+  "id": 87,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4528875793",
   "fonte": "site",
@@ -1302,10 +1407,10 @@
   "autor": "",
   "creditos_url": "https://www.starbucks.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.576912"
+  "atualizado_em": "2026-12-17T14:23:40.991978"
  },
  {
-  "id": 80,
+  "id": 88,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4528907291",
   "fonte": "site",
@@ -1317,10 +1422,10 @@
   "autor": "",
   "creditos_url": "https://www.starbucks.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.577268"
+  "atualizado_em": "2026-12-17T14:23:40.992286"
  },
  {
-  "id": 81,
+  "id": 89,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4567326571",
   "fonte": "site",
@@ -1332,10 +1437,10 @@
   "autor": "",
   "creditos_url": "https://www.sofacafe.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.577621"
+  "atualizado_em": "2026-12-17T14:23:40.992586"
  },
  {
-  "id": 82,
+  "id": 90,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/465994688",
   "fonte": "site",
@@ -1347,10 +1452,10 @@
   "autor": "",
   "creditos_url": "https://www.elkabong.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.577969"
+  "atualizado_em": "2026-12-17T14:23:40.992884"
  },
  {
-  "id": 83,
+  "id": 91,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/465994688",
   "fonte": "site",
@@ -1362,10 +1467,10 @@
   "autor": "",
   "creditos_url": "https://www.elkabong.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.578329"
+  "atualizado_em": "2026-12-17T14:23:40.993179"
  },
  {
-  "id": 84,
+  "id": 92,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/465994688",
   "fonte": "site",
@@ -1377,10 +1482,10 @@
   "autor": "",
   "creditos_url": "https://www.elkabong.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.578708"
+  "atualizado_em": "2026-12-17T14:23:40.993510"
  },
  {
-  "id": 85,
+  "id": 93,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/465994688",
   "fonte": "site",
@@ -1392,10 +1497,10 @@
   "autor": "",
   "creditos_url": "https://www.elkabong.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.579059"
+  "atualizado_em": "2026-12-17T14:23:40.993809"
  },
  {
-  "id": 86,
+  "id": 94,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/465994688",
   "fonte": "site",
@@ -1407,10 +1512,10 @@
   "autor": "",
   "creditos_url": "https://www.elkabong.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.579408"
+  "atualizado_em": "2026-12-17T14:23:40.994108"
  },
  {
-  "id": 87,
+  "id": 95,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/465994688",
   "fonte": "site",
@@ -1422,10 +1527,10 @@
   "autor": "",
   "creditos_url": "https://www.elkabong.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.579813"
+  "atualizado_em": "2026-12-17T14:23:40.994417"
  },
  {
-  "id": 88,
+  "id": 96,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/465994688",
   "fonte": "site",
@@ -1437,10 +1542,10 @@
   "autor": "",
   "creditos_url": "https://www.elkabong.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.580189"
+  "atualizado_em": "2026-12-17T14:23:40.994711"
  },
  {
-  "id": 89,
+  "id": 97,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/465994688",
   "fonte": "site",
@@ -1452,10 +1557,10 @@
   "autor": "",
   "creditos_url": "https://www.elkabong.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.580556"
+  "atualizado_em": "2026-12-17T14:23:40.994998"
  },
  {
-  "id": 90,
+  "id": 98,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/465994688",
   "fonte": "site",
@@ -1467,10 +1572,10 @@
   "autor": "",
   "creditos_url": "https://www.elkabong.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.581008"
+  "atualizado_em": "2026-12-17T14:23:40.995304"
  },
  {
-  "id": 91,
+  "id": 99,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/465994688",
   "fonte": "site",
@@ -1482,10 +1587,10 @@
   "autor": "",
   "creditos_url": "https://www.elkabong.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.581450"
+  "atualizado_em": "2026-12-17T14:23:40.995603"
  },
  {
-  "id": 92,
+  "id": 100,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/465994688",
   "fonte": "site",
@@ -1497,10 +1602,10 @@
   "autor": "",
   "creditos_url": "https://www.elkabong.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.581893"
+  "atualizado_em": "2026-12-17T14:23:40.995892"
  },
  {
-  "id": 93,
+  "id": 101,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/465994688",
   "fonte": "site",
@@ -1512,10 +1617,10 @@
   "autor": "",
   "creditos_url": "https://www.elkabong.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.582302"
+  "atualizado_em": "2026-12-17T14:23:40.996181"
  },
  {
-  "id": 94,
+  "id": 102,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4709741589",
   "fonte": "site",
@@ -1527,10 +1632,10 @@
   "autor": "",
   "creditos_url": "https://www.padariaartesanal.com.br/home",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.582727"
+  "atualizado_em": "2026-12-17T14:23:40.996494"
  },
  {
-  "id": 95,
+  "id": 103,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4726512848",
   "fonte": "site",
@@ -1542,10 +1647,10 @@
   "autor": "",
   "creditos_url": "https://vejasp.abril.com.br/estabelecimento/giardino/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.583168"
+  "atualizado_em": "2026-12-17T14:23:40.996787"
  },
  {
-  "id": 96,
+  "id": 104,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4915679021",
   "fonte": "site",
@@ -1557,10 +1662,10 @@
   "autor": "",
   "creditos_url": "https://www.hamburgueriacalifornia.com/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.583613"
+  "atualizado_em": "2026-12-17T14:23:40.997091"
  },
  {
-  "id": 214,
+  "id": 105,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4960843326",
   "fonte": "busca_commons",
@@ -1572,10 +1677,10 @@
   "autor": "Sturm",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Hamburgueria_Paulista.jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:32:57.112306"
+  "atualizado_em": "2026-12-17T14:23:40.997398"
  },
  {
-  "id": 97,
+  "id": 106,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4962188946",
   "fonte": "site",
@@ -1587,10 +1692,10 @@
   "autor": "",
   "creditos_url": "https://www.reidomate.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.584024"
+  "atualizado_em": "2026-12-17T14:23:40.997689"
  },
  {
-  "id": 98,
+  "id": 107,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4969386621",
   "fonte": "site",
@@ -1602,10 +1707,10 @@
   "autor": "",
   "creditos_url": "https://www.lafranttine.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.584446"
+  "atualizado_em": "2026-12-17T14:23:40.997984"
  },
  {
-  "id": 99,
+  "id": 108,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4979826272",
   "fonte": "site",
@@ -1617,10 +1722,10 @@
   "autor": "",
   "creditos_url": "https://www.athenasrestaurante.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.584943"
+  "atualizado_em": "2026-12-17T14:23:40.998286"
  },
  {
-  "id": 100,
+  "id": 109,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4979826276",
   "fonte": "site",
@@ -1632,10 +1737,10 @@
   "autor": "",
   "creditos_url": "https://www.athenasrestaurante.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.585383"
+  "atualizado_em": "2026-12-17T14:23:40.998592"
  },
  {
-  "id": 211,
+  "id": 110,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/5045519533",
   "fonte": "openverse",
@@ -1647,10 +1752,10 @@
   "autor": "WWII in View",
   "creditos_url": "https://www.flickr.com/photos/191031534@N08/55169998747",
   "status": "pendente",
-  "atualizado_em": "2026-12-16T12:32:57.111055"
+  "atualizado_em": "2026-12-17T14:23:40.998880"
  },
  {
-  "id": 212,
+  "id": 111,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/5045519533",
   "fonte": "openverse",
@@ -1662,10 +1767,10 @@
   "autor": "WWII in View",
   "creditos_url": "https://www.flickr.com/photos/191031534@N08/55225204490",
   "status": "pendente",
-  "atualizado_em": "2026-12-16T12:32:57.111474"
+  "atualizado_em": "2026-12-17T14:23:40.999169"
  },
  {
-  "id": 101,
+  "id": 112,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/5049076690",
   "fonte": "site",
@@ -1677,10 +1782,10 @@
   "autor": "",
   "creditos_url": "https://www.paradismacarons.com/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.585824"
+  "atualizado_em": "2026-12-17T14:23:40.999486"
  },
  {
-  "id": 102,
+  "id": 113,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/5103818949",
   "fonte": "site",
@@ -1692,10 +1797,10 @@
   "autor": "",
   "creditos_url": "https://gruporubaiyat.com/casa/a-figueira-rubaiyat/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.586246"
+  "atualizado_em": "2026-12-17T14:23:40.999802"
  },
  {
-  "id": 103,
+  "id": 114,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/5138039022",
   "fonte": "site",
@@ -1707,10 +1812,10 @@
   "autor": "",
   "creditos_url": "https://www.cafemartinellimidi.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.586721"
+  "atualizado_em": "2026-12-17T14:23:41.000094"
  },
  {
-  "id": 104,
+  "id": 115,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/5160291825",
   "fonte": "site",
@@ -1722,10 +1827,25 @@
   "autor": "",
   "creditos_url": "https://www.burdog.com.br",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.587164"
+  "atualizado_em": "2026-12-17T14:23:41.000405"
  },
  {
-  "id": 217,
+  "id": 225,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/5180904721",
+  "fonte": "busca_commons",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/X_Salada_com_Chimichurri_%40_Sujinho_Hamburgueria_%287578958908%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/X_Salada_com_Chimichurri_%40_Sujinho_Hamburgueria_%287578958908%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "largura": 800,
+  "altura": 600,
+  "licenca": "CC BY-SA 2.0",
+  "autor": "Wagner Tamanaha from Sao Paulo, Brazil",
+  "creditos_url": "https://commons.wikimedia.org/wiki/File:X_Salada_com_Chimichurri_@_Sujinho_Hamburgueria_(7578958908).jpg",
+  "status": "aprovada",
+  "atualizado_em": "2026-12-17T14:38:10.916743"
+ },
+ {
+  "id": 116,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/5268991339",
   "fonte": "busca_commons",
@@ -1737,10 +1857,10 @@
   "autor": "Boaventuravinicius",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Im%C3%B3vel_na_Rua_13_de_Setembro_em_2025.jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:32:57.113580"
+  "atualizado_em": "2026-12-17T14:23:41.000705"
  },
  {
-  "id": 216,
+  "id": 117,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/5268991339",
   "fonte": "busca_commons",
@@ -1752,10 +1872,10 @@
   "autor": "Boaventuravinicius",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:13_de_maio_em_27_de_Setembro_de_2025.jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:32:57.113228"
+  "atualizado_em": "2026-12-17T14:23:41.001006"
  },
  {
-  "id": 215,
+  "id": 118,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/5268991339",
   "fonte": "busca_commons",
@@ -1767,10 +1887,10 @@
   "autor": "Boaventuravinicius",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Edificio_13_de_maio_em_2025.jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:32:57.112790"
+  "atualizado_em": "2026-12-17T14:23:41.001309"
  },
  {
-  "id": 105,
+  "id": 119,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/5278298946",
   "fonte": "site",
@@ -1782,10 +1902,10 @@
   "autor": "",
   "creditos_url": "http://www.terracoitalia.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.587591"
+  "atualizado_em": "2026-12-17T14:23:41.001612"
  },
  {
-  "id": 106,
+  "id": 120,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/5278298946",
   "fonte": "commons",
@@ -1797,10 +1917,10 @@
   "autor": "Photograph by Mike Peel ( www.mikepeel.net ).",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Edif%C3%ADcio_It%C3%A1lia_views_2018_033.jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.588050"
+  "atualizado_em": "2026-12-17T14:23:41.001901"
  },
  {
-  "id": 107,
+  "id": 121,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/5323842922",
   "fonte": "site",
@@ -1812,10 +1932,10 @@
   "autor": "",
   "creditos_url": "https://www.jucalemao.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.588515"
+  "atualizado_em": "2026-12-17T14:23:41.002190"
  },
  {
-  "id": 108,
+  "id": 122,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/5480974134",
   "fonte": "site",
@@ -1827,10 +1947,10 @@
   "autor": "",
   "creditos_url": "https://www.subway.com/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.588976"
+  "atualizado_em": "2026-12-17T14:23:41.002503"
  },
  {
-  "id": 109,
+  "id": 123,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/5480974134",
   "fonte": "site",
@@ -1842,10 +1962,10 @@
   "autor": "",
   "creditos_url": "https://www.subway.com/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.589422"
+  "atualizado_em": "2026-12-17T14:23:41.002795"
  },
  {
-  "id": 110,
+  "id": 124,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/5480974134",
   "fonte": "site",
@@ -1857,10 +1977,10 @@
   "autor": "",
   "creditos_url": "https://www.subway.com/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.589851"
+  "atualizado_em": "2026-12-17T14:23:41.003082"
  },
  {
-  "id": 111,
+  "id": 125,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/5480974134",
   "fonte": "site",
@@ -1872,10 +1992,10 @@
   "autor": "",
   "creditos_url": "https://www.subway.com/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.590256"
+  "atualizado_em": "2026-12-17T14:23:41.003392"
  },
  {
-  "id": 112,
+  "id": 126,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/5573896421",
   "fonte": "site",
@@ -1887,10 +2007,10 @@
   "autor": "",
   "creditos_url": "https://www.futurorefeitorio.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.590646"
+  "atualizado_em": "2026-12-17T14:23:41.003688"
  },
  {
-  "id": 113,
+  "id": 127,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/5595301022",
   "fonte": "site",
@@ -1902,10 +2022,10 @@
   "autor": "",
   "creditos_url": "https://www.tchecafe.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.591029"
+  "atualizado_em": "2026-12-17T14:23:41.003979"
  },
  {
-  "id": 114,
+  "id": 128,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/5648011827",
   "fonte": "site",
@@ -1917,10 +2037,10 @@
   "autor": "",
   "creditos_url": "https://www.lanchonetedacidade.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.591447"
+  "atualizado_em": "2026-12-17T14:23:41.004290"
  },
  {
-  "id": 115,
+  "id": 129,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/6109038386",
   "fonte": "site",
@@ -1932,10 +2052,10 @@
   "autor": "",
   "creditos_url": "https://www.pastificioprimo.com.br",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.591860"
+  "atualizado_em": "2026-12-17T14:23:41.004592"
  },
  {
-  "id": 116,
+  "id": 130,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/6129501838",
   "fonte": "site",
@@ -1947,10 +2067,10 @@
   "autor": "",
   "creditos_url": "https://www.subway.com",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.592242"
+  "atualizado_em": "2026-12-17T14:23:41.004898"
  },
  {
-  "id": 117,
+  "id": 131,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/6129501838",
   "fonte": "site",
@@ -1962,10 +2082,10 @@
   "autor": "",
   "creditos_url": "https://www.subway.com",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.592659"
+  "atualizado_em": "2026-12-17T14:23:41.005202"
  },
  {
-  "id": 118,
+  "id": 132,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/6129501838",
   "fonte": "site",
@@ -1977,10 +2097,10 @@
   "autor": "",
   "creditos_url": "https://www.subway.com",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.593099"
+  "atualizado_em": "2026-12-17T14:23:41.005524"
  },
  {
-  "id": 119,
+  "id": 133,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/6129501838",
   "fonte": "site",
@@ -1992,10 +2112,10 @@
   "autor": "",
   "creditos_url": "https://www.subway.com",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.593492"
+  "atualizado_em": "2026-12-17T14:23:41.005817"
  },
  {
-  "id": 120,
+  "id": 134,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/6422063345",
   "fonte": "site",
@@ -2007,10 +2127,10 @@
   "autor": "",
   "creditos_url": "https://www.tasteandsee.com.br",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.593898"
+  "atualizado_em": "2026-12-17T14:23:41.006111"
  },
  {
-  "id": 121,
+  "id": 135,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/6443914041",
   "fonte": "site",
@@ -2022,10 +2142,10 @@
   "autor": "",
   "creditos_url": "https://www.letsbeer.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.594281"
+  "atualizado_em": "2026-12-17T14:23:41.006420"
  },
  {
-  "id": 122,
+  "id": 136,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/6463706717",
   "fonte": "site",
@@ -2037,10 +2157,10 @@
   "autor": "",
   "creditos_url": "https://www.fasano.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.594653"
+  "atualizado_em": "2026-12-17T14:23:41.006721"
  },
  {
-  "id": 123,
+  "id": 137,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/6670536620",
   "fonte": "site",
@@ -2052,10 +2172,10 @@
   "autor": "",
   "creditos_url": "https://bullguer.com/unidades/vila-madalena",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.595040"
+  "atualizado_em": "2026-12-17T14:23:41.007012"
  },
  {
-  "id": 124,
+  "id": 138,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/6695152903",
   "fonte": "site",
@@ -2067,10 +2187,10 @@
   "autor": "",
   "creditos_url": "https://www.republicpub.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.595406"
+  "atualizado_em": "2026-12-17T14:23:41.007319"
  },
  {
-  "id": 125,
+  "id": 139,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/6736650585",
   "fonte": "site",
@@ -2082,10 +2202,10 @@
   "autor": "",
   "creditos_url": "https://www.barcharles.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.595781"
+  "atualizado_em": "2026-12-17T14:23:41.007618"
  },
  {
-  "id": 126,
+  "id": 140,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/6789357704",
   "fonte": "site",
@@ -2097,10 +2217,10 @@
   "autor": "",
   "creditos_url": "https://losteriadopiero.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.596164"
+  "atualizado_em": "2026-12-17T14:23:41.007915"
  },
  {
-  "id": 127,
+  "id": 141,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/6873217915",
   "fonte": "site",
@@ -2112,10 +2232,10 @@
   "autor": "",
   "creditos_url": "https://www.botecotodosossantos.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.596541"
+  "atualizado_em": "2026-12-17T14:23:41.008206"
  },
  {
-  "id": 128,
+  "id": 142,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/7004330307",
   "fonte": "site",
@@ -2127,10 +2247,10 @@
   "autor": "",
   "creditos_url": "https://www.barastor.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.596948"
+  "atualizado_em": "2026-12-17T14:23:41.008527"
  },
  {
-  "id": 129,
+  "id": 143,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/7234959580",
   "fonte": "site",
@@ -2142,10 +2262,10 @@
   "autor": "",
   "creditos_url": "https://www.restaurantemaraja.com/contato",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.597335"
+  "atualizado_em": "2026-12-17T14:23:41.008816"
  },
  {
-  "id": 130,
+  "id": 144,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/7850807416",
   "fonte": "site",
@@ -2157,10 +2277,10 @@
   "autor": "",
   "creditos_url": "http://www.karaokekampai.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.597747"
+  "atualizado_em": "2026-12-17T14:23:41.009110"
  },
  {
-  "id": 131,
+  "id": 145,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/8425982197",
   "fonte": "site",
@@ -2172,10 +2292,10 @@
   "autor": "",
   "creditos_url": "http://www.lafortunata.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.598162"
+  "atualizado_em": "2026-12-17T14:23:41.009416"
  },
  {
-  "id": 132,
+  "id": 146,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/8791812381",
   "fonte": "site",
@@ -2187,10 +2307,10 @@
   "autor": "",
   "creditos_url": "https://www.thecoffee.jp/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.598556"
+  "atualizado_em": "2026-12-17T14:23:41.009714"
  },
  {
-  "id": 133,
+  "id": 147,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/8825298645",
   "fonte": "site",
@@ -2202,10 +2322,10 @@
   "autor": "",
   "creditos_url": "https://www.mais1cafe.com.br",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.599000"
+  "atualizado_em": "2026-12-17T14:23:41.010003"
  },
  {
-  "id": 134,
+  "id": 148,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/9674272030",
   "fonte": "site",
@@ -2217,10 +2337,10 @@
   "autor": "",
   "creditos_url": "https://labraciera.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.599407"
+  "atualizado_em": "2026-12-17T14:23:41.010313"
  },
  {
-  "id": 135,
+  "id": 149,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/9842072720",
   "fonte": "site",
@@ -2232,10 +2352,10 @@
   "autor": "",
   "creditos_url": "https://www.donamanjerico.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.599821"
+  "atualizado_em": "2026-12-17T14:23:41.010612"
  },
  {
-  "id": 136,
+  "id": 150,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/9848226599",
   "fonte": "site",
@@ -2247,10 +2367,10 @@
   "autor": "",
   "creditos_url": "https://www.crio.cafe/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.600231"
+  "atualizado_em": "2026-12-17T14:23:41.010904"
  },
  {
-  "id": 204,
+  "id": 151,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/9848263544",
   "fonte": "busca_commons",
@@ -2262,10 +2382,10 @@
   "autor": "Cmmeurer",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:TRICOLED_Sesc_Avenida_Paulista.jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:32:57.107743"
+  "atualizado_em": "2026-12-17T14:23:41.011195"
  },
  {
-  "id": 206,
+  "id": 152,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/9848263544",
   "fonte": "busca_commons",
@@ -2277,10 +2397,10 @@
   "autor": "Tet",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Vista_de_S%C3%A3o_Paulo_a_a_partir_do_Mirante_do_SESC_Paulista_20221118.jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:32:57.108683"
+  "atualizado_em": "2026-12-17T14:23:41.011506"
  },
  {
-  "id": 205,
+  "id": 153,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/9848263544",
   "fonte": "busca_commons",
@@ -2292,10 +2412,25 @@
   "autor": "Nathália Yukimi Uchiyama Tsuno",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Avenida_Paulista_do_Mirante_do_SESC_em_2025.jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:32:57.108171"
+  "atualizado_em": "2026-12-17T14:23:41.011801"
  },
  {
-  "id": 137,
+  "id": 222,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "relation/20352813",
+  "fonte": "busca_commons",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Bar_Dom_Ramiro_-_Rua_Doutor_C%C3%A9sar%2C_105_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Bar_Dom_Ramiro_-_Rua_Doutor_C%C3%A9sar%2C_105_-_panoramio.jpg/1280px-Bar_Dom_Ramiro_-_Rua_Doutor_C%C3%A9sar%2C_105_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "largura": 4320,
+  "altura": 3240,
+  "licenca": "CC BY-SA 3.0",
+  "autor": "CORRETOR-CARVALHO",
+  "creditos_url": "https://commons.wikimedia.org/wiki/File:Bar_Dom_Ramiro_-_Rua_Doutor_C%C3%A9sar,_105_-_panoramio.jpg",
+  "status": "aprovada",
+  "atualizado_em": "2026-12-17T14:38:10.915660"
+ },
+ {
+  "id": 154,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1058336450",
   "fonte": "site",
@@ -2307,10 +2442,10 @@
   "autor": "",
   "creditos_url": "https://degaspompeia.com.br",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.600641"
+  "atualizado_em": "2026-12-17T14:23:41.012098"
  },
  {
-  "id": 138,
+  "id": 155,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1062175770",
   "fonte": "site",
@@ -2322,10 +2457,10 @@
   "autor": "",
   "creditos_url": "https://www.pastificioprimo.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.601072"
+  "atualizado_em": "2026-12-17T14:23:41.012414"
  },
  {
-  "id": 139,
+  "id": 156,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1087736689",
   "fonte": "site",
@@ -2337,10 +2472,10 @@
   "autor": "",
   "creditos_url": "https://www.pontochicperdizes.com.br",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.601527"
+  "atualizado_em": "2026-12-17T14:23:41.012722"
  },
  {
-  "id": 140,
+  "id": 157,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1125862168",
   "fonte": "site",
@@ -2352,10 +2487,10 @@
   "autor": "",
   "creditos_url": "https://cervejariadogma.com.br",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.601976"
+  "atualizado_em": "2026-12-17T14:23:41.013016"
  },
  {
-  "id": 141,
+  "id": 158,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1148905649",
   "fonte": "site",
@@ -2367,10 +2502,10 @@
   "autor": "",
   "creditos_url": "https://doryosushibar.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.602382"
+  "atualizado_em": "2026-12-17T14:23:41.013323"
  },
  {
-  "id": 142,
+  "id": 159,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1169949480",
   "fonte": "site",
@@ -2382,10 +2517,10 @@
   "autor": "",
   "creditos_url": "https://www.santograo.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.602799"
+  "atualizado_em": "2026-12-17T14:23:41.013616"
  },
  {
-  "id": 143,
+  "id": 160,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1171316458",
   "fonte": "site",
@@ -2397,10 +2532,10 @@
   "autor": "",
   "creditos_url": "http://www.ludusluderia.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.603250"
+  "atualizado_em": "2026-12-17T14:23:41.013905"
  },
  {
-  "id": 144,
+  "id": 161,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1171316459",
   "fonte": "site",
@@ -2412,10 +2547,10 @@
   "autor": "",
   "creditos_url": "https://pizzaria.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.603686"
+  "atualizado_em": "2026-12-17T14:23:41.014190"
  },
  {
-  "id": 145,
+  "id": 162,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1180734344",
   "fonte": "site",
@@ -2427,10 +2562,10 @@
   "autor": "",
   "creditos_url": "https://piraja.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.604106"
+  "atualizado_em": "2026-12-17T14:23:41.014494"
  },
  {
-  "id": 146,
+  "id": 163,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1214069153",
   "fonte": "site",
@@ -2442,10 +2577,10 @@
   "autor": "",
   "creditos_url": "https://labraciera.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.604511"
+  "atualizado_em": "2026-12-17T14:23:41.014788"
  },
  {
-  "id": 147,
+  "id": 164,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1214538180",
   "fonte": "site",
@@ -2457,10 +2592,10 @@
   "autor": "",
   "creditos_url": "https://thecoffee.jp/shortcut/brasil/sao-paulo/the-coffee-alameda-jau",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.605027"
+  "atualizado_em": "2026-12-17T14:23:41.015085"
  },
  {
-  "id": 148,
+  "id": 165,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1217661402",
   "fonte": "site",
@@ -2472,10 +2607,10 @@
   "autor": "",
   "creditos_url": "https://whatsmenu.com.br/restauranteelaine",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.605462"
+  "atualizado_em": "2026-12-17T14:23:41.015404"
  },
  {
-  "id": 149,
+  "id": 166,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1217908989",
   "fonte": "site",
@@ -2487,10 +2622,10 @@
   "autor": "",
   "creditos_url": "https://www.lellis.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.605867"
+  "atualizado_em": "2026-12-17T14:23:41.015700"
  },
  {
-  "id": 150,
+  "id": 167,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1217908989",
   "fonte": "site",
@@ -2502,10 +2637,10 @@
   "autor": "",
   "creditos_url": "https://www.lellis.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.606248"
+  "atualizado_em": "2026-12-17T14:23:41.015996"
  },
  {
-  "id": 151,
+  "id": 168,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1218157405",
   "fonte": "site",
@@ -2517,10 +2652,10 @@
   "autor": "",
   "creditos_url": "https://www.starbucks.com.br",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.606658"
+  "atualizado_em": "2026-12-17T14:23:41.016309"
  },
  {
-  "id": 152,
+  "id": 169,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1219671767",
   "fonte": "site",
@@ -2532,10 +2667,10 @@
   "autor": "",
   "creditos_url": "https://wecoffee.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.607083"
+  "atualizado_em": "2026-12-17T14:23:41.016603"
  },
  {
-  "id": 153,
+  "id": 170,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1225726934",
   "fonte": "site",
@@ -2547,10 +2682,10 @@
   "autor": "",
   "creditos_url": "https://www.sushimarvegano.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.607493"
+  "atualizado_em": "2026-12-17T14:23:41.016892"
  },
  {
-  "id": 154,
+  "id": 171,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1227203767",
   "fonte": "site",
@@ -2562,10 +2697,10 @@
   "autor": "",
   "creditos_url": "http://www.labraciera.com.br/;https://labraciera.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.607861"
+  "atualizado_em": "2026-12-17T14:23:41.017179"
  },
  {
-  "id": 155,
+  "id": 172,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1227212494",
   "fonte": "site",
@@ -2577,10 +2712,10 @@
   "autor": "",
   "creditos_url": "https://www.suplicycafes.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.608213"
+  "atualizado_em": "2026-12-17T14:23:41.017529"
  },
  {
-  "id": 156,
+  "id": 173,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1227212494",
   "fonte": "site",
@@ -2592,10 +2727,10 @@
   "autor": "",
   "creditos_url": "https://www.suplicycafes.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.608551"
+  "atualizado_em": "2026-12-17T14:23:41.017831"
  },
  {
-  "id": 157,
+  "id": 174,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1227212494",
   "fonte": "site",
@@ -2607,10 +2742,10 @@
   "autor": "",
   "creditos_url": "https://www.suplicycafes.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.608971"
+  "atualizado_em": "2026-12-17T14:23:41.018120"
  },
  {
-  "id": 158,
+  "id": 175,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1228465378",
   "fonte": "site",
@@ -2622,10 +2757,10 @@
   "autor": "",
   "creditos_url": "http://www.pateosaborpaulista.com.br",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.609354"
+  "atualizado_em": "2026-12-17T14:23:41.018433"
  },
  {
-  "id": 159,
+  "id": 176,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1228647881",
   "fonte": "site",
@@ -2637,10 +2772,10 @@
   "autor": "",
   "creditos_url": "https://boladossucos.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.609743"
+  "atualizado_em": "2026-12-17T14:23:41.018729"
  },
  {
-  "id": 160,
+  "id": 177,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1251674385",
   "fonte": "commons",
@@ -2652,10 +2787,10 @@
   "autor": "Giulia Granchi",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Resid%C3%AAncia_Vilanova_Artigas_II_09.jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.610104"
+  "atualizado_em": "2026-12-17T14:23:41.019033"
  },
  {
-  "id": 161,
+  "id": 178,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1353488907",
   "fonte": "site",
@@ -2667,10 +2802,10 @@
   "autor": "",
   "creditos_url": "https://www.restaurantehospedaria.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.610442"
+  "atualizado_em": "2026-12-17T14:23:41.019341"
  },
  {
-  "id": 162,
+  "id": 179,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1376188419",
   "fonte": "site",
@@ -2682,10 +2817,10 @@
   "autor": "",
   "creditos_url": "https://quintaldoespeto.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.610830"
+  "atualizado_em": "2026-12-17T14:23:41.019638"
  },
  {
-  "id": 163,
+  "id": 180,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1422562001",
   "fonte": "site",
@@ -2697,10 +2832,10 @@
   "autor": "",
   "creditos_url": "http://www.eltranvia.com.br",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.611192"
+  "atualizado_em": "2026-12-17T14:23:41.019928"
  },
  {
-  "id": 164,
+  "id": 181,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1442932704",
   "fonte": "site",
@@ -2712,10 +2847,10 @@
   "autor": "",
   "creditos_url": "https://www.achapa.com.br",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.611626"
+  "atualizado_em": "2026-12-17T14:23:41.020217"
  },
  {
-  "id": 165,
+  "id": 182,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1442932707",
   "fonte": "site",
@@ -2727,10 +2862,10 @@
   "autor": "",
   "creditos_url": "https://www.ilpastaio.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.612013"
+  "atualizado_em": "2026-12-17T14:23:41.020525"
  },
  {
-  "id": 166,
+  "id": 183,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1557419754",
   "fonte": "site",
@@ -2742,10 +2877,10 @@
   "autor": "",
   "creditos_url": "https://oizumisushi.com",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.612430"
+  "atualizado_em": "2026-12-17T14:23:41.020818"
  },
  {
-  "id": 167,
+  "id": 184,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1563600198",
   "fonte": "site",
@@ -2757,10 +2892,10 @@
   "autor": "",
   "creditos_url": "http://wa.me/5511958450983",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.612939"
+  "atualizado_em": "2026-12-17T14:23:41.021121"
  },
  {
-  "id": 168,
+  "id": 185,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1563600198",
   "fonte": "site",
@@ -2772,10 +2907,10 @@
   "autor": "",
   "creditos_url": "http://wa.me/5511958450983",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.613337"
+  "atualizado_em": "2026-12-17T14:23:41.021442"
  },
  {
-  "id": 169,
+  "id": 186,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1563600198",
   "fonte": "site",
@@ -2787,10 +2922,10 @@
   "autor": "",
   "creditos_url": "http://wa.me/5511958450983",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.613736"
+  "atualizado_em": "2026-12-17T14:23:41.021739"
  },
  {
-  "id": 170,
+  "id": 187,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1563600198",
   "fonte": "site",
@@ -2802,10 +2937,10 @@
   "autor": "",
   "creditos_url": "http://wa.me/5511958450983",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.614108"
+  "atualizado_em": "2026-12-17T14:23:41.022032"
  },
  {
-  "id": 171,
+  "id": 188,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1563600198",
   "fonte": "site",
@@ -2817,10 +2952,10 @@
   "autor": "",
   "creditos_url": "http://wa.me/5511958450983",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.614461"
+  "atualizado_em": "2026-12-17T14:23:41.022337"
  },
  {
-  "id": 172,
+  "id": 189,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1563600198",
   "fonte": "site",
@@ -2832,10 +2967,10 @@
   "autor": "",
   "creditos_url": "http://wa.me/5511958450983",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.614819"
+  "atualizado_em": "2026-12-17T14:23:41.022639"
  },
  {
-  "id": 173,
+  "id": 190,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1563600198",
   "fonte": "site",
@@ -2847,10 +2982,10 @@
   "autor": "",
   "creditos_url": "http://wa.me/5511958450983",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.615191"
+  "atualizado_em": "2026-12-17T14:23:41.022928"
  },
  {
-  "id": 174,
+  "id": 191,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1563600198",
   "fonte": "site",
@@ -2862,10 +2997,10 @@
   "autor": "",
   "creditos_url": "http://wa.me/5511958450983",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.615560"
+  "atualizado_em": "2026-12-17T14:23:41.023218"
  },
  {
-  "id": 175,
+  "id": 192,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1563600198",
   "fonte": "site",
@@ -2877,10 +3012,10 @@
   "autor": "",
   "creditos_url": "http://wa.me/5511958450983",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.615954"
+  "atualizado_em": "2026-12-17T14:23:41.023546"
  },
  {
-  "id": 176,
+  "id": 193,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1563600198",
   "fonte": "site",
@@ -2892,10 +3027,10 @@
   "autor": "",
   "creditos_url": "http://wa.me/5511958450983",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.616345"
+  "atualizado_em": "2026-12-17T14:23:41.023843"
  },
  {
-  "id": 177,
+  "id": 194,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1576198686",
   "fonte": "site",
@@ -2907,10 +3042,10 @@
   "autor": "",
   "creditos_url": "https://1908coffeestation.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.616817"
+  "atualizado_em": "2026-12-17T14:23:41.024137"
  },
  {
-  "id": 178,
+  "id": 195,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/222065667",
   "fonte": "site",
@@ -2922,10 +3057,10 @@
   "autor": "",
   "creditos_url": "http://www.pracasaolourenco.com.br",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.617256"
+  "atualizado_em": "2026-12-17T14:23:41.024448"
  },
  {
-  "id": 195,
+  "id": 196,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/270895986",
   "fonte": "busca_commons",
@@ -2937,10 +3072,10 @@
   "autor": "CORRETOR-CARVALHO",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Habib%27s_-_Avenida_Engenheiro_Armando_de_Arruda_Pereira,_2285_-_Jabaquara_-_panoramio.jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:32:57.103593"
+  "atualizado_em": "2026-12-17T14:23:41.024748"
  },
  {
-  "id": 200,
+  "id": 197,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/304375141",
   "fonte": "busca_commons",
@@ -2952,10 +3087,10 @@
   "autor": "CORRETOR-CARVALHO",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Boteco_S%C3%A3o_Bento_Itaim_-_Rua_Leopoldo_Couto_Magalh%C3%A3es_Jr_x_Jo%C3%A3o_Cacheira_-_panoramio.jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:32:57.106051"
+  "atualizado_em": "2026-12-17T14:23:41.025040"
  },
  {
-  "id": 179,
+  "id": 198,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/372287478",
   "fonte": "site",
@@ -2967,10 +3102,10 @@
   "autor": "",
   "creditos_url": "https://novilhodeprata.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.617690"
+  "atualizado_em": "2026-12-17T14:23:41.025358"
  },
  {
-  "id": 180,
+  "id": 199,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/421150784",
   "fonte": "site",
@@ -2982,10 +3117,10 @@
   "autor": "",
   "creditos_url": "https://www.solardarepublica.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.618100"
+  "atualizado_em": "2026-12-17T14:23:41.025659"
  },
  {
-  "id": 181,
+  "id": 200,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/421541761",
   "fonte": "site",
@@ -2997,10 +3132,10 @@
   "autor": "",
   "creditos_url": "https://labraciera.com.br",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.618485"
+  "atualizado_em": "2026-12-17T14:23:41.025952"
  },
  {
-  "id": 182,
+  "id": 201,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/423241877",
   "fonte": "site",
@@ -3012,10 +3147,10 @@
   "autor": "",
   "creditos_url": "https://www.dbrescia.com.br",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.618877"
+  "atualizado_em": "2026-12-17T14:23:41.026244"
  },
  {
-  "id": 183,
+  "id": 202,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/427410157",
   "fonte": "site",
@@ -3027,10 +3162,10 @@
   "autor": "",
   "creditos_url": "https://acasamadal.com/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.619300"
+  "atualizado_em": "2026-12-17T14:23:41.026570"
  },
  {
-  "id": 184,
+  "id": 203,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/440962614",
   "fonte": "site",
@@ -3042,10 +3177,10 @@
   "autor": "",
   "creditos_url": "https://chefbenon.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.619722"
+  "atualizado_em": "2026-12-17T14:23:41.026888"
  },
  {
-  "id": 207,
+  "id": 204,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/450165411",
   "fonte": "busca_commons",
@@ -3057,10 +3192,10 @@
   "autor": "Carlos Varela",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Racionais_MC%27s,_Carioca_Club_em_S%C3%A3o_Paulo.jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:32:57.109221"
+  "atualizado_em": "2026-12-17T14:23:41.027185"
  },
  {
-  "id": 185,
+  "id": 205,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/450691341",
   "fonte": "osm_image",
@@ -3072,10 +3207,10 @@
   "autor": "",
   "creditos_url": "",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.620138"
+  "atualizado_em": "2026-12-17T14:23:41.027507"
  },
  {
-  "id": 209,
+  "id": 206,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/464246240",
   "fonte": "openverse",
@@ -3087,10 +3222,10 @@
   "autor": "Associação Japonesa de Santos (AJS)",
   "creditos_url": "https://www.flickr.com/photos/43915307@N05/15221911858",
   "status": "pendente",
-  "atualizado_em": "2026-12-16T12:32:57.110123"
+  "atualizado_em": "2026-12-17T14:23:41.027803"
  },
  {
-  "id": 210,
+  "id": 207,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/464246240",
   "fonte": "openverse",
@@ -3102,7 +3237,7 @@
   "autor": "Associação Japonesa de Santos (AJS)",
   "creditos_url": "https://www.flickr.com/photos/43915307@N05/15385434216",
   "status": "pendente",
-  "atualizado_em": "2026-12-16T12:32:57.110601"
+  "atualizado_em": "2026-12-17T14:23:41.028098"
  },
  {
   "id": 208,
@@ -3117,10 +3252,10 @@
   "autor": "Associação Japonesa de Santos (AJS)",
   "creditos_url": "https://www.flickr.com/photos/43915307@N05/15405260491",
   "status": "pendente",
-  "atualizado_em": "2026-12-16T12:32:57.109683"
+  "atualizado_em": "2026-12-17T14:23:41.028416"
  },
  {
-  "id": 186,
+  "id": 209,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/464247862",
   "fonte": "site",
@@ -3132,10 +3267,10 @@
   "autor": "",
   "creditos_url": "http://jokerclub.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.620500"
+  "atualizado_em": "2026-12-17T14:23:41.028720"
  },
  {
-  "id": 187,
+  "id": 210,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/520695555",
   "fonte": "osm_image",
@@ -3147,10 +3282,10 @@
   "autor": "",
   "creditos_url": "",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.620941"
+  "atualizado_em": "2026-12-17T14:23:41.029013"
  },
  {
-  "id": 188,
+  "id": 211,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/553187300",
   "fonte": "site",
@@ -3162,10 +3297,10 @@
   "autor": "",
   "creditos_url": "https://www.sisenor.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.621331"
+  "atualizado_em": "2026-12-17T14:23:41.029320"
  },
  {
-  "id": 189,
+  "id": 212,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/553187300",
   "fonte": "site",
@@ -3177,10 +3312,10 @@
   "autor": "",
   "creditos_url": "https://www.sisenor.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.621773"
+  "atualizado_em": "2026-12-17T14:23:41.029685"
  },
  {
-  "id": 190,
+  "id": 213,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/563892004",
   "fonte": "site",
@@ -3192,10 +3327,10 @@
   "autor": "",
   "creditos_url": "https://francispizzas.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.622154"
+  "atualizado_em": "2026-12-17T14:23:41.030001"
  },
  {
-  "id": 191,
+  "id": 214,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/696032967",
   "fonte": "site",
@@ -3207,10 +3342,10 @@
   "autor": "",
   "creditos_url": "https://www.tembui.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.622526"
+  "atualizado_em": "2026-12-17T14:23:41.030332"
  },
  {
-  "id": 192,
+  "id": 215,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/714078089",
   "fonte": "site",
@@ -3222,10 +3357,10 @@
   "autor": "",
   "creditos_url": "https://www.jardineiragrill.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.622900"
+  "atualizado_em": "2026-12-17T14:23:41.030652"
  },
  {
-  "id": 193,
+  "id": 216,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/749867552",
   "fonte": "site",
@@ -3237,10 +3372,10 @@
   "autor": "",
   "creditos_url": "https://www.chinalake.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.623244"
+  "atualizado_em": "2026-12-17T14:23:41.030952"
  },
  {
-  "id": 194,
+  "id": 217,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/931152807",
   "fonte": "osm_image",
@@ -3252,6 +3387,6 @@
   "autor": "",
   "creditos_url": "",
   "status": "aprovada",
-  "atualizado_em": "2026-12-16T12:13:24.623517"
+  "atualizado_em": "2026-12-17T14:23:41.031203"
  }
 ]
