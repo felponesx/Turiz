@@ -5884,7 +5884,7 @@
   "gratuito": false,
   "ingresso_url": "",
   "nome_norm": "slayer",
-  "status": "agendado",
+  "status": "encerrado",
   "fuso": "",
   "data_incerta": false,
   "preco_max": null,
@@ -5899,7 +5899,7 @@
   "extra": {
    "prioridade": 40
   },
-  "atualizado_em": "2026-12-16T21:14:01.219122"
+  "atualizado_em": "2026-12-17T06:05:51.732255"
  },
  {
   "id": 158,
