@@ -3,7 +3,7 @@ from typing import Literal, Optional
 
 from pydantic import BaseModel, Field
 
-TIPOS_NOTICIA = ("inauguracao", "fechamento", "mudanca_endereco", "novo_chef", "novo_prato", "evento", "premiacao", "expansao", "mudanca_cardapio", "tendencia", "outro")
+TIPOS_NOTICIA = ("inauguracao", "fechamento", "mudanca_endereco", "novo_chef", "novo_prato", "evento", "premiacao", "expansao", "mudanca_cardapio", "tendencia", "turne", "festival", "ingressos", "outro")
 TIPOS_MENCAO = ("recomendacao", "critica", "lista", "premiacao", "noticia", "outro")
 
 

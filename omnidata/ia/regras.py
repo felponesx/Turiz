@@ -20,6 +20,42 @@ REGRAS_NOTICIA = [
 PALAVRAS_GASTRO = re.compile(r"\b(restaurantes?|bares|bar|botecos?|botequins?|cozinhas?|chefs?|cardapios?|pratos?|gastronomi\w*|comidas?|bistros?|pizzarias?|cafes?|"
                              r"cafeterias?|padarias?|hamburguer\w*|sushis?|drinques?|drinks?|coqueteis|coquetel|cantinas?|lanchonetes?|churrascarias?|"
                              r"confeitarias?|docerias?|cervejarias?|sorveterias?|massas|culinari\w*|menus?|lanchonetes?|food ?trucks?|feijoadas?|pizzas?)\b", re.I)
+# ---- notícias de FESTIVAIS e shows (categoria "festivais"): anúncios de turnê, line-up, venda de ingressos ----
+PALAVRAS_SHOW = re.compile(r"\b(turne|turnes|tour|show|shows|festival|festivais|line ?up|ingressos?|pre ?venda|apresentacao|apresentacoes|"
+                           r"concerto|rock in rio|lollapalooza|the town|primavera sound|tomorrowland|carnaval|reveillon|sao joao)\b", re.I)
+REGRAS_FESTIVAL = [
+    ("ingressos", r"\b(ingressos?|pre ?venda|venda geral|vendas? (de )?ingressos|ja (estao )?a venda)\b"),
+    ("turne", r"\b(turne|turnes|tour|volta ao brasil|vem ao brasil|shows? no brasil|shows? em sao paulo|anuncia shows?|datas? no brasil)\b"),
+    ("festival", r"\b(festival|festivais|line ?up|atracoes|rock in rio|lollapalooza|the town|primavera sound|tomorrowland|carnaval|reveillon)\b"),
+]
+# prêmios gastronômicos recorrentes: a notícia que os cita ganha a etiqueta `premio` (só etiqueta, sem inventar resultado)
+PREMIOS = [
+    ("Guia Michelin", r"\b(guia )?michelin\b|\bbib gourmand\b"),
+    ("Comida di Buteco", r"\bcomida di buteco\b"),
+    ("50 Best", r"\b(world'?s|latin america'?s) 50 best\b|\b50 best\b"),
+    ("Veja Comer & Beber", r"\b(premio|guia) veja (sao paulo )?comer (e|&) beber\b|\bveja comer (e|&) beber\b"),
+    ("Prêmio Bar", r"\bpremio (bares?|melhores bares)\b"),
+]
+
+
+def classificar_festival(texto: str) -> tuple[str, float]:
+    titulo = (texto or "").partition("\n")[0]
+    for alvo, conf in ((titulo, 0.6), (texto or "", 0.45)):
+        t = sem_acento(alvo).lower()
+        for tipo, rx in REGRAS_FESTIVAL:
+            if re.search(rx, t):
+                return tipo, conf
+    return "outro", 0.3
+
+
+def premio_citado(texto: str):
+    t = sem_acento(texto or "").lower().replace("’", "'")
+    for nome, rx in PREMIOS:
+        if re.search(rx, t):
+            return nome
+    return None
+
+
 DIA_DA_SEMANA = re.compile(r"\b(segunda|terca|quarta|quinta|sexta)[- ]feiras?\b")    # "sexta-feira" não é feira
 
 

@@ -265,3 +265,29 @@ def test_instagram_para_quando_a_meta_recusa_o_token():
     perfis = [{"ref": f"osm:n/{i}", "usuario": f"u{i}"} for i in range(10)]
     out, erros, aviso = social.instagram(cli, "t", "1", perfis, 10)
     assert out == {} and len(chamadas) == 1 and "190" in aviso
+
+
+FEED_SHOWS = b"""<rss><channel>
+<item><title>BTS anuncia turne no Brasil em 2029</title><link>https://musica.com.br/bts</link><pubDate>Mon, 14 Dec 2026 10:00:00 -0300</pubDate><description>Datas em Sao Paulo.</description></item>
+<item><title>Ingressos para o festival The Town entram em pre-venda</title><link>https://musica.com.br/town</link></item>
+<item><title>Novela estreia na segunda</title><link>https://musica.com.br/novela</link></item>
+<item><title>Guia Michelin chega ao Brasil com novas estrelas para restaurantes</title><link>https://musica.com.br/mich</link></item>
+</channel></rss>"""
+
+
+def test_noticias_por_categoria_festivais_e_premio_gastronomico(tmp_path):
+    d = _dados(tmp_path, LUGARES)
+    ver = tmp_path / "v.yml"
+    ver.write_text(yaml.safe_dump({"noticias": [{"veiculo": "Musica", "url": "https://musica.com.br/feed", "filtrar": True, "categoria": "festivais"},
+                                                {"veiculo": "Gastro", "url": "https://gastro.com.br/feed", "filtrar": True}]}))
+    cli = Cli(lambda u: Resp(content=FEED_SHOWS))
+    editorial.coletar(d, cliente=cli, agora=AGORA, verificados=str(ver))
+    ns = {n["link"].rsplit("/", 1)[1]: n for n in arquivos.ler(d, "noticias.json")["itens"] if n["veiculo"] == "Musica"}
+    assert ns["bts"]["categoria"] == "festivais" and ns["bts"]["tipo"] == "turne"
+    assert ns["town"]["tipo"] == "ingressos" and "novela" not in ns            # só turnê/festival/ingresso; o resto fica de fora
+    gs = {n["link"].rsplit("/", 1)[1]: n for n in arquivos.ler(d, "noticias.json")["itens"] if n["veiculo"] == "Gastro"}
+    assert gs["mich"]["categoria"] == "gastronomia" and gs["mich"]["premio"] == "Guia Michelin"
+    assert "bts" not in gs and "town" not in gs                                  # notícia de show não vaza para gastronomia
+    n1 = len(arquivos.ler(d, "noticias.json")["itens"])
+    editorial.coletar(d, cliente=cli, agora=AGORA, verificados=str(ver))
+    assert len(arquivos.ler(d, "noticias.json")["itens"]) == n1                 # idempotente

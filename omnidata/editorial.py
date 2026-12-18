@@ -23,7 +23,7 @@ from revisao.texto import PALAVRAS_GENERICAS, nome_chave, normalizar_nome
 
 from . import arquivos, config, feeds, fontes, log
 from .ia import escolher
-from .ia.regras import PALAVRAS_GASTRO
+from .ia.regras import PALAVRAS_GASTRO, PALAVRAS_SHOW, classificar_festival, premio_citado
 from .rede import Bloqueado, cliente_padrao
 
 _RAIZ = os.path.dirname(__file__)
@@ -64,7 +64,7 @@ def sondar(cliente=None, candidatos=CANDIDATOS, saida=VERIFICADOS, agora=None) -
                     st["itens"] = len(itens)
                     st["resultado"] = "ok" if itens else "sem_itens"
                     if itens:
-                        ok[tipo].append({"veiculo": c["veiculo"], "url": c["url"], "filtrar": bool(c.get("filtrar")), "verificado_em": agora.date().isoformat(), "itens_na_sondagem": len(itens)})
+                        ok[tipo].append({"veiculo": c["veiculo"], "url": c["url"], "filtrar": bool(c.get("filtrar")), "categoria": c.get("categoria", "gastronomia"), "verificado_em": agora.date().isoformat(), "itens_na_sondagem": len(itens)})
             except Bloqueado as exc:
                 st["resultado"] = "bloqueado: " + str(exc)[:80]
             except (httpx.HTTPError, OSError) as exc:
@@ -223,9 +223,17 @@ def coletar(dados="data", cliente=None, agora=None, ia=None, verificados=VERIFIC
         if n.get("lugares_metodo") != METODO_MENCAO:      # refaz a ligação notícia → lugar com as regras atuais
             n["lugares"] = [{"ref": a["refs"][0], "nome": idx.nome.get(a["refs"][0], "")} for a in idx.achar(texto_n) if not a["ambiguo"]][:5]
             n["lugares_metodo"] = METODO_MENCAO
-        if str(n.get("classificado_por", "")).startswith("regras:") and n["classificado_por"] != f"regras:{regras.modelo}":
+        if n.get("categoria", "gastronomia") == "gastronomia" and str(n.get("classificado_por", "")).startswith("regras:") and n["classificado_por"] != f"regras:{regras.modelo}":
             r = regras.extrair("classificar_noticia", texto_n)        # regras mudaram: reclassifica (sem custo)
             n.update(tipo=r.dados["tipo"], confianca=r.dados["confianca"], classificado_por=f"regras:{regras.modelo}")
+        n.setdefault("categoria", "gastronomia")
+        if n["categoria"] == "gastronomia" and not n.get("premio") and (pn := premio_citado(texto_n)):
+            n["premio"] = pn
+        if n["categoria"] == "festivais":
+            if n["tipo"] == "outro":
+                descartadas.append(nid)
+                del noticias[nid]
+            continue
         if n["veiculo"] in geral and not n["lugares"] and (n["tipo"] == "outro" or not PALAVRAS_GASTRO.search(normalizar_nome(texto_n))):
             descartadas.append(nid)
             del noticias[nid]
@@ -247,13 +255,27 @@ def coletar(dados="data", cliente=None, agora=None, ia=None, verificados=VERIFIC
                 continue
             for it in itens:
                 texto = f"{it['titulo']}.\n{it['resumo']}"
-                achados = idx.achar(texto)
-                if fd.get("filtrar") and not PALAVRAS_GASTRO.search(normalizar_nome(texto)) and not any(not a["ambiguo"] for a in achados):
+                cat = fd.get("categoria", "gastronomia") if tipo == "noticias" else "gastronomia"
+                achados = idx.achar(texto) if cat == "gastronomia" else []
+                if cat == "festivais":
+                    if not PALAVRAS_SHOW.search(normalizar_nome(texto)):
+                        continue                # feed geral de cultura: só anúncio de turnê/festival/ingresso
+                elif fd.get("filtrar") and not PALAVRAS_GASTRO.search(normalizar_nome(texto)) and not any(not a["ambiguo"] for a in achados):
                     continue                    # feed geral: só entra o que é de gastronomia ou cita um lugar da base
                 cont[tipo]["itens"] += 1
                 if tipo == "noticias":
                     nid = _id(it["link"])
                     if nid in noticias or nid in descartadas:
+                        continue
+                    if cat == "festivais":
+                        tp, cf = classificar_festival(texto)
+                        if tp == "outro":
+                            descartadas.append(nid)
+                            continue
+                        noticias[nid] = {"id": nid, "veiculo": fd["veiculo"], "categoria": "festivais", "titulo": it["titulo"][:250], "link": it["link"], "data": it["data"] or iso,
+                                         "trecho": _trecho(it, ed.get("trecho_max", 200)), "tipo": tp, "confianca": cf, "classificado_por": "regras:festivais-v1",
+                                         "lugares": [], "lugares_metodo": METODO_MENCAO, "coletado_em": iso}
+                        cont[tipo]["novos"] += 1
                         continue
                     if chamadas < max_ia or prov.nome == "regras":
                         res = prov.extrair("classificar_noticia", texto)
@@ -266,11 +288,11 @@ def coletar(dados="data", cliente=None, agora=None, ia=None, verificados=VERIFIC
                         descartadas.append(nid)          # feed geral: notícia sem tipo útil e sem lugar da base fica de fora
                         cont[tipo]["descartados"] = cont[tipo].get("descartados", 0) + 1
                         continue
-                    noticias[nid] = {"id": nid, "veiculo": fd["veiculo"], "titulo": it["titulo"][:250], "link": it["link"], "data": it["data"] or iso,
+                    noticias[nid] = {"id": nid, "veiculo": fd["veiculo"], "categoria": "gastronomia", "titulo": it["titulo"][:250], "link": it["link"], "data": it["data"] or iso,
                                      "trecho": _trecho(it, ed.get("trecho_max", 200)), "tipo": res.dados["tipo"], "confianca": res.dados["confianca"],
                                      "classificado_por": f"{res.provedor}:{res.modelo}", "lugares": [{"ref": a["refs"][0], "nome": idx.nome.get(a["refs"][0], "")}
                                                                                                     for a in achados if not a["ambiguo"]][:5],
-                                     "lugares_metodo": METODO_MENCAO, "coletado_em": iso} | ({"videos": it["videos"]} if it.get("videos") else {})
+                                     "lugares_metodo": METODO_MENCAO, "coletado_em": iso} | ({"videos": it["videos"]} if it.get("videos") else {}) | ({"premio": pn} if (pn := premio_citado(texto)) else {})
                     cont[tipo]["novos"] += 1
                 else:
                     res = escolher("regras").extrair("extrair_mencao", texto)

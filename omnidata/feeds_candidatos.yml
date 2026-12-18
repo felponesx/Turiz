@@ -21,3 +21,14 @@ noticias:
   - {veiculo: "Veja São Paulo", url: "https://vejasp.abril.com.br/feed/", filtrar: true}
   - {veiculo: "Estadão — São Paulo", url: "https://www.estadao.com.br/arc/outboundfeeds/feeds/rss/sections/sao-paulo/", filtrar: true}
   - {veiculo: "CNN Brasil", url: "https://www.cnnbrasil.com.br/feed/", filtrar: true}
+  # ---- festivais e shows (categoria "festivais"): só entram itens sobre turnê, festival, line-up e ingressos ----
+  - {veiculo: "g1 Pop & Arte", url: "https://g1.globo.com/rss/g1/pop-arte/", filtrar: true, categoria: festivais}
+  - {veiculo: "Folha — Ilustrada", url: "https://feeds.folha.uol.com.br/ilustrada/rss091.xml", filtrar: true, categoria: festivais}
+  - {veiculo: "Rolling Stone Brasil", url: "https://rollingstone.uol.com.br/feed/", filtrar: true, categoria: festivais}
+  - {veiculo: "Billboard Brasil", url: "https://billboard.com.br/feed/", filtrar: true, categoria: festivais}
+  - {veiculo: "Estadão — Cultura", url: "https://www.estadao.com.br/arc/outboundfeeds/feeds/rss/sections/cultura/", filtrar: true, categoria: festivais}
+  - {veiculo: "CNN Brasil — Entretenimento", url: "https://www.cnnbrasil.com.br/entretenimento/feed/", filtrar: true, categoria: festivais}
+  - {veiculo: "Veja São Paulo — Shows", url: "https://vejasp.abril.com.br/cultura-lazer/feed/", filtrar: true, categoria: festivais}
+  - {veiculo: "Omelete — Música", url: "https://www.omelete.com.br/musica/feed", filtrar: true, categoria: festivais}
+  # gastronomia internacional (prêmios como Michelin / 50 Best)
+  - {veiculo: "Eater", url: "https://www.eater.com/rss/index.xml", filtrar: true, categoria: gastronomia}
