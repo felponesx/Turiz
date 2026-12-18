@@ -427,9 +427,9 @@
   "local_id": 8,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-12-17T13:26:30.007272",
+  "visto_em": "2026-12-18T22:11:32.743466",
   "extra": {},
-  "atualizado_em": "2026-12-17T13:26:30.007701"
+  "atualizado_em": "2026-12-18T22:11:32.743681"
  },
  {
   "id": 13,
@@ -463,9 +463,9 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-12-17T13:26:32.332179",
+  "visto_em": "2026-12-18T22:11:34.950748",
   "extra": {},
-  "atualizado_em": "2026-12-17T13:26:32.332343"
+  "atualizado_em": "2026-12-18T22:11:34.950955"
  },
  {
   "id": 14,
@@ -535,9 +535,9 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-12-17T13:26:36.927087",
+  "visto_em": "2026-12-18T22:11:39.771392",
   "extra": {},
-  "atualizado_em": "2026-12-17T13:26:36.927245"
+  "atualizado_em": "2026-12-18T22:11:39.771620"
  },
  {
   "id": 16,
@@ -571,9 +571,9 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-12-17T13:26:23.070072",
+  "visto_em": "2026-12-18T22:11:22.064818",
   "extra": {},
-  "atualizado_em": "2026-12-17T13:26:23.070241"
+  "atualizado_em": "2026-12-18T22:11:22.065030"
  },
  {
   "id": 17,
@@ -715,9 +715,9 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-12-17T13:25:53.018298",
+  "visto_em": "2026-12-18T22:10:49.968368",
   "extra": {},
-  "atualizado_em": "2026-12-17T13:25:53.018461"
+  "atualizado_em": "2026-12-18T22:10:49.968654"
  },
  {
   "id": 21,
@@ -751,9 +751,9 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-12-17T13:26:39.284221",
+  "visto_em": "2026-12-18T22:11:42.017807",
   "extra": {},
-  "atualizado_em": "2026-12-17T13:26:39.284381"
+  "atualizado_em": "2026-12-18T22:11:42.018021"
  },
  {
   "id": 22,
@@ -2095,11 +2095,11 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": "2026-11-19T20:46:44.783824",
-  "visto_em": "2026-12-17T13:27:13.805087",
+  "visto_em": "2026-12-18T22:12:34.357834",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-17T13:27:13.805256"
+  "atualizado_em": "2026-12-18T22:12:34.358061"
  },
  {
   "id": 58,
@@ -2464,7 +2464,7 @@
   "gratuito": false,
   "ingresso_url": "https://www.ticket360.com.br/evento/34186/ingressos-para-matheus-e-kauan",
   "nome_norm": "matheus kauan",
-  "status": "agendado",
+  "status": "encerrado",
   "fuso": "",
   "data_incerta": false,
   "preco_max": null,
@@ -2479,7 +2479,7 @@
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-17T13:25:50.419812"
+  "atualizado_em": "2026-12-18T22:12:36.402893"
  },
  {
   "id": 68,
@@ -2639,8 +2639,8 @@
   "fonte_id": "44e4cb1f96260de1437c",
   "titulo": "Deixa Arder Let It Burn Chico Chico Show de Encerramento",
   "descricao": "Chico Chico fecha ciclo de uma turnê que conquistou palcos e casas lotadas pelo Brasil Depois de um ano na estrada com “Let It Burn / Deixa Arder”, o artista anuncia último show em São Paulo, na Audio Chico Chico se apresenta no dia 19 de dezembro, na Audio, em São Paulo, com a turnê “Let It Burn / Deixa Arder”. O…",
-  "inicio": "2026-12-19T00:00:00",
-  "fim": "2026-12-19T00:00:00",
+  "inicio": "2026-12-20T00:30:00",
+  "fim": "2026-12-20T12:30:00",
   "local_nome": "Audio",
   "endereco": "Av. Francisco Matarazzo, 694, São Paulo",
   "lat": -23.52827570365205,
@@ -2665,11 +2665,11 @@
   "local_id": 7,
   "organizador_id": null,
   "coletado_em": "2026-11-22T19:50:57.230516",
-  "visto_em": "2026-12-17T13:25:55.305294",
+  "visto_em": "2026-12-18T22:10:52.366329",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-17T13:25:55.305460"
+  "atualizado_em": "2026-12-18T22:10:52.368142"
  },
  {
   "id": 73,
@@ -2703,11 +2703,11 @@
   "local_id": 6,
   "organizador_id": null,
   "coletado_em": "2026-11-22T19:50:59.859246",
-  "visto_em": "2026-12-17T13:25:57.601705",
+  "visto_em": "2026-12-18T22:10:54.639968",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-17T13:25:57.601872"
+  "atualizado_em": "2026-12-18T22:10:54.640181"
  },
  {
   "id": 74,
@@ -3311,11 +3311,11 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": "2026-11-25T21:50:49.237860",
-  "visto_em": "2026-12-17T13:26:48.445911",
+  "visto_em": "2026-12-18T22:11:59.451073",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-17T13:26:48.446087"
+  "atualizado_em": "2026-12-18T22:11:59.451281"
  },
  {
   "id": 90,
@@ -3691,11 +3691,11 @@
   "local_id": 37,
   "organizador_id": null,
   "coletado_em": "2026-11-28T20:19:15.743031",
-  "visto_em": "2026-12-17T13:26:09.165904",
+  "visto_em": "2026-12-18T22:11:06.135332",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-17T13:26:09.166084"
+  "atualizado_em": "2026-12-18T22:11:06.135561"
  },
  {
   "id": 100,
@@ -3729,11 +3729,11 @@
   "local_id": 5,
   "organizador_id": null,
   "coletado_em": "2026-11-28T20:19:18.130300",
-  "visto_em": "2026-12-17T13:26:50.716846",
+  "visto_em": "2026-12-18T22:11:08.404100",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-17T13:26:50.717284"
+  "atualizado_em": "2026-12-18T22:11:08.404307"
  },
  {
   "id": 101,
@@ -3752,7 +3752,7 @@
   "lugar_fonte_id": "5e87afae7224f74e",
   "categoria": "shows",
   "imagem_url": "https://images.ticket360.com.br/images.ticket360/eventos/principal/34460-20261107121223.webp",
-  "preco_min": 114.0,
+  "preco_min": 90.0,
   "gratuito": false,
   "ingresso_url": "https://www.ticket360.com.br/evento/34460/ingressos-para-mundo-torajo-especial-de-natal-data-extra",
   "nome_norm": "mundo torajo especial de natal data extra",
@@ -3767,11 +3767,11 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": "2026-11-28T20:19:20.416781",
-  "visto_em": "2026-12-17T13:26:53.030742",
+  "visto_em": "2026-12-18T22:12:01.865825",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-17T13:26:53.030911"
+  "atualizado_em": "2026-12-18T22:12:01.866602"
  },
  {
   "id": 102,
@@ -3805,11 +3805,11 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": "2026-11-28T20:19:22.720017",
-  "visto_em": "2026-12-17T13:26:27.645553",
+  "visto_em": "2026-12-18T22:11:28.257720",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-17T13:26:27.645720"
+  "atualizado_em": "2026-12-18T22:11:28.257934"
  },
  {
   "id": 103,
@@ -3843,11 +3843,11 @@
   "local_id": 38,
   "organizador_id": null,
   "coletado_em": "2026-11-28T20:19:24.988867",
-  "visto_em": "2026-12-17T13:26:55.358216",
+  "visto_em": "2026-12-18T22:12:15.705670",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-17T13:26:55.358379"
+  "atualizado_em": "2026-12-18T22:12:15.705880"
  },
  {
   "id": 104,
@@ -3881,11 +3881,11 @@
   "local_id": 39,
   "organizador_id": null,
   "coletado_em": "2026-11-28T20:19:27.284563",
-  "visto_em": "2026-12-17T13:26:57.647369",
+  "visto_em": "2026-12-18T22:12:17.972815",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-17T13:26:57.647795"
+  "atualizado_em": "2026-12-18T22:12:17.973020"
  },
  {
   "id": 105,
@@ -3904,7 +3904,7 @@
   "lugar_fonte_id": "",
   "categoria": "festivais",
   "imagem_url": "https://images.ticket360.com.br/images.ticket360/eventos/principal/32943-20261216175926.webp",
-  "preco_min": 704.0,
+  "preco_min": 726.0,
   "gratuito": false,
   "ingresso_url": "https://www.ticket360.com.br/evento/32943/ingressos-para-reveillon-sampa-festival-2027",
   "nome_norm": "reveillon sampa festival 2027",
@@ -3919,11 +3919,11 @@
   "local_id": 40,
   "organizador_id": null,
   "coletado_em": "2026-11-29T20:41:50.089137",
-  "visto_em": "2026-12-17T13:27:00.084533",
+  "visto_em": "2026-12-18T22:12:20.222462",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-17T13:27:00.084697"
+  "atualizado_em": "2026-12-18T22:12:20.222953"
  },
  {
   "id": 106,
@@ -3957,11 +3957,11 @@
   "local_id": 5,
   "organizador_id": null,
   "coletado_em": "2026-11-29T20:41:52.349660",
-  "visto_em": "2026-12-17T13:27:02.358808",
+  "visto_em": "2026-12-18T22:12:22.468078",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-17T13:27:02.358987"
+  "atualizado_em": "2026-12-18T22:12:22.468289"
  },
  {
   "id": 107,
@@ -3995,11 +3995,11 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": "2026-11-29T20:41:54.528125",
-  "visto_em": "2026-12-17T13:26:20.797803",
+  "visto_em": "2026-12-18T22:11:19.749485",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-17T13:26:20.797987"
+  "atualizado_em": "2026-12-18T22:11:19.749695"
  },
  {
   "id": 108,
@@ -4033,11 +4033,11 @@
   "local_id": 5,
   "organizador_id": null,
   "coletado_em": "2026-11-29T20:41:56.679287",
-  "visto_em": "2026-12-17T13:27:04.645834",
+  "visto_em": "2026-12-18T22:12:24.661748",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-17T13:27:04.646015"
+  "atualizado_em": "2026-12-18T22:12:24.661953"
  },
  {
   "id": 109,
@@ -4299,11 +4299,11 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": "2026-12-02T02:59:10.735344",
-  "visto_em": "2026-12-17T13:26:41.589482",
+  "visto_em": "2026-12-18T22:11:44.230366",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-17T13:26:41.590183"
+  "atualizado_em": "2026-12-18T22:11:44.230624"
  },
  {
   "id": 116,
@@ -4337,11 +4337,11 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": "2026-12-02T02:59:48.782962",
-  "visto_em": "2026-12-17T13:27:09.194914",
+  "visto_em": "2026-12-18T22:12:29.078993",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-17T13:27:09.195103"
+  "atualizado_em": "2026-12-18T22:12:29.079204"
  },
  {
   "id": 117,
@@ -4831,11 +4831,11 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": "2026-12-05T20:42:09.567290",
-  "visto_em": "2026-12-17T13:26:43.910026",
+  "visto_em": "2026-12-18T22:11:47.653329",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-17T13:26:43.911191"
+  "atualizado_em": "2026-12-18T22:11:47.653570"
  },
  {
   "id": 130,
@@ -5173,11 +5173,11 @@
   "local_id": 57,
   "organizador_id": null,
   "coletado_em": "2026-12-07T11:14:39.164959",
-  "visto_em": "2026-12-17T13:25:32.689498",
+  "visto_em": "2026-12-18T22:10:32.544948",
   "extra": {
    "prioridade": 60
   },
-  "atualizado_em": "2026-12-18T12:59:09.085184"
+  "atualizado_em": "2026-12-18T22:10:32.545635"
  },
  {
   "id": 139,
@@ -5211,11 +5211,11 @@
   "local_id": 5,
   "organizador_id": null,
   "coletado_em": "2026-12-08T18:46:49.825443",
-  "visto_em": "2026-12-17T13:27:06.907252",
+  "visto_em": "2026-12-18T22:12:26.859968",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-17T13:27:06.907422"
+  "atualizado_em": "2026-12-18T22:12:26.860176"
  },
  {
   "id": 140,
@@ -5363,11 +5363,11 @@
   "local_id": 2,
   "organizador_id": null,
   "coletado_em": "2026-12-10T03:20:58.802845",
-  "visto_em": "2026-12-17T13:26:04.544245",
+  "visto_em": "2026-12-18T22:11:01.598162",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-17T13:26:04.544670"
+  "atualizado_em": "2026-12-18T22:11:01.598374"
  },
  {
   "id": 144,
@@ -5553,11 +5553,11 @@
   "local_id": 7,
   "organizador_id": null,
   "coletado_em": "2026-12-13T04:41:17.488504",
-  "visto_em": "2026-12-17T13:27:11.504256",
+  "visto_em": "2026-12-18T22:12:32.137947",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-17T13:27:11.504422"
+  "atualizado_em": "2026-12-18T22:12:32.138161"
  },
  {
   "id": 149,
@@ -5857,11 +5857,11 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": "2026-12-14T14:30:18.289832",
-  "visto_em": "2026-12-16T08:44:05.021556",
+  "visto_em": "2026-12-18T22:11:52.259509",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-16T08:44:05.022060"
+  "atualizado_em": "2026-12-18T22:11:52.259715"
  },
  {
   "id": 157,
@@ -5993,8 +5993,8 @@
   "lugar_fonte": "receita",
   "lugar_fonte_id": "ea95e871004b995a",
   "categoria": "shows",
-  "imagem_url": "https://images.ticket360.com.br/images.ticket360/eventos/principal/34515-20261125152258.webp",
-  "preco_min": 69.0,
+  "imagem_url": "https://images.ticket360.com.br/images.ticket360/eventos/principal/34515-20261217141610.webp",
+  "preco_min": 57.5,
   "gratuito": false,
   "ingresso_url": "https://www.ticket360.com.br/evento/34515/ingressos-para-mari-fernandez-e-val-pinheiro",
   "nome_norm": "mari fernandez e val pinheiro",
@@ -6009,11 +6009,11 @@
   "local_id": 9,
   "organizador_id": null,
   "coletado_em": "2026-12-16T08:43:13.845238",
-  "visto_em": "2026-12-17T13:26:02.260003",
+  "visto_em": "2026-12-18T22:10:59.314945",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-17T13:26:02.260171"
+  "atualizado_em": "2026-12-18T22:10:59.316155"
  },
  {
   "id": 161,
@@ -6427,11 +6427,11 @@
   "local_id": 8,
   "organizador_id": null,
   "coletado_em": "2026-12-17T13:26:34.617113",
-  "visto_em": "2026-12-17T13:26:34.618385",
+  "visto_em": "2026-12-18T22:11:37.240698",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-17T13:26:34.621513"
+  "atualizado_em": "2026-12-18T22:11:37.240908"
  },
  {
   "id": 172,
@@ -6470,5 +6470,43 @@
    "prioridade": 50
   },
   "atualizado_em": "2026-12-17T13:27:20.694789"
+ },
+ {
+  "id": 173,
+  "fonte": "ticket360",
+  "fonte_id": "c1ac8cb2522824f64dfc",
+  "titulo": "Armandinho e Maneva",
+  "descricao": "No mês do reggae, Armandinho e Maneva fazem a Mooca pulsar no Juventus Live Hall Às vésperas do Dia Nacional do Reggae, noite reúne canções que o público sabe de cor Há refrãos que dispensam apresentação, pois bastam os primeiros acordes para a plateia assumir o microfone. É com esse tipo de repertório que Armandinho…",
+  "inicio": "2027-05-08T01:00:00",
+  "fim": "2027-05-08T13:00:00",
+  "local_nome": "Juventus Live Hall",
+  "endereco": "Rua Juventus, 690, São Paulo",
+  "lat": -23.5721551484822,
+  "lon": -46.58899952548829,
+  "url": "https://www.ticket360.com.br/evento/34762/ingressos-para-armandinho-e-maneva",
+  "lugar_fonte": "receita",
+  "lugar_fonte_id": "5e87afae7224f74e",
+  "categoria": "shows",
+  "imagem_url": "https://images.ticket360.com.br/images.ticket360/eventos/principal/34762-20261211162349.webp",
+  "preco_min": 66.0,
+  "gratuito": false,
+  "ingresso_url": "https://www.ticket360.com.br/evento/34762/ingressos-para-armandinho-e-maneva",
+  "nome_norm": "armandinho e maneva",
+  "status": "agendado",
+  "fuso": "",
+  "data_incerta": false,
+  "preco_max": null,
+  "moeda": "",
+  "classificacao_indicativa": "",
+  "acessibilidade": "",
+  "url_oficial": "https://www.ticket360.com.br/evento/34762/ingressos-para-armandinho-e-maneva",
+  "local_id": 3,
+  "organizador_id": null,
+  "coletado_em": "2026-12-18T22:11:49.871324",
+  "visto_em": "2026-12-18T22:11:49.872879",
+  "extra": {
+   "prioridade": 50
+  },
+  "atualizado_em": "2026-12-18T22:16:33.274102"
  }
 ]
