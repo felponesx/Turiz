@@ -5922,7 +5922,7 @@
   "gratuito": false,
   "ingresso_url": "",
   "nome_norm": "oeste reggae festival",
-  "status": "agendado",
+  "status": "encerrado",
   "fuso": "",
   "data_incerta": false,
   "preco_max": null,
@@ -5937,7 +5937,7 @@
   "extra": {
    "prioridade": 40
   },
-  "atualizado_em": "2026-12-17T22:15:19.143953"
+  "atualizado_em": "2026-12-18T05:36:33.692969"
  },
  {
   "id": 159,
