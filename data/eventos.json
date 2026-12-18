@@ -5162,7 +5162,7 @@
   "gratuito": false,
   "ingresso_url": "",
   "nome_norm": "noite de festa",
-  "status": "agendado",
+  "status": "encerrado",
   "fuso": "",
   "data_incerta": false,
   "preco_max": null,
@@ -5177,7 +5177,7 @@
   "extra": {
    "prioridade": 60
   },
-  "atualizado_em": "2026-12-17T13:25:32.690014"
+  "atualizado_em": "2026-12-18T12:59:09.085184"
  },
  {
   "id": 139,
