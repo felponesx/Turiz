@@ -2692,7 +2692,7 @@
   "gratuito": false,
   "ingresso_url": "https://www.ticket360.com.br/evento/34544/ingressos-para-ultima-do-ano-com-xand-aviao-e-mari-fernandez",
   "nome_norm": "ultima do ano com xand aviao e mari fernandez",
-  "status": "agendado",
+  "status": "encerrado",
   "fuso": "",
   "data_incerta": false,
   "preco_max": null,
@@ -2707,7 +2707,7 @@
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-18T22:10:54.640181"
+  "atualizado_em": "2026-12-19T05:28:25.160946"
  },
  {
   "id": 74,
@@ -2730,7 +2730,7 @@
   "gratuito": false,
   "ingresso_url": "https://www.ticket360.com.br/evento/34515/ingressos-para-mari-fernandez",
   "nome_norm": "mari fernandez",
-  "status": "agendado",
+  "status": "encerrado",
   "fuso": "",
   "data_incerta": false,
   "preco_max": null,
@@ -2745,7 +2745,7 @@
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-14T14:28:53.408642"
+  "atualizado_em": "2026-12-19T05:28:25.160949"
  },
  {
   "id": 75,
@@ -5960,7 +5960,7 @@
   "gratuito": false,
   "ingresso_url": "",
   "nome_norm": "noite de festa",
-  "status": "agendado",
+  "status": "encerrado",
   "fuso": "",
   "data_incerta": false,
   "preco_max": null,
@@ -5975,7 +5975,7 @@
   "extra": {
    "prioridade": 40
   },
-  "atualizado_em": "2026-12-17T22:15:29.638485"
+  "atualizado_em": "2026-12-19T05:28:25.160950"
  },
  {
   "id": 160,
@@ -5998,7 +5998,7 @@
   "gratuito": false,
   "ingresso_url": "https://www.ticket360.com.br/evento/34515/ingressos-para-mari-fernandez-e-val-pinheiro",
   "nome_norm": "mari fernandez e val pinheiro",
-  "status": "agendado",
+  "status": "encerrado",
   "fuso": "",
   "data_incerta": false,
   "preco_max": null,
@@ -6013,7 +6013,7 @@
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-18T22:10:59.316155"
+  "atualizado_em": "2026-12-19T05:28:25.160950"
  },
  {
   "id": 161,
@@ -6378,7 +6378,7 @@
   "gratuito": false,
   "ingresso_url": "",
   "nome_norm": "mundo psicodelico festival",
-  "status": "agendado",
+  "status": "encerrado",
   "fuso": "",
   "data_incerta": false,
   "preco_max": null,
@@ -6389,11 +6389,11 @@
   "local_id": 65,
   "organizador_id": null,
   "coletado_em": "2026-12-16T21:14:42.493269",
-  "visto_em": "2026-12-17T22:15:39.369477",
+  "visto_em": "2026-12-19T05:27:34.078740",
   "extra": {
    "prioridade": 40
   },
-  "atualizado_em": "2026-12-17T22:15:39.369652"
+  "atualizado_em": "2026-12-19T05:28:25.160951"
  },
  {
   "id": 171,
@@ -6508,5 +6508,119 @@
    "prioridade": 50
   },
   "atualizado_em": "2026-12-18T22:16:33.274102"
+ },
+ {
+  "id": 174,
+  "fonte": "visitesaopaulo",
+  "fonte_id": "6f7441477aed8baa7c52",
+  "titulo": "Deixa Arder Let It Burn Chico Chico Show de Encerramento",
+  "descricao": "Chico Chico se apresenta no dia 19 de dezembro, na Audio, em São Paulo, com a turnê “Let It Burn / Deixa Arder”. O show integra a reta final da circulação do artista com o trabalho mais recente e marca uma das últimas apresentações da turnê no Brasil em 2026. Ao longo do ano, “Let It Burn / Deixa Arder” passou por diferentes cidades e integrou a programação de diversos festivais, acompanhando um momento de expansão na trajetória de Chico Chico. Em novembro, o artista ainda leva o show para a Europa, antes de retornar ao Brasil para as apresentações de encerramento da turnê. “Essa turnê tem sido um período muito importante para mim. Foram muitos shows, festivais, cidades e encontros diferentes ao longo do ano. Ainda temos a Europa em novembro e, depois, chegamos à reta final no Brasil. Fazer esse show em São Paulo, na Audio, vai ser uma maneira muito especial de fechar esse ciclo”, afirma Chico Chico. “Let It Burn / Deixa Arder” apresenta a fase mais visceral do artista e reúne faixas como “Tanto Pra Dizer”, “Tempo de Louças”, “Let It Burn”, “Lugarzinho”, “Hora H” e “Parabelo da Existência”. O repertório também inclui releituras de “Vila do Sossego”, de Zé Ramalho, “Girl From The North Country”, de Bob Dylan, e “Four and Twenty”, de Stephen Stills. Com uma sonoridade que transita pelo rock, pela música brasileira e por referências do folk, o show traduz para o palco a diversidade presente no álbum e acompanha a nova fase de Chico Chico, que em 2026 também ampliou sua presença em festivais e diferentes palcos pelo país. \n\nAudio, São Paulo, MPB, Chico Chico",
+  "inicio": "2026-12-19T00:00:00",
+  "fim": "2026-12-19T00:00:00",
+  "local_nome": "Audio",
+  "endereco": "Av. Francisco Matarazzo, 694, São Paulo",
+  "lat": -23.52827570365205,
+  "lon": -46.66968615636964,
+  "url": "https://visitesaopaulo.com/evento/deixa-arder-let-it-burn-chico-chico-show-de-encerramento-2026/",
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/2981644654",
+  "categoria": "shows",
+  "imagem_url": "",
+  "preco_min": null,
+  "gratuito": false,
+  "ingresso_url": "",
+  "nome_norm": "deixa arder let it burn chico chico show de encerramento",
+  "status": "encerrado",
+  "fuso": "",
+  "data_incerta": false,
+  "preco_max": null,
+  "moeda": "",
+  "classificacao_indicativa": "",
+  "acessibilidade": "",
+  "url_oficial": "https://visitesaopaulo.com/evento/deixa-arder-let-it-burn-chico-chico-show-de-encerramento-2026/",
+  "local_id": 7,
+  "organizador_id": null,
+  "coletado_em": "2026-12-19T05:27:45.978090",
+  "visto_em": "2026-12-19T05:27:45.979688",
+  "extra": {
+   "prioridade": 40
+  },
+  "atualizado_em": "2026-12-19T05:32:25.491499"
+ },
+ {
+  "id": 175,
+  "fonte": "visitesaopaulo",
+  "fonte_id": "5a377e1d12e164800afa",
+  "titulo": "LUAN REGISTRO HISTÓRICO EM SÃO PAULO",
+  "descricao": "Depois de gravar em Curitiba um projeto que celebra 18 anos de carreira, Luan Santana apresenta \"Registro Histórico\" um show com os grandes clássicos que marcaram sua trajetória e emocionaram fãs por todo o país. Um dia especial, cheio de nostalgia e momentos inesquecíveis.",
+  "inicio": "2026-12-19T00:00:00",
+  "fim": "2026-12-20T00:00:00",
+  "local_nome": "Mercado Livre Arena Pacaembu - São Paulo, SP",
+  "endereco": "Praça Charles Miller - Pacaembu, São Paulo - SP, 01234-010, São Paulo",
+  "lat": null,
+  "lon": null,
+  "url": "https://visitesaopaulo.com/evento/luan-registro-historico-em-sao-paulo-2026/",
+  "lugar_fonte": "",
+  "lugar_fonte_id": "",
+  "categoria": "shows",
+  "imagem_url": "",
+  "preco_min": null,
+  "gratuito": false,
+  "ingresso_url": "",
+  "nome_norm": "luan registro historico em sao paulo",
+  "status": "agendado",
+  "fuso": "",
+  "data_incerta": false,
+  "preco_max": null,
+  "moeda": "",
+  "classificacao_indicativa": "",
+  "acessibilidade": "",
+  "url_oficial": "https://visitesaopaulo.com/evento/luan-registro-historico-em-sao-paulo-2026/",
+  "local_id": 66,
+  "organizador_id": null,
+  "coletado_em": "2026-12-19T05:27:58.806332",
+  "visto_em": "2026-12-19T05:27:58.806879",
+  "extra": {
+   "prioridade": 40
+  },
+  "atualizado_em": "2026-12-19T05:27:58.809426"
+ },
+ {
+  "id": 176,
+  "fonte": "visitesaopaulo",
+  "fonte_id": "6cb7ac62511fd03e727b",
+  "titulo": "Lionel Richie",
+  "descricao": "",
+  "inicio": "2026-12-19T00:00:00",
+  "fim": "2026-12-19T00:00:00",
+  "local_nome": "Nubank Parque",
+  "endereco": "Av. Francisco Matarazzo, 1705 - Água Branca, 05001200 São Paulo, São Paulo",
+  "lat": null,
+  "lon": null,
+  "url": "https://visitesaopaulo.com/evento/lionel-richie-2026/",
+  "lugar_fonte": "",
+  "lugar_fonte_id": "",
+  "categoria": "",
+  "imagem_url": "",
+  "preco_min": null,
+  "gratuito": false,
+  "ingresso_url": "",
+  "nome_norm": "lionel richie",
+  "status": "encerrado",
+  "fuso": "",
+  "data_incerta": false,
+  "preco_max": null,
+  "moeda": "",
+  "classificacao_indicativa": "",
+  "acessibilidade": "",
+  "url_oficial": "https://visitesaopaulo.com/evento/lionel-richie-2026/",
+  "local_id": 53,
+  "organizador_id": null,
+  "coletado_em": "2026-12-19T05:28:21.137476",
+  "visto_em": "2026-12-19T05:28:21.138108",
+  "extra": {
+   "prioridade": 40
+  },
+  "atualizado_em": "2026-12-19T05:28:25.160952"
  }
 ]
