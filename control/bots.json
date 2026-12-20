@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-20T12:41:36+00:00",
+ "gerado_em": "2026-12-20T14:30:24+00:00",
  "timezone": "America/Sao_Paulo",
  "bots": [
   {
@@ -401,6 +401,53 @@
    "descricao": "Procura fotos para os lugares e eventos que ainda não têm foto própria (o app só publica quem tem): Commons pela posição e pelo nome, Openverse (só fotografias de licença aberta) e a capa da página oficial do evento.",
    "workflow": "busca-imagens.yml",
    "agenda": "diário 04:17 (Brasília)",
+   "requer": [],
+   "config": {
+    "ativo": true,
+    "gerenciado": false,
+    "prioridade": "normal",
+    "agenda": {
+     "tipo": "manual"
+    },
+    "depende_de": [],
+    "max_tentativas": 3,
+    "limites": {
+     "max_minutos": 180,
+     "lote": null
+    },
+    "parametros": {},
+    "regiao": null,
+    "categorias": [],
+    "reprocessar": "ignorar_existentes",
+    "regras_revisao": {}
+   },
+   "agenda_texto": "Só manual",
+   "proxima_execucao": null,
+   "ativas": 0,
+   "estatisticas": {
+    "execucoes": 0,
+    "sucessos": 0,
+    "falhas": 0,
+    "duracao_media_s": null,
+    "contagens": {
+     "captados": 0,
+     "novos": 0,
+     "atualizados": 0,
+     "duplicados": 0,
+     "rejeitados": 0
+    },
+    "ultima": null
+   }
+  },
+  {
+   "id": "logos",
+   "nome": "Logos",
+   "fonte": "Sites oficiais, Wikidata e Wikimedia Commons",
+   "grupo": "Enriquecimento",
+   "icone": "image",
+   "descricao": "Procura a logo própria de cada estabelecimento: Wikidata (com site ou posição conferidos), JSON-LD e cabeçalho do site oficial (robots.txt respeitado) e arquivos de logo do Commons. Logo sem prova de identidade fica pendente. Nunca usa buscador de imagens nem rede social.",
+   "workflow": "logos.yml",
+   "agenda": "diário 05:07 (Brasília)",
    "requer": [],
    "config": {
     "ativo": true,
