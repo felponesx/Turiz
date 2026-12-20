@@ -67,7 +67,7 @@ def calcular(base: dict, indicadores: dict, top_cidade=30, top_regiao=5) -> dict
         nome = _v(e, "nome") or ind.get("nome")
         if not nome or NAO_COMIDA.search(nome):
             continue
-        ranking.append({"ref": ref, "nome": nome, "bairro": _v(e, "bairro") or "", "zona": zona_aprox(_v(e, "coordenada")), "pontos": pontos, "provas": provas,
+        ranking.append({"ref": ref, "nome": nome, "bairro": _v(e, "bairro") or "", "zona": zona_aprox(_v(e, "coordenada")), "coord": _v(e, "coordenada"), "pontos": pontos, "provas": provas,
                         "links": (ind.get("links") or [])[:3]})
     ranking.sort(key=lambda r: (-r["pontos"], r["nome"]))
     por_bairro = defaultdict(list)
@@ -82,6 +82,39 @@ def calcular(base: dict, indicadores: dict, top_cidade=30, top_regiao=5) -> dict
     return {"melhor_da_cidade": ranking[:1], "cidade": ranking[:top_cidade], "zonas": {z: v[:top_regiao] for z, v in sorted(por_zona.items())},
             "melhor_por_zona": {z: v[0] for z, v in sorted(por_zona.items())}, "regioes": regioes,
             "melhor_por_bairro": {b: v[0] for b, v in regioes.items()}, "total_com_evidencia": len(ranking)}
+
+
+def _texto_prova(p: dict) -> str:
+    t = p["tipo"]
+    if t == "premio":
+        return f"{p['texto']} (Wikidata)"
+    if t == "premiacao_na_imprensa":
+        return f"Premiação citada na imprensa ({p['n']}x)"
+    if t == "recomendacao_ou_lista":
+        return f"Em recomendações e listas ({p['n']}x)"
+    return "Citado por " + ", ".join(p["veiculos"])
+
+
+def para_app(o: dict) -> dict:
+    """Formato compacto lido pelo app (mais/badalados.json): nome, bairro, zona, posição e as provas em texto."""
+    def c(r):
+        co = r.get("coord") or [None, None]
+        return {"n": r["nome"], "b": r["bairro"], "z": r["zona"], "p": r["pontos"], "lat": co[0], "lon": co[1], "pv": [_texto_prova(p) for p in r["provas"]],
+                "l": [{"v": x.get("veiculo", ""), "u": x.get("url", ""), "t": x.get("titulo", "")} for x in r.get("links", [])[:2]]}
+    return {"gerado_em": o["gerado_em"], "cidade": [c(r) for r in o["cidade"][:10]],
+            "zonas": {z: [c(r) for r in v[:5]] for z, v in o["zonas"].items()}, "bairros": {b: c(r) for b, r in o["melhor_por_bairro"].items()}}
+
+
+def gravar_para_app(dados, saida) -> int:
+    import json
+    import os
+    o = arquivos.ler(dados, "badalados.json", {}) or {}
+    if not o.get("cidade"):
+        return 0
+    os.makedirs(saida, exist_ok=True)
+    with open(os.path.join(saida, "badalados.json"), "w", encoding="utf-8") as f:
+        json.dump(para_app(o), f, ensure_ascii=False, separators=(",", ":"))
+    return len(o["cidade"])
 
 
 def gerar(dados="data", agora=None) -> dict:
