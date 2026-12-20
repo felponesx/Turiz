@@ -295,54 +295,20 @@ def adaptar(dados: bytes, url: str = "", usar_ia: bool = True, lim: dict | None 
     return out.getvalue(), info
 
 
-# ------------------------------------------------------------------ IA (Gemini)
-PERGUNTA = """Você prepara fotos para um guia de bares, restaurantes e eventos de São Paulo. Olhe a imagem e responda SÓ com JSON:
-{"tipo": "foto" se é uma fotografia (prato, bebida, ambiente, fachada, palco, público) ou "arte" se é logotipo, cartaz,
-anúncio com texto grande, cardápio, print de tela, desenho ou montagem,
- "assunto": [ymin, xmin, ymax, xmax] a caixa do assunto principal, em escala 0-1000}"""
-
-
-def _jpeg_pequeno(im: Image.Image, lado: int = 768) -> bytes:
-    c = im.copy()
-    c.thumbnail((lado, lado))
-    out = io.BytesIO()
-    c.convert("RGB").save(out, "JPEG", quality=85)
-    return out.getvalue()
-
-
+# ------------------------------------------------------------------ agente próprio (substitui o Gemini)
 def julgar_ia(im: Image.Image) -> dict | None:
-    """{'modo': 'foto'|'arte', 'assunto': [ymin, xmin, ymax, xmax] 0-1000 ou None}, ou None sem chave/sem resposta válida
-    (aí vale só a análise técnica). Só a imagem reduzida vai para o Google; nenhum dado do lugar, de conta ou de localização."""
-    from ..integracoes.base import Indisponivel, chave, requisitar
-    from ..integracoes.ia import GEMINI
-    if not GEMINI.configurado():
-        return None
-    k = chave(GEMINI)
-    modelo = os.getenv("GEMINI_MODELO", "gemini-2.5-flash")
-    config = {"temperature": 0, "responseMimeType": "application/json", "maxOutputTokens": 200}
-    if "2.5-flash" in modelo:
-        config["thinkingConfig"] = {"thinkingBudget": 0}
+    """{'modo': 'foto'|'arte', 'assunto': [ymin, xmin, ymax, xmax] 0-1000 ou None}. Feito pelo agente do TURIZ (app/agente/foto.py):
+    o modo vem da análise técnica (áreas chapadas, poucas cores, fundo transparente) e a caixa do assunto, da análise de bordas.
+    Tudo local: nenhuma imagem sai do sistema, sem chave e sem custo. Não entende o conteúdo como um modelo de visão faria."""
+    from ..agente import foto as agente
     try:
-        img = base64.b64encode(_jpeg_pequeno(im)).decode()
-        r = requisitar(GEMINI, "POST", f"https://generativelanguage.googleapis.com/v1beta/models/{modelo}:generateContent",
-                       headers={"x-goog-api-key": k, "Content-Type": "application/json"},
-                       json_corpo={"contents": [{"role": "user", "parts": [{"inline_data": {"mime_type": "image/jpeg", "data": img}},
-                                                                           {"text": PERGUNTA}]}],
-                                   "generationConfig": config},
-                       segredos=(k,), timeout=30)
-        d = json.loads(r["candidates"][0]["content"]["parts"][0]["text"])
-    except Indisponivel as exc:
-        log.warning("qualidade: IA indisponível (%s)", exc)
+        modo = _analisar_imagem(im, "", limites())[0]["modo"]
+        if modo not in ("foto", "arte"):
+            return None
+        return {"modo": modo, "assunto": agente.assunto(im) if modo == "foto" else None}
+    except Exception as exc:  # análise falhou: vale só a técnica de sempre
+        log.warning("qualidade: agente de foto falhou (%s)", type(exc).__name__)
         return None
-    except Exception as exc:  # resposta fora do formato: não decide nada
-        log.warning("qualidade: resposta da IA fora do formato (%s)", type(exc).__name__)
-        return None
-    if not isinstance(d, dict) or d.get("tipo") not in ("foto", "arte"):
-        return None
-    a = d.get("assunto")
-    ok = (isinstance(a, list) and len(a) == 4 and all(isinstance(v, (int, float)) and 0 <= v <= 1000 for v in a)
-          and a[0] < a[2] and a[1] < a[3])
-    return {"modo": d["tipo"], "assunto": [int(v) for v in a] if ok else None}
 
 
 # ------------------------------------------------------------------ registro

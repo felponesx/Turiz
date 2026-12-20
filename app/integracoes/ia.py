@@ -11,8 +11,8 @@ from ..eventos.consulta import Filtros
 from .base import Indisponivel, chave, provedor, requisitar
 
 GEMINI = provedor(id="gemini", nome="Google Gemini", categoria="ia", faz="Entende buscas como \"show de rock barato sábado à noite\"",
-                  variaveis=("GEMINI_API_KEY",), opcionais=("GEMINI_MODELO",), obter_em="https://aistudio.google.com/apikey",
-                  observacao="Modelo padrão em GEMINI_MODELO (padrão gemini-2.5-flash). Só o texto da busca é enviado.")
+                  variaveis=("GEMINI_API_KEY",), ativar_com="TURIZ_GEMINI", opcionais=("GEMINI_MODELO",), obter_em="https://aistudio.google.com/apikey",
+                  observacao="DESATIVADO por decisão do dono (a captação por redes sociais passa pelo Muse); para religar: TURIZ_GEMINI=1. Modelo padrão em GEMINI_MODELO (padrão gemini-2.5-flash). Só o texto da busca é enviado.")
 FUSO = ZoneInfo("America/Sao_Paulo")
 
 INSTRUCAO = """Você converte uma busca de eventos em filtros JSON. Responda SÓ com um objeto JSON com estas chaves (use null quando não souber):

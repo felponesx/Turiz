@@ -46,14 +46,18 @@ class Provedor:
     opcionais: tuple = ()          # variáveis que só melhoram (ex.: plano comercial)
     obter_em: str = ""             # onde criar a chave
     observacao: str = ""
+    ativar_com: str = ""           # se preenchido, o provedor fica DESATIVADO até esta variável valer "1" (decisão do dono, reversível)
+
+    def ativo(self) -> bool:
+        return not self.ativar_com or os.getenv(self.ativar_com) == "1"
 
     def configurado(self) -> bool:
-        return all(os.getenv(v) for v in self.variaveis)
+        return self.ativo() and all(os.getenv(v) for v in self.variaveis)
 
     def status(self) -> dict:
         return {"id": self.id, "nome": self.nome, "categoria": self.categoria, "faz": self.faz,
                 "precisa_chave": bool(self.variaveis), "variaveis": list(self.variaveis), "opcionais": list(self.opcionais),
-                "configurado": self.configurado(), "obter_em": self.obter_em, "observacao": self.observacao}
+                "configurado": self.configurado(), "desativado": not self.ativo(), "obter_em": self.obter_em, "observacao": self.observacao}
 
 
 PROVEDORES: dict[str, Provedor] = {}

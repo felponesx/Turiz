@@ -570,7 +570,7 @@ function mostrarEventos(d, interp, reset) {
       if (interp.preco_max) partes.push(`até <b>R$ ${esc(interp.preco_max)}</b>`);
       if (interp.cidade) partes.push(`em <b>${esc(interp.cidade)}</b>`);
       if (interp.texto_livre) partes.push(`“${esc(interp.texto_livre)}”`);
-      box.append(el("p", {class: "interp"}, `Entendi: ${partes.join(" · ") || "busca livre"}${interp.interpretado_por === "gemini" ? ` <span class="tag">interpretado com IA</span>` : ""}`));
+      box.append(el("p", {class: "interp"}, `Entendi: ${partes.join(" · ") || "busca livre"}${interp.interpretado_por === "agente_turiz" ? ` <span class="tag">corrigido pelo agente TURIZ</span>` : ""}`));
     }
     box.append(el("p", {class: "info"}, `${d.total.toLocaleString("pt-BR")} eventos`));
   }

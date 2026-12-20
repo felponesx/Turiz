@@ -74,7 +74,7 @@ Combinações: `GET /lugares/{id}/contexto` (clima de hoje, pôr do sol, feriado
 | Unsplash | `UNSPLASH_ACCESS_KEY` | Fotos (reserva do Pexels) | https://unsplash.com/oauth/applications |
 | SeatGeek | `SEATGEEK_CLIENT_ID` (secret do Actions) | Fonte `seatgeek` em `fontes_eventos.yml` | https://seatgeek.com/account/develop |
 | OneSignal | `ONESIGNAL_APP_ID`, `ONESIGNAL_API_KEY` | `POST /admin/notificar` e alerta automático de eventos novos (`scripts/alertar_eventos.py`) | https://dashboard.onesignal.com/signup |
-| Google Gemini | `GEMINI_API_KEY` (`GEMINI_MODELO` opcional) | `GET /eventos/busca?q=...&ia=auto` usa a IA quando as regras não acham nada | https://aistudio.google.com/apikey |
+| Google Gemini (DESATIVADO; religar com `TURIZ_GEMINI=1`) | `GEMINI_API_KEY` (`GEMINI_MODELO` opcional) | `GET /eventos/busca?q=...&ia=auto` usa a IA quando as regras não acham nada | https://aistudio.google.com/apikey |
 | Google Safe Browsing | `GOOGLE_SAFE_BROWSING_KEY` | `scripts/verificar_links.py` e workflow *Integracoes* → `data/links_suspeitos.json` | https://console.cloud.google.com/apis/library/safebrowsing.googleapis.com |
 | SendGrid | `SENDGRID_API_KEY`, `TURIZ_EMAIL_DE` e `TURIZ_EMAIL_BACKEND=sendgrid` | E-mails de conta (recuperar senha, confirmar e-mail) | https://signup.sendgrid.com/ |
 | Open-Meteo (comercial) | `OPEN_METEO_API_KEY` (opcional) | Mesmo clima, pelo servidor comercial | https://open-meteo.com/en/pricing |
@@ -108,3 +108,9 @@ Falta o lado do app: o SDK do OneSignal no PWA e no Android, que inscreve o apar
 ## Testes
 `pytest tests/integracoes` usa respostas **simuladas** (`httpx.MockTransport`). Elas provam o código, não as APIs reais: o formato de cada
 resposta foi escrito a partir da documentação dos provedores e precisa ser confirmado com uma chamada real em produção ou no Actions.
+
+## Agente próprio do TURIZ (substitui o Gemini)
+`app/agente/`: busca de eventos em linguagem natural com correção de digitação, gírias e premissas visíveis (`/eventos/busca`), e julgamento de foto (fotografia x logotipo + caixa do assunto) para o recorte 4:3. Local, sem chave, sem custo, nada sai do sistema. É um agente de **regras e análise de imagem**, não um modelo de linguagem: não entende frases livres como um LLM. O provedor Gemini continua no código, **desativado** (`TURIZ_GEMINI=1` religa).
+
+## Muse (protótipo manual)
+`python -m omnidata.muse pedido` gera `data/muse/pedido.md` para colar no Muse; `python -m omnidata.muse importar resposta.json` valida a resposta (dado não confiável) e grava em `data/muse_redes.json` e `data/muse_sinais.json`, sempre como pendente, subindo de nível só com prova independente. Não há API do Muse ligada: a integração depende da pessoa levar o pedido e a resposta.

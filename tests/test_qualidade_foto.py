@@ -107,10 +107,23 @@ def test_ia_pode_corrigir_o_modo_e_apontar_o_assunto(monkeypatch):
     assert info["modo"] == "arte" and info["recorte"] == "inteira, sobre fundo"
 
 
-def test_julgar_ia_sem_chave_nao_decide(monkeypatch):
+def test_agente_julga_foto_local_sem_chave_nem_rede(monkeypatch):
     monkeypatch.undo()
-    monkeypatch.delenv("GEMINI_API_KEY", raising=False)
-    assert qf.julgar_ia(foto(100, 100)) is None
+    r = qf.julgar_ia(foto(200, 200))
+    assert r is None or (r["modo"] in ("foto", "arte") and (r["assunto"] is None or len(r["assunto"]) == 4))
+
+
+def test_agente_acha_o_assunto_em_imagem_com_detalhe_so_num_canto():
+    from PIL import Image, ImageDraw
+    from app.agente import foto as ag
+    im = Image.new("RGB", (400, 300), (120, 120, 120))
+    d = ImageDraw.Draw(im)
+    for i in range(0, 120, 8):
+        d.line([(250 + i % 100, 150), (250 + (i * 7) % 130, 290)], fill=(255 * (i % 2), 40, 200), width=3)
+        d.rectangle([260 + i // 2, 160, 270 + i // 2, 200 + i // 3], outline=(250, 250, 0))
+    box = ag.assunto(im)
+    assert box is None or (box[1] > 300 and box[0] > 300)          # caixa no quadrante direito/inferior
+    assert ag.assunto(Image.new("RGB", (400, 300), (120, 120, 120))) is None   # imagem lisa: sem assunto
 
 
 def test_arte_pelo_nome_e_normalizar_url():

@@ -71,25 +71,20 @@ def criar_router(exigir_chave) -> APIRouter:
 
     @r.get("/eventos/busca")
     def busca_natural(q: str = Query(..., min_length=2, max_length=200), limit: int = Query(30, ge=1, le=100),
-                      ia: str = Query("auto", pattern="^(auto|sim|nao)$", description="auto: usa IA (Gemini) só se as regras não acharem nada"),
+                      ia: str = Query("auto", pattern="^(auto|sim|nao)$", description="auto: o agente próprio corrige a frase só se as regras não acharem nada; sim: sempre o agente; nao: só regras"),
                       db: Session = Depends(get_db)):
-        from ..integracoes import base as integ, ia as ia_mod
-        if ia == "sim" and ia_mod.GEMINI.configurado():
-            try:
-                f, info = ia_mod.interpretar(q)
-                return {"interpretacao": info, **consulta.listar(db, f, limit)}
-            except integ.Indisponivel:
-                pass                                 # IA fora do ar: segue com as regras
+        from ..agente import busca as agente
+        if ia == "sim":
+            f, info = agente.interpretar(db, q)
+            return {"interpretacao": info, **consulta.listar(db, f, limit)}
         f, info = busca.interpretar(db, q)
         res = consulta.listar(db, f, limit)
-        if ia == "auto" and res["total"] == 0 and ia_mod.GEMINI.configurado():
-            try:
-                f2, info2 = ia_mod.interpretar(q)
+        if ia == "auto" and res["total"] == 0:
+            f2, info2 = agente.interpretar(db, q)
+            if info2.get("correcoes") or info2.get("premissas"):
                 res2 = consulta.listar(db, f2, limit)
                 if res2["total"]:
                     return {"interpretacao": info2, **res2}
-            except integ.Indisponivel:
-                pass
         return {"interpretacao": info, **res}
 
     @r.get("/eventos/{evento_id}")

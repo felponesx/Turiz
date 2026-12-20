@@ -105,15 +105,14 @@ def test_notificar_exige_admin(rede):
     assert r.status_code == 503
 
 
-def test_busca_eventos_usa_ia_so_quando_regras_nao_acham(rede, monkeypatch):
+def test_busca_eventos_nunca_chama_rede_e_o_agente_corrige_a_frase(rede):
     r = c.get("/eventos/busca", params={"q": "zzzz qqqq"})
-    assert r.status_code == 200 and rede.chamadas == []         # sem GEMINI_API_KEY nunca chama a IA
-    monkeypatch.setenv("GEMINI_API_KEY", "gm")
-    rede.respostas["generativelanguage.googleapis.com"] = lambda r: (200, {"candidates": [{"content": {"parts": [{"text": json.dumps({"texto": "zzzz"})}]}}]})
-    r = c.get("/eventos/busca", params={"q": "zzzz qqqq"})
-    assert r.status_code == 200 and rede.hosts() == ["generativelanguage.googleapis.com"]
+    assert r.status_code == 200 and rede.chamadas == []         # o agente é local: nenhuma chamada externa
+    r = c.get("/eventos/busca", params={"q": "shows hj de graça", "ia": "sim"})
+    j = r.json()
+    assert r.status_code == 200 and rede.chamadas == [] and j["interpretacao"]["interpretado_por"] == "agente_turiz"
+    assert {"de": "hj", "para": "hoje"} in j["interpretacao"]["correcoes"]
     assert c.get("/eventos/busca", params={"q": "zzzz", "ia": "nao"}).status_code == 200
-    assert len(rede.chamadas) == 1
 
 
 def test_email_sendgrid(rede, monkeypatch):

@@ -51,7 +51,7 @@ Workflow: `.github/workflows/imagens.yml` (terças, ou manual).
   sucesso volta à fila em 30 dias (`data/busca_imagens.json`). Não usa busca do Google/Bing nem raspa redes sociais.
 - **Fotos adaptadas ao bloco** (`app/sources/qualidade_foto.py`, usado pelo bot de fotos): nenhuma foto é descartada. Cada uma vira um JPEG
   4:3 (640x480): tarjas cortadas, foto enquadrada no assunto, logotipo ou cartaz inteiro sobre um fundo da própria imagem, foto pequena
-  ampliada com cuidado. Uma nota (resolução, foto x arte, nitidez) põe a melhor foto na capa. Com `GEMINI_API_KEY`, a IA confirma se é
+  ampliada com cuidado. Uma nota (resolução, foto x arte, nitidez) põe a melhor foto na capa. O agente próprio do TURIZ (app/agente, sem chave) confirma se é
   foto ou arte e aponta o assunto (só a imagem reduzida vai para o Google). Análises em `data/fotos/qualidade.json`.
 
 ## Automação (pipeline semanal)
@@ -144,7 +144,7 @@ Módulo `app/integracoes/`. Detalhes, rotas e onde criar cada chave: [docs/INTEG
 - **Sem chave**: clima (Open-Meteo), pôr do sol, feriados (BrasilAPI/Nager.Date + feriados de SP), CEP (ViaCEP/BrasilAPI), IBGE (distritos e contornos),
   geocodificação (Nominatim), Wikipedia (via Wikidata do OSM) e "perto de mim" (`/geo/proximos`, só o banco do Turiz).
 - **Com chave**: rotas com trânsito (TomTom), rotas a pé e isócronas (OpenRouteService), autocompletar endereço (Geoapify), ônibus de SP (SPTrans),
-  fotos ilustrativas (Pexels/Unsplash), eventos do SeatGeek, push (OneSignal), busca com IA (Gemini), links suspeitos (Safe Browsing), e-mail (SendGrid).
+  fotos ilustrativas (Pexels/Unsplash), eventos do SeatGeek, push (OneSignal), busca com o agente próprio do TURIZ (sem chave; o Gemini foi desativado), links suspeitos (Safe Browsing), e-mail (SendGrid).
 - Por lugar/evento: `GET /lugares/{id}/contexto`, `/lugares/{id}/rota`, `/lugares/{id}/wikipedia`, `GET /eventos/{id}/contexto`.
 - **No app servido em `/`**: abas Lugares, Eventos e Perto de mim, com clima, feriado, rotas no mapa, ônibus, isócrona e distritos (detalhes em docs/INTEGRACOES.md).
 

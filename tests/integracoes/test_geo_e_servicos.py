@@ -86,6 +86,7 @@ def test_onesignal_filtra_por_tag_e_nao_vaza_chave(rede, monkeypatch):
 
 
 def test_gemini_filtros_validados(rede, monkeypatch):
+    monkeypatch.setenv("TURIZ_GEMINI", "1")
     monkeypatch.setenv("GEMINI_API_KEY", "gm")
     resposta = {"categoria": "inexistente", "data_de": "2026-12-19", "data_ate": "2026-12-20", "gratuito": True, "preco_max": -5,
                 "cidade": "São Paulo", "tipo_local": "boate", "texto": "samba"}
@@ -98,6 +99,7 @@ def test_gemini_filtros_validados(rede, monkeypatch):
 
 
 def test_gemini_resposta_quebrada(rede, monkeypatch):
+    monkeypatch.setenv("TURIZ_GEMINI", "1")
     monkeypatch.setenv("GEMINI_API_KEY", "gm")
     rede.respostas["generativelanguage.googleapis.com"] = lambda r: (200, {"candidates": [{"content": {"parts": [{"text": "não é json"}]}}]})
     with pytest.raises(base.Indisponivel):
@@ -117,3 +119,11 @@ def test_pagespeed_sem_chave(rede):
     rede.respostas["www.googleapis.com"] = lambda r: (200, {"lighthouseResult": {"categories": {"performance": {"score": 0.82}, "accessibility": {"score": 1}}}})
     assert qualidade.pagespeed("https://turiz.example/") == {"performance": 82, "accessibility": 100}
     assert "key" not in rede.chamadas[0].url.params
+
+
+def test_gemini_desativado_por_padrao_mesmo_com_chave(rede, monkeypatch):
+    from app.integracoes import ia
+    monkeypatch.setenv("GEMINI_API_KEY", "gm")
+    assert not ia.GEMINI.configurado() and ia.GEMINI.status()["desativado"] is True
+    monkeypatch.setenv("TURIZ_GEMINI", "1")
+    assert ia.GEMINI.configurado() and ia.GEMINI.status()["desativado"] is False
