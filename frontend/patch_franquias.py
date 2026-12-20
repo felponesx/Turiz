@@ -28,7 +28,7 @@ function frLogo(r){return r.d&&/^data:image\/webp;base64,[A-Za-z0-9+\/=]+$/.test
 function frLista(){const d=FR.dados;if(!d)return[];const q=frNorm(FR.q);
   return d.redes.filter(r=>(!q||frNorm(r.n).includes(q))&&(!FR.tipo||r.tipo===FR.tipo)).map(r=>({r,m:frDist(r)})).sort((a,b)=>a.m.d-b.m.d)}
 function frMapa(u){return "https://www.google.com/maps/search/?api=1&query="+u[0]+","+u[1]}
-V.franquias=()=>{const d=FR.dados;
+const frView=()=>{const d=FR.dados;
   if(!d)return`<div class="top"><button class="iconbtn" data-act="back" aria-label="Voltar">${ic("back")}</button><h1>Franquias e redes</h1></div><p class="note">Carregando as redes…</p>`;
   if(FR.sel){const r=d.redes.find(x=>x.k===FR.sel);if(r){const ls=r.u.map(u=>({u,d:hav(USER[0],USER[1],u[0],u[1])})).sort((a,b)=>a.d-b.d).slice(0,25);
     return`<div class="top"><button class="iconbtn" data-act="fr:voltar" aria-label="Voltar">${ic("back")}</button><h1>${esc(r.n)}</h1></div>
@@ -41,6 +41,9 @@ V.franquias=()=>{const d=FR.dados;
 <div class="hscroll m-chips" style="margin-top:10px"><button class="chip" data-act="fr:tipo:" ${FR.tipo===""?'aria-pressed="true"':""}>Todas</button>${tipos.map(t=>`<button class="chip" data-act="fr:tipo:${esc(t)}" ${FR.tipo===t?'aria-pressed="true"':""}>${esc(t)}</button>`).join("")}</div>
 <p class="note" style="margin:10px 0">Redes com 4 ou mais unidades, da mais próxima de você para a mais distante.</p>
 ${L.map(({r,m})=>`<button class="fr-card" data-act="fr:ver:${esc(r.k)}"><span class="fr-logo">${frLogo(r)}</span><span style="min-width:0"><b>${esc(r.n)}</b><span class="note">${num(r.t)} unidades · a mais próxima a ${frKm(m.d)}${m.u[2]?" · "+esc(m.u[2]):""}</span></span></button>`).join("")||'<p class="note">Nenhuma rede encontrada.</p>'}`};
+/* V só existe mais adiante na página: instalar a tela depois, nunca no momento em que este bloco roda (senão a página inteira para) */
+function instalarFranquias(){V.franquias=frView}
+setTimeout(instalarFranquias,0);
 document.addEventListener("click",e=>{const t=e.target.closest&&e.target.closest("[data-act^='fr:']");if(!t)return;
   const a=t.getAttribute("data-act").split(":");
   if(a[1]==="ver"){FR.sel=a.slice(2).join(":");render();scrollTop0()}

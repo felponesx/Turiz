@@ -55,13 +55,14 @@ def test_tela_ordena_por_distancia_filtra_e_ignora_dado_invalido(tmp_path):
                        {"n": "Ruim", "k": "ruim", "t": 4, "tipo": "bar", "u": [["x", 1]]}]}
     (tmp_path / "f.json").write_text(json.dumps(dados), encoding="utf-8")
     js = r'''
-const fs=require("fs");const V={};const S={route:{n:"franquias"}};let rend=0;const USER=[-23.5505,-46.6333];
+const fs=require("fs");let V;const S={route:{n:"franquias"}};let rend=0;const USER=[-23.5505,-46.6333];
 const hav=(a,b,c,d)=>Math.hypot(a-c,b-d)*111;const esc=t=>String(t).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
 const num=n=>String(n);const ic=()=>"";const render=()=>{rend++};const scrollTop0=()=>{};const window={};
 const document={addEventListener:()=>{},getElementById:()=>null};
 const fetch=u=>Promise.resolve({ok:true,json:()=>Promise.resolve(JSON.parse(fs.readFileSync(process.argv[2],"utf8")))});
-const setTimeout=f=>f();
+const __t=[];const setTimeout=f=>{__t.push(f)};
 ''' + pf.BLOCO + r'''
+V={};__t.forEach(f=>f());
 (async()=>{await new Promise(r=>global.setImmediate(r));
  const h=V.franquias();FR.tipo="bar";const h2=V.franquias();FR.tipo="";FR.sel="perto";const h3=V.franquias();
  console.log(JSON.stringify({ordem:h.indexOf("Perto &lt;b&gt;")<h.indexOf("Longe")&&h.indexOf("Perto")>=0,ruim:h.includes("Ruim"),so_bar:!h2.includes("Perto")&&h2.includes("Longe"),det:h3.includes("Rua Perto")&&h3.includes("5 unidades")}))})();
@@ -70,3 +71,12 @@ const setTimeout=f=>f();
     out = subprocess.run(["node", str(tmp_path / "t.js"), str(tmp_path / "f.json")], capture_output=True, text=True, timeout=30)
     assert out.returncode == 0, out.stderr
     assert json.loads(out.stdout) == {"ordem": True, "ruim": False, "so_bar": True, "det": True}
+
+
+def test_bloco_nao_toca_em_V_nem_S_no_topo_da_pagina():
+    """Regressão: `V.franquias=...` no topo rodava ANTES de `const V={}` e a página inteira ficava em branco (TDZ)."""
+    import re
+    topo = re.sub(r"function \w+\([^)]*\)\{.*?\n\}\n", "", pf.BLOCO, flags=re.S)
+    linhas = [l for l in pf.BLOCO.splitlines() if re.match(r"^(V\.|S\.|P\.)", l)]
+    assert linhas == [], linhas
+    assert "function instalarFranquias(){V.franquias=frView}" in pf.BLOCO
