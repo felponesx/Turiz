@@ -52,7 +52,7 @@ const v2Ok=p=>!V2_RUIDO.test(p.name||"");
 const v2Aberto=p=>p.hours&&p.hours!=="Horário não informado"?p.hours:"";
 const v2Card=(p)=>{const nome=v2Limpa(p.name),l2=[p.cuisine&&p.cuisine!==p.type?p.cuisine:"",p.hood||p.region].filter(Boolean).map(esc).join(" · "),
   l3=[mPreco(p),v2Aberto(p)||mKm(p)].filter(Boolean).map(esc).join(" · ");
-  return`<article class="m-tcard v2-card" data-go="place:${p.id}" tabindex="0" role="link"><div class="ph m-ph" style="aspect-ratio:4/4.4">${plMedia(p)}<span class="m-tag">${esc(p.type||"Lugar")}${p.tematico?" · Temático":""}</span>${heart(favKey("p",p.id))}</div>
+  return`<article class="m-tcard v2-card" data-go="place:${p.id}" tabindex="0" role="link"><div class="ph m-ph" style="aspect-ratio:4/4.4">${plMedia(p)}<span class="m-tag">${esc(p.type||"Lugar")}${p.tematico?" · Temático":""}</span>${heart(favKey("p",p.id))}${typeof logoBadge==="function"?logoBadge(p):""}</div>
 <div class="v2-l1"><b>${esc(nome)}</b>${mNota(p)}</div><p class="v2-l2">${l2||"&nbsp;"}</p><p class="v2-l3">${l3||"&nbsp;"}</p></article>`};
 /* guias montados só com o que o app já tem (lugares com foto): por cozinha, por tipo e por bairro; nada inventado */
 const v2Guias=()=>{const com=P.filter(p=>plImg(p)&&v2Ok(p)),agr=(f)=>{const m={};com.forEach(p=>{const k=f(p);if(k&&k!=="São Paulo")(m[k]=m[k]||[]).push(p)});return Object.entries(m).filter(([,l])=>l.length>=3).sort((a,b)=>b[1].length-a[1].length||a[0].localeCompare(b[0]))};
