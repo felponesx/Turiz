@@ -1,0 +1,415 @@
+{
+ "atualizado_em": "2026-12-20",
+ "itens": {
+  "osm:node/10007826020": {
+   "nome": "A Casa de Antonia",
+   "perfis": {
+    "instagram": {
+     "confianca": 0.7,
+     "em": "2026-12-20",
+     "evidencia_url": "https://tramp.com.br/lifestyle/gastronomia/12-lugares-imperdiveis-para-comprar-a-ceia-de-natal-em-sp/",
+     "motivo": "nome do perfil parecido (0.90) e evidência informada",
+     "origem": "muse",
+     "status": "provavel",
+     "url": "https://www.instagram.com/acasadeantonia/",
+     "usuario": "acasadeantonia"
+    }
+   }
+  },
+  "osm:node/10985370005": {
+   "nome": "A Dama e os Vagabundos",
+   "perfis": {
+    "facebook": {
+     "confianca": 0.7,
+     "em": "2026-12-20",
+     "evidencia_url": "https://ebp.org.br/sp/lacos-em-sampa-2/",
+     "motivo": "nome do perfil parecido (0.90) e evidência informada",
+     "origem": "muse",
+     "status": "provavel",
+     "url": "https://www.facebook.com/ADamaeosVagabundos.Bar/",
+     "usuario": "ADamaeosVagabundos.Bar"
+    },
+    "instagram": {
+     "confianca": 0.7,
+     "em": "2026-12-20",
+     "evidencia_url": "https://ebp.org.br/sp/lacos-em-sampa-2/",
+     "motivo": "nome do perfil parecido (0.90) e evidência informada",
+     "origem": "muse",
+     "status": "provavel",
+     "url": "https://www.instagram.com/adamaeosvagabundosbar/",
+     "usuario": "adamaeosvagabundosbar"
+    }
+   }
+  },
+  "osm:node/11426085452": {
+   "nome": "3 corações",
+   "perfis": {}
+  },
+  "osm:node/11980229489": {
+   "nome": "57 House Club",
+   "perfis": {},
+   "site": {
+    "em": "2026-12-20",
+    "origem": "muse",
+    "status": "pendente",
+    "url": "https://57house.kamaww.com/"
+   }
+  },
+  "osm:node/13073077760": {
+   "nome": "A Libanesinha",
+   "perfis": {
+    "instagram": {
+     "confianca": 0.7,
+     "em": "2026-12-20",
+     "evidencia_url": "https://www.tasteandfly.com.br/restaurante-a-libanesinha-e-uma-joia-da-cozinha-arabe-escondida-na-vila-clementino/",
+     "motivo": "nome do perfil parecido (0.90) e evidência informada",
+     "origem": "muse",
+     "status": "provavel",
+     "url": "https://www.instagram.com/a.libanesinha/",
+     "usuario": "a.libanesinha"
+    }
+   }
+  },
+  "osm:node/13427169499": {
+   "nome": "A Baianeira MASP",
+   "perfis": {
+    "instagram": {
+     "confianca": 0.7,
+     "em": "2026-12-20",
+     "evidencia_url": "https://masp.org.br/visite",
+     "motivo": "nome do perfil parecido (0.90) e evidência informada",
+     "origem": "muse",
+     "status": "provavel",
+     "url": "https://www.instagram.com/abaianeira/",
+     "usuario": "abaianeira"
+    }
+   }
+  },
+  "osm:node/14218337355": {
+   "nome": "153 Caffé",
+   "perfis": {
+    "instagram": {
+     "confianca": 0.7,
+     "em": "2026-12-20",
+     "evidencia_url": "https://www.instagram.com/153caffe/",
+     "motivo": "nome do perfil parecido (0.90) e evidência informada",
+     "origem": "muse",
+     "status": "provavel",
+     "url": "https://www.instagram.com/153caffe/",
+     "usuario": "153caffe"
+    }
+   }
+  },
+  "osm:node/4139584794": {
+   "nome": "A Paneleira",
+   "perfis": {}
+  },
+  "osm:node/4831087923": {
+   "nome": "3 Brasseurs",
+   "perfis": {
+    "instagram": {
+     "confianca": 0.7,
+     "em": "2026-12-20",
+     "evidencia_url": "https://www.instagram.com/p/DVjquOzFYlw/",
+     "motivo": "nome do perfil parecido (0.90) e evidência informada",
+     "origem": "muse",
+     "status": "provavel",
+     "url": "https://www.instagram.com/3brasseursitaim/",
+     "usuario": "3brasseursitaim"
+    }
+   },
+   "site": {
+    "em": "2026-12-20",
+    "origem": "muse",
+    "status": "pendente",
+    "url": "https://www.3brasseurs.com.br/"
+   }
+  },
+  "osm:node/5294424550": {
+   "nome": "A Queijaria",
+   "perfis": {
+    "instagram": {
+     "confianca": 0.7,
+     "em": "2026-12-20",
+     "evidencia_url": "https://www.instagram.com/reel/DgD1IG7hIGn/",
+     "motivo": "nome do perfil parecido (0.90) e evidência informada",
+     "origem": "muse",
+     "status": "provavel",
+     "url": "https://www.instagram.com/aqueijaria/",
+     "usuario": "aqueijaria"
+    }
+   },
+   "site": {
+    "em": "2026-12-20",
+    "origem": "muse",
+    "status": "pendente",
+    "url": "https://aqueijaria.com.br/"
+   }
+  },
+  "osm:node/5337010921": {
+   "nome": "98 Cafeteria e Fast Food",
+   "perfis": {}
+  },
+  "osm:node/6323603494": {
+   "nome": "7 Molinos",
+   "perfis": {
+    "facebook": {
+     "confianca": 0.7,
+     "em": "2026-12-20",
+     "evidencia_url": "https://thesummerhunter.com/padarias-artesanais-sao-paulo/",
+     "motivo": "nome do perfil parecido (0.90) e evidência informada",
+     "origem": "muse",
+     "status": "provavel",
+     "url": "https://www.facebook.com/7Molinos/",
+     "usuario": "7Molinos"
+    },
+    "instagram": {
+     "confianca": 0.7,
+     "em": "2026-12-20",
+     "evidencia_url": "https://thesummerhunter.com/padarias-artesanais-sao-paulo/",
+     "motivo": "nome do perfil parecido (0.90) e evidência informada",
+     "origem": "muse",
+     "status": "provavel",
+     "url": "https://www.instagram.com/7molinos/",
+     "usuario": "7molinos"
+    }
+   }
+  },
+  "osm:node/6357420310": {
+   "nome": "89ºC Coffee Station",
+   "perfis": {
+    "instagram": {
+     "confianca": 0.7,
+     "em": "2026-12-20",
+     "evidencia_url": "https://www.lacentral.com.br/listas/descubra-5-cafes-na-liberdade-o-bairro-multicultural-do-centro-de-sp/",
+     "motivo": "nome do perfil parecido (0.94) e evidência informada",
+     "origem": "muse",
+     "status": "provavel",
+     "url": "https://www.instagram.com/89coffeestation/",
+     "usuario": "89coffeestation"
+    },
+    "tiktok": {
+     "confianca": 0.7,
+     "em": "2026-12-20",
+     "evidencia_url": "https://www.lacentral.com.br/listas/descubra-5-cafes-na-liberdade-o-bairro-multicultural-do-centro-de-sp/",
+     "motivo": "nome do perfil parecido (0.94) e evidência informada",
+     "origem": "muse",
+     "status": "provavel",
+     "url": "https://www.tiktok.com/89coffeestation/",
+     "usuario": "89coffeestation"
+    }
+   },
+   "site": {
+    "em": "2026-12-20",
+    "origem": "muse",
+    "status": "pendente",
+    "url": "https://www.89coffeestation.com.br/"
+   }
+  },
+  "osm:node/6463727485": {
+   "nome": "911 Restaurante",
+   "perfis": {}
+  },
+  "osm:node/6535494811": {
+   "nome": "A Muqueca",
+   "perfis": {}
+  },
+  "osm:node/6713628916": {
+   "nome": "& Molinos",
+   "perfis": {}
+  },
+  "osm:node/7041140279": {
+   "nome": "7 Queens",
+   "perfis": {}
+  },
+  "osm:node/7566487973": {
+   "nome": "658 Bar & Restaurante",
+   "perfis": {
+    "instagram": {
+     "confianca": 0.7,
+     "em": "2026-12-20",
+     "evidencia_url": "https://www.instagram.com/658_restauranteebar",
+     "motivo": "nome do perfil parecido (0.80) e evidência informada",
+     "origem": "muse",
+     "status": "provavel",
+     "url": "https://www.instagram.com/658_restauranteebar/",
+     "usuario": "658_restauranteebar"
+    }
+   }
+  },
+  "osm:node/7833639569": {
+   "nome": "A Griffe do Filé",
+   "perfis": {}
+  },
+  "osm:node/9885172950": {
+   "nome": "A Costelaria",
+   "perfis": {
+    "instagram": {
+     "confianca": 0.5,
+     "em": "2026-12-20",
+     "evidencia_url": "",
+     "motivo": "só a palavra do Muse; sem prova independente",
+     "origem": "muse",
+     "status": "pendente",
+     "url": "https://www.instagram.com/acostelaria/",
+     "usuario": "acostelaria"
+    }
+   }
+  },
+  "osm:way/1042964458": {
+   "nome": "A Lareira",
+   "perfis": {
+    "instagram": {
+     "confianca": 0.7,
+     "em": "2026-12-20",
+     "evidencia_url": "https://www.instagram.com/reel/DgfuUaNvSGW/",
+     "motivo": "nome do perfil parecido (0.64) e evidência informada",
+     "origem": "muse",
+     "status": "provavel",
+     "url": "https://www.instagram.com/lareira_padaria/",
+     "usuario": "lareira_padaria"
+    }
+   },
+   "site": {
+    "em": "2026-12-20",
+    "origem": "muse",
+    "status": "pendente",
+    "url": "https://www.alareira.ind.br/"
+   }
+  },
+  "osm:way/1106918129": {
+   "nome": "1900 Pizzeria",
+   "perfis": {
+    "facebook": {
+     "confianca": 0.7,
+     "em": "2026-12-20",
+     "evidencia_url": "https://www.instagram.com/reel/DTi68BNFHoN/",
+     "motivo": "nome do perfil parecido (0.90) e evidência informada",
+     "origem": "muse",
+     "status": "provavel",
+     "url": "https://www.facebook.com/1900pizzeria/",
+     "usuario": "1900pizzeria"
+    },
+    "instagram": {
+     "confianca": 0.7,
+     "em": "2026-12-20",
+     "evidencia_url": "https://www.instagram.com/reel/DTi68BNFHoN/",
+     "motivo": "nome do perfil parecido (0.90) e evidência informada",
+     "origem": "muse",
+     "status": "provavel",
+     "url": "https://www.instagram.com/1900pizzeria/",
+     "usuario": "1900pizzeria"
+    },
+    "tiktok": {
+     "confianca": 0.7,
+     "em": "2026-12-20",
+     "evidencia_url": "https://www.instagram.com/reel/DTi68BNFHoN/",
+     "motivo": "nome do perfil parecido (0.90) e evidência informada",
+     "origem": "muse",
+     "status": "provavel",
+     "url": "https://www.tiktok.com/1900pizzeria/",
+     "usuario": "1900pizzeria"
+    }
+   },
+   "site": {
+    "em": "2026-12-20",
+    "origem": "muse",
+    "status": "pendente",
+    "url": "https://1900.com.br/"
+   }
+  },
+  "osm:way/1116027351": {
+   "nome": "A Panqueca",
+   "perfis": {}
+  },
+  "osm:way/1217908977": {
+   "nome": "A Bela Sintra",
+   "perfis": {
+    "instagram": {
+     "confianca": 0.7,
+     "em": "2026-12-20",
+     "evidencia_url": "https://thelistbrasil.com.br/gastronomia/2025/a-bela-sintra-celebra-21-anos-de-ceias-ininterruptas-de-natal-e-reveillon/",
+     "motivo": "nome do perfil parecido (0.90) e evidência informada",
+     "origem": "muse",
+     "status": "provavel",
+     "url": "https://www.instagram.com/restauranteabelasintra/",
+     "usuario": "restauranteabelasintra"
+    }
+   }
+  },
+  "osm:way/1393067142": {
+   "nome": "A Mineira",
+   "perfis": {
+    "instagram": {
+     "confianca": 0.7,
+     "em": "2026-12-20",
+     "evidencia_url": "https://www.instagram.com/reel/DWbwaUsgKPN/",
+     "motivo": "nome do perfil parecido (0.90) e evidência informada",
+     "origem": "muse",
+     "status": "provavel",
+     "url": "https://www.instagram.com/amineirarestaurante2010/",
+     "usuario": "amineirarestaurante2010"
+    }
+   }
+  },
+  "osm:way/1476847246": {
+   "nome": "3R Básico Café",
+   "perfis": {
+    "instagram": {
+     "confianca": 0.7,
+     "em": "2026-12-20",
+     "evidencia_url": "https://www.sympla.com.br/evento/pulseira-upcycle-teoria-e-pratica/2412131",
+     "motivo": "nome do perfil parecido (0.90) e evidência informada",
+     "origem": "muse",
+     "status": "provavel",
+     "url": "https://www.instagram.com/3r.basico/",
+     "usuario": "3r.basico"
+    }
+   }
+  },
+  "osm:way/329033171": {
+   "nome": "A Casa das Ostras",
+   "perfis": {
+    "instagram": {
+     "confianca": 0.7,
+     "em": "2026-12-20",
+     "evidencia_url": "https://diariosgastronomicos.com.br/pequena-selecao-de-experiencias-gastronomicas-pitorescas-em-sao-paulo/",
+     "motivo": "nome do perfil parecido (0.90) e evidência informada",
+     "origem": "muse",
+     "status": "provavel",
+     "url": "https://www.instagram.com/acasadasostras/",
+     "usuario": "acasadasostras"
+    }
+   }
+  },
+  "osm:way/450157023": {
+   "nome": "3 Brasseurs",
+   "perfis": {}
+  },
+  "osm:way/467687732": {
+   "nome": "A Galeta Dourada",
+   "perfis": {}
+  },
+  "osm:way/521403196": {
+   "nome": "A Galeteria Assados",
+   "perfis": {
+    "instagram": {
+     "confianca": 0.7,
+     "em": "2026-12-20",
+     "evidencia_url": "https://www.instagram.com/p/DKMykYWvxIB/",
+     "motivo": "nome do perfil parecido (0.90) e evidência informada",
+     "origem": "muse",
+     "status": "provavel",
+     "url": "https://www.instagram.com/agaleteria/",
+     "usuario": "agaleteria"
+    }
+   },
+   "site": {
+    "em": "2026-12-20",
+    "origem": "muse",
+    "status": "pendente",
+    "url": "https://agaleteriaassados.com.br/"
+   }
+  }
+ }
+}
