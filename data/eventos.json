@@ -427,9 +427,9 @@
   "local_id": 8,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-12-18T22:11:32.743466",
+  "visto_em": "2026-12-20T05:17:13.055851",
   "extra": {},
-  "atualizado_em": "2026-12-18T22:11:32.743681"
+  "atualizado_em": "2026-12-20T05:17:13.055992"
  },
  {
   "id": 13,
@@ -463,9 +463,9 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-12-18T22:11:34.950748",
+  "visto_em": "2026-12-20T05:16:40.054576",
   "extra": {},
-  "atualizado_em": "2026-12-18T22:11:34.950955"
+  "atualizado_em": "2026-12-20T05:16:40.054718"
  },
  {
   "id": 14,
@@ -535,9 +535,9 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-12-18T22:11:39.771392",
+  "visto_em": "2026-12-20T05:17:17.471746",
   "extra": {},
-  "atualizado_em": "2026-12-18T22:11:39.771620"
+  "atualizado_em": "2026-12-20T05:17:17.471885"
  },
  {
   "id": 16,
@@ -571,9 +571,9 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-12-18T22:11:22.064818",
+  "visto_em": "2026-12-20T05:17:02.193047",
   "extra": {},
-  "atualizado_em": "2026-12-18T22:11:22.065030"
+  "atualizado_em": "2026-12-20T05:17:02.193189"
  },
  {
   "id": 17,
@@ -751,9 +751,9 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-12-18T22:11:42.017807",
+  "visto_em": "2026-12-20T05:17:19.621465",
   "extra": {},
-  "atualizado_em": "2026-12-18T22:11:42.018021"
+  "atualizado_em": "2026-12-20T05:17:19.621606"
  },
  {
   "id": 22,
@@ -2095,11 +2095,11 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": "2026-11-19T20:46:44.783824",
-  "visto_em": "2026-12-18T22:12:34.357834",
+  "visto_em": "2026-12-20T05:17:57.569934",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-18T22:12:34.358061"
+  "atualizado_em": "2026-12-20T05:17:57.570070"
  },
  {
   "id": 58,
@@ -2806,7 +2806,7 @@
   "gratuito": false,
   "ingresso_url": "https://www.ticket360.com.br/evento/34528/ingressos-para-sunset-white-party-com-tom-keller-dre-guazzelli-daniel-laleska-e-mais",
   "nome_norm": "sunset white party com tom keller dre guazzelli daniel laleska e mais",
-  "status": "agendado",
+  "status": "encerrado",
   "fuso": "",
   "data_incerta": false,
   "preco_max": null,
@@ -2821,7 +2821,7 @@
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-11-27T08:48:22.292185"
+  "atualizado_em": "2026-12-20T05:18:00.558568"
  },
  {
   "id": 77,
@@ -3311,11 +3311,11 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": "2026-11-25T21:50:49.237860",
-  "visto_em": "2026-12-18T22:11:59.451073",
+  "visto_em": "2026-12-20T05:17:37.978710",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-18T22:11:59.451281"
+  "atualizado_em": "2026-12-20T05:17:37.978845"
  },
  {
   "id": 90,
@@ -3691,11 +3691,11 @@
   "local_id": 37,
   "organizador_id": null,
   "coletado_em": "2026-11-28T20:19:15.743031",
-  "visto_em": "2026-12-18T22:11:06.135332",
+  "visto_em": "2026-12-20T05:16:33.502240",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-18T22:11:06.135561"
+  "atualizado_em": "2026-12-20T05:16:33.502675"
  },
  {
   "id": 100,
@@ -3714,7 +3714,7 @@
   "lugar_fonte_id": "node/5075597941",
   "categoria": "shows",
   "imagem_url": "https://images.ticket360.com.br/images.ticket360/eventos/principal/34367-20261104175701.webp",
-  "preco_min": 84.0,
+  "preco_min": 96.0,
   "gratuito": false,
   "ingresso_url": "https://www.ticket360.com.br/evento/34367/ingressos-para-festa-do-branco-com-leo-foguete",
   "nome_norm": "festa do branco com leo foguete",
@@ -3729,11 +3729,11 @@
   "local_id": 5,
   "organizador_id": null,
   "coletado_em": "2026-11-28T20:19:18.130300",
-  "visto_em": "2026-12-18T22:11:08.404100",
+  "visto_em": "2026-12-20T05:16:35.687875",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-18T22:11:08.404307"
+  "atualizado_em": "2026-12-20T05:16:35.688951"
  },
  {
   "id": 101,
@@ -3767,11 +3767,11 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": "2026-11-28T20:19:20.416781",
-  "visto_em": "2026-12-18T22:12:01.865825",
+  "visto_em": "2026-12-20T05:16:37.847043",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-18T22:12:01.866602"
+  "atualizado_em": "2026-12-20T05:16:37.847187"
  },
  {
   "id": 102,
@@ -3805,11 +3805,11 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": "2026-11-28T20:19:22.720017",
-  "visto_em": "2026-12-18T22:11:28.257720",
+  "visto_em": "2026-12-20T05:17:06.517469",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-18T22:11:28.257934"
+  "atualizado_em": "2026-12-20T05:17:06.517615"
  },
  {
   "id": 103,
@@ -3843,11 +3843,11 @@
   "local_id": 38,
   "organizador_id": null,
   "coletado_em": "2026-11-28T20:19:24.988867",
-  "visto_em": "2026-12-18T22:12:15.705670",
+  "visto_em": "2026-12-20T05:17:40.105975",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-18T22:12:15.705880"
+  "atualizado_em": "2026-12-20T05:17:40.106114"
  },
  {
   "id": 104,
@@ -3881,11 +3881,11 @@
   "local_id": 39,
   "organizador_id": null,
   "coletado_em": "2026-11-28T20:19:27.284563",
-  "visto_em": "2026-12-18T22:12:17.972815",
+  "visto_em": "2026-12-20T05:17:42.268691",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-18T22:12:17.973020"
+  "atualizado_em": "2026-12-20T05:17:42.268829"
  },
  {
   "id": 105,
@@ -3919,11 +3919,11 @@
   "local_id": 40,
   "organizador_id": null,
   "coletado_em": "2026-11-29T20:41:50.089137",
-  "visto_em": "2026-12-18T22:12:20.222462",
+  "visto_em": "2026-12-20T05:17:44.471426",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-18T22:12:20.222953"
+  "atualizado_em": "2026-12-20T05:17:44.471565"
  },
  {
   "id": 106,
@@ -3957,11 +3957,11 @@
   "local_id": 5,
   "organizador_id": null,
   "coletado_em": "2026-11-29T20:41:52.349660",
-  "visto_em": "2026-12-18T22:12:22.468078",
+  "visto_em": "2026-12-20T05:17:46.758314",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-18T22:12:22.468289"
+  "atualizado_em": "2026-12-20T05:17:46.758463"
  },
  {
   "id": 107,
@@ -3995,11 +3995,11 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": "2026-11-29T20:41:54.528125",
-  "visto_em": "2026-12-18T22:11:19.749485",
+  "visto_em": "2026-12-20T05:17:00.040591",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-18T22:11:19.749695"
+  "atualizado_em": "2026-12-20T05:17:00.040735"
  },
  {
   "id": 108,
@@ -4033,11 +4033,11 @@
   "local_id": 5,
   "organizador_id": null,
   "coletado_em": "2026-11-29T20:41:56.679287",
-  "visto_em": "2026-12-18T22:12:24.661748",
+  "visto_em": "2026-12-20T05:17:48.885813",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-18T22:12:24.661953"
+  "atualizado_em": "2026-12-20T05:17:48.885950"
  },
  {
   "id": 109,
@@ -4299,11 +4299,11 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": "2026-12-02T02:59:10.735344",
-  "visto_em": "2026-12-18T22:11:44.230366",
+  "visto_em": "2026-12-20T05:17:21.808461",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-18T22:11:44.230624"
+  "atualizado_em": "2026-12-20T05:17:21.808589"
  },
  {
   "id": 116,
@@ -4337,11 +4337,11 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": "2026-12-02T02:59:48.782962",
-  "visto_em": "2026-12-18T22:12:29.078993",
+  "visto_em": "2026-12-20T05:17:53.178304",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-18T22:12:29.079204"
+  "atualizado_em": "2026-12-20T05:17:53.178457"
  },
  {
   "id": 117,
@@ -4831,11 +4831,11 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": "2026-12-05T20:42:09.567290",
-  "visto_em": "2026-12-18T22:11:47.653329",
+  "visto_em": "2026-12-20T05:17:23.968334",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-18T22:11:47.653570"
+  "atualizado_em": "2026-12-20T05:17:23.968485"
  },
  {
   "id": 130,
@@ -5211,11 +5211,11 @@
   "local_id": 5,
   "organizador_id": null,
   "coletado_em": "2026-12-08T18:46:49.825443",
-  "visto_em": "2026-12-18T22:12:26.859968",
+  "visto_em": "2026-12-20T05:17:51.012211",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-18T22:12:26.860176"
+  "atualizado_em": "2026-12-20T05:17:51.012346"
  },
  {
   "id": 140,
@@ -5348,11 +5348,11 @@
   "lugar_fonte_id": "",
   "categoria": "shows",
   "imagem_url": "https://images.ticket360.com.br/images.ticket360/eventos/principal/34681-20261207142834.webp",
-  "preco_min": 126.5,
+  "preco_min": 149.5,
   "gratuito": false,
   "ingresso_url": "https://www.ticket360.com.br/evento/34681/ingressos-para-feijoada-de-jorge-3-edicao-by-frimesa",
   "nome_norm": "feijoada de jorge 3 edicao by frimesa",
-  "status": "agendado",
+  "status": "encerrado",
   "fuso": "",
   "data_incerta": false,
   "preco_max": null,
@@ -5363,11 +5363,11 @@
   "local_id": 2,
   "organizador_id": null,
   "coletado_em": "2026-12-10T03:20:58.802845",
-  "visto_em": "2026-12-18T22:11:01.598162",
+  "visto_em": "2026-12-20T05:17:26.806237",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-18T22:11:01.598374"
+  "atualizado_em": "2026-12-20T05:18:00.558570"
  },
  {
   "id": 144,
@@ -5553,11 +5553,11 @@
   "local_id": 7,
   "organizador_id": null,
   "coletado_em": "2026-12-13T04:41:17.488504",
-  "visto_em": "2026-12-18T22:12:32.137947",
+  "visto_em": "2026-12-20T05:17:55.382451",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-18T22:12:32.138161"
+  "atualizado_em": "2026-12-20T05:17:55.382587"
  },
  {
   "id": 149,
@@ -5629,11 +5629,11 @@
   "local_id": 6,
   "organizador_id": null,
   "coletado_em": "2026-12-13T04:41:24.825799",
-  "visto_em": "2026-12-17T13:27:18.381166",
+  "visto_em": "2026-12-20T05:17:08.694711",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-17T13:27:18.381338"
+  "atualizado_em": "2026-12-20T05:17:08.694852"
  },
  {
   "id": 151,
@@ -5857,11 +5857,11 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": "2026-12-14T14:30:18.289832",
-  "visto_em": "2026-12-18T22:11:52.259509",
+  "visto_em": "2026-12-20T05:17:31.415033",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-18T22:11:52.259715"
+  "atualizado_em": "2026-12-20T05:17:31.415169"
  },
  {
   "id": 157,
@@ -6427,11 +6427,11 @@
   "local_id": 8,
   "organizador_id": null,
   "coletado_em": "2026-12-17T13:26:34.617113",
-  "visto_em": "2026-12-18T22:11:37.240698",
+  "visto_em": "2026-12-20T05:17:15.261792",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-18T22:11:37.240908"
+  "atualizado_em": "2026-12-20T05:17:15.261932"
  },
  {
   "id": 172,
@@ -6503,11 +6503,11 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": "2026-12-18T22:11:49.871324",
-  "visto_em": "2026-12-18T22:11:49.872879",
+  "visto_em": "2026-12-20T05:17:29.044507",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-18T22:16:33.274102"
+  "atualizado_em": "2026-12-20T05:17:29.044646"
  },
  {
   "id": 174,
@@ -6568,7 +6568,7 @@
   "gratuito": false,
   "ingresso_url": "",
   "nome_norm": "luan registro historico em sao paulo",
-  "status": "agendado",
+  "status": "encerrado",
   "fuso": "",
   "data_incerta": false,
   "preco_max": null,
@@ -6583,7 +6583,7 @@
   "extra": {
    "prioridade": 40
   },
-  "atualizado_em": "2026-12-19T05:27:58.809426"
+  "atualizado_em": "2026-12-20T05:18:00.558570"
  },
  {
   "id": 176,
