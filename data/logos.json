@@ -365,19 +365,6 @@
 "status": "pendente",
 "url_origem": "https://static.wixstatic.com/media/4ef1f7_a99dd64766694384b0fcb604f6853fde%7Emv2.png/v1/fill/w_180%2Ch_180%2Clg_1%2Cusm_0.66_1.00_0.01/4ef1f7_a99dd64766694384b0fcb604f6853fde%7Emv2.png"
 },
-"osm:node/3355042933": {
-"altura": 94,
-"arquivo": "18006e00d183.webp",
-"confianca": 0.9,
-"em": "2026-12-20",
-"largura": 192,
-"licenca": "marca do estabelecimento",
-"metodo": "site_jsonld",
-"nome": "King of the Fork",
-"pagina": "https://www.kingofthefork.com.br/",
-"status": "aprovada",
-"url_origem": "https://acdn-us.mitiendanube.com/stores/001/314/276/themes/common/logo-2138444749-1597694950-c44b3d7ca255a8127a849850e17d75901597694950.png?0"
-},
 "osm:node/3418059722": {
 "altura": 66,
 "arquivo": "dccefcb09a5c.webp",
@@ -1524,7 +1511,6 @@
 "osm:node/3107981695": "2026-12-20",
 "osm:node/3110931437": "2026-12-20",
 "osm:node/3246072290": "2026-12-20",
-"osm:node/3355042933": "2026-12-20",
 "osm:node/3408025593": "2026-12-20",
 "osm:node/3418059722": "2026-12-20",
 "osm:node/3719540067": "2026-12-20",

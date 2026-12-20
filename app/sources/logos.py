@@ -35,6 +35,7 @@ MIN_LADO = 40             # menor lado aceito (px)
 MAX_BYTES = 3_000_000
 RAIO_WIKIDATA_M = 300
 ORDEM = {"pendente": 0, "aprovada": 1}
+DIGITOS14 = re.compile(r"\d{14}|\d{2}\.?\d{3}\.?\d{3}/?\d{4}-?\d{2}")   # parece CNPJ: nunca guardar (privacidade)
 RUIM = re.compile(r"sprite|placeholder|banner|hero|slider|facebook|instagram|whatsapp|tripadvisor|ifood|google|payment|visa|master", re.I)
 
 
@@ -51,7 +52,7 @@ def dominio(url: str) -> str:
 
 def url_absoluta(base: str, ref: str) -> str | None:
     ref = (ref or "").strip()
-    if not ref or ref.startswith("data:"):
+    if not ref or ref.startswith("data:") or DIGITOS14.search(ref):
         return None
     u = urljoin(base, ref)
     return u if u.startswith("http") else None
