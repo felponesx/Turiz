@@ -365,19 +365,6 @@
 "status": "pendente",
 "url_origem": "https://static.wixstatic.com/media/f622bb_c667e944603742edbebf0276abd97f36%7Emv2.png/v1/fill/w_180%2Ch_180%2Clg_1%2Cusm_0.66_1.00_0.01/f622bb_c667e944603742edbebf0276abd97f36%7Emv2.png"
 },
-"osm:node/12699068942": {
-"altura": 159,
-"arquivo": "a916bb23452e.webp",
-"confianca": 0.8,
-"em": "2026-12-20",
-"largura": 192,
-"licenca": "marca do estabelecimento",
-"metodo": "site_cabecalho",
-"nome": "Sukiya",
-"pagina": "https://www.sukiya-brasil.com.br/",
-"status": "aprovada",
-"url_origem": "https://www.sukiya-brasil.com.br/common/img/template/head_logo_sk@2x.png"
-},
 "osm:node/12748377245": {
 "altura": 192,
 "arquivo": "f251fd1f8555.webp",
@@ -663,19 +650,6 @@
 "pagina": "https://subastor.com.br",
 "status": "aprovada",
 "url_origem": "https://subastor.com.br/wp-content/uploads/2024/04/logo-subastor.png"
-},
-"osm:node/2637707882": {
-"altura": 159,
-"arquivo": "a916bb23452e.webp",
-"confianca": 0.8,
-"em": "2026-12-20",
-"largura": 192,
-"licenca": "marca do estabelecimento",
-"metodo": "site_cabecalho",
-"nome": "Sukiya",
-"pagina": "https://www.sukiya-brasil.com.br/",
-"status": "aprovada",
-"url_origem": "https://www.sukiya-brasil.com.br/common/img/template/head_logo_sk@2x.png"
 },
 "osm:node/2637738149": {
 "altura": 55,
@@ -3190,7 +3164,6 @@
 "osm:node/12552452321": "2026-12-20",
 "osm:node/12553970313": "2026-12-20",
 "osm:node/12590485468": "2026-12-20",
-"osm:node/12699068942": "2026-12-20",
 "osm:node/12701301439": "2026-12-20",
 "osm:node/12748377245": "2026-12-20",
 "osm:node/12750164559": "2026-12-20",
@@ -3279,7 +3252,6 @@
 "osm:node/2419408204": "2026-12-20",
 "osm:node/2558589778": "2026-12-20",
 "osm:node/2610217600": "2026-12-20",
-"osm:node/2637707882": "2026-12-20",
 "osm:node/2637738149": "2026-12-20",
 "osm:node/2637739286": "2026-12-20",
 "osm:node/2637741851": "2026-12-20",

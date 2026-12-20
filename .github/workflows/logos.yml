@@ -35,4 +35,4 @@ jobs:
       - name: Commitar dados
         if: always()
         run: |
-          scripts/commitar_dados.sh "dados: logos $(date -u +%F)" data/logos.json data/logos
+          scripts/commitar_dados.sh "dados: logos $(date -u +%F)" data/logos.json data/logos data/muse_redes.json
