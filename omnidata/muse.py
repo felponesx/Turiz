@@ -73,6 +73,8 @@ def pedido(lugares: list[dict], redes: list[dict], limite: int = 50, pasta: str 
         ex = l.get("extra") or {}
         if not l.get("nome") or ex.get("sem_nome_comercial") or ex.get("nome_generico") or l.get("lat") is None:
             continue
+        if not any(len(p) >= 4 and not p.isdigit() for p in re.split(r"\W+", l["nome"])):
+            continue                      # nome curto/numérico ("12", "2 em 1") não identifica o lugar para o Muse
         alvo.append((1 if l.get("site") else 0, 0 if l.get("fonte") == "osm" else 1, l["nome"], l))
     alvo = [x[-1] for x in sorted(alvo, key=lambda t: t[:3])][:limite]
     itens = [{"id": chave(l), "nome": l["nome"], "bairro": l.get("bairro") or "", "rua": (l.get("endereco") or "")[:70], "cidade": "São Paulo, SP",

@@ -19,26 +19,8 @@ LUGARES:
   "perfil_conhecido": ""
  },
  {
-  "id": "osm:way/463014262",
-  "nome": "12",
-  "bairro": "",
-  "rua": "",
-  "cidade": "São Paulo, SP",
-  "site": "",
-  "perfil_conhecido": ""
- },
- {
   "id": "osm:node/14218337355",
   "nome": "153 Caffé",
-  "bairro": "",
-  "rua": "",
-  "cidade": "São Paulo, SP",
-  "site": "",
-  "perfil_conhecido": ""
- },
- {
-  "id": "osm:node/12596228451",
-  "nome": "1900",
   "bairro": "",
   "rua": "",
   "cidade": "São Paulo, SP",
@@ -50,15 +32,6 @@ LUGARES:
   "nome": "1900 Pizzeria",
   "bairro": "Moema",
   "rua": "Alameda dos Nhambiquaras 573",
-  "cidade": "São Paulo, SP",
-  "site": "",
-  "perfil_conhecido": ""
- },
- {
-  "id": "osm:node/12044721786",
-  "nome": "2 em 1",
-  "bairro": "",
-  "rua": "",
   "cidade": "São Paulo, SP",
   "site": "",
   "perfil_conhecido": ""
@@ -275,6 +248,33 @@ LUGARES:
   "nome": "A Muqueca",
   "bairro": "",
   "rua": "Rua Eugênio de Medeiros 564A",
+  "cidade": "São Paulo, SP",
+  "site": "",
+  "perfil_conhecido": ""
+ },
+ {
+  "id": "osm:node/4139584794",
+  "nome": "A Paneleira",
+  "bairro": "",
+  "rua": "Avenida Corifeu de Azevedo Marques 2430",
+  "cidade": "São Paulo, SP",
+  "site": "",
+  "perfil_conhecido": ""
+ },
+ {
+  "id": "osm:way/1116027351",
+  "nome": "A Panqueca",
+  "bairro": "Moema",
+  "rua": "Rua Tuim 1060",
+  "cidade": "São Paulo, SP",
+  "site": "",
+  "perfil_conhecido": ""
+ },
+ {
+  "id": "osm:node/5294424550",
+  "nome": "A Queijaria",
+  "bairro": "",
+  "rua": "Rua Aspicuelta 5",
   "cidade": "São Paulo, SP",
   "site": "",
   "perfil_conhecido": ""

@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-20T15:16:53+00:00",
+ "gerado_em": "2026-12-20T15:18:53+00:00",
  "itens": [
   {
    "bairro": "",
@@ -13,26 +13,8 @@
   {
    "bairro": "",
    "cidade": "São Paulo, SP",
-   "id": "osm:way/463014262",
-   "nome": "12",
-   "perfil_conhecido": "",
-   "rua": "",
-   "site": ""
-  },
-  {
-   "bairro": "",
-   "cidade": "São Paulo, SP",
    "id": "osm:node/14218337355",
    "nome": "153 Caffé",
-   "perfil_conhecido": "",
-   "rua": "",
-   "site": ""
-  },
-  {
-   "bairro": "",
-   "cidade": "São Paulo, SP",
-   "id": "osm:node/12596228451",
-   "nome": "1900",
    "perfil_conhecido": "",
    "rua": "",
    "site": ""
@@ -44,15 +26,6 @@
    "nome": "1900 Pizzeria",
    "perfil_conhecido": "",
    "rua": "Alameda dos Nhambiquaras 573",
-   "site": ""
-  },
-  {
-   "bairro": "",
-   "cidade": "São Paulo, SP",
-   "id": "osm:node/12044721786",
-   "nome": "2 em 1",
-   "perfil_conhecido": "",
-   "rua": "",
    "site": ""
   },
   {
@@ -269,6 +242,33 @@
    "nome": "A Muqueca",
    "perfil_conhecido": "",
    "rua": "Rua Eugênio de Medeiros 564A",
+   "site": ""
+  },
+  {
+   "bairro": "",
+   "cidade": "São Paulo, SP",
+   "id": "osm:node/4139584794",
+   "nome": "A Paneleira",
+   "perfil_conhecido": "",
+   "rua": "Avenida Corifeu de Azevedo Marques 2430",
+   "site": ""
+  },
+  {
+   "bairro": "Moema",
+   "cidade": "São Paulo, SP",
+   "id": "osm:way/1116027351",
+   "nome": "A Panqueca",
+   "perfil_conhecido": "",
+   "rua": "Rua Tuim 1060",
+   "site": ""
+  },
+  {
+   "bairro": "",
+   "cidade": "São Paulo, SP",
+   "id": "osm:node/5294424550",
+   "nome": "A Queijaria",
+   "perfil_conhecido": "",
+   "rua": "Rua Aspicuelta 5",
    "site": ""
   }
  ]
