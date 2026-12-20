@@ -70,7 +70,7 @@ def main(argv=None):
     # remendos de código que a página recebe uma vez (idempotentes). A página atual pode ainda não tê-los: compara-se contra a versão
     # remendada dela, para que a checagem "nada mudou fora dos dados" continue valendo.
     # patch_contexto é opcional: se a página mudou e o trecho esperado sumiu, os dados são atualizados do mesmo jeito (com aviso).
-    remendos = [("patch_contexto.py", False)] + ([("patch_mais_lugares.py", True), ("patch_badalados.py", False), ("patch_visual_v2.py", True), ("patch_logos.py", False), ("patch_franquias.py", False)] if a.mais else [])
+    remendos = [("patch_contexto.py", False)] + ([("patch_mais_lugares.py", True), ("patch_badalados.py", False), ("patch_visual_v2.py", True), ("patch_logos.py", False), ("patch_franquias.py", False), ("patch_nome.py", False)] if a.mais else [])
     base_cmp = a.nova + ".base"
     shutil.copyfile(a.atual, base_cmp)
     for remendo, obrigatorio in remendos:
