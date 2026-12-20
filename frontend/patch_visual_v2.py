@@ -23,18 +23,27 @@ const v2Card=(p)=>{const nome=v2Limpa(p.name),l2=[p.cuisine&&p.cuisine!==p.type?
   l3=[mPreco(p),v2Aberto(p)||mKm(p)].filter(Boolean).map(esc).join(" · ");
   return`<article class="m-tcard v2-card" data-go="place:${p.id}" tabindex="0" role="link"><div class="ph m-ph" style="aspect-ratio:4/4.4">${plMedia(p)}<span class="m-tag">${esc(p.type||"Lugar")}${p.tematico?" · Temático":""}</span>${heart(favKey("p",p.id))}</div>
 <div class="v2-l1"><b>${esc(nome)}</b>${mNota(p)}</div><p class="v2-l2">${l2||"&nbsp;"}</p><p class="v2-l3">${l3||"&nbsp;"}</p></article>`};
+/* guias montados só com o que o app já tem (lugares com foto): por cozinha, por tipo e por bairro; nada inventado */
+const v2Guias=()=>{const com=P.filter(p=>plImg(p)&&v2Ok(p)),agr=(f)=>{const m={};com.forEach(p=>{const k=f(p);if(k&&k!=="São Paulo")(m[k]=m[k]||[]).push(p)});return Object.entries(m).filter(([,l])=>l.length>=3).sort((a,b)=>b[1].length-a[1].length||a[0].localeCompare(b[0]))};
+  const cui=agr(p=>p.cuisine&&p.cuisine!==p.type?p.cuisine:""),tipo=agr(p=>p.type),bai=agr(p=>p.hood||p.region);
+  const tiles=[...tipo.slice(0,4).map(([t,l])=>({t:(t.endsWith("s")?t:t+"s"),n:l.length,p:l[0],act:"cat:explore:"+t})),...cui.slice(0,5).map(([c,l])=>({t:c,n:l.length,p:l[0],act:"cat:explore:cuisine:"+c}))];
+  const tilesHtml=tiles.length?`<section class="m-sec"><div class="m-sh"><div><h3>Guias para explorar</h3><p>Por tipo de lugar e por cozinha</p></div></div><div class="hscroll v2-gtiles">${tiles.map(g=>`<button class="v2-gt" data-act="${esc(g.act)}"><div class="ph">${plMedia(g.p)}</div><span class="v2-gt-b"><b>${esc(g.t)}</b><small>${num(g.n)} lugares</small></span></button>`).join("")}</div></section>`:"";
+  const car=[...cui.slice(0,3).map(([c,l])=>["Guia de "+c,l.length+" lugares com foto",l,"cat:explore:cuisine:"+c]),...bai.slice(0,3).map(([b,l])=>["Guia do bairro: "+b,l.length+" lugares com foto",l,""])];
+  return{tilesHtml,carHtml:car.map(([t,sub,l,act])=>`<section class="m-sec"><div class="m-sh"><div><h3>${esc(t)}</h3><p>${esc(sub)}</p></div>${act?`<button class="v2-arrow" data-act="${esc(act)}" aria-label="Ver todos: ${esc(t)}">→</button>`:""}</div><div class="hscroll v2-car">${l.slice(0,8).map(v2Card).join("")}</div></section>`).join("")}};
 const v2Sec=(t,sub,go,corpo)=>`<section class="m-sec"><div class="m-sh"><div><h3>${t}</h3>${sub?`<p>${sub}</p>`:""}</div>${go?`<button class="v2-arrow" data-go="${go}" aria-label="Ver tudo: ${esc(t)}">→</button>`:""}</div>${corpo}</section>`;
 V.home=()=>{const vis=visited(),com=P.filter(p=>plImg(p)&&v2Ok(p)),
   disc=[...com.filter(p=>p.dist<60),...com.filter(p=>p.dist>=60)].slice(0,10),
   usados=new Set(disc.map(p=>p.id)),perto=mNear().filter(p=>v2Ok(p)&&!usados.has(p.id)).slice(0,8),today=E.filter(e=>e.day==="hoje");
-const cats=[["Restaurantes","fork","explore:Restaurante"],["Bares","glass","explore:Bar"],["Padarias","bread","explore:Padaria"],["Docerias","cake","explore:Doceria"],["Cafeterias","coffee","explore:Cafeteria"],["Temáticos","tag","explore:tematico"],["Festas","star","go:parties"],["Eventos","ticket","go:parties:fds"],["Pizzarias","fork","explore:cuisine:Pizzaria"]];
+const G=v2Guias(),cats=[["Restaurantes","fork","explore:Restaurante"],["Bares","glass","explore:Bar"],["Padarias","bread","explore:Padaria"],["Docerias","cake","explore:Doceria"],["Cafeterias","coffee","explore:Cafeteria"],["Temáticos","tag","explore:tematico"],["Festas","star","go:parties"],["Eventos","ticket","go:parties:fds"],["Pizzarias","fork","explore:cuisine:Pizzaria"]];
 return`<div class="v2-top"><form class="search v2-search" id="homeq" role="search">${ic("search")}<input id="hq" placeholder="Buscar em São Paulo, SP" aria-label="Buscar"></form>
 <button class="m-ib" data-go="favs" aria-label="Favoritos: ${S.fav.size}">${ic("heart")}</button></div>
 <div class="hscroll v2-cats">${cats.map(([l,i,g])=>`<button class="v2-cat" data-act="cat:${g}"><span class="c">${ic(i)}</span>${l}</button>`).join("")}</div>
 ${typeof badaladosHtml==="function"?badaladosHtml():""}
 ${v2Sec("Descubra algo novo","","foryou",`<div class="hscroll v2-car">${disc.map(v2Card).join("")}</div>`)}
+${G.tilesHtml}
 ${v2Sec("O que está acontecendo hoje","","parties",today.length?`<div class="hscroll v2-car">${today.map(mEvCard).join("")}</div>`:`<div class="card pad row" style="gap:14px"><span class="ico">${ic("star")}</span><div><b>Nenhum evento para hoje</b><div class="sub">Veja os próximos na aba Festas</div></div></div>`)}
 <section class="m-sec"><div class="m-sh"><h3>Explorar por cozinha</h3></div><div class="hscroll m-chips">${CUISINES.map(c=>`<button class="chip" data-act="cat:explore:cuisine:${esc(c)}">${esc(c)}<span class="n">${num(CUI_N[c])}</span></button>`).join("")}</div></section>
+${G.carHtml}
 ${perto.length?v2Sec("Mais perto de você","A poucos passos da Praça da Sé (posição simulada)","",`<div class="hscroll v2-car">${perto.map(v2Card).join("")}</div>`):""}`};
 
 '''
@@ -56,6 +65,14 @@ CSS = r'''
 .v2-l1 .m-nota{flex:none;font-size:.8rem}
 .v2-l2,.v2-l3{margin:1px 0 0;font-size:.8rem;color:var(--ink-2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .v2-l3{font-size:.78rem;opacity:.85}
+.v2-gtiles{gap:12px}
+.v2-gt{position:relative;flex:none;width:150px;height:190px;border:0;padding:0;border-radius:16px;overflow:hidden;background:var(--surface-2);text-align:left;color:#fff}
+.v2-gt .ph{position:absolute;inset:0;border-radius:0;margin:0;aspect-ratio:auto}
+.v2-gt .ph img,.v2-gt .ph svg{width:100%;height:100%;object-fit:cover}
+.v2-gt::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 35%,rgba(0,0,0,.72) 100%)}
+.v2-gt-b{position:absolute;left:12px;right:12px;bottom:12px;z-index:1;display:grid;gap:2px}
+.v2-gt-b b{font-size:1rem;font-weight:700;letter-spacing:-.01em;line-height:1.2}
+.v2-gt-b small{font-size:.74rem;opacity:.85}
 .v2-arrow{width:34px;height:34px;border-radius:50%;border:0;background:var(--brand-soft);color:var(--brand);display:grid;place-items:center;flex:none;font-size:1rem}
 .v2-arrow .i{width:16px;height:16px}
 .m-sh{align-items:center}
