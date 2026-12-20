@@ -10,7 +10,13 @@ import sys
 MARCA = "/* ===== DESIGN V3"
 
 CSS = r'''
-/* ===== DESIGN V3: tokens e acabamento (só CSS; o tema claro fica como estava) ===== */
+/* ===== DESIGN V3: tokens e acabamento (só CSS) ===== */
+:root{--s1:4px;--s2:8px;--s3:12px;--s4:16px;--s5:20px;--s6:24px;--s8:32px;--s10:40px;--pad:20px;--r:16px;--r-lg:20px;
+  --font-display:'Inter',-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;--font-body:'Inter',-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+/* tema claro: off-white quente, grafite no texto, dourado fosco nos destaques */
+:root[data-theme="light"]{--bg:#FAF8F5;--surface:#FFFFFF;--surface-2:#F3EFE8;--line:rgba(26,27,28,.09);--ink:#1A1B1C;--ink-2:#6B7075;
+  --brand:#1F4D3E;--brand-ink:#FFFFFF;--brand-soft:#F3EDE4;--gold:#9A7B3F;--gold-soft:#F3EDE4;--grad:#1F4D3E;--gold-grad:#9A7B3F;--dark-grad:#1F4D3E;
+  --ok:#2E6B4E;--ok-soft:#E3EFE8;--shadow:none;--shadow-sm:none;--glow:none}
 :root:not([data-theme="light"]),:root[data-theme="dark"]{
   --bg:#0E0F10;--surface:#16181A;--surface-2:#1E2124;--line:rgba(255,255,255,.08);
   --ink:#F5F4F0;--ink-2:#9EA3A8;
@@ -19,8 +25,6 @@ CSS = r'''
   --scrim:rgba(0,0,0,.66);--shadow:none;--shadow-sm:none;--glow:none;
   --map-land:#121415;--map-block:#181B1C;--map-park:#16241E;--map-water:#14212A;
   --r:16px;--r-lg:20px;
-  /* escala de espaço (4 px) e margem lateral */
-  --s1:4px;--s2:8px;--s3:12px;--s4:16px;--s5:20px;--s6:24px;--s8:32px;--s10:40px;--pad:20px;
   --font-display:'Inter',-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
   --font-body:'Inter',-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
   --bar-sombra:0 10px 30px rgba(0,0,0,.45);color-scheme:dark}
@@ -36,11 +40,19 @@ h4{font-weight:600;letter-spacing:-.01em}
 .m-nota{font-weight:500;color:var(--ink)}.m-nota>span:first-child{color:var(--gold)}
 .eyebrow,.tag{color:var(--gold);font-weight:500}
 /* respiro: margem lateral de 20 px (24 em tablet, 40 em desktop) e seções espaçadas */
-.main{padding-inline:var(--pad);padding-top:var(--s5)}
-.hscroll{margin-inline:calc(var(--pad)*-1);padding-inline:var(--pad);gap:var(--s3)}
+.main{padding-inline:var(--pad);padding-top:var(--s5,20px)}
+.hscroll{margin-inline:calc(var(--pad)*-1);padding-inline:var(--pad);scroll-padding-inline:var(--pad);gap:var(--s3,12px)}
+.v2-car{gap:var(--s3,12px)}
+.v2-car>.m-tcard{width:calc((100% - var(--s3,12px))/2.15);min-width:148px;max-width:260px}
+.m-chips{margin-inline:calc(var(--pad)*-1);padding-inline:var(--pad)}
 .v2-cats{margin-inline:calc(var(--pad)*-1);padding-inline:var(--pad)}
-.m-sec,.sec{margin-top:var(--s8)}
-.m-sh{margin-bottom:var(--s4)}
+.m-sec,.sec{margin-top:var(--s8,32px)}
+.m-sec+.m-sec{margin-top:var(--s8,32px)}
+.m-metrics{margin-bottom:var(--s2)}
+.m-metrics+.m-sec,.statrow+.m-sec,.m-metrics+section{margin-top:var(--s8,32px)}
+.v2-top .m-ib{width:48px;height:48px;border-radius:50%;padding:0;flex:none}
+.v2-l1{gap:var(--s2,8px)}
+.m-sh{margin-bottom:var(--s4,16px)}
 @media (min-width:720px){:root:not([data-theme="light"]),:root[data-theme="dark"],:root[data-theme="light"]{--pad:24px}.main{padding-top:var(--s6)}}
 @media (min-width:1100px){:root:not([data-theme="light"]),:root[data-theme="dark"],:root[data-theme="light"]{--pad:40px}.main{padding-top:var(--s8)}}
 /* superfícies sem borda pesada: fundo grafite, linha só como divisória */

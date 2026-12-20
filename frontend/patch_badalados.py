@@ -38,7 +38,7 @@ function badaladosHtml(){
   const abas=["Cidade",...Object.keys(d.zonas||{}),"Bairros"].filter(a=>badItens(a).length);
   if(!abas.length)return"";
   if(!abas.includes(BAD.sel))BAD.sel=abas[0];
-  const nota=BAD.sel==="Cidade"?"Os mais citados e premiados da cidade":BAD.sel==="Bairros"?"O melhor de cada bairro":"O melhor da "+BAD.sel.toLowerCase()+" (zona aproximada)";
+  const nota=BAD.sel==="Cidade"?"Os mais citados e premiados da cidade":BAD.sel==="Bairros"?"O melhor de cada bairro":(BAD.sel==="Centro"?"O melhor do Centro":"O melhor da "+BAD.sel.toLowerCase())+" (zona aproximada)";
   return`<section class="m-sec" id="bad-sec"><div class="m-sh"><div><h3>Os mais badalados</h3><p>${nota}. Só entra quem tem prêmio ou citação publicada.</p></div></div>
 <div class="hscroll m-chips">${abas.map(a=>`<button class="chip" data-bad="${esc(a)}"${a===BAD.sel?' style="background:var(--ink);color:var(--bg)"':""}>${esc(a)}</button>`).join("")}</div>
 <div style="margin-top:10px">${badItens().map(badCard).join("")}</div></section>`}
@@ -53,9 +53,12 @@ setTimeout(carregarBad,700);
 '''
 
 
+CORRECAO = '(BAD.sel==="Centro"?"O melhor do Centro":"O melhor da "+BAD.sel.toLowerCase())+" (zona aproximada)"'
+
+
 def remendar(html):
-    if MARCA in html:
-        return html, "ja"
+    if MARCA in html:      # páginas remendadas por versão anterior: só corrige o texto "O melhor da centro"
+        return html.replace('"O melhor da "+BAD.sel.toLowerCase()+" (zona aproximada)"', CORRECAO), "ja"
     if html.count(ANCORA_JS) != 1:
         return html, "falta:ancora(const REGIONS)"
     if html.count(ANCORA_HOME) != 1:

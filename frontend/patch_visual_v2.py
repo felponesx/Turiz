@@ -28,7 +28,7 @@ V.home=()=>{const vis=visited(),com=P.filter(p=>plImg(p)&&v2Ok(p)),
   disc=[...com.filter(p=>p.dist<60),...com.filter(p=>p.dist>=60)].slice(0,10),
   usados=new Set(disc.map(p=>p.id)),perto=mNear().filter(p=>v2Ok(p)&&!usados.has(p.id)).slice(0,8),today=E.filter(e=>e.day==="hoje");
 const cats=[["Restaurantes","fork","explore:Restaurante"],["Bares","glass","explore:Bar"],["Padarias","bread","explore:Padaria"],["Docerias","cake","explore:Doceria"],["Cafeterias","coffee","explore:Cafeteria"],["Temáticos","tag","explore:tematico"],["Festas","star","go:parties"],["Eventos","ticket","go:parties:fds"],["Pizzarias","fork","explore:cuisine:Pizzaria"]];
-return`<div class="v2-top"><form class="search v2-search" id="homeq" role="search">${ic("search")}<input id="hq" placeholder="Buscar em São Paulo, SP · ${num(KPI.all)} lugares" aria-label="Buscar"></form>
+return`<div class="v2-top"><form class="search v2-search" id="homeq" role="search">${ic("search")}<input id="hq" placeholder="Buscar em São Paulo, SP" aria-label="Buscar"></form>
 <button class="m-ib" data-go="favs" aria-label="Favoritos: ${S.fav.size}">${ic("heart")}</button></div>
 <div class="hscroll v2-cats">${cats.map(([l,i,g])=>`<button class="v2-cat" data-act="cat:${g}"><span class="c">${ic(i)}</span>${l}</button>`).join("")}</div>
 ${typeof badaladosHtml==="function"?badaladosHtml():""}
@@ -44,7 +44,7 @@ CSS = r'''
 .v2-top{display:flex;align-items:center;gap:10px;margin-bottom:14px}
 .v2-search{flex:1;min-width:0;border-radius:999px!important;min-height:52px;padding:0 20px;background:var(--surface);border:1px solid var(--line);box-shadow:0 4px 16px rgba(0,0,0,.10)!important}
 .v2-search input{text-overflow:ellipsis}
-.v2-cats{margin:0 -16px 6px;padding:2px 16px 8px;gap:8px}
+.v2-cats{margin:0 -16px 6px;padding:2px 16px 8px;gap:8px;scroll-padding-inline:16px}
 .v2-cat{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:8px 14px 8px 8px;font-size:.82rem;font-weight:600;white-space:nowrap}
 .v2-cat .c{width:30px;height:30px;border-radius:50%;background:var(--brand-soft);color:var(--brand);display:grid;place-items:center}
 .v2-cat .i{width:17px;height:17px}
