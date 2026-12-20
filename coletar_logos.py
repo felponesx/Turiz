@@ -34,7 +34,7 @@ def gravar(d: dict, caminho=SAIDA):
     os.replace(caminho + ".tmp", caminho)
 
 
-def montar_fila(lugares: list[dict], imagens: list[dict], estado: dict, hoje: date, limite: int) -> list[dict]:
+def montar_fila(lugares: list[dict], imagens: list[dict], estado: dict, hoje: date, limite: int, sites_extra: dict | None = None) -> list[dict]:
     corte = (hoje - timedelta(days=DIAS_ESPERA)).isoformat()
     aprovadas = {(i.get("lugar_fonte"), str(i.get("lugar_fonte_id"))) for i in imagens if i.get("status") == "aprovada"}
     fila = []
@@ -47,6 +47,8 @@ def montar_fila(lugares: list[dict], imagens: list[dict], estado: dict, hoje: da
             continue
         if not L.palavras(l.get("nome") or ""):
             continue
+        if not l.get("site") and (sites_extra or {}).get(k):
+            l = {**l, "site": sites_extra[k]}                 # site achado pelo Muse e conferido por nós
         prio = 0 if l.get("site") else 1 if (l.get("fonte"), str(l.get("fonte_id"))) in aprovadas else 2
         if prio == 2:
             continue                      # sem site e sem foto aprovada: ainda não vale a pesquisa
@@ -119,7 +121,8 @@ def main(argv=None):
         except (OSError, ValueError):
             imagens = []
         estado = ler()
-        fila = montar_fila(lugares, imagens, estado, date.today(), a.limite)
+        from omnidata import muse
+        fila = montar_fila(lugares, imagens, estado, date.today(), a.limite, muse.sites_provaveis())
         rep.definir(na_fila=len(fila))
         cs, cw = L.clientes()
         from omnidata import franquias as FR

@@ -51,16 +51,18 @@ def _gravar(caminho, dado):
 
 
 PROMPT = """Você vai ajudar o TURIZ a ligar restaurantes e bares às redes sociais oficiais deles.
-Para CADA lugar da lista abaixo, procure o perfil OFICIAL do estabelecimento (não de fã-clube, não de outra unidade com nome parecido) e, se achar,
+Para CADA lugar da lista abaixo, procure (1) o SITE OFICIAL próprio do estabelecimento e (2) o perfil OFICIAL do estabelecimento (não de fã-clube, não de outra unidade com nome parecido) e, se achar,
 posts RECENTES e PÚBLICOS sobre eventos, novo cardápio ou promoções. Não invente: se não tiver certeza, deixe o campo vazio.
 Responda SOMENTE com JSON neste formato (um item por lugar, mesmo "id" do pedido):
 {"respostas":[{"id":"...","instagram":"usuario_sem_arroba","tiktok":"","facebook":"","evidencia_url":"link público que prova que o perfil é do lugar",
+"site_oficial":"https://site-do-proprio-restaurante (vazio se não tiver; NÃO vale iFood, TripAdvisor, Google, rede social nem agregador)",
 "sinais":[{"tipo":"evento|cardapio|promocao|novidade","titulo":"...","data":"AAAA-MM-DD ou vazio","url":"link do post"}]}]}
 Não inclua CNPJ, CPF, e-mail nem telefone pessoal."""
 
 
 def pedido(lugares: list[dict], redes: list[dict], limite: int = 50, pasta: str = PASTA) -> int:
-    """Lugares com site ou nome distintivo, ainda sem perfil confirmado, em lotes pequenos para a pessoa colar no Muse."""
+    """Lugares com nome distintivo e ainda sem perfil confirmado, em lotes pequenos para a pessoa colar no Muse. Quem NÃO tem site vem primeiro:
+    o site oficial achado alimenta o robô de logos."""
     ja = {(r.get("lugar_fonte"), str(r.get("lugar_fonte_id"))): r for r in redes if r.get("rede") == "instagram"}
     respondidos = _ler(SAIDA_REDES, {}).get("itens", {})
     alvo = []
@@ -71,7 +73,7 @@ def pedido(lugares: list[dict], redes: list[dict], limite: int = 50, pasta: str 
         ex = l.get("extra") or {}
         if not l.get("nome") or ex.get("sem_nome_comercial") or ex.get("nome_generico") or l.get("lat") is None:
             continue
-        alvo.append((0 if l.get("site") else 1, 0 if l.get("fonte") == "osm" else 1, l["nome"], l))
+        alvo.append((1 if l.get("site") else 0, 0 if l.get("fonte") == "osm" else 1, l["nome"], l))
     alvo = [x[-1] for x in sorted(alvo, key=lambda t: t[:3])][:limite]
     itens = [{"id": chave(l), "nome": l["nome"], "bairro": l.get("bairro") or "", "rua": (l.get("endereco") or "")[:70], "cidade": "São Paulo, SP",
               "site": l.get("site") or "", "perfil_conhecido": (ja.get((l.get("fonte"), str(l.get("fonte_id")))) or {}).get("usuario", "")} for l in alvo]
@@ -92,6 +94,66 @@ def _url_ok(u: str, rede: str | None = None) -> str:
     if rede and not (host == REDES[rede] or host.endswith("." + REDES[rede])):
         return ""
     return u.strip()[:300]
+
+
+NAO_SITE_PROPRIO = ("instagram.com", "facebook.com", "tiktok.com", "twitter.com", "x.com", "youtube.com", "linktr.ee", "ifood.com.br", "tripadvisor.",
+                    "google.", "goo.gl", "maps.app", "foursquare.com", "yelp.", "rappi.", "99food", "keeta", "ubereats.", "whatsapp.com", "wa.me",
+                    "wixsite.com/", "blogspot.", "reclameaqui", "guiamais", "apontador", "telelistas", "cnpj", "econodata", "casadosdados")
+
+
+def _site_ok(u) -> str:
+    """Site próprio do restaurante: https, sem rede social/marketplace/agregador e sem CNPJ na URL. Só a raiz do site é guardada."""
+    u = _url_ok(u)
+    if not u:
+        return ""
+    p = urlparse(u)
+    host = p.netloc.lower().removeprefix("www.")
+    if any(b in host + p.path.lower() for b in NAO_SITE_PROPRIO):
+        return ""
+    return f"https://{p.netloc.lower()}/"
+
+
+def validar_sites(client=None, lugares=None, pausa=1.0) -> dict:
+    """Confere cada site sugerido pelo Muse com a NOSSA visita (robots.txt respeitado): o nome do lugar tem de aparecer no título/cabeçalho/
+    og:site_name. Passou -> "provavel" (o robô de logos já pode usá-lo); não passou -> continua "pendente". Nunca "confirmado" sozinho."""
+    import time
+    from bs4 import BeautifulSoup
+    from app.sources.busca_imagens import casa_nome
+    from app.sources.sites import cliente_http, permitido
+    client = client or cliente_http(20)
+    nomes = {chave(l): l.get("nome") for l in (lugares or [])}
+    banco = _ler(SAIDA_REDES, {"itens": {}})
+    est = {"vistos": 0, "provavel": 0, "pendente": 0, "bloqueado": 0}
+    for k, reg in banco.get("itens", {}).items():
+        sit = reg.get("site")
+        if not sit or sit.get("status") != "pendente":
+            continue
+        est["vistos"] += 1
+        try:
+            if not permitido(sit["url"], client):
+                est["bloqueado"] += 1
+                continue
+            html = client.get(sit["url"]).text[:400_000]
+        except Exception:
+            est["pendente"] += 1
+            continue
+        soup = BeautifulSoup(html, "html.parser")
+        og = soup.find("meta", attrs={"property": "og:site_name"})
+        texto = " ".join([soup.title.get_text(" ") if soup.title else "", og.get("content", "") if og else ""]
+                         + [h.get_text(" ") for h in soup.find_all(["h1", "h2"], limit=4)])
+        if casa_nome(nomes.get(k) or reg.get("nome") or "", texto):
+            sit.update(status="provavel", motivo="nome do lugar no título/cabeçalho do site")
+            est["provavel"] += 1
+        else:
+            est["pendente"] += 1
+        time.sleep(pausa)
+    _gravar(SAIDA_REDES, banco)
+    return est
+
+
+def sites_provaveis() -> dict:
+    """{chave do lugar: url} dos sites do Muse já conferidos por nós (usado pelo robô de logos)."""
+    return {k: r["site"]["url"] for k, r in _ler(SAIDA_REDES, {}).get("itens", {}).items() if (r.get("site") or {}).get("status") == "provavel"}
 
 
 def avaliar(lugar: dict, rede: str, usuario: str, evidencia: str, conhecidos: list[dict]) -> tuple[str, float, str]:
@@ -117,7 +179,7 @@ def importar(resposta: dict, lugares: list[dict], redes: list[dict], hoje: str |
     banco = _ler(SAIDA_REDES, {"itens": {}})
     banco.setdefault("itens", {})
     sinais = _ler(SAIDA_SINAIS, {"sinais": []})
-    est = {"lugares": 0, "perfis": 0, "confirmado": 0, "provavel": 0, "pendente": 0, "conflito": 0, "ignorados": 0, "sinais": 0}
+    est = {"lugares": 0, "perfis": 0, "confirmado": 0, "provavel": 0, "pendente": 0, "conflito": 0, "ignorados": 0, "sinais": 0, "sites": 0}
     vistos = {(s["id"], s["url"]) for s in sinais["sinais"]}
     itens = resposta.get("respostas") if isinstance(resposta, dict) else None
     for it in itens if isinstance(itens, list) else []:
@@ -128,6 +190,10 @@ def importar(resposta: dict, lugares: list[dict], redes: list[dict], hoje: str |
         est["lugares"] += 1
         evid = _url_ok(it.get("evidencia_url"))
         regs = banco["itens"].setdefault(chave(l), {"nome": l.get("nome"), "perfis": {}})
+        site = _site_ok(it.get("site_oficial"))
+        if site and not l.get("site") and (regs.get("site") or {}).get("status") != "provavel":
+            regs["site"] = {"url": site, "status": "pendente", "origem": "muse", "em": hoje}
+            est["sites"] += 1
         for rede in REDES:
             bruto = str(it.get(rede) or "").strip()
             u = normalizar_usuario(bruto) if rede == "instagram" else bruto.lstrip("@").strip("/ ")
@@ -166,11 +232,15 @@ def main(argv=None):
     a.add_argument("--limite", type=int, default=50)
     b = sp.add_parser("importar")
     b.add_argument("arquivo")
+    sp.add_parser("validar-sites")
     x = ap.parse_args(argv)
     lugares = json.load(open("data/lugares.json", encoding="utf-8"))
     redes = _ler("data/redes_sociais.json", [])
     if x.cmd == "pedido":
         print("lugares no pedido:", pedido(lugares, redes, x.limite), "-> data/muse/pedido.md (cole no Muse)")
+        return 0
+    if x.cmd == "validar-sites":
+        print("sites:", validar_sites(lugares=lugares))
         return 0
     try:
         resp = json.loads(open(x.arquivo, encoding="utf-8").read())

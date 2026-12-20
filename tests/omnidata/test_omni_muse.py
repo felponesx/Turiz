@@ -73,3 +73,23 @@ def test_dado_hostil_e_ignorado():
 def test_lixo_na_resposta_nao_quebra():
     assert M.importar({"respostas": "texto"}, [L1], [])["lugares"] == 0
     assert M.importar([], [L1], [])["lugares"] == 0
+
+
+def test_site_oficial_so_proprio_e_validado_por_nos(tmp_path, monkeypatch):
+    import httpx
+    ok = {"respostas": [{"id": "osm:2", "site_oficial": "https://www.cantinaalfa.com.br/cardapio?x=1"}]}
+    assert M.importar(ok, [L2], [])["sites"] == 1
+    for ruim in ("https://www.ifood.com.br/delivery/cantina-alfa", "https://instagram.com/cantinaalfa", "http://cantinaalfa.com.br", "javascript:alert(1)",
+                 "https://cnpj.biz/12345678000199"):
+        assert M.importar({"respostas": [{"id": "osm:2", "site_oficial": ruim}]}, [L2], [])["sites"] == 0
+    d = json.load(open(M.SAIDA_REDES))
+    assert d["itens"]["osm:2"]["site"] == {"url": "https://www.cantinaalfa.com.br/", "status": "pendente", "origem": "muse", "em": d["itens"]["osm:2"]["site"]["em"]}
+    assert M.sites_provaveis() == {}
+
+    def rotas(req):
+        if str(req.url).endswith("robots.txt"):
+            return httpx.Response(404)
+        return httpx.Response(200, text="<html><head><title>Cantina Alfa | Massas</title></head></html>")
+    cli = httpx.Client(transport=httpx.MockTransport(rotas))
+    assert M.validar_sites(cli, [L2], pausa=0)["provavel"] == 1
+    assert M.sites_provaveis() == {"osm:2": "https://www.cantinaalfa.com.br/"}
