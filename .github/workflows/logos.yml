@@ -6,7 +6,7 @@ on:
     inputs:
       limite:
         description: "Máximo de lugares pesquisados nesta rodada"
-        default: "300"
+        default: "600"
 permissions:
   contents: write
 concurrency:
@@ -18,7 +18,7 @@ jobs:
     env:
       TURIZ_STATUS_PUBLICAR: "1"
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-    timeout-minutes: 90
+    timeout-minutes: 150
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -26,7 +26,7 @@ jobs:
       - run: pip install -r requirements.txt
       - name: Procurar logos
         env:
-          LIMITE: ${{ inputs.limite || '300' }}
+          LIMITE: ${{ inputs.limite || '600' }}
         run: |
           [[ "$LIMITE" =~ ^[0-9]{1,5}$ ]] || { echo "limite inválido"; exit 1; }
           python coletar_logos.py --limite "$LIMITE"

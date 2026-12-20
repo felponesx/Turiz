@@ -251,6 +251,43 @@ def logo_commons(lugar: dict, client) -> dict | None:
     return None
 
 
+COMIDA = re.compile(r"restaurant|fast.?food|chain|rede de|franquia|lanchonete|sorveteria|cafeteria|cafe|coffee|padaria|pizza|burger|hamb|doceria|"
+                    r"chocolate|a[cç]a[ií]|ice cream|bakery|bar\b|pastelaria|sandu[ií]che|sanduiche|esfiha|food|alimenta", re.I)
+
+
+def logo_marca(nome: str, client) -> dict | None:
+    """Logo de uma rede/marca no Wikidata: o nome do item tem de ser igual ao da marca, a descrição tem de falar de comida/restaurante
+    e o item precisa ter logo (P154) e site oficial (P856). Aprovada só assim; senão nada (nunca chuta homônimo)."""
+    if not palavras(nome):
+        return None
+    try:
+        busca = client.get(WIKIDATA_API, params={"action": "wbsearchentities", "search": nome, "language": "pt", "limit": 7,
+                                                 "format": "json", "type": "item"}).json().get("search", [])
+        ids = [x["id"] for x in busca if normalizar(x.get("label", "")) == normalizar(nome) and COMIDA.search(x.get("description", "") or "")]
+        if not ids:
+            return None
+        ents = client.get(WIKIDATA_API, params={"action": "wbgetentities", "ids": "|".join(ids), "props": "claims", "format": "json"}
+                          ).json().get("entities", {})
+    except (httpx.HTTPError, ValueError):
+        return None
+    for qid in ids:
+        cl = (ents.get(qid) or {}).get("claims", {})
+        try:
+            arquivo = cl["P154"][0]["mainsnak"]["datavalue"]["value"]
+            cl["P856"][0]["mainsnak"]["datavalue"]["value"]
+        except (KeyError, IndexError, TypeError):
+            continue
+        if not isinstance(arquivo, str):
+            continue
+        dados = baixar(client, _commons_png(arquivo))
+        mini = preparar_miniatura(dados) if dados else None
+        if mini:
+            return {"url": _commons_png(arquivo), "metodo": "wikidata_marca", "confianca": 0.9, "status": "aprovada",
+                    "pagina": f"https://www.wikidata.org/wiki/{qid}", "licenca": "ver Commons: File:" + arquivo,
+                    "_webp": mini[0], "largura": mini[1], "altura": mini[2]}
+    return None
+
+
 METODOS = ("wikidata", "site", "commons")
 
 

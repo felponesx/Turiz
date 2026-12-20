@@ -119,3 +119,19 @@ def test_fila_e_processar(tmp_path, monkeypatch):
     r = C.processar(fila, e, None, None, ["site"], pausa=0, hoje=hoje, pasta=str(tmp_path))
     assert r["aprovadas"] == 2 and len(e["logos"]) == 2 and len(list(tmp_path.iterdir())) == 1  # mesma miniatura, um arquivo
     json.dumps(e)
+
+
+def test_logo_marca_exige_nome_igual_descricao_de_comida_logo_e_site():
+    def rotas(req):
+        p = dict(req.url.params)
+        if p.get("action") == "wbsearchentities":
+            return httpx.Response(200, json={"search": [{"id": "Q1", "label": "Subway", "description": "metrô de uma cidade"},
+                                                        {"id": "Q2", "label": "Subway", "description": "rede de fast food de sanduíches"}]})
+        if p.get("action") == "wbgetentities":
+            assert p["ids"] == "Q2"           # o homônimo (metrô) nem é consultado
+            return httpx.Response(200, json={"entities": {"Q2": {"claims": {
+                "P154": [{"mainsnak": {"datavalue": {"value": "Subway logo.png"}}}],
+                "P856": [{"mainsnak": {"datavalue": {"value": "https://subway.com"}}}]}}}})
+        return httpx.Response(200, content=png())
+    r = L.logo_marca("Subway", cli(rotas))
+    assert r["metodo"] == "wikidata_marca" and r["status"] == "aprovada"
