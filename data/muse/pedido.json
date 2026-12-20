@@ -1,0 +1,275 @@
+{
+ "gerado_em": "2026-12-20T15:14:10+00:00",
+ "itens": [
+  {
+   "bairro": "",
+   "cidade": "São Paulo, SP",
+   "id": "osm:node/6641292178",
+   "nome": "12 Burger and Beer",
+   "perfil_conhecido": "",
+   "rua": "Rua Simão Álvares 1018",
+   "site": "https://www.12burgerandbeer.com.br/"
+  },
+  {
+   "bairro": "Jardim Paulista",
+   "cidade": "São Paulo, SP",
+   "id": "osm:node/10274164429",
+   "nome": "1900 Pizzeria",
+   "perfil_conhecido": "1900pizzeria",
+   "rua": "Alameda Campinas 1630",
+   "site": "https://1900.com.br/"
+  },
+  {
+   "bairro": "Bela Vista",
+   "cidade": "São Paulo, SP",
+   "id": "osm:node/14355308546",
+   "nome": "1908 Coffee Station",
+   "perfil_conhecido": "1908coffee.station",
+   "rua": "Avenida Paulista 1230",
+   "site": "https://1908coffeestation.com.br/"
+  },
+  {
+   "bairro": "Paraiso",
+   "cidade": "São Paulo, SP",
+   "id": "osm:way/1576198686",
+   "nome": "1908 Coffee Station",
+   "perfil_conhecido": "1908coffee.station",
+   "rua": "Rua Coronel Oscar Porto 840",
+   "site": "https://1908coffeestation.com.br/"
+  },
+  {
+   "bairro": "Vila Mariana",
+   "cidade": "São Paulo, SP",
+   "id": "osm:way/427410157",
+   "nome": "A Casa Madal",
+   "perfil_conhecido": "casamadal",
+   "rua": "Rua Paula Ney 667",
+   "site": "https://acasamadal.com/"
+  },
+  {
+   "bairro": "Pacaembu",
+   "cidade": "São Paulo, SP",
+   "id": "osm:node/12405135052",
+   "nome": "A Casa das Massas",
+   "perfil_conhecido": "",
+   "rua": "Rua Tupi 610",
+   "site": "https://www.acasadasmassas.com.br/"
+  },
+  {
+   "bairro": "",
+   "cidade": "São Paulo, SP",
+   "id": "osm:way/1271254778",
+   "nome": "A Casa do Porco Bar",
+   "perfil_conhecido": "acasadoporcobar",
+   "rua": "Rua Araújo 124",
+   "site": "https://acasadoporco.com.br"
+  },
+  {
+   "bairro": "",
+   "cidade": "São Paulo, SP",
+   "id": "osm:node/4369789880",
+   "nome": "A Pizzaria Gourmet",
+   "perfil_conhecido": "apizzaria",
+   "rua": "Rua Americo Alves Pereira Filho 461",
+   "site": "https://www.apizzaria.com.br/"
+  },
+  {
+   "bairro": "",
+   "cidade": "São Paulo, SP",
+   "id": "osm:way/1307300431",
+   "nome": "ABC Bailão",
+   "perfil_conhecido": "",
+   "rua": "Rua Marquês de Itu 182",
+   "site": "http://novo.abcbailao.com.br/acasa/"
+  },
+  {
+   "bairro": "",
+   "cidade": "São Paulo, SP",
+   "id": "osm:way/1442932704",
+   "nome": "Achapa Hamburgers",
+   "perfil_conhecido": "achapahamburgers",
+   "rua": "Alameda Santos 24",
+   "site": "https://www.achapa.com.br"
+  },
+  {
+   "bairro": "",
+   "cidade": "São Paulo, SP",
+   "id": "osm:node/4726511312",
+   "nome": "Adesso Pizza",
+   "perfil_conhecido": "",
+   "rua": "",
+   "site": "https://www.zomato.com/pt/sao-paulo-sp/pizzaria-adesso-moema"
+  },
+  {
+   "bairro": "",
+   "cidade": "São Paulo, SP",
+   "id": "osm:node/2795181549",
+   "nome": "Ajissai",
+   "perfil_conhecido": "",
+   "rua": "Avenida Conselheiro Rodrigues Alves 372",
+   "site": "http://www.restauranteajissai.com.br/"
+  },
+  {
+   "bairro": "Vila Mariana",
+   "cidade": "São Paulo, SP",
+   "id": "osm:way/1411026522",
+   "nome": "Al Midan",
+   "perfil_conhecido": "",
+   "rua": "Rua Rio Grande 85",
+   "site": "https://www.instagram.com/almidansp/"
+  },
+  {
+   "bairro": "Bom Retiro",
+   "cidade": "São Paulo, SP",
+   "id": "osm:node/11281793604",
+   "nome": "All Sanduba",
+   "perfil_conhecido": "allsanduba",
+   "rua": "Rua da Graça 56",
+   "site": "https://bio.site/allsanduba"
+  },
+  {
+   "bairro": "",
+   "cidade": "São Paulo, SP",
+   "id": "osm:node/5018475022",
+   "nome": "Alternativa Casa do Natural",
+   "perfil_conhecido": "",
+   "rua": "Rua Fradique Coutinho 910",
+   "site": "http://alternativacasadonatural.com.br"
+  },
+  {
+   "bairro": "Mirandópolis",
+   "cidade": "São Paulo, SP",
+   "id": "osm:node/12535377705",
+   "nome": "Alvorada Cervejaria",
+   "perfil_conhecido": "alvoradacervejaria_oficial",
+   "rua": "Rua Luis Góis 1504",
+   "site": "http://www.alvoradacervejaria.com.br/"
+  },
+  {
+   "bairro": "Indianópolis",
+   "cidade": "São Paulo, SP",
+   "id": "osm:node/11810594906",
+   "nome": "Alyah Sweets Doceria e Cozinha Libanesa",
+   "perfil_conhecido": "euamoalyah",
+   "rua": "Avenida Indianópolis 1401",
+   "site": "https://alyahsweets.com.br/"
+  },
+  {
+   "bairro": "",
+   "cidade": "São Paulo, SP",
+   "id": "osm:node/6450705325",
+   "nome": "Amazônia Soul",
+   "perfil_conhecido": "",
+   "rua": "Rua Áurea 361",
+   "site": "https://www.amazoniasoul.com.br/"
+  },
+  {
+   "bairro": "",
+   "cidade": "São Paulo, SP",
+   "id": "osm:node/4128376190",
+   "nome": "America",
+   "perfil_conhecido": "americaburger",
+   "rua": "Avenida Paulista 2295",
+   "site": "https://www.restauranteamerica.com.br/"
+  },
+  {
+   "bairro": "",
+   "cidade": "São Paulo, SP",
+   "id": "osm:node/6421985092",
+   "nome": "Animalchef",
+   "perfil_conhecido": "",
+   "rua": "Rua Augusta 1036",
+   "site": "https://animalchef.com.br"
+  },
+  {
+   "bairro": "",
+   "cidade": "São Paulo, SP",
+   "id": "osm:node/11110949150",
+   "nome": "Antiquário Bar & Café",
+   "perfil_conhecido": "",
+   "rua": "Rua Guimarães Passos 17",
+   "site": "https://www.instagram.com/antiquariocafe/"
+  },
+  {
+   "bairro": "",
+   "cidade": "São Paulo, SP",
+   "id": "osm:node/4321097189",
+   "nome": "Apfel",
+   "perfil_conhecido": "",
+   "rua": "Rua Dom José de Barros 99",
+   "site": "https://www.apfel.com.br/"
+  },
+  {
+   "bairro": "Jardim Helian",
+   "cidade": "São Paulo, SP",
+   "id": "osm:way/403752962",
+   "nome": "Aquarius Rock Bar",
+   "perfil_conhecido": "",
+   "rua": "Rua Iososuke Okave 40",
+   "site": "https://aquariusrockbar.com.br/"
+  },
+  {
+   "bairro": "Vila Mariana",
+   "cidade": "São Paulo, SP",
+   "id": "osm:node/5448847321",
+   "nome": "Art Esfiha",
+   "perfil_conhecido": "",
+   "rua": "Rua Joinville 314",
+   "site": "http://www.facebook.com/Art-Esfiha"
+  },
+  {
+   "bairro": "",
+   "cidade": "São Paulo, SP",
+   "id": "osm:node/2637738149",
+   "nome": "Asterix",
+   "perfil_conhecido": "",
+   "rua": "Alameda Joaquim Eugênio de Lima 575",
+   "site": "http://barasterix.com.br"
+  },
+  {
+   "bairro": "Vila Mariana",
+   "cidade": "São Paulo, SP",
+   "id": "osm:node/7178964984",
+   "nome": "Astronauta Café",
+   "perfil_conhecido": "",
+   "rua": "Rua Rio Grande 139",
+   "site": "https://www.instagram.com/astronautacafe/"
+  },
+  {
+   "bairro": "",
+   "cidade": "São Paulo, SP",
+   "id": "osm:node/4979826276",
+   "nome": "Athenas Café e Restaurante",
+   "perfil_conhecido": "athenastogo",
+   "rua": "Rua Augusta 1449",
+   "site": "https://www.athenasrestaurante.com.br/"
+  },
+  {
+   "bairro": "",
+   "cidade": "São Paulo, SP",
+   "id": "osm:node/4979826272",
+   "nome": "Athenas Restaurante",
+   "perfil_conhecido": "athenastogo",
+   "rua": "Rua Antônio Carlos 303",
+   "site": "https://www.athenasrestaurante.com.br/"
+  },
+  {
+   "bairro": "",
+   "cidade": "São Paulo, SP",
+   "id": "osm:node/1853450933",
+   "nome": "Augusta Bakery St.",
+   "perfil_conhecido": "",
+   "rua": "Rua Augusta 744",
+   "site": "http://www.augustabakeryst.com.br/"
+  },
+  {
+   "bairro": "Parque Boturussu",
+   "cidade": "São Paulo, SP",
+   "id": "osm:node/13134879736",
+   "nome": "Açaí do Monge",
+   "perfil_conhecido": "",
+   "rua": "Avenida Boturussu",
+   "site": "https://pediraqui.com/acaidomonge/"
+  }
+ ]
+}
