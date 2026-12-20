@@ -7,12 +7,43 @@ Mudanças: busca em cápsula no topo (cidade e total dentro do texto); categoria
 carrosséis de 2 cartões com 3 linhas curtas (nome + nota / categoria · bairro / preço · horário); "Mais perto de você" em carrossel com
 nomes limpos (sem Ltda/ME/EPP/S.A., sem 'Estacionamento'); botão circular com seta nos cabeçalhos; coração e etiqueta translúcidos;
 barra inferior com rótulos de 10 px e vidro. Saída: 0 = aplicada, 3 = já aplicada, 2 = trecho esperado não achado."""
+import json
+import os
 import re
 import sys
+
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
+from omnidata import zonas as _zonas  # noqa: E402  (mesma tabela bairro→zona do ranking)
 
 MARCA = "/* ===== VISUAL V2"
 INI = "V.home=()=>{const feat"
 FIM = "V.foryou=()=>{"
+
+LOC = r'''/* ===== guia do SEU bairro e da SUA zona ===== */
+const V2_ZONA=%ZONAS%;
+const v2N=t=>String(t||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g," ").trim();
+const v2Geo=(la,lo)=>{const dy=(la+23.5505)*111,dx=(lo+46.6333)*111*Math.cos(23.5505*Math.PI/180);if(Math.hypot(dx,dy)<=3)return"Centro";const a=(Math.atan2(dy,dx)*180/Math.PI+360)%360;return a>=345||a<45?"Zona Leste":a<135?"Zona Norte":a<200?"Zona Oeste":"Zona Sul"};
+const v2ZonaDe=p=>V2_ZONA[v2N(p.hood||p.region)]||v2Geo(p.lat,p.lon);
+const V2L={lat:null,lon:null,real:false,bairro:(()=>{try{return localStorage.getItem("turiz_bairro")||""}catch(e){return""}})(),erro:""};
+function v2Local(){const com=P.filter(p=>plImg(p)&&v2Ok(p)),lat=V2L.lat??USER[0],lon=V2L.lon??USER[1];
+  let b=V2L.bairro;if(!b){let m=null,md=1e9;for(const p of P){const h=p.hood||p.region;if(!h||h==="São Paulo")continue;const d=hav(lat,lon,p.lat,p.lon);if(d<md){md=d;m=h}}b=m||""}
+  const z=V2_ZONA[v2N(b)]||v2Geo(lat,lon),ord=l=>l.map(p=>[p,hav(lat,lon,p.lat,p.lon)]).sort((a,c)=>a[1]-c[1]).map(x=>x[0]);
+  const nb=v2N(b),noBairro=com.filter(p=>v2N(p.hood||p.region)===nb),daZona=com.filter(p=>v2ZonaDe(p)===z&&v2N(p.hood||p.region)!==nb);
+  const bairros=[...new Set(P.map(p=>p.hood||p.region).filter(h=>h&&h!=="São Paulo"))].sort((a,c)=>a.localeCompare(c));
+  return{bairro:b,zona:z,noBairro:ord(noBairro).slice(0,10),daZona:ord(daZona).slice(0,10),bairros,lat,lon,real:V2L.real,manual:!!V2L.bairro}}
+function v2LocalHtml(){const L=v2Local(),car=(t,sub,l,vazio)=>`<section class="m-sec"><div class="m-sh"><div><h3>${esc(t)}</h3><p>${esc(sub)}</p></div></div>${l.length?`<div class="hscroll v2-car">${l.map(v2Card).join("")}</div>`:`<p class="note">${esc(vazio)}</p>`}</section>`;
+  const origem=L.manual?"bairro escolhido por você":L.real?"pela sua localização":"posição simulada na Praça da Sé";
+  return`<section class="m-sec v2-loc" id="v2-loc"><div class="v2-loc-b"><div><p class="v2-loc-k">${ic("pin")} Você está em</p><h3>${esc(L.bairro||"São Paulo")} <small>· ${esc(L.zona)}</small></h3><p class="note">${esc(origem)}${V2L.erro?" · "+esc(V2L.erro):""}</p></div>
+<div class="v2-loc-a"><button class="chip" data-v2loc="gps">Usar minha localização</button><select class="v2-sel" data-v2sel aria-label="Escolher bairro"><option value="">Escolher bairro…</option>${L.bairros.map(b=>`<option value="${esc(b)}"${b===L.bairro&&L.manual?" selected":""}>${esc(b)}</option>`).join("")}</select>${L.manual?`<button class="chip" data-v2loc="auto">Voltar ao automático</button>`:""}</div></div></section>
+${car("Guia do bairro: "+(L.bairro||"São Paulo"),L.noBairro.length+" lugares com foto, do mais perto ao mais longe",L.noBairro,"Ainda não há lugares com foto neste bairro. Veja o guia da zona abaixo.")}
+${car("Guia da "+(L.zona==="Centro"?"região central":L.zona),"O que há na mesma região, fora do seu bairro",L.daZona,"Ainda não há lugares com foto nesta zona.")}`}
+document.addEventListener("click",e=>{const t=e.target.closest&&e.target.closest("[data-v2loc]");if(!t)return;const k=t.getAttribute("data-v2loc");
+  if(k==="auto"){V2L.bairro="";try{localStorage.removeItem("turiz_bairro")}catch(x){}render();return}
+  if(!navigator.geolocation){V2L.erro="localização indisponível aqui";render();return}
+  navigator.geolocation.getCurrentPosition(r=>{V2L.lat=r.coords.latitude;V2L.lon=r.coords.longitude;V2L.real=true;V2L.bairro="";V2L.erro="";try{localStorage.removeItem("turiz_bairro")}catch(x){}render()},
+    ()=>{V2L.erro="sem permissão de localização; escolha o bairro";render()},{timeout:8000,maximumAge:600000})});
+document.addEventListener("change",e=>{const t=e.target.closest&&e.target.closest("[data-v2sel]");if(!t)return;V2L.bairro=t.value;V2L.erro="";try{t.value?localStorage.setItem("turiz_bairro",t.value):localStorage.removeItem("turiz_bairro")}catch(x){}render()});
+'''
 
 HOME = r'''/* ===== VISUAL V2: Início enxuto ===== */
 const v2Limpa=n=>String(n||"").replace(/[,\s]+(ltda|me|epp|eireli|ss|s\/?a)\.?(?=\s|$)/gi,"").replace(/\s{2,}/g," ").trim();
@@ -28,8 +59,9 @@ const v2Guias=()=>{const com=P.filter(p=>plImg(p)&&v2Ok(p)),agr=(f)=>{const m={}
   const cui=agr(p=>p.cuisine&&p.cuisine!==p.type?p.cuisine:""),tipo=agr(p=>p.type),bai=agr(p=>p.hood||p.region);
   const tiles=[...tipo.slice(0,4).map(([t,l])=>({t:(t.endsWith("s")?t:t+"s"),n:l.length,p:l[0],act:"cat:explore:"+t})),...cui.slice(0,5).map(([c,l])=>({t:c,n:l.length,p:l[0],act:"cat:explore:cuisine:"+c}))];
   const tilesHtml=tiles.length?`<section class="m-sec"><div class="m-sh"><div><h3>Guias para explorar</h3><p>Por tipo de lugar e por cozinha</p></div></div><div class="hscroll v2-gtiles">${tiles.map(g=>`<button class="v2-gt" data-act="${esc(g.act)}"><div class="ph">${plMedia(g.p)}</div><span class="v2-gt-b"><b>${esc(g.t)}</b><small>${num(g.n)} lugares</small></span></button>`).join("")}</div></section>`:"";
-  const car=[...cui.slice(0,3).map(([c,l])=>["Guia de "+c,l.length+" lugares com foto",l,"cat:explore:cuisine:"+c]),...bai.slice(0,3).map(([b,l])=>["Guia do bairro: "+b,l.length+" lugares com foto",l,""])];
+  const car=[...cui.slice(0,3).map(([c,l])=>["Guia de "+c,l.length+" lugares com foto",l,"cat:explore:cuisine:"+c]),...bai.filter(([b])=>v2N(b)!==v2N(v2Local().bairro)).slice(0,2).map(([b,l])=>["Guia do bairro: "+b,l.length+" lugares com foto",l,""])];
   return{tilesHtml,carHtml:car.map(([t,sub,l,act])=>`<section class="m-sec"><div class="m-sh"><div><h3>${esc(t)}</h3><p>${esc(sub)}</p></div>${act?`<button class="v2-arrow" data-act="${esc(act)}" aria-label="Ver todos: ${esc(t)}">→</button>`:""}</div><div class="hscroll v2-car">${l.slice(0,8).map(v2Card).join("")}</div></section>`).join("")}};
+%LOC%
 const v2Sec=(t,sub,go,corpo)=>`<section class="m-sec"><div class="m-sh"><div><h3>${t}</h3>${sub?`<p>${sub}</p>`:""}</div>${go?`<button class="v2-arrow" data-go="${go}" aria-label="Ver tudo: ${esc(t)}">→</button>`:""}</div>${corpo}</section>`;
 V.home=()=>{const vis=visited(),com=P.filter(p=>plImg(p)&&v2Ok(p)),
   disc=[...com.filter(p=>p.dist<60),...com.filter(p=>p.dist>=60)].slice(0,10),
@@ -38,6 +70,7 @@ const G=v2Guias(),cats=[["Restaurantes","fork","explore:Restaurante"],["Bares","
 return`<div class="v2-top"><form class="search v2-search" id="homeq" role="search">${ic("search")}<input id="hq" placeholder="Buscar em São Paulo, SP" aria-label="Buscar"></form>
 <button class="m-ib" data-go="favs" aria-label="Favoritos: ${S.fav.size}">${ic("heart")}</button></div>
 <div class="hscroll v2-cats">${cats.map(([l,i,g])=>`<button class="v2-cat" data-act="cat:${g}"><span class="c">${ic(i)}</span>${l}</button>`).join("")}</div>
+${v2LocalHtml()}
 ${typeof badaladosHtml==="function"?badaladosHtml():""}
 ${v2Sec("Descubra algo novo","","foryou",`<div class="hscroll v2-car">${disc.map(v2Card).join("")}</div>`)}
 ${G.tilesHtml}
@@ -65,6 +98,11 @@ CSS = r'''
 .v2-l1 .m-nota{flex:none;font-size:.8rem}
 .v2-l2,.v2-l3{margin:1px 0 0;font-size:.8rem;color:var(--ink-2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .v2-l3{font-size:.78rem;opacity:.85}
+.v2-loc-b{display:grid;gap:12px;background:var(--surface-2);border-radius:var(--r-lg,16px);padding:16px}
+.v2-loc-k{display:flex;align-items:center;gap:6px;font-size:.78rem;color:var(--ink-2)}
+.v2-loc h3{font-size:1.25rem}.v2-loc h3 small{font-weight:500;color:var(--ink-2);font-size:.9rem}
+.v2-loc-a{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.v2-sel{appearance:none;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:8px 14px;font:500 .84rem var(--font-body);max-width:100%}
 .v2-gtiles{gap:12px}
 .v2-gt{position:relative;flex:none;width:150px;height:190px;border:0;padding:0;border-radius:16px;overflow:hidden;background:var(--surface-2);text-align:left;color:#fff}
 .v2-gt .ph{position:absolute;inset:0;border-radius:0;margin:0;aspect-ratio:auto}
@@ -94,7 +132,8 @@ def aplicar(html):
         return html, "falta:V.home"
     if "</style>" not in html:
         return html, "falta:style"
-    html = html[:i] + HOME + html[j:]
+    home = HOME.replace("%LOC%", LOC.replace("%ZONAS%", json.dumps(_zonas._IDX, ensure_ascii=False)))
+    html = html[:i] + home + html[j:]
     k = html.rfind("</style>")
     html = html[:k] + CSS + html[k:]
     html = re.sub(r"<title>[^<]*</title>", "<title>TURIZ — visual v2</title>", html, count=1)

@@ -18,6 +18,7 @@ import math
 import re
 
 from . import arquivos
+from .zonas import zona_de
 
 SE = (-23.5505, -46.6333)   # Praça da Sé: centro de referência
 
@@ -67,7 +68,7 @@ def calcular(base: dict, indicadores: dict, top_cidade=30, top_regiao=5) -> dict
         nome = _v(e, "nome") or ind.get("nome")
         if not nome or NAO_COMIDA.search(nome):
             continue
-        ranking.append({"ref": ref, "nome": nome, "bairro": _v(e, "bairro") or "", "zona": zona_aprox(_v(e, "coordenada")), "coord": _v(e, "coordenada"), "pontos": pontos, "provas": provas,
+        ranking.append({"ref": ref, "nome": nome, "bairro": _v(e, "bairro") or "", "zona": zona_de(_v(e, "bairro"), _v(e, "coordenada")), "coord": _v(e, "coordenada"), "pontos": pontos, "provas": provas,
                         "links": (ind.get("links") or [])[:3]})
     ranking.sort(key=lambda r: (-r["pontos"], r["nome"]))
     por_bairro = defaultdict(list)
