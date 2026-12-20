@@ -16,6 +16,15 @@ class Item:
         self.id, self.nome, self.pop, self.fn, self.coletado, self.nota, self.contagem, self.chave = id, nome, pop, fn, coletado, nota, contagem, chave or id
 
 
+def _logos_contagem(status):
+    import json
+    try:
+        d = (json.load(open("data/logos.json", encoding="utf-8")) or {}).get("logos", {})
+    except (OSError, ValueError):
+        d = {}
+    return sum(1 for v in d.values() if v.get("status") == status), len(d) or None
+
+
 def _tem(l, k):
     return bool(str(l.get(k) or "").strip())
 
@@ -149,6 +158,9 @@ def itens_por_bot() -> dict:
         "busca_imagens": [Item("achadas", "Fotos achadas pela pesquisa (Commons, Openverse)", "imagens",
                                lambda x, c: x.get("fonte") in ("busca_commons", "openverse"),
                                nota="Só as aprovadas; as do Openverse sem São Paulo ou o bairro no texto ficam pendentes para revisão")],
+        "logos": [Item("aprovadas", "Logos aprovadas (Wikidata ou site oficial)", "custom", contagem=lambda c: _logos_contagem("aprovada"),
+                       nota="Só estabelecimentos com site oficial ou item no Wikidata; logo sem prova de identidade fica pendente"),
+                  Item("pendentes", "Logos pendentes de conferência", "custom", contagem=lambda c: _logos_contagem("pendente"))],
         "fotos": [Item("baixadas", "Fotos já guardadas no sistema", "imagens", lambda x, c: str(x.get("id")) in c["fotos_baixadas"])],
         "fotos_exemplo": [Item("temas", "Temas com foto ilustrativa", "custom", contagem=lambda c: (len(c["temas_ilustrados"]), None), nota="Fotos de licença livre para lugares sem foto própria")],
         "eventos": [Item("data", "Com data confirmada", "eventos", lambda e, c: not e.get("data_incerta")), Item("local", "Com local", "eventos", lambda e, c: bool(e.get("local_nome"))),

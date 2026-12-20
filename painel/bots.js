@@ -150,6 +150,21 @@ window.BOTS_REGISTRY = {
    ]
   },
   {
+   "id": "logos",
+   "nome": "Logos",
+   "fonte": "Sites oficiais, Wikidata e Wikimedia Commons",
+   "grupo": "Enriquecimento",
+   "icone": "image",
+   "descricao": "Procura a logo própria de cada estabelecimento: Wikidata (com site ou posição conferidos), JSON-LD e cabeçalho do site oficial (robots.txt respeitado) e arquivos de logo do Commons. Logo sem prova de identidade fica pendente. Nunca usa buscador de imagens nem rede social.",
+   "workflow": "logos.yml",
+   "agenda": "diário 05:07 (Brasília)",
+   "requer": [],
+   "saidas": [
+    "data/logos.json",
+    "data/logos/"
+   ]
+  },
+  {
    "id": "fotos",
    "encadeia": true,
    "nome": "Fotos (miniaturas)",
