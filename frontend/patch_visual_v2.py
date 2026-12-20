@@ -136,7 +136,7 @@ def aplicar(html):
     html = html[:i] + home + html[j:]
     k = html.rfind("</style>")
     html = html[:k] + CSS + html[k:]
-    html = re.sub(r"<title>[^<]*</title>", "<title>TURIZ — visual v2</title>", html, count=1)
+    html = re.sub(r"<title>[^<]*</title>", "<title>TURIZ</title>", html, count=1)
     return html, "ok"
 
 

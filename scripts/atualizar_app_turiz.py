@@ -70,7 +70,7 @@ def main(argv=None):
     # remendos de código que a página recebe uma vez (idempotentes). A página atual pode ainda não tê-los: compara-se contra a versão
     # remendada dela, para que a checagem "nada mudou fora dos dados" continue valendo.
     # patch_contexto é opcional: se a página mudou e o trecho esperado sumiu, os dados são atualizados do mesmo jeito (com aviso).
-    remendos = [("patch_contexto.py", False)] + ([("patch_mais_lugares.py", True), ("patch_badalados.py", False)] if a.mais else [])
+    remendos = [("patch_contexto.py", False)] + ([("patch_mais_lugares.py", True), ("patch_badalados.py", False), ("patch_visual_v2.py", True), ("patch_logos.py", False)] if a.mais else [])
     base_cmp = a.nova + ".base"
     shutil.copyfile(a.atual, base_cmp)
     for remendo, obrigatorio in remendos:
@@ -134,6 +134,10 @@ def main(argv=None):
             return 2
         rb = subprocess.run([sys.executable, "-c", "import sys;from omnidata import badalados as b;print('badalados_na_cidade=%d'%(b.gravar_para_app(sys.argv[1],sys.argv[2]) if (b.gerar(sys.argv[1]) is not None) else 0))", a.dados, a.mais],
                             capture_output=True, text=True, cwd=RAIZ)
+        # logos aprovadas pelo robô de logos (data/logos.json + data/logos/); sem elas o app fica só com as fotos
+        rl = subprocess.run([sys.executable, os.path.join(RAIZ, "frontend", "build_logos.py"), os.path.join(RAIZ, "data", "logos.json"), os.path.join(RAIZ, "data", "logos"),
+                             os.path.join(RAIZ, "data", "lugares.json"), os.path.join(a.mais, "logos.json")], capture_output=True, text=True, cwd=RAIZ)
+        print((rl.stdout + rl.stderr).strip()[-300:])
         print((rb.stdout + rb.stderr).strip()[-300:])  # falha aqui não derruba a publicação: o app só fica sem a seção
         return 0  # os extras mudam todo dia: sempre publicar a pasta junto
     # o bloco de eventos carrega a hora de geração ("gerado"); ela muda a cada execução e não é dado novo
