@@ -3300,7 +3300,7 @@
   "gratuito": false,
   "ingresso_url": "https://www.ticket360.com.br/evento/33934/ingressos-para-carol-biazin-odeio-muito-a-despedida",
   "nome_norm": "carol biazin odeio muito a despedida",
-  "status": "agendado",
+  "status": "encerrado",
   "fuso": "",
   "data_incerta": false,
   "preco_max": null,
@@ -3315,7 +3315,7 @@
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-20T05:17:37.978845"
+  "atualizado_em": "2026-12-21T14:29:26.738753"
  },
  {
   "id": 90,
@@ -3490,7 +3490,7 @@
   "gratuito": false,
   "ingresso_url": "https://www.ticket360.com.br/evento/34255/ingressos-para-mundo-torajo-especial-de-natal",
   "nome_norm": "mundo torajo especial de natal",
-  "status": "agendado",
+  "status": "encerrado",
   "fuso": "",
   "data_incerta": false,
   "preco_max": null,
@@ -3505,7 +3505,7 @@
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-07T18:30:01.236068"
+  "atualizado_em": "2026-12-21T14:29:26.738754"
  },
  {
   "id": 95,
@@ -3680,7 +3680,7 @@
   "gratuito": false,
   "ingresso_url": "https://www.ticket360.com.br/evento/34258/ingressos-para-victor-e-leo-turne-essencia",
   "nome_norm": "victor leo turne essencia",
-  "status": "agendado",
+  "status": "encerrado",
   "fuso": "",
   "data_incerta": false,
   "preco_max": null,
@@ -3695,7 +3695,7 @@
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-20T05:16:33.502675"
+  "atualizado_em": "2026-12-21T14:29:26.738755"
  },
  {
   "id": 100,
@@ -3718,7 +3718,7 @@
   "gratuito": false,
   "ingresso_url": "https://www.ticket360.com.br/evento/34367/ingressos-para-festa-do-branco-com-leo-foguete",
   "nome_norm": "festa do branco com leo foguete",
-  "status": "agendado",
+  "status": "encerrado",
   "fuso": "",
   "data_incerta": false,
   "preco_max": null,
@@ -3733,7 +3733,7 @@
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-20T05:16:35.688951"
+  "atualizado_em": "2026-12-21T14:29:26.738755"
  },
  {
   "id": 101,
