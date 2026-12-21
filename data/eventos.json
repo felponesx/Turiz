@@ -427,9 +427,9 @@
   "local_id": 8,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-12-20T05:17:13.055851",
+  "visto_em": "2026-12-21T05:54:15.981273",
   "extra": {},
-  "atualizado_em": "2026-12-20T05:17:13.055992"
+  "atualizado_em": "2026-12-21T05:54:15.981451"
  },
  {
   "id": 13,
@@ -463,9 +463,9 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-12-20T05:16:40.054576",
+  "visto_em": "2026-12-21T05:53:30.753477",
   "extra": {},
-  "atualizado_em": "2026-12-20T05:16:40.054718"
+  "atualizado_em": "2026-12-21T05:53:30.753636"
  },
  {
   "id": 14,
@@ -535,9 +535,9 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-12-20T05:17:17.471746",
+  "visto_em": "2026-12-21T05:54:20.637711",
   "extra": {},
-  "atualizado_em": "2026-12-20T05:17:17.471885"
+  "atualizado_em": "2026-12-21T05:54:20.637873"
  },
  {
   "id": 16,
@@ -571,9 +571,9 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-12-20T05:17:02.193047",
+  "visto_em": "2026-12-21T05:54:01.162331",
   "extra": {},
-  "atualizado_em": "2026-12-20T05:17:02.193189"
+  "atualizado_em": "2026-12-21T05:54:01.162503"
  },
  {
   "id": 17,
@@ -751,9 +751,9 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-12-20T05:17:19.621465",
+  "visto_em": "2026-12-21T05:54:23.236929",
   "extra": {},
-  "atualizado_em": "2026-12-20T05:17:19.621606"
+  "atualizado_em": "2026-12-21T05:54:23.237088"
  },
  {
   "id": 22,
@@ -2095,11 +2095,11 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": "2026-11-19T20:46:44.783824",
-  "visto_em": "2026-12-20T05:17:57.569934",
+  "visto_em": "2026-12-21T05:54:54.658155",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-20T05:17:57.570070"
+  "atualizado_em": "2026-12-21T05:54:54.658310"
  },
  {
   "id": 58,
@@ -2768,7 +2768,7 @@
   "gratuito": false,
   "ingresso_url": "https://www.ticket360.com.br/evento/34357/ingressos-para-corrida-de-natal",
   "nome_norm": "corrida de natal",
-  "status": "agendado",
+  "status": "encerrado",
   "fuso": "",
   "data_incerta": false,
   "preco_max": null,
@@ -2783,7 +2783,7 @@
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-11-27T08:48:20.008340"
+  "atualizado_em": "2026-12-21T05:55:05.023896"
  },
  {
   "id": 76,
@@ -3767,11 +3767,11 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": "2026-11-28T20:19:20.416781",
-  "visto_em": "2026-12-20T05:16:37.847043",
+  "visto_em": "2026-12-21T05:53:28.391688",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-20T05:16:37.847187"
+  "atualizado_em": "2026-12-21T05:53:28.392252"
  },
  {
   "id": 102,
@@ -3805,11 +3805,11 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": "2026-11-28T20:19:22.720017",
-  "visto_em": "2026-12-20T05:17:06.517469",
+  "visto_em": "2026-12-21T05:53:42.416606",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-20T05:17:06.517615"
+  "atualizado_em": "2026-12-21T05:53:42.416771"
  },
  {
   "id": 103,
@@ -3843,11 +3843,11 @@
   "local_id": 38,
   "organizador_id": null,
   "coletado_em": "2026-11-28T20:19:24.988867",
-  "visto_em": "2026-12-20T05:17:40.105975",
+  "visto_em": "2026-12-21T05:53:47.159073",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-20T05:17:40.106114"
+  "atualizado_em": "2026-12-21T05:53:47.159231"
  },
  {
   "id": 104,
@@ -3881,11 +3881,11 @@
   "local_id": 39,
   "organizador_id": null,
   "coletado_em": "2026-11-28T20:19:27.284563",
-  "visto_em": "2026-12-20T05:17:42.268691",
+  "visto_em": "2026-12-21T05:54:40.333874",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-20T05:17:42.268829"
+  "atualizado_em": "2026-12-21T05:54:40.334031"
  },
  {
   "id": 105,
@@ -3919,11 +3919,11 @@
   "local_id": 40,
   "organizador_id": null,
   "coletado_em": "2026-11-29T20:41:50.089137",
-  "visto_em": "2026-12-20T05:17:44.471426",
+  "visto_em": "2026-12-21T05:54:42.721298",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-20T05:17:44.471565"
+  "atualizado_em": "2026-12-21T05:54:42.721476"
  },
  {
   "id": 106,
@@ -3957,11 +3957,11 @@
   "local_id": 5,
   "organizador_id": null,
   "coletado_em": "2026-11-29T20:41:52.349660",
-  "visto_em": "2026-12-20T05:17:46.758314",
+  "visto_em": "2026-12-21T05:54:45.319901",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-20T05:17:46.758463"
+  "atualizado_em": "2026-12-21T05:54:45.320053"
  },
  {
   "id": 107,
@@ -3995,11 +3995,11 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": "2026-11-29T20:41:54.528125",
-  "visto_em": "2026-12-20T05:17:00.040591",
+  "visto_em": "2026-12-21T05:53:58.842780",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-20T05:17:00.040735"
+  "atualizado_em": "2026-12-21T05:53:58.842939"
  },
  {
   "id": 108,
@@ -4033,11 +4033,11 @@
   "local_id": 5,
   "organizador_id": null,
   "coletado_em": "2026-11-29T20:41:56.679287",
-  "visto_em": "2026-12-20T05:17:48.885813",
+  "visto_em": "2026-12-21T05:54:08.118049",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-20T05:17:48.885950"
+  "atualizado_em": "2026-12-21T05:54:08.118206"
  },
  {
   "id": 109,
@@ -4299,11 +4299,11 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": "2026-12-02T02:59:10.735344",
-  "visto_em": "2026-12-20T05:17:21.808461",
+  "visto_em": "2026-12-21T05:54:25.579446",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-20T05:17:21.808589"
+  "atualizado_em": "2026-12-21T05:54:25.579617"
  },
  {
   "id": 116,
@@ -4337,11 +4337,11 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": "2026-12-02T02:59:48.782962",
-  "visto_em": "2026-12-20T05:17:53.178304",
+  "visto_em": "2026-12-21T05:54:49.930360",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-20T05:17:53.178457"
+  "atualizado_em": "2026-12-21T05:54:49.930530"
  },
  {
   "id": 117,
@@ -4831,11 +4831,11 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": "2026-12-05T20:42:09.567290",
-  "visto_em": "2026-12-20T05:17:23.968334",
+  "visto_em": "2026-12-21T05:54:27.905203",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-20T05:17:23.968485"
+  "atualizado_em": "2026-12-21T05:54:27.905356"
  },
  {
   "id": 130,
@@ -5211,11 +5211,11 @@
   "local_id": 5,
   "organizador_id": null,
   "coletado_em": "2026-12-08T18:46:49.825443",
-  "visto_em": "2026-12-20T05:17:51.012211",
+  "visto_em": "2026-12-21T05:54:47.615535",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-20T05:17:51.012346"
+  "atualizado_em": "2026-12-21T05:54:47.615693"
  },
  {
   "id": 140,
@@ -5553,11 +5553,11 @@
   "local_id": 7,
   "organizador_id": null,
   "coletado_em": "2026-12-13T04:41:17.488504",
-  "visto_em": "2026-12-20T05:17:55.382451",
+  "visto_em": "2026-12-21T05:54:52.250882",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-20T05:17:55.382587"
+  "atualizado_em": "2026-12-21T05:54:52.251035"
  },
  {
   "id": 149,
@@ -5591,11 +5591,11 @@
   "local_id": 5,
   "organizador_id": null,
   "coletado_em": "2026-12-13T04:41:22.513670",
-  "visto_em": "2026-12-17T13:27:16.060618",
+  "visto_em": "2026-12-21T05:54:57.094798",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-17T13:27:16.060777"
+  "atualizado_em": "2026-12-21T05:54:57.094956"
  },
  {
   "id": 150,
@@ -5629,18 +5629,18 @@
   "local_id": 6,
   "organizador_id": null,
   "coletado_em": "2026-12-13T04:41:24.825799",
-  "visto_em": "2026-12-20T05:17:08.694711",
+  "visto_em": "2026-12-21T05:54:10.462588",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-20T05:17:08.694852"
+  "atualizado_em": "2026-12-21T05:54:10.462748"
  },
  {
   "id": 151,
   "fonte": "ticket360",
   "fonte_id": "a5369c9d848d63daaa3a",
   "titulo": "Swingueira da Bahia com É O Tchan, Papazoni e Filhos do Sol",
-  "descricao": "São Paulo, Juventus Live Hall, É o Tchan, Filhos do Sol, Axé Setores Piso inferior: PISTA – PISTA PREMIUM (em frente ao palco) Piso superior: CAMAROTE PRIVATIVO (para até 10 pessoas) MEZANINO Obs.: Todos os setores são em pé e não possuem mesas ou cadeiras. Ingresso Duplo A promoção inclui dois ingressos - um ingresso…",
+  "descricao": "Pré-carnaval em São Paulo: Swingueira da Bahia traz É o Tchan e Papazoni no aniversário da cidade Terceira edição do evento acontece no feriado de 25 de janeiro, no Juventus Live Hall, com o Grupo Filhos do Sol completando a festa O Carnaval vai chegar mais cedo em São Paulo. No dia 25 de janeiro, feriado do…",
   "inicio": "2027-01-25T20:00:00",
   "fim": "2027-01-26T08:00:00",
   "local_nome": "Juventus Live Hall",
@@ -5667,11 +5667,11 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": "2026-12-13T04:41:27.131711",
-  "visto_em": "2026-12-16T08:44:02.763972",
+  "visto_em": "2026-12-21T05:55:01.750122",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-16T08:44:02.764207"
+  "atualizado_em": "2026-12-21T05:55:01.750828"
  },
  {
   "id": 152,
@@ -5842,7 +5842,7 @@
   "lugar_fonte_id": "",
   "categoria": "shows",
   "imagem_url": "https://images.ticket360.com.br/images.ticket360/eventos/principal/34499-20261113165813.webp",
-  "preco_min": 132.0,
+  "preco_min": 168.0,
   "gratuito": false,
   "ingresso_url": "https://www.ticket360.com.br/evento/34499/ingressos-para-sampagode-gravacao-de-dvd-alexandre-pires",
   "nome_norm": "sampagode gravacao de dvd alexandre pires",
@@ -5857,11 +5857,11 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": "2026-12-14T14:30:18.289832",
-  "visto_em": "2026-12-20T05:17:31.415033",
+  "visto_em": "2026-12-21T05:54:32.601436",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-20T05:17:31.415169"
+  "atualizado_em": "2026-12-21T05:54:32.602693"
  },
  {
   "id": 157,
@@ -6427,11 +6427,11 @@
   "local_id": 8,
   "organizador_id": null,
   "coletado_em": "2026-12-17T13:26:34.617113",
-  "visto_em": "2026-12-20T05:17:15.261792",
+  "visto_em": "2026-12-21T05:54:18.298076",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-20T05:17:15.261932"
+  "atualizado_em": "2026-12-21T05:54:18.298233"
  },
  {
   "id": 172,
@@ -6450,7 +6450,7 @@
   "lugar_fonte_id": "",
   "categoria": "shows",
   "imagem_url": "https://images.ticket360.com.br/images.ticket360/eventos/principal/34791-20261216182954.webp",
-  "preco_min": 103.5,
+  "preco_min": 120.75,
   "gratuito": false,
   "ingresso_url": "https://www.ticket360.com.br/evento/34791/ingressos-para-a-melhor-segunda-do-mundo-com-xanddy-harmonia",
   "nome_norm": "a melhor segunda do mundo com xanddy harmonia",
@@ -6465,11 +6465,11 @@
   "local_id": 2,
   "organizador_id": null,
   "coletado_em": "2026-12-17T13:27:20.692034",
-  "visto_em": "2026-12-17T13:27:20.692652",
+  "visto_em": "2026-12-21T05:54:59.422670",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-17T13:27:20.694789"
+  "atualizado_em": "2026-12-21T05:54:59.423084"
  },
  {
   "id": 173,
@@ -6503,11 +6503,11 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": "2026-12-18T22:11:49.871324",
-  "visto_em": "2026-12-20T05:17:29.044507",
+  "visto_em": "2026-12-21T05:54:30.291517",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-20T05:17:29.044646"
+  "atualizado_em": "2026-12-21T05:54:30.291671"
  },
  {
   "id": 174,
