@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-21T14:54:50+00:00",
+ "gerado_em": "2026-12-21T16:38:08+00:00",
  "global": {
   "pausado": false,
   "max_concorrencia": 1,
@@ -20,8 +20,6 @@
   "executando": 0,
   "dead_letter": 0
  },
- "externos_ocupados": [
-  "imagens.yml"
- ],
- "ultimo_ciclo": "2026-12-21T14:54:50+00:00"
+ "externos_ocupados": [],
+ "ultimo_ciclo": "2026-12-21T16:38:08+00:00"
 }
