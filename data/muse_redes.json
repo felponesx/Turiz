@@ -50,8 +50,9 @@
    "perfis": {},
    "site": {
     "em": "2026-12-20",
+    "motivo": "nome do lugar no título/cabeçalho do site",
     "origem": "muse",
-    "status": "pendente",
+    "status": "provavel",
     "url": "https://57house.kamaww.com/"
    }
   },
@@ -120,8 +121,9 @@
    },
    "site": {
     "em": "2026-12-20",
+    "motivo": "nome do lugar no título/cabeçalho do site",
     "origem": "muse",
-    "status": "pendente",
+    "status": "provavel",
     "url": "https://www.3brasseurs.com.br/"
    }
   },
@@ -141,8 +143,9 @@
    },
    "site": {
     "em": "2026-12-20",
+    "motivo": "nome do lugar no título/cabeçalho do site",
     "origem": "muse",
-    "status": "pendente",
+    "status": "provavel",
     "url": "https://aqueijaria.com.br/"
    }
   },
@@ -313,8 +316,9 @@
    },
    "site": {
     "em": "2026-12-20",
+    "motivo": "nome do lugar no título/cabeçalho do site",
     "origem": "muse",
-    "status": "pendente",
+    "status": "provavel",
     "url": "https://1900.com.br/"
    }
   },
@@ -406,8 +410,9 @@
    },
    "site": {
     "em": "2026-12-20",
+    "motivo": "nome do lugar no título/cabeçalho do site",
     "origem": "muse",
-    "status": "pendente",
+    "status": "provavel",
     "url": "https://agaleteriaassados.com.br/"
    }
   }
