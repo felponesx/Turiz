@@ -6731,11 +6731,11 @@
   "local_id": 53,
   "organizador_id": null,
   "coletado_em": "2026-12-20T12:36:45.272728",
-  "visto_em": "2026-12-20T12:36:45.273391",
+  "visto_em": "2026-12-21T16:33:10.928811",
   "extra": {
    "prioridade": 40
   },
-  "atualizado_em": "2026-12-20T12:36:45.274207"
+  "atualizado_em": "2026-12-21T16:33:10.929434"
  },
  {
   "id": 180,
@@ -6769,10 +6769,10 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": "2026-12-20T12:36:55.527581",
-  "visto_em": "2026-12-20T12:36:55.528269",
+  "visto_em": "2026-12-21T16:33:21.293840",
   "extra": {
    "prioridade": 40
   },
-  "atualizado_em": "2026-12-20T12:36:55.530817"
+  "atualizado_em": "2026-12-21T16:33:21.294076"
  }
 ]
