@@ -427,9 +427,9 @@
   "local_id": 8,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-12-21T05:54:15.981273",
+  "visto_em": "2026-12-22T14:20:53.572074",
   "extra": {},
-  "atualizado_em": "2026-12-21T05:54:15.981451"
+  "atualizado_em": "2026-12-22T14:20:53.572304"
  },
  {
   "id": 13,
@@ -463,9 +463,9 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-12-21T05:53:30.753477",
+  "visto_em": "2026-12-22T14:20:06.035445",
   "extra": {},
-  "atualizado_em": "2026-12-21T05:53:30.753636"
+  "atualizado_em": "2026-12-22T14:20:06.036048"
  },
  {
   "id": 14,
@@ -535,9 +535,9 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-12-21T05:54:20.637711",
+  "visto_em": "2026-12-22T14:20:58.457274",
   "extra": {},
-  "atualizado_em": "2026-12-21T05:54:20.637873"
+  "atualizado_em": "2026-12-22T14:20:58.457484"
  },
  {
   "id": 16,
@@ -571,9 +571,9 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-12-21T05:54:01.162331",
+  "visto_em": "2026-12-22T14:20:39.684976",
   "extra": {},
-  "atualizado_em": "2026-12-21T05:54:01.162503"
+  "atualizado_em": "2026-12-22T14:20:39.685183"
  },
  {
   "id": 17,
@@ -751,9 +751,9 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-12-21T05:54:23.236929",
+  "visto_em": "2026-12-22T14:21:00.826891",
   "extra": {},
-  "atualizado_em": "2026-12-21T05:54:23.237088"
+  "atualizado_em": "2026-12-22T14:21:00.827099"
  },
  {
   "id": 22,
@@ -2095,11 +2095,11 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": "2026-11-19T20:46:44.783824",
-  "visto_em": "2026-12-21T05:54:54.658155",
+  "visto_em": "2026-12-22T14:21:31.426183",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-21T05:54:54.658310"
+  "atualizado_em": "2026-12-22T14:21:31.426410"
  },
  {
   "id": 58,
@@ -3756,7 +3756,7 @@
   "gratuito": false,
   "ingresso_url": "https://www.ticket360.com.br/evento/34460/ingressos-para-mundo-torajo-especial-de-natal-data-extra",
   "nome_norm": "mundo torajo especial de natal data extra",
-  "status": "agendado",
+  "status": "encerrado",
   "fuso": "",
   "data_incerta": false,
   "preco_max": null,
@@ -3771,7 +3771,7 @@
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-21T05:53:28.392252"
+  "atualizado_em": "2026-12-22T14:21:41.518964"
  },
  {
   "id": 102,
@@ -3805,11 +3805,11 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": "2026-11-28T20:19:22.720017",
-  "visto_em": "2026-12-21T05:53:42.416606",
+  "visto_em": "2026-12-22T14:20:17.935532",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-21T05:53:42.416771"
+  "atualizado_em": "2026-12-22T14:20:17.935747"
  },
  {
   "id": 103,
@@ -3843,11 +3843,11 @@
   "local_id": 38,
   "organizador_id": null,
   "coletado_em": "2026-11-28T20:19:24.988867",
-  "visto_em": "2026-12-21T05:53:47.159073",
+  "visto_em": "2026-12-22T14:20:22.626013",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-21T05:53:47.159231"
+  "atualizado_em": "2026-12-22T14:20:22.626231"
  },
  {
   "id": 104,
@@ -3881,11 +3881,11 @@
   "local_id": 39,
   "organizador_id": null,
   "coletado_em": "2026-11-28T20:19:27.284563",
-  "visto_em": "2026-12-21T05:54:40.333874",
+  "visto_em": "2026-12-22T14:21:17.179406",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-21T05:54:40.334031"
+  "atualizado_em": "2026-12-22T14:21:17.179614"
  },
  {
   "id": 105,
@@ -3919,11 +3919,11 @@
   "local_id": 40,
   "organizador_id": null,
   "coletado_em": "2026-11-29T20:41:50.089137",
-  "visto_em": "2026-12-21T05:54:42.721298",
+  "visto_em": "2026-12-22T14:21:19.513378",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-21T05:54:42.721476"
+  "atualizado_em": "2026-12-22T14:21:19.513583"
  },
  {
   "id": 106,
@@ -3957,11 +3957,11 @@
   "local_id": 5,
   "organizador_id": null,
   "coletado_em": "2026-11-29T20:41:52.349660",
-  "visto_em": "2026-12-21T05:54:45.319901",
+  "visto_em": "2026-12-22T14:21:21.777942",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-21T05:54:45.320053"
+  "atualizado_em": "2026-12-22T14:21:21.778148"
  },
  {
   "id": 107,
@@ -3995,11 +3995,11 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": "2026-11-29T20:41:54.528125",
-  "visto_em": "2026-12-21T05:53:58.842780",
+  "visto_em": "2026-12-22T14:20:37.399106",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-21T05:53:58.842939"
+  "atualizado_em": "2026-12-22T14:20:37.399329"
  },
  {
   "id": 108,
@@ -4033,11 +4033,11 @@
   "local_id": 5,
   "organizador_id": null,
   "coletado_em": "2026-11-29T20:41:56.679287",
-  "visto_em": "2026-12-21T05:54:08.118049",
+  "visto_em": "2026-12-22T14:20:46.617034",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-21T05:54:08.118206"
+  "atualizado_em": "2026-12-22T14:20:46.617243"
  },
  {
   "id": 109,
@@ -4299,11 +4299,11 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": "2026-12-02T02:59:10.735344",
-  "visto_em": "2026-12-21T05:54:25.579446",
+  "visto_em": "2026-12-22T14:21:03.105768",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-21T05:54:25.579617"
+  "atualizado_em": "2026-12-22T14:21:03.105980"
  },
  {
   "id": 116,
@@ -4337,11 +4337,11 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": "2026-12-02T02:59:48.782962",
-  "visto_em": "2026-12-21T05:54:49.930360",
+  "visto_em": "2026-12-22T14:21:26.827580",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-21T05:54:49.930530"
+  "atualizado_em": "2026-12-22T14:21:26.827788"
  },
  {
   "id": 117,
@@ -4831,11 +4831,11 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": "2026-12-05T20:42:09.567290",
-  "visto_em": "2026-12-21T05:54:27.905203",
+  "visto_em": "2026-12-22T14:21:05.418892",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-21T05:54:27.905356"
+  "atualizado_em": "2026-12-22T14:21:05.419103"
  },
  {
   "id": 130,
@@ -5211,11 +5211,11 @@
   "local_id": 5,
   "organizador_id": null,
   "coletado_em": "2026-12-08T18:46:49.825443",
-  "visto_em": "2026-12-21T05:54:47.615535",
+  "visto_em": "2026-12-22T14:21:24.544488",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-21T05:54:47.615693"
+  "atualizado_em": "2026-12-22T14:21:24.544697"
  },
  {
   "id": 140,
@@ -5553,11 +5553,11 @@
   "local_id": 7,
   "organizador_id": null,
   "coletado_em": "2026-12-13T04:41:17.488504",
-  "visto_em": "2026-12-21T05:54:52.250882",
+  "visto_em": "2026-12-22T14:21:29.126457",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-21T05:54:52.251035"
+  "atualizado_em": "2026-12-22T14:21:29.126662"
  },
  {
   "id": 149,
@@ -5591,11 +5591,11 @@
   "local_id": 5,
   "organizador_id": null,
   "coletado_em": "2026-12-13T04:41:22.513670",
-  "visto_em": "2026-12-21T05:54:57.094798",
+  "visto_em": "2026-12-22T14:21:33.690120",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-21T05:54:57.094956"
+  "atualizado_em": "2026-12-22T14:21:33.690349"
  },
  {
   "id": 150,
@@ -5629,11 +5629,11 @@
   "local_id": 6,
   "organizador_id": null,
   "coletado_em": "2026-12-13T04:41:24.825799",
-  "visto_em": "2026-12-21T05:54:10.462588",
+  "visto_em": "2026-12-22T14:20:48.979319",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-21T05:54:10.462748"
+  "atualizado_em": "2026-12-22T14:20:48.979537"
  },
  {
   "id": 151,
@@ -5667,11 +5667,11 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": "2026-12-13T04:41:27.131711",
-  "visto_em": "2026-12-21T05:55:01.750122",
+  "visto_em": "2026-12-22T14:21:38.312218",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-21T05:55:01.750828"
+  "atualizado_em": "2026-12-22T14:21:38.312448"
  },
  {
   "id": 152,
@@ -5857,11 +5857,11 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": "2026-12-14T14:30:18.289832",
-  "visto_em": "2026-12-21T05:54:32.601436",
+  "visto_em": "2026-12-22T14:21:10.044310",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-21T05:54:32.602693"
+  "atualizado_em": "2026-12-22T14:21:10.044515"
  },
  {
   "id": 157,
@@ -6427,11 +6427,11 @@
   "local_id": 8,
   "organizador_id": null,
   "coletado_em": "2026-12-17T13:26:34.617113",
-  "visto_em": "2026-12-21T05:54:18.298076",
+  "visto_em": "2026-12-22T14:20:55.896016",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-21T05:54:18.298233"
+  "atualizado_em": "2026-12-22T14:20:55.896228"
  },
  {
   "id": 172,
@@ -6465,11 +6465,11 @@
   "local_id": 2,
   "organizador_id": null,
   "coletado_em": "2026-12-17T13:27:20.692034",
-  "visto_em": "2026-12-21T05:54:59.422670",
+  "visto_em": "2026-12-22T14:21:36.004966",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-21T05:54:59.423084"
+  "atualizado_em": "2026-12-22T14:21:36.005176"
  },
  {
   "id": 173,
@@ -6503,11 +6503,11 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": "2026-12-18T22:11:49.871324",
-  "visto_em": "2026-12-21T05:54:30.291517",
+  "visto_em": "2026-12-22T14:21:07.743489",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-21T05:54:30.291671"
+  "atualizado_em": "2026-12-22T14:21:07.743691"
  },
  {
   "id": 174,
