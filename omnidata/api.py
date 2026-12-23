@@ -34,13 +34,15 @@ URL = re.compile(r"^https://[A-Za-z0-9.-]{3,253}(?::443)?(?:/[^\s<>\"']*)?$")
 
 
 class NovaSugestao(BaseModel):
-    tipo: Literal["restaurante", "bar", "evento", "correcao"]
+    tipo: Literal["restaurante", "bar", "evento", "correcao", "remocao_imagem"]
     nome: str = Field(min_length=2, max_length=160)
     endereco: str = Field(default="", max_length=300)
     bairro: str = Field(default="", max_length=120)
     link: str = Field(default="", max_length=400, description="site oficial ou página do evento (https)")
     comentario: str = Field(default="", max_length=500)
     website: str = Field(default="", max_length=200, description="não preencher (campo-isca contra robôs)")
+    lugar_ref: str = Field(default="", max_length=60, pattern=r"^([a-z]{2,12}:[A-Za-z0-9/._-]{1,46})?$",
+                           description="lugar a que a correção ou o pedido de remoção de foto se refere (fonte:id)")
 
     @field_validator("nome", "endereco", "bairro", "comentario")
     @classmethod
@@ -78,7 +80,12 @@ def criar_sugestao(s: NovaSugestao, request: Request, db: Session = Depends(get_
         n = db.scalar(select(func.count()).select_from(Lugar).where(func.lower(Lugar.nome) == s.nome.lower()))
         if n:
             motivo = f"já existe(m) {n} lugar(es) com este nome na base; conferir se é o mesmo"
-    sug = SugestaoUsuario(tipo=s.tipo, nome=s.nome, endereco=s.endereco, bairro=s.bairro, link=s.link, comentario=s.comentario, ip_hash=h, status="pendente", motivo=motivo)
+    if s.tipo in ("correcao", "remocao_imagem") and not s.lugar_ref:
+        raise HTTPException(422, "Informe o lugar (lugar_ref) da correção ou do pedido de remoção.")
+    if s.tipo == "remocao_imagem":
+        motivo = "pedido de remoção de foto: se procedente, marcar a imagem como rejeitada (ela deixa de aparecer)"
+    sug = SugestaoUsuario(tipo=s.tipo, nome=s.nome, endereco=s.endereco, bairro=s.bairro, link=s.link, comentario=s.comentario, ip_hash=h, status="pendente", motivo=motivo,
+                          lugar_ref=s.lugar_ref)
     db.add(sug)
     db.commit()
     return {"id": sug.id, "status": "pendente", "mensagem": "Obrigado! Sua indicação será analisada antes de aparecer no Turiz."}
@@ -92,7 +99,7 @@ def listar_sugestoes(status: str = Query("pendente", pattern="^(pendente|aprovad
         q = q.where(SugestaoUsuario.status == status)
     itens = db.scalars(q.offset(offset).limit(limit)).all()
     return {"itens": [{"id": x.id, "tipo": x.tipo, "nome": x.nome, "endereco": x.endereco, "bairro": x.bairro, "link": x.link, "comentario": x.comentario,
-                       "status": x.status, "motivo": x.motivo, "criado_em": x.criado_em.isoformat() if x.criado_em else None} for x in itens]}
+                       "status": x.status, "motivo": x.motivo, "lugar_ref": x.lugar_ref, "criado_em": x.criado_em.isoformat() if x.criado_em else None} for x in itens]}
 
 
 class Decisao(BaseModel):

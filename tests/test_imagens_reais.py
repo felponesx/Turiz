@@ -313,3 +313,23 @@ def test_faixas_de_progresso_somam_100():
     fx = CI.faixas(CI.FONTES)
     assert fx["commons"][0] == 0 and fx["commons_geo"][1] == 100
     assert CI.faixas(["site"]) == {"site": (0, 100)}
+
+
+def test_descarte_manual_tira_a_miniatura_e_registra_a_url(tmp_path):
+    """Revisão humana / pedido de remoção: a miniatura sai do índice e do disco e a URL entra em descartadas.json (o bot não rebaixa)."""
+    (tmp_path / "7.jpg").write_bytes(b"x")
+    (tmp_path / "8.jpg").write_bytes(b"y")
+    indice = {"7": {"arquivo": "7.jpg", "url": "https://exemplo.test/a.jpg", "bytes": 1},
+              "8": {"arquivo": "8.jpg", "url": "https://exemplo.test/b.jpg", "bytes": 1}}
+    (tmp_path / "indice.json").write_text(json.dumps(indice), encoding="utf-8")
+    r = CF.descartar_manual(["7", "99"], "revisão humana: logotipo", pasta=str(tmp_path), hoje="2026-12-23")
+    assert r == {"7": "descartada", "99": "não está no índice"}
+    assert not (tmp_path / "7.jpg").exists() and (tmp_path / "8.jpg").exists()
+    assert list(json.loads((tmp_path / "indice.json").read_text(encoding="utf-8"))) == ["8"]
+    desc = json.loads((tmp_path / "descartadas.json").read_text(encoding="utf-8"))
+    assert desc == {CF.url_norm("https://exemplo.test/a.jpg"): {"motivo": "revisão humana: logotipo", "em": "2026-12-23"}}
+    try:
+        CF.descartar_manual(["8"], "  ", pasta=str(tmp_path))
+        raise AssertionError("aceitou descarte sem motivo")
+    except ValueError:
+        pass

@@ -252,6 +252,21 @@
    ]
   },
   {
+   "id": "inteligencia",
+   "nome": "Inteligência do catálogo (V2)",
+   "fonte": "Base do Turiz (sem rede, sem IA paga)",
+   "grupo": "Inteligência",
+   "icone": "check",
+   "descricao": "Reconhece especialidades, pratos, experiências e ambiente com origem e estado (observado, declarado, inferido), confere cada foto, monta roteiros a pé, o ranking de registros mais bem documentados e as recomendações explicadas. Nunca inventa preço, nota ou horário.",
+   "workflow": "inteligencia.yml",
+   "agenda": "diário, depois do OMNIDATA",
+   "requer": [],
+   "saidas": [
+    "data/inteligencia/resumo.json",
+    "build/v2/"
+   ]
+  },
+  {
    "id": "omnidata",
    "entradas": {
     "etapa": "motor"

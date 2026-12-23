@@ -276,7 +276,8 @@ for _r in _routers_empreendedor():
 from .notificacoes.api import router as _router_notificacoes  # noqa: E402
 from .privacidade.api import router as _router_privacidade  # noqa: E402
 from .xp.api import router as _router_xp  # noqa: E402
-for _r in (_router_notificacoes, _router_privacidade, _router_xp):
+from .v2_api import router as _router_v2  # noqa: E402
+for _r in (_router_notificacoes, _router_privacidade, _router_xp, _router_v2):
     app.include_router(_r)
 
 

@@ -1,0 +1,1676 @@
+{
+ "versao": 1,
+ "nota": "Vocabulário do TURIZ (fonte única para a API e o app). Mapeia palavras de busca para culinárias, pratos, tipos de lugar, experiências e ambientes. Sinônimos e grafias populares; sem acento e em minúsculas na comparação. Uma correspondência aqui NUNCA vira dado confirmado: só diz o que procurar nos registros.",
+ "tipos": {
+  "restaurante": {
+   "rotulo": "Restaurantes",
+   "termos": [
+    "restaurante",
+    "restaurantes",
+    "restaurant",
+    "almoco",
+    "almocar",
+    "jantar"
+   ],
+   "singular": "restaurante"
+  },
+  "bar": {
+   "rotulo": "Bares",
+   "termos": [
+    "bar",
+    "bares",
+    "boteco",
+    "botecos",
+    "buteco",
+    "pub",
+    "pubs",
+    "choperia",
+    "cervejaria",
+    "drinks",
+    "drink",
+    "happy hour"
+   ],
+   "singular": "bar"
+  },
+  "cafeteria": {
+   "rotulo": "Cafeterias",
+   "termos": [
+    "cafeteria",
+    "cafeterias",
+    "cafe",
+    "cafes",
+    "coffee",
+    "cafe especial",
+    "cafes especiais",
+    "espresso"
+   ],
+   "singular": "cafeteria"
+  },
+  "padaria": {
+   "rotulo": "Padarias",
+   "termos": [
+    "padaria",
+    "padarias",
+    "panificadora",
+    "pao",
+    "paes",
+    "padoca"
+   ],
+   "singular": "padaria"
+  },
+  "doceria": {
+   "rotulo": "Docerias",
+   "termos": [
+    "doceria",
+    "docerias",
+    "doces",
+    "confeitaria",
+    "confeitarias",
+    "bolo",
+    "bolos",
+    "sobremesa",
+    "sobremesas",
+    "brigadeiro"
+   ],
+   "singular": "doceria"
+  },
+  "lanchonete": {
+   "rotulo": "Lanchonetes",
+   "termos": [
+    "lanchonete",
+    "lanchonetes",
+    "lanche",
+    "lanches",
+    "salgado",
+    "salgados"
+   ],
+   "osm": [
+    "sandwich",
+    "chicken",
+    "juice"
+   ],
+   "singular": "lanchonete"
+  },
+  "sorveteria": {
+   "rotulo": "Sorveterias",
+   "termos": [
+    "sorveteria",
+    "sorveterias",
+    "sorvete",
+    "sorvetes",
+    "gelato",
+    "gelatos",
+    "picole",
+    "acai"
+   ],
+   "singular": "sorveteria"
+  },
+  "pizzaria": {
+   "rotulo": "Pizzarias",
+   "termos": [
+    "pizzaria",
+    "pizzarias",
+    "pizza",
+    "pizzas"
+   ],
+   "singular": "pizzaria"
+  },
+  "hamburgueria": {
+   "rotulo": "Hamburguerias",
+   "termos": [
+    "hamburgueria",
+    "hamburguerias",
+    "hamburguer",
+    "hamburgueres",
+    "burger",
+    "burgers",
+    "smash"
+   ],
+   "singular": "hamburgueria"
+  },
+  "mercado": {
+   "rotulo": "Mercados gastronômicos",
+   "termos": [
+    "mercado gastronomico",
+    "mercados gastronomicos",
+    "mercadao",
+    "empório",
+    "emporio",
+    "feira gastronomica",
+    "food hall"
+   ],
+   "singular": "mercado gastronômico"
+  },
+  "street_food": {
+   "rotulo": "Comida de rua",
+   "termos": [
+    "food truck",
+    "foodtruck",
+    "comida de rua",
+    "street food",
+    "barraca",
+    "quiosque",
+    "comida de rua"
+   ],
+   "singular": "comida de rua"
+  }
+ },
+ "culinarias": {
+  "japonesa": {
+   "rotulo": "Japonesa",
+   "termos": [
+    "japonesa",
+    "japones",
+    "japonês",
+    "japa",
+    "nipo",
+    "nikkei",
+    "izakaya"
+   ],
+   "osm": [
+    "japanese",
+    "sushi",
+    "ramen",
+    "izakaya",
+    "teppanyaki",
+    "udon",
+    "oriental"
+   ]
+  },
+  "coreana": {
+   "rotulo": "Coreana",
+   "termos": [
+    "coreana",
+    "coreano",
+    "coreanos",
+    "coreanas",
+    "korean",
+    "k-food",
+    "kfood"
+   ],
+   "osm": [
+    "korean"
+   ]
+  },
+  "chinesa": {
+   "rotulo": "Chinesa",
+   "termos": [
+    "chinesa",
+    "chines",
+    "chinês",
+    "chineses",
+    "cantonesa",
+    "dim sum",
+    "pastelaria chinesa"
+   ],
+   "osm": [
+    "chinese",
+    "dim_sum",
+    "cantonese",
+    "sichuan"
+   ]
+  },
+  "tailandesa": {
+   "rotulo": "Tailandesa",
+   "termos": [
+    "tailandesa",
+    "tailandes",
+    "thai"
+   ],
+   "osm": [
+    "thai"
+   ]
+  },
+  "vietnamita": {
+   "rotulo": "Vietnamita",
+   "termos": [
+    "vietnamita",
+    "vietnamitas"
+   ],
+   "osm": [
+    "vietnamese"
+   ]
+  },
+  "indiana": {
+   "rotulo": "Indiana",
+   "termos": [
+    "indiana",
+    "indiano",
+    "curry"
+   ],
+   "osm": [
+    "indian"
+   ]
+  },
+  "italiana": {
+   "rotulo": "Italiana",
+   "termos": [
+    "italiana",
+    "italiano",
+    "cantina",
+    "cantinas",
+    "trattoria",
+    "massas",
+    "massa fresca"
+   ],
+   "osm": [
+    "italian",
+    "pasta"
+   ]
+  },
+  "francesa": {
+   "rotulo": "Francesa",
+   "termos": [
+    "francesa",
+    "frances",
+    "francês",
+    "bistro",
+    "bistrô",
+    "brasserie"
+   ],
+   "osm": [
+    "french",
+    "crepe"
+   ]
+  },
+  "portuguesa": {
+   "rotulo": "Portuguesa",
+   "termos": [
+    "portuguesa",
+    "portugues",
+    "lusitana",
+    "bacalhau"
+   ],
+   "osm": [
+    "portuguese"
+   ]
+  },
+  "espanhola": {
+   "rotulo": "Espanhola",
+   "termos": [
+    "espanhola",
+    "espanhol",
+    "tapas",
+    "paella"
+   ],
+   "osm": [
+    "spanish",
+    "tapas"
+   ]
+  },
+  "alema": {
+   "rotulo": "Alemã",
+   "termos": [
+    "alema",
+    "alemã",
+    "alemao",
+    "alemão",
+    "bavara",
+    "chopp alemao"
+   ],
+   "osm": [
+    "german"
+   ]
+  },
+  "suica": {
+   "rotulo": "Suíça",
+   "termos": [
+    "suica",
+    "suíça",
+    "fondue",
+    "raclette"
+   ],
+   "osm": [
+    "swiss",
+    "fondue"
+   ]
+  },
+  "grega": {
+   "rotulo": "Grega",
+   "termos": [
+    "grega",
+    "grego",
+    "gyros"
+   ],
+   "osm": [
+    "greek"
+   ]
+  },
+  "arabe": {
+   "rotulo": "Árabe",
+   "termos": [
+    "arabe",
+    "árabe",
+    "libanesa",
+    "libanes",
+    "sirio",
+    "síria",
+    "esfiha",
+    "esfirra",
+    "kebab",
+    "shawarma",
+    "falafel"
+   ],
+   "osm": [
+    "arab",
+    "lebanese",
+    "kebab",
+    "middle_eastern",
+    "turkish",
+    "syrian",
+    "falafel",
+    "shawarma",
+    "sfiha"
+   ]
+  },
+  "judaica": {
+   "rotulo": "Judaica",
+   "termos": [
+    "judaica",
+    "kosher",
+    "deli",
+    "pastrami"
+   ],
+   "osm": [
+    "jewish"
+   ]
+  },
+  "mexicana": {
+   "rotulo": "Mexicana",
+   "termos": [
+    "mexicana",
+    "mexicano",
+    "tex mex",
+    "texmex",
+    "taco",
+    "tacos",
+    "burrito",
+    "burritos",
+    "nachos",
+    "quesadilla"
+   ],
+   "osm": [
+    "mexican",
+    "tex-mex",
+    "tacos",
+    "burrito"
+   ]
+  },
+  "peruana": {
+   "rotulo": "Peruana",
+   "termos": [
+    "peruana",
+    "peruano",
+    "ceviche",
+    "cebiche"
+   ],
+   "osm": [
+    "peruvian",
+    "ceviche"
+   ]
+  },
+  "argentina": {
+   "rotulo": "Argentina",
+   "termos": [
+    "argentina",
+    "argentino",
+    "parrilla",
+    "parrila",
+    "empanada",
+    "empanadas"
+   ],
+   "osm": [
+    "argentinian",
+    "argentine",
+    "empanada"
+   ]
+  },
+  "americana": {
+   "rotulo": "Americana",
+   "termos": [
+    "americana",
+    "americano",
+    "diner",
+    "bbq",
+    "barbecue",
+    "smokehouse",
+    "hot dog",
+    "cachorro quente"
+   ],
+   "osm": [
+    "american",
+    "barbecue",
+    "bbq",
+    "hot_dog",
+    "diner"
+   ]
+  },
+  "africana": {
+   "rotulo": "Africana",
+   "termos": [
+    "africana",
+    "africano",
+    "angolana",
+    "nigeriana",
+    "etiope"
+   ],
+   "osm": [
+    "african",
+    "ethiopian",
+    "angolan"
+   ]
+  },
+  "brasileira": {
+   "rotulo": "Brasileira",
+   "termos": [
+    "brasileira",
+    "brasileiro",
+    "comida caseira",
+    "caseira",
+    "prato feito",
+    "pf",
+    "self service",
+    "por quilo",
+    "quilo",
+    "marmita",
+    "marmitex",
+    "feijoada",
+    "marmitaria",
+    "marmitarias",
+    "restaurante por quilo"
+   ],
+   "osm": [
+    "brazilian",
+    "regional",
+    "buffet",
+    "local",
+    "marmita"
+   ]
+  },
+  "nordestina": {
+   "rotulo": "Nordestina",
+   "termos": [
+    "nordestina",
+    "nordestino",
+    "baiana",
+    "baiano",
+    "acaraje",
+    "acarajé",
+    "baiao de dois",
+    "carne de sol",
+    "tapioca",
+    "cuscuz",
+    "moqueca"
+   ],
+   "osm": [
+    "northeastern",
+    "bahian",
+    "nordestina"
+   ]
+  },
+  "mineira": {
+   "rotulo": "Mineira",
+   "termos": [
+    "mineira",
+    "mineiro",
+    "pao de queijo",
+    "tutu",
+    "torresmo"
+   ],
+   "osm": [
+    "mineira"
+   ]
+  },
+  "churrascaria": {
+   "rotulo": "Churrasco",
+   "termos": [
+    "churrascaria",
+    "churrascarias",
+    "churrasco",
+    "rodizio de carne",
+    "espeto",
+    "espetinho",
+    "costela"
+   ],
+   "osm": [
+    "steak_house",
+    "churrascaria",
+    "grill",
+    "gaucho",
+    "steak",
+    "churrasco"
+   ]
+  },
+  "frutos_do_mar": {
+   "rotulo": "Frutos do mar",
+   "termos": [
+    "frutos do mar",
+    "peixe",
+    "peixes",
+    "seafood",
+    "camarao",
+    "camarão",
+    "ostra",
+    "ostras"
+   ],
+   "osm": [
+    "seafood",
+    "fish",
+    "fish_and_chips"
+   ]
+  },
+  "vegetariana": {
+   "rotulo": "Vegetariana e vegana",
+   "termos": [
+    "vegetariana",
+    "vegetariano",
+    "vegetarianos",
+    "vegana",
+    "vegano",
+    "veganos",
+    "veg",
+    "plant based",
+    "sem carne"
+   ],
+   "osm": [
+    "vegetarian",
+    "vegan"
+   ]
+  },
+  "saudavel": {
+   "rotulo": "Saudável",
+   "termos": [
+    "saudavel",
+    "saudável",
+    "natural",
+    "fit",
+    "salada",
+    "saladas",
+    "poke",
+    "bowl"
+   ],
+   "osm": [
+    "healthy",
+    "salad",
+    "poke"
+   ]
+  }
+ },
+ "pratos": {
+  "ramen": {
+   "rotulo": "Ramen",
+   "termos": [
+    "ramen",
+    "lamen",
+    "lamén",
+    "rámen"
+   ],
+   "culinarias": [
+    "japonesa"
+   ],
+   "osm": [
+    "ramen"
+   ]
+  },
+  "sushi": {
+   "rotulo": "Sushi",
+   "termos": [
+    "sushi",
+    "sashimi",
+    "temaki",
+    "uramaki",
+    "niguiri",
+    "nigiri",
+    "rodizio japones"
+   ],
+   "culinarias": [
+    "japonesa"
+   ],
+   "osm": [
+    "sushi",
+    "temaki"
+   ]
+  },
+  "gyoza": {
+   "rotulo": "Guioza",
+   "termos": [
+    "gyoza",
+    "guioza"
+   ],
+   "culinarias": [
+    "japonesa",
+    "chinesa"
+   ]
+  },
+  "yakisoba": {
+   "rotulo": "Yakisoba",
+   "termos": [
+    "yakisoba",
+    "yakissoba"
+   ],
+   "culinarias": [
+    "japonesa",
+    "chinesa"
+   ]
+  },
+  "bibimbap": {
+   "rotulo": "Bibimbap",
+   "termos": [
+    "bibimbap"
+   ],
+   "culinarias": [
+    "coreana"
+   ]
+  },
+  "frango_coreano": {
+   "rotulo": "Frango frito coreano",
+   "termos": [
+    "frango coreano",
+    "korean fried chicken",
+    "chimaek"
+   ],
+   "culinarias": [
+    "coreana"
+   ]
+  },
+  "dim_sum": {
+   "rotulo": "Dim sum",
+   "termos": [
+    "dim sum",
+    "dimsum",
+    "bao",
+    "baozi",
+    "har gow"
+   ],
+   "culinarias": [
+    "chinesa"
+   ],
+   "osm": [
+    "dim_sum"
+   ]
+  },
+  "pho": {
+   "rotulo": "Phở",
+   "termos": [
+    "pho",
+    "phở"
+   ],
+   "culinarias": [
+    "vietnamita"
+   ]
+  },
+  "curry": {
+   "rotulo": "Curry",
+   "termos": [
+    "curry",
+    "masala",
+    "tikka"
+   ],
+   "culinarias": [
+    "indiana",
+    "tailandesa"
+   ]
+  },
+  "pizza": {
+   "rotulo": "Pizza",
+   "termos": [
+    "pizza",
+    "pizzas",
+    "napolitana",
+    "pizza napoletana",
+    "fatia",
+    "rodizio de pizza"
+   ],
+   "culinarias": [
+    "italiana"
+   ],
+   "osm": [
+    "pizza"
+   ]
+  },
+  "massa": {
+   "rotulo": "Massa fresca",
+   "termos": [
+    "massa fresca",
+    "massas",
+    "macarrao",
+    "macarrão",
+    "lasanha",
+    "nhoque",
+    "gnocchi",
+    "ravioli",
+    "spaghetti",
+    "carbonara"
+   ],
+   "culinarias": [
+    "italiana"
+   ],
+   "osm": [
+    "pasta"
+   ]
+  },
+  "risoto": {
+   "rotulo": "Risoto",
+   "termos": [
+    "risoto",
+    "risotto"
+   ],
+   "culinarias": [
+    "italiana"
+   ]
+  },
+  "fondue": {
+   "rotulo": "Fondue",
+   "termos": [
+    "fondue",
+    "fondues",
+    "raclette"
+   ],
+   "culinarias": [
+    "suica"
+   ],
+   "osm": [
+    "fondue"
+   ]
+  },
+  "crepe": {
+   "rotulo": "Crepe",
+   "termos": [
+    "crepe",
+    "crepes",
+    "galette"
+   ],
+   "culinarias": [
+    "francesa"
+   ],
+   "osm": [
+    "crepe"
+   ]
+  },
+  "paella": {
+   "rotulo": "Paella",
+   "termos": [
+    "paella",
+    "paelha"
+   ],
+   "culinarias": [
+    "espanhola"
+   ]
+  },
+  "bacalhau": {
+   "rotulo": "Bacalhau",
+   "termos": [
+    "bacalhau",
+    "bacalhoada",
+    "pastel de bacalhau",
+    "bolinho de bacalhau"
+   ],
+   "culinarias": [
+    "portuguesa"
+   ]
+  },
+  "esfiha": {
+   "rotulo": "Esfiha",
+   "termos": [
+    "esfiha",
+    "esfirra",
+    "esfiha aberta"
+   ],
+   "culinarias": [
+    "arabe"
+   ],
+   "osm": [
+    "sfiha"
+   ]
+  },
+  "kebab": {
+   "rotulo": "Kebab e shawarma",
+   "termos": [
+    "kebab",
+    "kebabs",
+    "shawarma",
+    "churrasco grego",
+    "gyros"
+   ],
+   "culinarias": [
+    "arabe",
+    "grega"
+   ],
+   "osm": [
+    "kebab",
+    "shawarma"
+   ]
+  },
+  "falafel": {
+   "rotulo": "Falafel",
+   "termos": [
+    "falafel",
+    "homus",
+    "hummus",
+    "babaganuche"
+   ],
+   "culinarias": [
+    "arabe"
+   ],
+   "osm": [
+    "falafel"
+   ]
+  },
+  "pastrami": {
+   "rotulo": "Pastrami",
+   "termos": [
+    "pastrami",
+    "bagel",
+    "bagels"
+   ],
+   "culinarias": [
+    "judaica",
+    "americana"
+   ]
+  },
+  "taco": {
+   "rotulo": "Tacos",
+   "termos": [
+    "taco",
+    "tacos",
+    "burrito",
+    "burritos",
+    "quesadilla",
+    "nachos"
+   ],
+   "culinarias": [
+    "mexicana"
+   ],
+   "osm": [
+    "tacos",
+    "burrito"
+   ]
+  },
+  "ceviche": {
+   "rotulo": "Ceviche",
+   "termos": [
+    "ceviche",
+    "cebiche"
+   ],
+   "culinarias": [
+    "peruana"
+   ],
+   "osm": [
+    "ceviche"
+   ]
+  },
+  "empanada": {
+   "rotulo": "Empanada",
+   "termos": [
+    "empanada",
+    "empanadas",
+    "choripan"
+   ],
+   "culinarias": [
+    "argentina"
+   ],
+   "osm": [
+    "empanada"
+   ]
+  },
+  "hamburguer": {
+   "rotulo": "Hambúrguer",
+   "termos": [
+    "hamburguer",
+    "hambúrguer",
+    "burger",
+    "smash burger",
+    "x-burger",
+    "xburguer",
+    "cheeseburger"
+   ],
+   "culinarias": [
+    "americana"
+   ],
+   "osm": [
+    "burger"
+   ]
+  },
+  "hot_dog": {
+   "rotulo": "Cachorro-quente",
+   "termos": [
+    "cachorro quente",
+    "cachorro-quente",
+    "hot dog",
+    "hotdog",
+    "dogao"
+   ],
+   "culinarias": [
+    "americana"
+   ],
+   "osm": [
+    "hot_dog"
+   ]
+  },
+  "churrasco": {
+   "rotulo": "Churrasco",
+   "termos": [
+    "churrasco",
+    "picanha",
+    "costela",
+    "espetinho",
+    "rodizio de carne",
+    "fraldinha",
+    "parrilla"
+   ],
+   "culinarias": [
+    "churrascaria",
+    "argentina"
+   ],
+   "osm": [
+    "steak_house",
+    "barbecue",
+    "churrasco",
+    "gaucho"
+   ]
+  },
+  "feijoada": {
+   "rotulo": "Feijoada",
+   "termos": [
+    "feijoada",
+    "feijuca"
+   ],
+   "culinarias": [
+    "brasileira"
+   ]
+  },
+  "moqueca": {
+   "rotulo": "Moqueca",
+   "termos": [
+    "moqueca",
+    "bobo de camarao",
+    "bobó"
+   ],
+   "culinarias": [
+    "nordestina",
+    "frutos_do_mar"
+   ]
+  },
+  "acaraje": {
+   "rotulo": "Acarajé",
+   "termos": [
+    "acaraje",
+    "acarajé",
+    "abara",
+    "vatapa",
+    "vatapá"
+   ],
+   "culinarias": [
+    "nordestina"
+   ]
+  },
+  "tapioca": {
+   "rotulo": "Tapioca",
+   "termos": [
+    "tapioca",
+    "tapiocas",
+    "beiju"
+   ],
+   "culinarias": [
+    "nordestina"
+   ]
+  },
+  "cuscuz": {
+   "rotulo": "Cuscuz",
+   "termos": [
+    "cuscuz",
+    "cuscuz nordestino",
+    "cuscuz paulista"
+   ],
+   "culinarias": [
+    "nordestina",
+    "brasileira"
+   ]
+  },
+  "pao_de_queijo": {
+   "rotulo": "Pão de queijo",
+   "termos": [
+    "pao de queijo",
+    "pão de queijo"
+   ],
+   "culinarias": [
+    "mineira"
+   ]
+  },
+  "pastel": {
+   "rotulo": "Pastel",
+   "termos": [
+    "pastel",
+    "pasteis",
+    "pastéis",
+    "pastel de feira",
+    "pastelaria"
+   ],
+   "culinarias": [
+    "brasileira"
+   ],
+   "osm": [
+    "pastel"
+   ]
+  },
+  "coxinha": {
+   "rotulo": "Coxinha e salgados",
+   "termos": [
+    "coxinha",
+    "coxinhas",
+    "salgado",
+    "salgados",
+    "bolinha de queijo",
+    "risoles",
+    "kibe",
+    "quibe"
+   ],
+   "culinarias": [
+    "brasileira"
+   ]
+  },
+  "frutos_do_mar": {
+   "rotulo": "Peixes e frutos do mar",
+   "termos": [
+    "camarao",
+    "camarão",
+    "ostra",
+    "ostras",
+    "lula",
+    "polvo",
+    "peixe frito",
+    "fish and chips"
+   ],
+   "culinarias": [
+    "frutos_do_mar"
+   ],
+   "osm": [
+    "seafood",
+    "fish_and_chips"
+   ]
+  },
+  "poke": {
+   "rotulo": "Poke",
+   "termos": [
+    "poke",
+    "pokes",
+    "poke bowl"
+   ],
+   "culinarias": [
+    "saudavel"
+   ],
+   "osm": [
+    "poke"
+   ]
+  },
+  "acai": {
+   "rotulo": "Açaí",
+   "termos": [
+    "acai",
+    "açaí",
+    "acaí"
+   ],
+   "culinarias": [],
+   "osm": [
+    "acai",
+    "açaí"
+   ]
+  },
+  "sorvete": {
+   "rotulo": "Sorvete",
+   "termos": [
+    "sorvete",
+    "sorvetes",
+    "gelato",
+    "gelatos",
+    "picole"
+   ],
+   "culinarias": [],
+   "osm": [
+    "ice_cream",
+    "frozen_yogurt"
+   ]
+  },
+  "cafe": {
+   "rotulo": "Café especial",
+   "termos": [
+    "cafe especial",
+    "cafés especiais",
+    "espresso",
+    "cappuccino",
+    "coado",
+    "barista"
+   ],
+   "culinarias": [],
+   "osm": [
+    "coffee_shop",
+    "tea"
+   ]
+  },
+  "brunch": {
+   "rotulo": "Brunch e café da manhã",
+   "termos": [
+    "brunch",
+    "cafe da manha",
+    "café da manhã",
+    "breakfast",
+    "panqueca",
+    "panquecas",
+    "waffle",
+    "waffles"
+   ],
+   "culinarias": [],
+   "osm": [
+    "breakfast",
+    "brunch",
+    "pancake",
+    "waffle"
+   ]
+  },
+  "croissant": {
+   "rotulo": "Croissant e pães de fermentação natural",
+   "termos": [
+    "croissant",
+    "croissants",
+    "fermentacao natural",
+    "levain",
+    "sourdough"
+   ],
+   "culinarias": [
+    "francesa"
+   ]
+  },
+  "doces": {
+   "rotulo": "Doces e bolos",
+   "termos": [
+    "brigadeiro",
+    "brigadeiros",
+    "bolo",
+    "bolos",
+    "torta",
+    "tortas",
+    "churros",
+    "donut",
+    "donuts",
+    "cookie",
+    "cookies",
+    "brownie"
+   ],
+   "culinarias": [],
+   "osm": [
+    "cake",
+    "donut",
+    "dessert",
+    "churros"
+   ]
+  },
+  "cerveja_artesanal": {
+   "rotulo": "Cerveja artesanal",
+   "termos": [
+    "cerveja artesanal",
+    "cervejas artesanais",
+    "chopp artesanal",
+    "chope",
+    "chopp",
+    "ipa",
+    "brewpub"
+   ],
+   "culinarias": [],
+   "osm": [
+    "craft_beer",
+    "brewery"
+   ]
+  },
+  "drinks": {
+   "rotulo": "Drinks e coquetéis",
+   "termos": [
+    "drinks",
+    "drink",
+    "coquetel",
+    "coqueteis",
+    "coquetéis",
+    "cocktail",
+    "cocktails",
+    "gin",
+    "negroni"
+   ],
+   "culinarias": [],
+   "osm": [
+    "cocktail"
+   ]
+  }
+ },
+ "experiencias": {
+  "tematico": {
+   "rotulo": "Lugares temáticos",
+   "termos": [
+    "tematico",
+    "temático",
+    "tematicos",
+    "temáticos",
+    "tematica",
+    "temática",
+    "medieval",
+    "geek",
+    "nerd",
+    "harry potter",
+    "anime",
+    "game",
+    "games",
+    "jogos de tabuleiro",
+    "board game",
+    "boardgame",
+    "escape room",
+    "dark kitchen tematica",
+    "castelo"
+   ],
+   "osm_tags": []
+  },
+  "musica_ao_vivo": {
+   "rotulo": "Música ao vivo",
+   "termos": [
+    "musica ao vivo",
+    "música ao vivo",
+    "ao vivo",
+    "som ao vivo",
+    "live music",
+    "roda de samba",
+    "jazz",
+    "blues",
+    "mpb ao vivo",
+    "show ao vivo",
+    "shows ao vivo",
+    "casa de show",
+    "casa de samba"
+   ],
+   "osm_tags": [
+    "live_music=yes"
+   ]
+  },
+  "karaoke": {
+   "rotulo": "Karaokê",
+   "termos": [
+    "karaoke",
+    "karaokê",
+    "videoke"
+   ],
+   "osm_tags": [
+    "karaoke=yes"
+   ]
+  },
+  "rooftop": {
+   "rotulo": "Rooftop e vista",
+   "termos": [
+    "rooftop",
+    "terraco",
+    "terraço",
+    "cobertura",
+    "vista",
+    "mirante",
+    "skybar"
+   ],
+   "osm_tags": [
+    "rooftop=yes"
+   ]
+  },
+  "ao_ar_livre": {
+   "rotulo": "Mesas ao ar livre",
+   "termos": [
+    "ao ar livre",
+    "area externa",
+    "área externa",
+    "quintal",
+    "jardim",
+    "varanda",
+    "calcada",
+    "mesas na calcada"
+   ],
+   "osm_tags": [
+    "outdoor_seating=yes"
+   ]
+  },
+  "pet": {
+   "rotulo": "Aceita pets",
+   "termos": [
+    "pet friendly",
+    "petfriendly",
+    "aceita cachorro",
+    "aceita pet",
+    "pet"
+   ],
+   "osm_tags": [
+    "dog=yes"
+   ]
+  },
+  "vegetariano": {
+   "rotulo": "Opções vegetarianas",
+   "termos": [
+    "opcao vegetariana",
+    "opções vegetarianas",
+    "cardapio vegetariano",
+    "cardápio vegetariano",
+    "vegetariano",
+    "vegetariana"
+   ],
+   "osm_tags": [
+    "diet:vegetarian=yes",
+    "diet:vegetarian=only"
+   ]
+  },
+  "vegano": {
+   "rotulo": "Opções veganas",
+   "termos": [
+    "opcao vegana",
+    "opções veganas",
+    "vegano",
+    "vegana"
+   ],
+   "osm_tags": [
+    "diet:vegan=yes",
+    "diet:vegan=only"
+   ]
+  },
+  "sem_gluten": {
+   "rotulo": "Sem glúten",
+   "termos": [
+    "sem gluten",
+    "sem glúten",
+    "gluten free",
+    "celiaco",
+    "celíaco"
+   ],
+   "osm_tags": [
+    "diet:gluten_free=yes",
+    "diet:gluten_free=only"
+   ]
+  },
+  "halal": {
+   "rotulo": "Halal",
+   "termos": [
+    "halal"
+   ],
+   "osm_tags": [
+    "diet:halal=yes",
+    "diet:halal=only"
+   ]
+  },
+  "kosher": {
+   "rotulo": "Kosher",
+   "termos": [
+    "kosher",
+    "casher"
+   ],
+   "osm_tags": [
+    "diet:kosher=yes",
+    "diet:kosher=only"
+   ]
+  },
+  "acessivel": {
+   "rotulo": "Acessível para cadeira de rodas",
+   "termos": [
+    "acessivel",
+    "acessível",
+    "acessibilidade",
+    "cadeirante",
+    "cadeira de rodas"
+   ],
+   "osm_tags": [
+    "wheelchair=yes"
+   ]
+  },
+  "reserva": {
+   "rotulo": "Aceita reserva",
+   "termos": [
+    "reserva",
+    "reservas",
+    "aceita reserva"
+   ],
+   "osm_tags": [
+    "reservation=yes",
+    "reservation=recommended",
+    "reservation=required"
+   ]
+  },
+  "wifi": {
+   "rotulo": "Wi-Fi",
+   "termos": [
+    "wifi",
+    "wi-fi",
+    "internet",
+    "trabalhar",
+    "notebook",
+    "home office"
+   ],
+   "osm_tags": [
+    "internet_access=wlan",
+    "internet_access=yes"
+   ]
+  },
+  "delivery": {
+   "rotulo": "Entrega",
+   "termos": [
+    "delivery",
+    "entrega",
+    "entregam"
+   ],
+   "osm_tags": [
+    "delivery=yes"
+   ]
+  },
+  "para_levar": {
+   "rotulo": "Para levar",
+   "termos": [
+    "para levar",
+    "takeaway",
+    "retirada",
+    "retirar"
+   ],
+   "osm_tags": [
+    "takeaway=yes",
+    "takeaway=only"
+   ]
+  },
+  "drive_thru": {
+   "rotulo": "Drive-thru",
+   "termos": [
+    "drive thru",
+    "drive-thru",
+    "drive through"
+   ],
+   "osm_tags": [
+    "drive_through=yes"
+   ]
+  },
+  "experiencia_gastronomica": {
+   "rotulo": "Experiências gastronômicas",
+   "termos": [
+    "experiencia gastronomica",
+    "experiência gastronômica",
+    "experiencias gastronomicas",
+    "menu degustacao",
+    "menu degustação",
+    "degustacao",
+    "degustação",
+    "omakase",
+    "chef",
+    "alta gastronomia",
+    "harmonizacao",
+    "harmonização",
+    "aula de culinaria",
+    "jantar as cegas"
+   ],
+   "osm_tags": []
+  },
+  "diferente": {
+   "rotulo": "Lugares diferentes",
+   "termos": [
+    "diferente",
+    "diferentes",
+    "inusitado",
+    "inusitados",
+    "escondido",
+    "escondidos",
+    "secreto",
+    "secretos",
+    "speakeasy",
+    "pouco conhecido",
+    "pouco conhecidos",
+    "alternativo"
+   ],
+   "osm_tags": []
+  }
+ },
+ "intencoes": {
+  "perto": [
+   "perto de mim",
+   "perto",
+   "proximo",
+   "próximo",
+   "proximos",
+   "próximos",
+   "aqui perto",
+   "nas redondezas",
+   "por aqui"
+  ],
+  "aberto_agora": [
+   "aberto agora",
+   "abertos agora",
+   "aberto",
+   "abertos",
+   "funcionando agora"
+  ],
+  "novidade": [
+   "novo",
+   "nova",
+   "novos",
+   "novas",
+   "novidade",
+   "novidades",
+   "inaugurou",
+   "inauguracao",
+   "inauguração",
+   "recem aberto",
+   "recém-aberto",
+   "abriu",
+   "recem abertos",
+   "recem abertas",
+   "recem aberta",
+   "novinho"
+  ],
+  "pouco_conhecido": [
+   "pouco conhecido",
+   "pouco conhecidos",
+   "escondido",
+   "escondidos",
+   "fora do radar",
+   "joia escondida",
+   "segredo",
+   "pouco conhecida",
+   "pouco conhecidas",
+   "escondida",
+   "escondidas",
+   "desconhecido",
+   "desconhecida"
+  ],
+  "com_foto": [
+   "com foto",
+   "com fotos"
+  ],
+  "interessante": [
+   "interessante",
+   "interessantes",
+   "especial",
+   "especiais",
+   "curioso",
+   "curiosos",
+   "unico",
+   "únicos",
+   "unicos"
+  ]
+ },
+ "zonas": {
+  "Centro": [
+   "centro",
+   "centrao",
+   "região central",
+   "regiao central",
+   "centro de sp"
+  ],
+  "Norte": [
+   "zona norte",
+   "zn",
+   "norte"
+  ],
+  "Sul": [
+   "zona sul",
+   "zs",
+   "sul"
+  ],
+  "Leste": [
+   "zona leste",
+   "zl",
+   "leste"
+  ],
+  "Oeste": [
+   "zona oeste",
+   "zo",
+   "oeste"
+  ]
+ },
+ "parada": [
+  "a",
+  "o",
+  "as",
+  "os",
+  "de",
+  "da",
+  "do",
+  "das",
+  "dos",
+  "em",
+  "no",
+  "na",
+  "nos",
+  "nas",
+  "para",
+  "pra",
+  "por",
+  "com",
+  "um",
+  "uma",
+  "uns",
+  "umas",
+  "e",
+  "ou",
+  "que",
+  "quero",
+  "queria",
+  "onde",
+  "tem",
+  "ter",
+  "lugar",
+  "lugares",
+  "algum",
+  "alguma",
+  "bom",
+  "boa",
+  "bons",
+  "boas",
+  "melhor",
+  "melhores",
+  "me",
+  "mostra",
+  "mostre",
+  "achar",
+  "encontrar",
+  "comer",
+  "beber",
+  "servem",
+  "serve",
+  "sirva",
+  "sirvam",
+  "que servem",
+  "sp",
+  "sao paulo"
+ ]
+}

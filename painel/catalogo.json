@@ -173,27 +173,33 @@
    "nome": "Gastronomia",
    "camada": "inteligencia",
    "funcao": "Reconhece especialidades culinárias",
-   "estado": "planejado",
-   "bot_atual": [],
+   "estado": "existente",
+   "bot_atual": [
+    "inteligencia"
+   ],
    "tarefa": "classificar",
    "depende": [
     "classificador",
     "cardapios"
    ],
-   "saida": "classificacao"
+   "saida": "classificacao",
+   "restricao": "Regras (tag cuisine do OSM = observado; atividade da Receita = declarado; nome = inferido). Itens de cardápio entram quando o bot de cardápios extrair itens"
   },
   {
    "id": "experiencias",
    "nome": "Experiências",
    "camada": "inteligencia",
    "funcao": "Identifica experiências diferenciadas",
-   "estado": "planejado",
-   "bot_atual": [],
+   "estado": "parcial",
+   "bot_atual": [
+    "inteligencia"
+   ],
    "tarefa": "classificar",
    "depende": [
     "classificador"
    ],
-   "saida": "classificacao"
+   "saida": "classificacao",
+   "restricao": "Tags do OSM (música ao vivo, área externa, dieta, acessibilidade...) e palavras do nome; sem leitura de avaliações ou redes"
   },
   {
    "id": "oportunidades",
@@ -290,13 +296,17 @@
    "nome": "Verificação de imagens",
    "camada": "qualidade",
    "funcao": "Confere se a foto corresponde ao lugar",
-   "estado": "planejado",
-   "bot_atual": [],
+   "estado": "existente",
+   "bot_atual": [
+    "inteligencia",
+    "fotos"
+   ],
    "tarefa": "validar_imagem",
    "depende": [
     "imagens"
    ],
-   "saida": "verificacao"
+   "saida": "verificacao",
+   "restricao": "Confere licença, crédito, arquivo, filtro de qualidade e se a foto vem do site do próprio lugar; não reconhece o conteúdo da imagem"
   },
   {
    "id": "monitor",
@@ -357,14 +367,16 @@
    "nome": "Preços",
    "camada": "enriquecimento",
    "funcao": "Faixas de preço",
-   "estado": "planejado",
-   "bot_atual": [],
+   "estado": "parcial",
+   "bot_atual": [
+    "inteligencia"
+   ],
    "tarefa": "enriquecer",
    "depende": [
     "cardapios"
    ],
    "saida": "campo",
-   "restricao": "Nunca inventar preço"
+   "restricao": "Nunca inventar preço: faixa só com 3+ preços publicados no cardápio. Hoje 0 cardápios têm itens com preço, então nenhum lugar tem faixa"
   },
   {
    "id": "horarios",
@@ -386,26 +398,32 @@
    "nome": "Pratos",
    "camada": "enriquecimento",
    "funcao": "Identifica pratos especiais",
-   "estado": "planejado",
-   "bot_atual": [],
+   "estado": "parcial",
+   "bot_atual": [
+    "inteligencia"
+   ],
    "tarefa": "enriquecer",
    "depende": [
     "cardapios"
    ],
-   "saida": "campo"
+   "saida": "campo",
+   "restricao": "Tag cuisine do OSM e nome; cardápios ainda sem itens extraídos"
   },
   {
    "id": "ambiente",
    "nome": "Ambiente",
    "camada": "enriquecimento",
    "funcao": "Características do local",
-   "estado": "planejado",
-   "bot_atual": [],
+   "estado": "parcial",
+   "bot_atual": [
+    "inteligencia"
+   ],
    "tarefa": "enriquecer",
    "depende": [
     "imagens"
    ],
-   "saida": "campo"
+   "saida": "campo",
+   "restricao": "Só tags publicadas no OSM (área externa, fumantes, capacidade, Wi-Fi, reserva); não analisa fotos"
   },
   {
    "id": "acessibilidade",
@@ -454,41 +472,50 @@
    "nome": "Roteiros",
    "camada": "territorial",
    "funcao": "Agrupa experiências próximas",
-   "estado": "planejado",
-   "bot_atual": [],
+   "estado": "existente",
+   "bot_atual": [
+    "inteligencia"
+   ],
    "tarefa": "agrupar",
    "depende": [
     "relevancia"
    ],
-   "saida": "agrupamento"
+   "saida": "agrupamento",
+   "restricao": "Distância em linha reta (até 700 m por trecho), propostas diferentes em cada parada; não calcula rota a pé real"
   },
   {
    "id": "ranking",
    "nome": "Ranking",
    "camada": "territorial",
    "funcao": "Classifica relevância",
-   "estado": "planejado",
-   "bot_atual": [],
+   "estado": "parcial",
+   "bot_atual": [
+    "inteligencia"
+   ],
    "tarefa": "pontuar_relevancia",
    "depende": [
     "relevancia"
    ],
-   "saida": "pontuacao"
+   "saida": "pontuacao",
+   "restricao": "Ranking de registros mais bem documentados (confiabilidade + completude), não de qualidade gastronômica: o TURIZ ainda não tem avaliações suficientes"
   },
   {
    "id": "recomendacao",
    "nome": "Recomendação",
    "camada": "territorial",
    "funcao": "Alimenta as sugestões do aplicativo",
-   "estado": "planejado",
-   "bot_atual": [],
+   "estado": "existente",
+   "bot_atual": [
+    "inteligencia"
+   ],
    "tarefa": "recomendar",
    "depende": [
     "ranking",
     "roteiros"
    ],
    "saida": "recomendacao",
-   "treino": "só com dados de qualidade acumulados pelo TURIZ"
+   "treino": "só com dados de qualidade acumulados pelo TURIZ",
+   "restricao": "Regras explicadas (afinidade, proximidade, confiabilidade, descoberta) com diversidade; sinais ficam no aparelho"
   },
   {
    "id": "organizador",
@@ -547,7 +574,7 @@
     "confiabilidade"
    ],
    "saida": "publicacao",
-   "restricao": "Já esconde encerrados da Receita e duplicados com fusão confirmada; ainda não filtra pela nota da Revisão"
+   "restricao": "O V2 publica só o que o Revisor marca como publicável, sem duplicados e dentro dos 96 distritos; o app original (Turiz 3) ainda não filtra pela nota"
   }
  ],
  "motores": [

@@ -15,7 +15,12 @@ _RAIZ = os.path.dirname(__file__)
 MAX_HISTORICO = 30
 STATUS_ROTULO = {"ok": "Funcionando", "desativada": "Desativada", "opcional": "Opcional (substituída por fonte própria)", "aguardando_autorizacao": "Aguardando autorização", "aguardando_credencial": "Aguardando credencial",
                  "aguardando_hospedagem": "Aguardando hospedagem da API", "nunca_executada": "Ainda não executada", "com_falha": "Com falhas seguidas",
-                 "sem_resultados": "Sem resultados recentes", "atrasada": "Atrasada"}
+                 "sem_resultados": "Sem resultados recentes", "atrasada": "Atrasada", "bloqueada": "Bloqueada", "parcial": "Parcial"}
+# Os 8 estados da Central de Fontes (TURIZ V2). Cada status detalhado acima cai em exatamente um deles.
+ESTADO_CENTRAL = {"ok": "Funcionando", "parcial": "Parcial", "sem_resultados": "Parcial", "atrasada": "Parcial", "nunca_executada": "Parcial",
+                  "desativada": "Desativada", "aguardando_credencial": "Aguardando credencial", "aguardando_hospedagem": "Aguardando credencial",
+                  "aguardando_autorizacao": "Aguardando autorização", "bloqueada": "Bloqueada", "com_falha": "Com falhas",
+                  "opcional": "Substituída por fonte alternativa"}
 
 
 def carregar_registro(caminho: str | None = None, feeds: str | None = None) -> list[dict]:
@@ -155,7 +160,7 @@ def status(f: dict, estado: dict, env=os.environ, overrides: dict | None = None,
     if ov.get("ativo") is False or f.get("ativo") is False:
         return {**base, "status": "desativada", "motivo": "desligada no painel" if ov.get("ativo") is False else "desligada no registro"}
     if f.get("autorizacao") == "bloqueada":
-        return {**base, "status": "desativada", "motivo": "bloqueada (termos da fonte não permitem)"}
+        return {**base, "status": "bloqueada", "motivo": "bloqueada (termos da fonte não permitem coleta automática)"}
     sem_acesso = not ok_cred or (f.get("autorizacao") == "aguardando_autorizacao" and (f.get("implementado") is False or not f.get("credenciais")))
     if f.get("opcional") and sem_acesso:
         por = ", ".join(f.get("substituida_por") or [])
@@ -184,6 +189,8 @@ def status(f: dict, estado: dict, env=os.environ, overrides: dict | None = None,
         return {**base, "status": "sem_resultados", "motivo": "as 3 últimas execuções não encontraram nada"}
     if _parse(ultima["inicio"]) and agora - _parse(ultima["inicio"]) > 2 * freq:
         return {**base, "status": "atrasada", "motivo": f"última execução há mais de {2 * float(f.get('frequencia_horas') or 24):.0f} h"}
+    if ultima["status"] == "parcial" or (ultima["status"] == "falha" and seguidas < 3):
+        return {**base, "status": "parcial", "motivo": ultima.get("mensagem") or ("última execução falhou" if ultima["status"] == "falha" else "última execução incompleta")}
     return {**base, "status": "ok", "motivo": ""}
 
 
@@ -210,7 +217,7 @@ def painel(fontes: list[dict], estado: dict, env=os.environ, overrides=None, ago
         execs = (estado.get(f["id"]) or {}).get("execucoes") or []
         out.append({"id": f["id"], "nome": f["nome"], "categoria": f["categoria"], "tipo": f["tipo"], "url": f.get("url", ""), "metodo": f.get("metodo", ""),
                     "termos": f.get("termos", ""), "frequencia_horas": f.get("frequencia_horas"), "autorizacao": f.get("autorizacao"), "bot": f.get("bot"),
-                    "status": s["status"], "status_rotulo": STATUS_ROTULO[s["status"]], "motivo": s["motivo"], "credenciais_faltando": s["credenciais_faltando"],
+                    "status": s["status"], "status_rotulo": STATUS_ROTULO[s["status"]], "estado_central": ESTADO_CENTRAL[s["status"]], "motivo": s["motivo"], "credenciais_faltando": s["credenciais_faltando"],
                     "ultima_execucao": s["ultima_execucao"], "proxima_execucao": s["proxima_execucao"], "confiabilidade": confiabilidade(f, estado),
                     "totais": totais(estado, f["id"]), "historico": execs[-10:], "feeds": len(f.get("feeds") or []) if f.get("tipo") == "rss" else None,
                     "opcional": bool(f.get("opcional")), "substituida_por": f.get("substituida_por") or []})

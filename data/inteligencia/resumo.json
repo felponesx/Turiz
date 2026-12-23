@@ -1,0 +1,64 @@
+{
+ "base_total": 80232,
+ "com_especialidade": 11501,
+ "com_experiencia": 2768,
+ "com_foto": 34,
+ "com_prato": 6714,
+ "com_preco": 0,
+ "descobertas_fora_de_rede": 13578,
+ "estados_especialidades": {
+  "declarado": 4848,
+  "inferido": 6959,
+  "observado": 1302
+ },
+ "estados_experiencias": {
+  "inferido": 1739,
+  "observado": 1665
+ },
+ "estados_pratos": {
+  "inferido": 5679,
+  "observado": 1348
+ },
+ "eventos": {
+  "confirmado": 20,
+  "encerrado": 122
+ },
+ "excluidos": {
+  "IBGE Censo 2022 (anotação do recenseador, sem nome comercial confiável)": 18863,
+  "duplicado de outro registro": 673,
+  "fora dos 96 distritos (ou sem localização)": 47,
+  "não publicável pelo Revisor (confiança < 50)": 266,
+  "sem nome comercial": 10821
+ },
+ "faixas_confianca": {
+  "alta": 69,
+  "confiavel": 583,
+  "necessita_revisao": 48910
+ },
+ "fontes": {
+  "Aguardando credencial": 1,
+  "Funcionando": 4,
+  "Parcial": 12,
+  "Substituída por fonte alternativa": 9
+ },
+ "fotos_verificacao": {
+  "com_ressalva": 29,
+  "pendente": 26,
+  "rejeitada": 125,
+  "verificada": 5
+ },
+ "gerado_em": "2026-12-23T23:32:01+00:00",
+ "por_fonte": {
+  "osm": 4310,
+  "receita": 45252
+ },
+ "por_zona": {
+  "Centro": 5569,
+  "Leste": 13004,
+  "Norte": 7240,
+  "Oeste": 10038,
+  "Sul": 13711
+ },
+ "publicados": 49562,
+ "roteiros": 190
+}

@@ -20,8 +20,18 @@ def _tem(l, k):
     return bool(str(l.get(k) or "").strip())
 
 
+def _resumo_v2(dados: str) -> dict:
+    import json
+    import os
+    try:
+        with open(os.path.join(dados, "inteligencia", "resumo.json"), encoding="utf-8") as f:
+            return json.load(f)
+    except (OSError, ValueError):
+        return {}
+
+
 def contexto(dados: str) -> dict:
-    c = {"dados": dados}
+    c = {"dados": dados, "v2": _resumo_v2(dados)}
     c["lugares"] = execucao.ler(dados, "lugares", []) or []
     por_chave = {(l["fonte"], l["fonte_id"]): l["id"] for l in c["lugares"]}
     c["por_chave"] = por_chave
@@ -162,6 +172,12 @@ def itens_por_bot() -> dict:
         "omnidata": [Item("qualidade", "Qualidade 60 ou mais (0–100)", "lugares", lambda l, c: (c["qualidade"].get(_ent(l, c)) or [0])[0] >= 60),
                      Item("identidade", "Sem duplicidade pendente de decisão", "lugares", lambda l, c: _ref(l) not in c["entidade_pendente"]),
                      Item("fundidos", "Registros unidos a outro (fusão confirmada)", "lugares", lambda l, c: _ref(l) in c["fusoes"], nota="Fusões podem ser desfeitas no painel")],
+        "inteligencia": [Item(k, nome, "custom", contagem=lambda c, k=k: (c["v2"].get(k), c["v2"].get("publicados")), nota=nota) for k, nome, nota in (
+            ("com_especialidade", "Com especialidade culinária identificada", "Observado (OSM), declarado (Receita) ou inferido (nome)"),
+            ("com_prato", "Com prato identificado", "Cardápios ainda sem itens extraídos"),
+            ("com_experiencia", "Com experiência identificada", "Tags do OSM e nome"),
+            ("com_preco", "Com faixa de preço", "Só com 3+ preços publicados no cardápio; nunca estimado"),
+            ("com_foto", "Com foto verificada", "Licença, crédito, arquivo e origem conferidos"))],
         "editorial": [Item("mencionado", "Citado por guia ou jornal", "lugares", lambda l, c: _ent(l, c) in c["mencionados"], nota="Só feeds públicos verificados; nada de nota inventada")],
         "enriquecimento": [Item("oficial", "Site oficial verificado", "lugares_com_site", lambda l, c: _ref(l) in c["site_oficial"]),
                            Item("dados", "Com dados extraídos do site oficial", "lugares_com_site", lambda l, c: _ref(l) in c["site_com_dados"])],

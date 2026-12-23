@@ -1,0 +1,38 @@
+name: Inteligência do catálogo (V2)
+on:
+  workflow_dispatch:
+    inputs:
+      encadear:
+        description: "Sem efeito (este bot não dispara outros)"
+        default: "false"
+  schedule:
+    - cron: "10 11 * * *"     # diário, 08:10 em Brasília, depois do OMNIDATA
+permissions:
+  contents: write
+concurrency:
+  group: dados
+  cancel-in-progress: false
+jobs:
+  inteligencia:
+    runs-on: ubuntu-latest
+    env:
+      TURIZ_STATUS_PUBLICAR: "1"
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -r requirements.txt
+      - name: Perfis, busca, roteiros e verificação de imagens (só lê data/)
+        run: python coletar_inteligencia.py
+      - name: Guardar os arquivos do app V2
+        uses: actions/upload-artifact@v4
+        with:
+          name: turiz-v2-dados
+          path: build/v2
+          retention-days: 14
+      - name: Commitar o resumo
+        if: always()
+        run: |
+          scripts/commitar_dados.sh "dados: inteligência V2 $(date -u +%F)" data/inteligencia/resumo.json

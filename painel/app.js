@@ -131,6 +131,7 @@ async function atualizar(manual) {
   }));
   try { REV = await lerJson(cfg.dados, "data/revisao_resumo.json", PARAMS.get("base")); } catch { /* ainda não gerado */ }
   try { MAPE.dados = await lerJson(cfg.dados, "data/mapeamento.json", PARAMS.get("base")); } catch { /* ainda não gerado */ }
+  try { V2R.dados = await lerJson(cfg.dados, "data/inteligencia/resumo.json", PARAMS.get("base"), "inteligencia_resumo.json"); } catch { /* ainda não gerado */ }
   try { const l = await lerJson(cfg.dados, "data/app_atualizacoes.json", PARAMS.get("base")); if (l) ATU.lista = l; } catch { /* sem registro */ }
   const ctlBase = PARAMS.get("ctl");
   try {
@@ -639,6 +640,7 @@ const SVG_BOT = {
   geo_scanner: '<circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.2"/><path d="M12 12l5.5-5.5M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3"/>',
   mapeamento: '<path d="M12 3l9 4.8-9 4.8-9-4.8z"/><path d="M3 12.3l9 4.8 9-4.8M3 16.8l9 4.8 9-4.8"/>',
   turiz_app: '<rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M10.5 18.5h3"/><path d="M10 8.5h4M10 11.5h4"/>',
+  inteligencia: '<path d="M4 18l4.5-5 3.5 3 6-7"/><circle cx="18" cy="9" r="1.6"/><path d="M4 21h16"/><path d="M9.5 5.5l1 -2 1 2 2 1-2 1-1 2-1-2-2-1z"/>',
   omnidata: '<circle cx="12" cy="12" r="3"/><circle cx="12" cy="3.8" r="1.6"/><circle cx="19.1" cy="16.1" r="1.6"/><circle cx="4.9" cy="16.1" r="1.6"/><path d="M12 5.4V9M17.7 15.3l-3.1-1.8M6.3 15.3l3.1-1.8"/>',
   editorial: '<path d="M5 4.5h11.5v15H6.5A1.5 1.5 0 0 1 5 18z"/><path d="M16.5 8H19v10a1.5 1.5 0 0 1-3 0M8 8.5h5.5M8 11.5h5.5M8 14.5h3.5"/>',
   enriquecimento: '<circle cx="11" cy="11" r="7"/><path d="M4 11h14M11 4c2.2 2 2.2 12 0 14M11 4c-2.2 2-2.2 12 0 14"/><path d="M16.2 16.2l4.3 4.3"/>',
@@ -793,7 +795,10 @@ const SUB_OMNI = [["visao", "Visão geral"], ["fontes", "Central de fontes"], ["
 const BOTS_OMNI = ["omnidata", "editorial", "enriquecimento", "social"];
 const BOTS_CAPTACAO = ["receita", "osm", "geo_scanner", "sites", "instagram", "eventos", "deduplicador", "cobertura"];
 const OMNI_VER = { filtroFonte: null, tipoNoticia: null, revisao: 15, fusoes: 10, conflitos: 15, noticias: 20, mencoes: 15, social: 20, logs: 80, hist: 30 };
-const FST_COR = { ok: "ok", opcional: "", com_falha: "err", atrasada: "warn", sem_resultados: "warn", aguardando_credencial: "warn", aguardando_autorizacao: "warn", aguardando_hospedagem: "run", desativada: "", nunca_executada: "" };
+// Espelho de omnidata/fontes.py ESTADO_CENTRAL (tests/painel/test_estados_central.py confere): vale para fontes.json gerado antes do V2.
+const EST_CENTRAL_DE = { ok: "Funcionando", parcial: "Parcial", sem_resultados: "Parcial", atrasada: "Parcial", nunca_executada: "Parcial", desativada: "Desativada", aguardando_credencial: "Aguardando credencial", aguardando_hospedagem: "Aguardando credencial", aguardando_autorizacao: "Aguardando autorização", bloqueada: "Bloqueada", com_falha: "Com falhas", opcional: "Substituída por fonte alternativa" };
+const ESTADOS_CENTRAL = ["Funcionando", "Parcial", "Desativada", "Aguardando credencial", "Aguardando autorização", "Bloqueada", "Com falhas", "Substituída por fonte alternativa"];
+const FST_COR = { ok: "ok", opcional: "", com_falha: "err", atrasada: "warn", sem_resultados: "warn", aguardando_credencial: "warn", aguardando_autorizacao: "warn", aguardando_hospedagem: "run", desativada: "", nunca_executada: "", parcial: "warn", bloqueada: "err" };
 const NIVEL_ENT = { confirmada: "Confirmada", provavel: "Provável", incerta: "Incerta", distinta: "Distinta" };
 const TIPO_NOT = { inauguracao: "Inauguração", fechamento: "Fechamento", mudanca_endereco: "Mudança de endereço", novo_chef: "Novo chef", novo_prato: "Novo prato", evento: "Evento",
   premiacao: "Premiação", expansao: "Expansão", mudanca_cardapio: "Mudança de cardápio", tendencia: "Tendência", outro: "Outro" };
@@ -879,17 +884,20 @@ function omniVisao() {
 function omniFontes() {
   const d = OMNI.fontes, raiz = h("div", {});
   if (!d) return raiz.append(h("div", { class: "aviso-caixa", text: "O registro de fontes ainda não foi gerado. Rode o OMNIDATA." })) || raiz;
-  const cont = {}; d.fontes.forEach((f) => { cont[f.status] = (cont[f.status] || 0) + 1; });
-  raiz.append(h("div", { class: "filtros" }, [[null, `Todas (${d.fontes.length})`], ...Object.entries(cont).map(([s, n]) => [s, `${(d.fontes.find((f) => f.status === s) || {}).status_rotulo || s} (${n})`])].map(([s, t]) =>
+  const est = (f) => f.estado_central || EST_CENTRAL_DE[f.status] || f.status_rotulo || f.status, cont = {}; d.fontes.forEach((f) => { cont[est(f)] = (cont[est(f)] || 0) + 1; });
+  raiz.append(h("div", { class: "filtros" }, [[null, `Todas (${d.fontes.length})`], ...ESTADOS_CENTRAL.filter((e) => cont[e]).map((e) => [e, `${e} (${cont[e]})`])].map(([s, t]) =>
     h("button", { "aria-pressed": String(OMNI_VER.filtroFonte === s), onclick: () => { OMNI_VER.filtroFonte = s; desenhar(); } }, t))));
-  const lista = d.fontes.filter((f) => !OMNI_VER.filtroFonte || f.status === OMNI_VER.filtroFonte);
+  const vazios = ESTADOS_CENTRAL.filter((e) => !cont[e]);
+  if (vazios.length) raiz.append(h("p", { class: "dica", text: `Nenhuma fonte agora em: ${vazios.join(", ")}.` }));
+  const lista = d.fontes.filter((f) => !OMNI_VER.filtroFonte || est(f) === OMNI_VER.filtroFonte);
   raiz.append(h("div", {}, lista.map((f) => {
     const ov = fonteOverride(f.id), ligada = ov ? ov.ativo !== false : f.status !== "desativada", t = f.totais || {};
     return h("details", { class: "item" },
-      h("summary", {}, h("div", { class: "topo-i" }, h("span", { class: "nome", text: f.nome }), chip(f.status_rotulo, FST_COR[f.status] || "")),
+      h("summary", {}, h("div", { class: "topo-i" }, h("span", { class: "nome", text: f.nome }), chip(est(f), FST_COR[f.status] || "")),
         h("div", { class: "contagem" }, h("span", { text: `${bonito(f.categoria)} · confiabilidade ${Math.round((f.confiabilidade || 0) * 100)}%` }), h("span", { text: f.ultima_execucao ? quando(f.ultima_execucao) : "nunca rodou" }))),
       h("div", { class: "miolo" },
-        h("p", { class: "nota", text: f.motivo }),
+        h("p", { class: "nota", text: (f.estado_central && f.status_rotulo && f.status_rotulo !== f.estado_central ? f.status_rotulo + ". " : "") + (f.motivo || "") }),
+        (f.substituida_por || []).length ? h("p", { class: "nota", text: "Substituída por: " + f.substituida_por.join(", ") }) : null,
         h("div", { class: "minis" }, h("span", {}, "Execuções ", h("b", { text: num(t.execucoes) })), h("span", {}, "Encontrados ", h("b", { text: num(t.encontrados) })), h("span", {}, "Novos ", h("b", { text: num(t.novos) })), h("span", {}, "Erros ", h("b", { text: num(t.erros) }))),
         h("p", { class: "nota", text: `Método: ${f.metodo || "—"}. Frequência: a cada ${num(f.frequencia_horas)} h. Próxima: ${f.proxima_execucao ? dh(f.proxima_execucao) : "—"}. Bot: ${f.bot || "—"}.` }),
         f.credenciais_faltando && f.credenciais_faltando.length ? h("p", { class: "nota", text: "Falta configurar (secret do GitHub): " + f.credenciais_faltando.join(", ") }) : null,
@@ -1144,7 +1152,7 @@ function telaMais() {
   const acao = (t, sub, fn) => h("button", { onclick: fn }, h("span", {}, t, h("small", { text: sub })), icone("next"));
   return h("div", { class: "menu-mais" },
     h("div", { class: "grupo", text: "Operação" }), item("#/fila", "Fila de tarefas", "Tarefas em espera, em andamento e dead-letter"), item("#/agenda-bots", "Agendamento dos bots", "Horários e dependências de cada bot"), item("#/historico", "Histórico", "Execuções recentes de todos os bots"), item("#/logs", "Logs", "Registro detalhado por bot"),
-    h("div", { class: "grupo", text: "Sistema" }), item("#/arquitetura", "Arquitetura", `${CAT.bots.length} bots em ${Object.keys(CAT.camadas).length} camadas e ${CAT.motores.length} motores`), item("#/atualizacao", "Atualização do app", ATU.lista[0] ? `Versão ${ATU.lista[0].versao} · ${dh(ATU.lista[0].quando)}` : "O que já foi enviado ao app Turiz"), item("#/omnidata/visao", "TURIZ OMNIDATA", "Fontes, duplicados, qualidade, imprensa e insights"), item("#/omnidata/fontes", "Central de fontes", "Status, histórico e ligar/desligar cada fonte"), item("#/fontes", "Fontes", "Sites de eventos e fontes de dados"), item("#/custos", "Custos e consumo", "Tempo de execução e limites medidos"), item("#/dados", "Banco de dados", "Arquivos de dados do sistema"),
+    h("div", { class: "grupo", text: "Sistema" }), item("#/arquitetura", "Arquitetura", `${CAT.bots.length} bots em ${Object.keys(CAT.camadas).length} camadas e ${CAT.motores.length} motores`), item("#/atualizacao", "Atualização do app", ATU.lista[0] ? `Versão ${ATU.lista[0].versao} · ${dh(ATU.lista[0].quando)}` : "O que já foi enviado ao app Turiz"), item("#/omnidata/visao", "TURIZ OMNIDATA", "Fontes, duplicados, qualidade, imprensa e insights"), item("#/omnidata/fontes", "Central de fontes", "Status, histórico e ligar/desligar cada fonte"), item("#/v2", "TURIZ V2", V2R.dados ? `${num(V2R.dados.publicados)} lugares publicados · ${num(V2R.dados.roteiros)} roteiros` : "Busca, confiança, fotos e o que fica fora do app"), item("#/fontes", "Fontes", "Sites de eventos e fontes de dados"), item("#/custos", "Custos e consumo", "Tempo de execução e limites medidos"), item("#/dados", "Banco de dados", "Arquivos de dados do sistema"),
     h("div", { class: "grupo", text: "Controles" }),
     g.pausado ? acao("Retomar automações", "A pausa geral está ligada", () => comando({ acao: "retomar_tudo" })) : acao("Pausar tudo", "Nenhum bot novo inicia até retomar", () => comando({ acao: "pausar_tudo" }, { confirmar: "Pausar TODOS os bots? Os que estão rodando terminam; nenhum novo inicia." })),
     acao("Executar todos os bots", "Em sequência; leva horas", () => comando({ acao: "executar_todos" }, { confirmar: "Executar todos os bots ativos, em sequência? Isso leva horas." })),
@@ -1265,6 +1273,30 @@ function telaFontes() {
     secao("Fontes de eventos", h("div", { class: "lista" }, s && s.fontes && s.fontes.length ? s.fontes.map((f) => h("div", {}, h("span", {}, h("b", { text: f.nome }), f.mensagem ? h("div", { class: "dica", text: f.mensagem }) : null), h("small", { text: f.estado }))) : h("div", { class: "vazio", text: "Sem fontes registradas ainda." }))),
     h("h2", { style: "margin:24px 0 4px", text: "Adicionar site de eventos" }), formFonte());
 }
+/* ---------- TURIZ V2 (data/inteligencia/resumo.json): o que o app V2 publica, o que fica de fora e por quê ---------- */
+const V2R = { dados: null };
+const ROT_FAIXA = { alta: "Alta (90 ou mais)", confiavel: "Confiável (75 a 89)", necessita_revisao: "Precisa de revisão (50 a 74)" };
+const ROT_FOTO = { verificada: "Verificada", com_ressalva: "Com ressalva (site oficial, sem autorização formal registrada)", pendente: "Pendente de revisão", rejeitada: "Rejeitada" };
+function telaV2() {
+  const r = V2R.dados, raiz = h("div", {}, h("a", { class: "voltar", href: "#/mais" }, icone("back"), "Sistema"));
+  if (!r) return raiz.append(h("div", { class: "aviso-caixa", text: "O bot de Inteligência ainda não gerou data/inteligencia/resumo.json. Rode o workflow inteligencia.yml." })) || raiz;
+  const pct = (n) => r.publicados ? `${String(Math.round((n / r.publicados) * 1000) / 10).replace(".", ",")}% dos publicados` : "";
+  raiz.append(h("div", { class: "kpis g4" }, kpi("Publicados no V2", r.publicados, `de ${num(r.base_total)} registros na base`), kpi("Com especialidade", r.com_especialidade, pct(r.com_especialidade)),
+    kpi("Com prato", r.com_prato, pct(r.com_prato)), kpi("Com experiência", r.com_experiencia, pct(r.com_experiencia))));
+  raiz.append(h("div", { class: "kpis g4" }, kpi("Com faixa de preço", r.com_preco, r.com_preco ? pct(r.com_preco) : "nenhum cardápio com preço publicado ainda"), kpi("Com foto revisada", r.com_foto, "verificada ou com ressalva"),
+    kpi("Roteiros a pé", r.roteiros), kpi("Fora de grandes redes", r.descobertas_fora_de_rede)));
+  raiz.append(secao("Por que um registro fica fora do app", barrasObj(r.excluidos || {}), h("p", { class: "dica", text: "Nada é apagado da base: esses registros só não aparecem no app até ganharem nome comercial, localização ou confiança suficiente." })));
+  raiz.append(secao("Confiança dos publicados", barrasObj(r.faixas_confianca || {}, ROT_FAIXA), h("p", { class: "dica", text: "A nota soma fonte, confirmação por outra fonte, atualidade e campos completos. Cada lugar mostra no app os fatores que formaram a nota." })));
+  const est = (o) => barrasObj(o || {}, { observado: "Observado (visto no site, cardápio ou mapa)", declarado: "Declarado (pelo próprio lugar ou cadastro)", inferido: "Inferido (pelo nome ou categoria)", confirmado: "Confirmado" });
+  raiz.append(secao("Especialidades por estado", est(r.estados_especialidades)), secao("Pratos por estado", est(r.estados_pratos)), secao("Experiências por estado", est(r.estados_experiencias)));
+  raiz.append(secao("Fotos (verificação de imagens)", barrasObj(r.fotos_verificacao || {}, ROT_FOTO), h("p", { class: "dica", text: "Só fotos verificadas ou com ressalva entram no app, sempre com crédito. Pedidos de remoção chegam pela fila de sugestões (tipo remocao_imagem) da API." })));
+  raiz.append(secao("Eventos por estado", barrasObj(r.eventos || {}, { confirmado: "Confirmado", anunciado: "Anunciado", cancelado: "Cancelado", encerrado: "Encerrado", incompleto: "Incompleto" })));
+  raiz.append(secao("Fontes pelos 8 estados da Central", barrasObj(r.fontes || {}), h("a", { class: "btn peq", href: "#/omnidata/fontes" }, "Abrir a Central de fontes")));
+  raiz.append(secao("Publicados por zona", barrasObj(r.por_zona || {})), secao("Publicados por fonte de origem", barrasObj(r.por_fonte || {}, { osm: "OpenStreetMap", receita: "Receita Federal (dados abertos)" })));
+  raiz.append(h("p", { class: "dica", text: `Gerado em ${dh(r.gerado_em)} pelo bot Inteligência (sem rede e sem IA paga). A fila de revisão de sugestões e pedidos de remoção fica em GET /admin/sugestoes na API, com chave de moderação.` }));
+  return raiz;
+}
+
 function telaCustos() {
   const hist = historicoGeral(), por = {};
   for (const x of hist) { const d = Math.max(0, (new Date(x.fim) - new Date(x.inicio)) / 1000); por[x.bot] = por[x.bot] || { n: 0, s: 0 }; por[x.bot].n++; por[x.bot].s += d; }
@@ -1341,7 +1373,7 @@ const PAGINAS = {
   geral: ["Início", "Central de inteligência gastronômica de São Paulo"], bots: ["Bots", "Cada bot é uma conversa. Toque para ver o que ele mapeou e o que está fazendo."], chat: ["Bots", "Cada bot é uma conversa. Toque para ver o que ele mapeou e o que está fazendo."],
   agenda: ["Calendário", "Eventos, feriados e movimento esperado"], base: ["Base", "O que o Turiz já sabe sobre os lugares"], cobertura: ["Base", "O que o Turiz já sabe sobre os lugares"], descobertas: ["Base", "O que o Turiz já sabe sobre os lugares"], revisao: ["Base", "O que o Turiz já sabe sobre os lugares"],
   mais: ["Sistema", "Operação, controles e preferências"], fila: ["Fila de tarefas", "Tarefas em espera, em andamento e dead-letter"], "agenda-bots": ["Agendamento dos bots", "Horários em Brasília e dependências"], historico: ["Histórico", "Execuções recentes"], logs: ["Logs", "Registro detalhado por bot"],
-  fontes: ["Fontes", "Sites de eventos e fontes de dados"], custos: ["Custos e consumo", "O que foi medido de verdade"], dados: ["Banco de dados", "Arquivos de dados do sistema"], eventos: ["Eventos", "Fontes e eventos captados"], ajustes: ["Configurações", "Conexão e regras gerais"],
+  fontes: ["Fontes", "Sites de eventos e fontes de dados"], custos: ["Custos e consumo", "O que foi medido de verdade"], v2: ["TURIZ V2", "O que o app V2 publica, com que confiança, e o que fica de fora"], dados: ["Banco de dados", "Arquivos de dados do sistema"], eventos: ["Eventos", "Fontes e eventos captados"], ajustes: ["Configurações", "Conexão e regras gerais"],
   atualizacao: ["Atualização do app", "O que já foi enviado ao app Turiz"], arquitetura: ["Arquitetura", "Descobrir. Validar. Recomendar."],
   omnidata: ["TURIZ OMNIDATA", "Inteligência de dados: fontes, qualidade, duplicados, imprensa e insights"] };
 const ABA = { geral: "geral", bots: "bots", chat: "bots", bot: "bots", logs: "bots", agenda: "agenda", base: "base", cobertura: "base", descobertas: "base", revisao: "base", omnidata: "base" };
@@ -1351,7 +1383,7 @@ function desenhar() {
   document.querySelectorAll(".abas a").forEach((a) => a.setAttribute("aria-current", a.dataset.tela === (ABA[r.tela] || "mais") ? "page" : "false"));
   const caixa = document.getElementById("log-caixa"), colado = caixa && caixa.scrollTop + caixa.clientHeight >= caixa.scrollHeight - 8, y = window.scrollY;
   ChatEstado.colado = window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 140;
-  const telas = { base: telaBase, chat: telaBots, "agenda-bots": telaAgendaBots, arquitetura: telaArquitetura, atualizacao: telaAtualizacao, descobertas: telaDescobertas, cobertura: telaCobertura, revisao: telaRevisao, geral: telaGeral, bots: telaBots, agenda: telaAgenda, fila: telaFila, mais: telaMais, dados: telaDados, eventos: telaEventos, historico: telaHistorico, fontes: telaFontes, custos: telaCustos, ajustes: telaAjustes };
+  const telas = { base: telaBase, chat: telaBots, "agenda-bots": telaAgendaBots, arquitetura: telaArquitetura, atualizacao: telaAtualizacao, descobertas: telaDescobertas, cobertura: telaCobertura, revisao: telaRevisao, geral: telaGeral, bots: telaBots, agenda: telaAgenda, fila: telaFila, mais: telaMais, dados: telaDados, eventos: telaEventos, historico: telaHistorico, fontes: telaFontes, v2: telaV2, custos: telaCustos, ajustes: telaAjustes };
   const tela = r.tela === "bot" ? detalheBot(r.id) : r.tela === "logs" ? telaLogs(r.id) : r.tela === "em-breve" ? telaEmBreve(r.id) : r.tela === "cobertura" && r.id ? detalheCobertura(r.id) : r.tela === "chat" && r.id ? telaChatBot(r.id) : r.tela === "omnidata" ? telaOmni(r.id) : (telas[r.tela] || telaGeral)();
   const topo = [];
   if (!SEM_CABECALHO(r)) {

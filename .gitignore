@@ -7,3 +7,6 @@ status/
 
 # uploads do painel empresarial e documentos de verificação (nunca versionar)
 uploads/
+
+# TURIZ V2: arquivos gerados por coletar_inteligencia.py (o workflow publica; não versionar)
+build/

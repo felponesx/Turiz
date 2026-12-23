@@ -8,7 +8,9 @@ logotipo, foto tirada do site de uma rede e a mesma imagem em lugares diferentes
 O motivo fica em data/fotos/descartadas.json (chave = URL), para o bot não baixar de novo; foto de lugar cuja imagem deixou de ser
 aprovada também sai. A miniatura pertence à URL, não ao id da imagem (que muda quando o banco é recriado): realinhar() conserta isso.
 Fotos de eventos (cartazes) não passam por esse filtro.
-Sem dados pessoais. Uso: python coletar_fotos.py [--limite N] [--sem-rede  (só reavalia o que já está baixado)]"""
+Sem dados pessoais. Uso: python coletar_fotos.py [--limite N] [--sem-rede  (só reavalia o que já está baixado)]
+Revisão humana ou pedido de remoção: python coletar_fotos.py --descartar 36 104 --motivo "revisão visual: logotipo" (sem rede; tira a
+miniatura e registra a URL em descartadas.json, para o bot não baixar de novo)."""
 import argparse
 import io
 import json
@@ -193,11 +195,49 @@ def reavaliar(indice: dict, imagens: list[dict], descartadas: dict, lugares: dic
     return cont
 
 
+def descartar_manual(chaves, motivo: str, pasta: str = PASTA, hoje: str | None = None) -> dict:
+    """Revisão humana ou pedido de remoção (fila remocao_imagem): tira as miniaturas `chaves` do índice e do disco e registra a URL
+    em descartadas.json com o motivo, no mesmo formato do bot. Sem rede. -> {chave: "descartada" | "não está no índice"}."""
+    motivo = (motivo or "").strip()
+    if not motivo:
+        raise ValueError("diga o motivo do descarte")
+    hoje = hoje or date.today().isoformat()
+    indice_p, descartadas_p = os.path.join(pasta, "indice.json"), os.path.join(pasta, "descartadas.json")
+    indice, descartadas = _ler(indice_p, {}), carregar_descartadas(descartadas_p)
+    out = {}
+    for chave in map(str, chaves):
+        v = indice.get(chave)
+        if not v:
+            out[chave] = "não está no índice"
+            continue
+        descartadas[url_norm(v["url"])] = {"motivo": motivo, "em": hoje}
+        _remover(indice, chave, pasta)
+        out[chave] = "descartada"
+    _gravar(indice_p, indice, descartadas_p, descartadas)
+    return out
+
+
+def _gravar(indice_p, indice, descartadas_p, descartadas):
+    ordem = lambda kv: (0, int(kv[0])) if kv[0].isdigit() else (1, kv[0])   # noqa: E731
+    with open(indice_p, "w", encoding="utf-8") as f:
+        json.dump(dict(sorted(indice.items(), key=ordem)), f, ensure_ascii=False, indent=1)
+    with open(descartadas_p, "w", encoding="utf-8") as f:
+        json.dump(dict(sorted(descartadas.items())), f, ensure_ascii=False, indent=1)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--limite", type=int)
     ap.add_argument("--sem-rede", action="store_true", help="não baixa nada: só reavalia as miniaturas que já existem")
+    ap.add_argument("--descartar", nargs="+", metavar="ID", help="revisão humana: descarta estas miniaturas (ids do indice.json)")
+    ap.add_argument("--motivo", default="", help="motivo do descarte manual (obrigatório com --descartar)")
     a = ap.parse_args()
+    if a.descartar:
+        if not a.motivo.strip():
+            ap.error("--descartar exige --motivo")
+        for chave, r in descartar_manual(a.descartar, "revisão humana: " + a.motivo.strip()).items():
+            print(f"foto {chave}: {r}")
+        return None
     with bot("fotos") as rep:
         return _executar(a, rep)
 
@@ -297,11 +337,7 @@ def _executar(a, rep):
             rep.item(f"miniatura {arq} ({len(dados)//1024} KB)")
             time.sleep(0.3)
     filtro = reavaliar(indice, todas, descartadas, lugares, hoje=hoje)
-    ordem = lambda kv: (0, int(kv[0])) if kv[0].isdigit() else (1, kv[0])   # noqa: E731
-    with open(indice_p, "w", encoding="utf-8") as f:
-        json.dump(dict(sorted(indice.items(), key=ordem)), f, ensure_ascii=False, indent=1)
-    with open(descartadas_p, "w", encoding="utf-8") as f:
-        json.dump(dict(sorted(descartadas.items())), f, ensure_ascii=False, indent=1)
+    _gravar(indice_p, indice, descartadas_p, descartadas)
     print(f"fotos: baixadas={ok} já_existiam/recusadas_antes={pulados} recusadas_agora={recusadas} falhas={falhas} {motivos}")
     print(f"miniaturas que tinham mudado de id: {alinhamento}")
     print(f"filtro nas já baixadas: {filtro}")
