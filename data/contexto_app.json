@@ -1,50 +1,35 @@
 {
  "versao": 1,
- "gerado": "2026-12-22T19:39+00:00",
- "hoje": "2026-12-22",
+ "gerado": "2026-12-23T19:19+00:00",
+ "hoje": "2026-12-23",
  "cidade": "São Paulo",
  "dias": {
-  "2026-12-22": {
-   "clima": {
-    "codigo": 95,
-    "descricao": "trovoadas",
-    "min": 21.5,
-    "max": 32.9,
-    "chuva_prob": 88,
-    "sugestao": "Chance alta de chuva: prefira lugares fechados ou com cobertura."
-   },
-   "sol": {
-    "nascer": "05:17",
-    "por": "18:52",
-    "hora_dourada": "17:52"
-   },
-   "agora": {
-    "temperatura": 28.6,
-    "descricao": "nublado"
-   }
-  },
   "2026-12-23": {
    "clima": {
-    "codigo": 80,
-    "descricao": "pancadas fracas",
-    "min": 21.5,
-    "max": 32.9,
-    "chuva_prob": 39,
+    "codigo": 53,
+    "descricao": "garoa",
+    "min": 20.9,
+    "max": 34.3,
+    "chuva_prob": 94,
     "sugestao": "Chance alta de chuva: prefira lugares fechados ou com cobertura."
    },
    "sol": {
     "nascer": "05:17",
     "por": "18:53",
     "hora_dourada": "17:53"
+   },
+   "agora": {
+    "temperatura": 32.4,
+    "descricao": "nublado"
    }
   },
   "2026-12-24": {
    "clima": {
-    "codigo": 55,
-    "descricao": "garoa forte",
-    "min": 21.6,
-    "max": 34.4,
-    "chuva_prob": 54,
+    "codigo": 51,
+    "descricao": "garoa fraca",
+    "min": 22.4,
+    "max": 35.1,
+    "chuva_prob": 32,
     "sugestao": "Chance alta de chuva: prefira lugares fechados ou com cobertura."
    },
    "sol": {
@@ -55,11 +40,11 @@
   },
   "2026-12-25": {
    "clima": {
-    "codigo": 95,
-    "descricao": "trovoadas",
-    "min": 22.8,
-    "max": 35.9,
-    "chuva_prob": 71,
+    "codigo": 51,
+    "descricao": "garoa fraca",
+    "min": 23.7,
+    "max": 36.1,
+    "chuva_prob": 67,
     "sugestao": "Chance alta de chuva: prefira lugares fechados ou com cobertura."
    },
    "sol": {
@@ -74,11 +59,11 @@
   },
   "2026-12-26": {
    "clima": {
-    "codigo": 51,
-    "descricao": "garoa fraca",
-    "min": 22.0,
-    "max": 36.4,
-    "chuva_prob": 45,
+    "codigo": 53,
+    "descricao": "garoa",
+    "min": 23.5,
+    "max": 36.3,
+    "chuva_prob": 41,
     "sugestao": "Chance alta de chuva: prefira lugares fechados ou com cobertura."
    },
    "sol": {
@@ -89,11 +74,11 @@
   },
   "2026-12-27": {
    "clima": {
-    "codigo": 95,
-    "descricao": "trovoadas",
-    "min": 22.5,
-    "max": 31.3,
-    "chuva_prob": 93,
+    "codigo": 55,
+    "descricao": "garoa forte",
+    "min": 22.1,
+    "max": 32.9,
+    "chuva_prob": 99,
     "sugestao": "Chance alta de chuva: prefira lugares fechados ou com cobertura."
    },
    "sol": {
@@ -104,11 +89,11 @@
   },
   "2026-12-28": {
    "clima": {
-    "codigo": 51,
-    "descricao": "garoa fraca",
-    "min": 22.1,
-    "max": 29.6,
-    "chuva_prob": 71,
+    "codigo": 95,
+    "descricao": "trovoadas",
+    "min": 23.0,
+    "max": 31.1,
+    "chuva_prob": 91,
     "sugestao": "Chance alta de chuva: prefira lugares fechados ou com cobertura."
    },
    "sol": {
@@ -121,9 +106,9 @@
    "clima": {
     "codigo": 51,
     "descricao": "garoa fraca",
-    "min": 22.6,
-    "max": 33.5,
-    "chuva_prob": 53,
+    "min": 23.0,
+    "max": 33.0,
+    "chuva_prob": 37,
     "sugestao": "Chance alta de chuva: prefira lugares fechados ou com cobertura."
    },
    "sol": {
@@ -136,8 +121,8 @@
    "clima": {
     "codigo": 51,
     "descricao": "garoa fraca",
-    "min": 22.6,
-    "max": 35.4,
+    "min": 21.9,
+    "max": 36.9,
     "chuva_prob": 36,
     "sugestao": "Chance alta de chuva: prefira lugares fechados ou com cobertura."
    },
@@ -151,9 +136,9 @@
    "clima": {
     "codigo": 51,
     "descricao": "garoa fraca",
-    "min": 23.4,
-    "max": 36.8,
-    "chuva_prob": 25,
+    "min": 21.9,
+    "max": 32.2,
+    "chuva_prob": 37,
     "sugestao": "Chance alta de chuva: prefira lugares fechados ou com cobertura."
    },
    "sol": {
@@ -164,11 +149,11 @@
   },
   "2027-01-01": {
    "clima": {
-    "codigo": 95,
-    "descricao": "trovoadas",
-    "min": 23.0,
-    "max": 33.1,
-    "chuva_prob": 47,
+    "codigo": 51,
+    "descricao": "garoa fraca",
+    "min": 22.6,
+    "max": 34.3,
+    "chuva_prob": 49,
     "sugestao": "Chance alta de chuva: prefira lugares fechados ou com cobertura."
    },
    "sol": {
@@ -183,11 +168,11 @@
   },
   "2027-01-02": {
    "clima": {
-    "codigo": 96,
-    "descricao": "trovoadas com granizo",
-    "min": 22.1,
-    "max": 30.0,
-    "chuva_prob": 63,
+    "codigo": 3,
+    "descricao": "nublado",
+    "min": 23.3,
+    "max": 35.7,
+    "chuva_prob": 61,
     "sugestao": "Chance alta de chuva: prefira lugares fechados ou com cobertura."
    },
    "sol": {
@@ -198,11 +183,11 @@
   },
   "2027-01-03": {
    "clima": {
-    "codigo": 95,
-    "descricao": "trovoadas",
-    "min": 21.3,
-    "max": 28.6,
-    "chuva_prob": 72,
+    "codigo": 53,
+    "descricao": "garoa",
+    "min": 22.7,
+    "max": 33.7,
+    "chuva_prob": 71,
     "sugestao": "Chance alta de chuva: prefira lugares fechados ou com cobertura."
    },
    "sol": {
@@ -213,11 +198,11 @@
   },
   "2027-01-04": {
    "clima": {
-    "codigo": 55,
-    "descricao": "garoa forte",
-    "min": 20.4,
-    "max": 29.0,
-    "chuva_prob": 67,
+    "codigo": 95,
+    "descricao": "trovoadas",
+    "min": 23.2,
+    "max": 33.9,
+    "chuva_prob": 88,
     "sugestao": "Chance alta de chuva: prefira lugares fechados ou com cobertura."
    },
    "sol": {
@@ -230,9 +215,9 @@
    "clima": {
     "codigo": 51,
     "descricao": "garoa fraca",
-    "min": 20.1,
-    "max": 29.8,
-    "chuva_prob": 76,
+    "min": 23.7,
+    "max": 34.7,
+    "chuva_prob": 78,
     "sugestao": "Chance alta de chuva: prefira lugares fechados ou com cobertura."
    },
    "sol": {
@@ -243,15 +228,30 @@
   },
   "2027-01-06": {
    "clima": {
-    "codigo": 55,
-    "descricao": "garoa forte",
-    "min": 20.6,
-    "max": 23.2,
-    "chuva_prob": 78,
+    "codigo": 95,
+    "descricao": "trovoadas",
+    "min": 23.1,
+    "max": 33.7,
+    "chuva_prob": 79,
     "sugestao": "Chance alta de chuva: prefira lugares fechados ou com cobertura."
    },
    "sol": {
     "nascer": "05:26",
+    "por": "18:57",
+    "hora_dourada": "17:57"
+   }
+  },
+  "2027-01-07": {
+   "clima": {
+    "codigo": 53,
+    "descricao": "garoa",
+    "min": 21.1,
+    "max": 28.5,
+    "chuva_prob": 77,
+    "sugestao": "Chance alta de chuva: prefira lugares fechados ou com cobertura."
+   },
+   "sol": {
+    "nascer": "05:27",
     "por": "18:57",
     "hora_dourada": "17:57"
    }
