@@ -10,15 +10,15 @@ const S = process.env.SHOTS || '.';
     await page.evaluate(()=>go('login',null,true)); await page.fill('#f-mail','admin'); await page.fill('#f-pass','admin');
     await page.evaluate(()=>submitAuth(new Event('submit')));
     await page.waitForTimeout(600);
-    for (const demo of [false, true]) {
-      await page.evaluate(d=>applyDemo(d), demo);
-      const k = `${name}${demo?'+demo':''}`;
+    for (const demo of [false]) {            // não há mais eventos de exemplo: só os coletados
+      await page.evaluate(()=>carregarReais());
+      const k = `${name}`;
       const info = await page.evaluate(()=>({reais:E.filter(e=>e.real).length, demo:E.filter(e=>e.demo).length, hoje:E.filter(e=>e.real&&e.day==='hoje').length,
         vencidos:E.filter(e=>e.real&&e.ini<Date.now()-3*36e5&&!(e.fim&&e.fim>Date.now())).length, semData:E.filter(e=>e.real&&!e.ini).length}));
       console.log(k, JSON.stringify(info));
       ok(info.reais>0, `${k}: eventos reais carregados (${info.reais})`);
       ok(info.vencidos===0, `${k}: nenhum evento vencido na lista`);
-      ok(demo ? info.demo>0 : info.demo===0, `${k}: eventos de exemplo só quando ligados`);
+      ok(info.demo===0, `${k}: nenhum evento de exemplo`);
       await page.evaluate(()=>{S.tab.parties='prox';S.pf={q:'',g:'',cidade:'',tipo:'',preco:''};S.stack=[];go('parties',null,true)}); await page.waitForTimeout(500);
       const cards = await page.locator('.m-ev').count();
       ok(cards>0, `${k}: Festas mostra cards (${cards})`);

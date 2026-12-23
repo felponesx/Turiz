@@ -39,6 +39,10 @@ def max_corpo_ingest_bytes() -> int:
     return _int("TURIZ_MAX_BODY_INGEST", 8_000_000)   # lotes dos bots
 
 
+def max_corpo_upload_bytes() -> int:
+    return _int("TURIZ_MAX_BODY_UPLOAD", 6_500_000)   # imagens (até 5 MB) e PDFs de verificação
+
+
 def max_itens_ingest() -> int:
     return _int("TURIZ_MAX_INGEST_ITENS", 5000)
 

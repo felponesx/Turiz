@@ -11,8 +11,24 @@ const STALE_MIN = 20;
 const TZ = "America/Sao_Paulo";
 
 /* ---------- utilidades ---------- */
-const lerCfg = () => { try { return { ...PADRAO, ...JSON.parse(localStorage.getItem("turiz-painel") || "{}") }; } catch { return { ...PADRAO }; } };
-const salvarCfg = (c) => { try { localStorage.setItem("turiz-painel", JSON.stringify(c)); } catch { /* sem armazenamento */ } };
+/* O token do GitHub NUNCA vai para o localStorage (que fica no aparelho para sempre e é lido por qualquer script da página):
+   fica só no sessionStorage desta aba e some quando o app é fechado. Configurações sem segredo (repositório, ramos) ficam no localStorage. */
+const CHAVE_TOKEN = "turiz-painel-token";
+const lerToken = () => { try { return sessionStorage.getItem(CHAVE_TOKEN) || ""; } catch { return ""; } };
+const lerCfg = () => {
+  let c = { ...PADRAO };
+  try { c = { ...PADRAO, ...JSON.parse(localStorage.getItem("turiz-painel") || "{}") }; } catch { /* sem armazenamento */ }
+  if (c.token) {             /* versões antigas guardavam o token no localStorage: move para a sessão e apaga do aparelho */
+    try { sessionStorage.setItem(CHAVE_TOKEN, c.token); } catch { /* sem armazenamento */ }
+    const { token: _t, ...resto } = c; try { localStorage.setItem("turiz-painel", JSON.stringify(resto)); } catch { /* sem armazenamento */ }
+  }
+  return { ...c, token: lerToken() || c.token || "" };
+};
+const salvarCfg = (c) => {
+  const { token, ...resto } = c;
+  try { localStorage.setItem("turiz-painel", JSON.stringify(resto)); } catch { /* sem armazenamento */ }
+  try { token ? sessionStorage.setItem(CHAVE_TOKEN, token) : sessionStorage.removeItem(CHAVE_TOKEN); } catch { /* sem armazenamento */ }
+};
 let cfg = lerCfg();
 if (PARAMS.get("repo")) cfg.repo = PARAMS.get("repo");
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -169,7 +185,7 @@ const secao = (titulo, ...c) => h("div", { class: "secao" }, titulo ? h("h2", { 
 const chip = (txt, cls = "") => h("span", { class: `chip ${cls}`, text: txt });
 const ROT_CONTA = { captados: "Captados", novos: "Novos", atualizados: "Atualizados", falhas: "Falhas", bloqueados: "Bloqueados (robots)", completados: "Completados", consultados: "Consultados", pendentes: "Pendentes",
   baixadas: "Baixadas", ja_existiam: "Já existiam", duplicados: "Duplicados", candidatos: "Candidatos", sites_para_visitar: "Sites a visitar", lugares_para_visitar: "Lugares a visitar", para_processar: "A processar", fotos: "Fotos", rejeitados: "Rejeitados" };
-const ROT_TOTAL = { lugares: "Lugares", eventos: "Eventos", imagens: "Imagens", vinculos: "Redes sociais", cardapios: "Cardápios", fotos: "Fotos", fotos_ilustrativas: "Fotos ilustrativas", lugares_receita: "Lugares da Receita",
+const ROT_TOTAL = { lugares: "Lugares", eventos: "Eventos", imagens: "Imagens", vinculos: "Redes sociais", cardapios: "Cardápios", fotos: "Fotos", lugares_receita: "Lugares da Receita",
   com_bairro: "Com bairro", com_cep: "Com CEP", com_rua: "Com rua", confirmados: "Confirmados", lugares_com_imagem: "Lugares com imagem", lugares_com_rede: "Lugares com rede", fontes: "Fontes", temas: "Temas", tamanho_kb: "KB de fotos" };
 const bonito = (k) => k.replace(/_/g, " ").replace(/^./, (c) => c.toUpperCase());
 const PRIO = { critica: "Crítica", alta: "Alta", normal: "Normal", baixa: "Baixa" };
@@ -615,7 +631,6 @@ const SVG_BOT = {
   instagram: '<circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M8.2 10.8l7.6-3.6M8.2 13.2l7.6 3.6"/>',
   cardapios: '<path d="M7 3v7a2 2 0 0 0 4 0V3M9 10v11M16 21V3c-2 2-3 5-3 8h3"/>',
   fotos: '<path d="M4 8h3l1.5-2h7L17 8h3v11H4z"/><circle cx="12" cy="13.5" r="3.5"/>',
-  fotos_exemplo: '<rect x="6.5" y="7.5" width="13.5" height="12" rx="2"/><path d="M4 16.5V6.5a2 2 0 0 1 2-2h10"/><circle cx="11" cy="12" r="1.3"/><path d="M7 18.5l4-3.5 3 2.5 2-1.5 4 3"/>',
   eventos: '<rect x="4" y="5.5" width="16" height="14.5" rx="2"/><path d="M4 10h16M8.5 3.5v4M15.5 3.5v4"/><path d="M12 12.4l1 2 2.2.3-1.6 1.5.4 2.2-2-1.1-2 1.1.4-2.2-1.6-1.5 2.2-.3z"/>',
   deduplicador: '<rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/>',
   location_check: '<path d="M12 21s6.5-5.6 6.5-11a6.5 6.5 0 1 0-13 0c0 5.4 6.5 11 6.5 11z"/><path d="M9.2 10l2 2 3.6-3.8"/>',
@@ -1307,7 +1322,7 @@ function telaAjustes() {
   const conc = h("input", { type: "number", min: 1, max: 4, value: g.max_concorrencia || 1 }), ttl = h("input", { type: "number", min: 1, max: 168, value: g.ttl_espera_horas || 24 }), ret = h("input", { type: "number", min: 1, max: 90, value: g.retencao_dias || 14 });
   return h("div", {}, h("a", { class: "voltar", href: "#/mais" }, icone("back"), "Sistema"), h("h2", { style: "margin-bottom:4px", text: "Conexão com o GitHub" }),
     h("label", { for: "f-repo", text: "Repositório" }), repo, h("label", { for: "f-tok", text: "Token do GitHub (opcional)" }), tok,
-    h("p", { class: "dica", text: "Sem token você só acompanha. Com token também comanda os bots (executar, pausar, agendar, cancelar). Crie em GitHub → Settings → Developer settings → Fine-grained tokens, só para este repositório, com Actions: leitura e escrita (e Contents: leitura e escrita só se for adicionar sites de eventos). Fica guardado só neste aparelho." }),
+    h("p", { class: "dica", text: "Sem token você só acompanha. Com token também comanda os bots (executar, pausar, agendar, cancelar). Crie em GitHub → Settings → Developer settings → Fine-grained tokens, só para este repositório, com Actions: leitura e escrita (e Contents: leitura e escrita só se for adicionar sites de eventos). Por segurança, fica só enquanto o app está aberto: ao fechar, o token é apagado e você cola de novo. Use um token com validade curta." }),
     h("div", { class: "acoes" },
       h("button", { class: "btn prim", onclick: () => { cfg = { ...cfg, repo: repo.value.trim(), token: tok.value.trim() }; salvarCfg(cfg); aviso("Salvo."); atualizar(true); } }, "Salvar"),
       h("button", { class: "btn", onclick: async () => { cfg = { ...cfg, repo: repo.value.trim(), token: tok.value.trim() };

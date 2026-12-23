@@ -118,8 +118,7 @@ window.CATALOGO_BOTS = {
    "estado": "existente",
    "bot_atual": [
     "imagens",
-    "fotos",
-    "fotos_exemplo"
+    "fotos"
    ],
    "tarefa": "buscar_imagens",
    "depende": [],

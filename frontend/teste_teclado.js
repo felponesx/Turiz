@@ -16,8 +16,12 @@ await p.evaluate(()=>{S.stack=[];go('explore',null,true)});await p.waitForTimeou
 await p.evaluate(()=>{const b=document.querySelector('[data-act="filters"]');b.focus();b.click()});await p.waitForTimeout(500);
 const dentro=async()=>p.evaluate(()=>!!document.activeElement.closest('#panel'));
 ok(await dentro(),'ao abrir a folha, o foco vai para dentro dela');
-let escapou=false;for(let i=0;i<25;i++){await p.keyboard.press('Tab');if(!(await dentro()))escapou=true}
-ok(!escapou,'Tab não sai da folha aberta (armadilha de foco)');
+/* Com a folha aberta, a página por trás fica inerte (#root). O aviso de cookies é deliberadamente NÃO modal (dá para rejeitar a qualquer momento),
+   então depois do último controle da folha o Tab pode passar por ele e pela interface do navegador; o que nunca pode é cair na página por trás.
+   Dá voltas suficientes para passar do fim da folha, que fica mais curta quando não há preço/nota para filtrar. */
+let escapou=false,passouDoFim=false,ultimo=false;for(let i=0;i<70;i++){await p.keyboard.press('Tab');if(await p.evaluate(()=>!!document.activeElement.closest('#root')))escapou=true;if(!(await dentro()))passouDoFim=true}
+ok(!escapou,'Tab nunca vai para a página por trás da folha aberta (armadilha de foco)');
+ok(await p.evaluate(()=>document.getElementById('root').inert===true),'a página por trás fica inerte enquanto a folha está aberta');
 await p.keyboard.press('Escape');await p.waitForTimeout(500);
 ok(await p.evaluate(()=>!document.querySelector('#sheet').classList.contains('open')),'Esc fecha a folha');
 ok(await p.evaluate(()=>document.activeElement&&document.activeElement.matches('[data-act="filters"]')),'o foco volta ao botão que abriu a folha');

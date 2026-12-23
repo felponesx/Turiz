@@ -27,3 +27,15 @@ def decifrar(token: str) -> str | None:
         return _fernet().decrypt(token.encode()).decode()
     except (InvalidToken, ValueError):
         return None
+
+
+def cifrar_bytes(dados: bytes) -> bytes:
+    """Cifra arquivos (documentos de verificação) antes de gravar em disco."""
+    return _fernet().encrypt(dados)
+
+
+def decifrar_bytes(token: bytes) -> bytes | None:
+    try:
+        return _fernet().decrypt(token)
+    except (InvalidToken, ValueError):
+        return None

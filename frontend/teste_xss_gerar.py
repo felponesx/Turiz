@@ -37,9 +37,10 @@ _, C = blob("api-cardapios")
 for k, v in C.items():
     for c in v: c[0] = JS_URL; c[1] = pay("card.plataforma"); c[3] = [[pay("card.secao"), pay("card.item"), pay("card.desc"), 1.5]]
 h = put("api-cardapios", C, h)
-_, F = blob("api-fotos-ex")
-for k, v in F.items():
-    for f in v: f[1], f[2], f[3] = pay("fex.autor"), pay("fex.licenca"), JS_URL
-h = put("api-fotos-ex", F, h)
+if re.search(r'<script type="application/json" id="api-fotos-ex">', h):         # só no protótipo de desenvolvimento: o publicado não tem fotos ilustrativas
+    _, F = blob("api-fotos-ex")
+    for k, v in F.items():
+        for f in v: f[1], f[2], f[3] = pay("fex.autor"), pay("fex.licenca"), JS_URL
+    h = put("api-fotos-ex", F, h)
 open(dst, "w", encoding="utf-8").write(h)
 print("gerado", dst)

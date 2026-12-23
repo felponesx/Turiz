@@ -1,0 +1,161 @@
+/* ===== TURIZ POLIMENTO ===== */
+/* Última camada visual: corrige defeitos encontrados na revisão (texto que sumia no modo claro, ícones vazios, painel quebrado no computador)
+   e padroniza abas, filtros, ícones e animações. Vem depois de todas as outras camadas; não muda dados nem comportamento. */
+
+/* ---------- 1. Abas (controle segmentado) ----------
+   Trilho neutro; a aba escolhida é uma "pílula" elevada (branca no claro) que desliza até a nova aba.
+   Colunas no mínimo do tamanho do texto: nada quebra em duas linhas nem fica cortado; se não couber, o trilho rola na horizontal. */
+:root .tabs{position:relative;isolation:isolate;display:grid;grid-auto-flow:column;grid-auto-columns:minmax(max-content,1fr);gap:2px;padding:3px;
+  border-radius:12px;background:var(--surface-2);border:1px solid var(--line);box-shadow:none!important;overflow-x:auto;overflow-y:hidden;
+  scrollbar-width:none;overscroll-behavior-x:contain;scroll-behavior:smooth}
+:root .tabs::-webkit-scrollbar{display:none}
+:root .tabs>button{position:relative;z-index:1;display:inline-flex;align-items:center;justify-content:center;gap:6px;min-width:0;min-height:36px;margin:0;
+  padding:7px 12px;border:0;border-radius:9px;background:none!important;box-shadow:none!important;color:var(--ink-2);font-size:.8rem;font-weight:500;
+  line-height:1.2;letter-spacing:-.005em;white-space:nowrap;text-align:center;cursor:pointer;
+  transition:color var(--mo-base) var(--mo-out),transform var(--mo-fast) var(--mo-out)}
+:root .tabs>button .i{width:16px;height:16px;margin:0;vertical-align:0}
+:root .tabs>button[aria-selected="true"]{color:var(--ink)!important;font-weight:600}
+:root .tabs>.ind{position:absolute;z-index:0;left:0;top:0;border-radius:9px;background:var(--surface)!important;pointer-events:none;
+  box-shadow:0 1px 2px rgba(27,26,23,.10),0 2px 8px rgba(27,26,23,.06),0 0 0 1px var(--line)!important}
+:root .tabs:not(.ind-on)>button[aria-selected="true"]{background:var(--surface)!important;box-shadow:0 1px 2px rgba(27,26,23,.10),0 0 0 1px var(--line)!important}
+:root .tabs>button:focus-visible{outline:2px solid var(--gold-vivo,var(--brand));outline-offset:-2px}
+:root .tabs>button:active{transform:scale(.97)}
+@media (hover:hover){.tabs>button:not([aria-selected="true"]):hover{color:var(--ink)}}
+:root[data-theme="dark"] .tabs{background:color-mix(in srgb,var(--ink) 5%,var(--bg));border-color:var(--line)}
+:root[data-theme="dark"] .tabs>.ind,:root[data-theme="dark"] .tabs:not(.ind-on)>button[aria-selected="true"]{
+  background:color-mix(in srgb,var(--ink) 13%,var(--surface))!important;box-shadow:0 1px 2px rgba(0,0,0,.45),0 0 0 1px color-mix(in srgb,var(--ink) 12%,transparent)!important}
+:root .tabs.seg[data-seg="parties"]{margin-top:16px}
+
+/* trilhos que rolam (abas, chips, filtros do painel): a borda esmaece do lado em que ainda há conteúdo */
+.pl-fl{-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 28px);mask-image:linear-gradient(90deg,transparent 0,#000 28px)}
+.pl-fr{-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 28px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 28px),transparent)}
+.pl-fl.pl-fr{-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 28px,#000 calc(100% - 28px),transparent);
+  mask-image:linear-gradient(90deg,transparent 0,#000 28px,#000 calc(100% - 28px),transparent)}
+
+/* ---------- 2. Chips de filtro ----------
+   Correção: no modo claro uma regra do tema pintava o chip escolhido de branco com texto branco ("Todos", "Tudo", "Qualquer" sumiam). */
+.chip{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:34px;padding:0 14px;border:1px solid var(--line);border-radius:999px;
+  background:var(--surface);color:var(--ink-2);font-size:.8rem;font-weight:500;line-height:1.1;white-space:nowrap;box-shadow:none!important;cursor:pointer;
+  transition:background-color var(--mo-base) var(--mo-out),border-color var(--mo-base) var(--mo-out),color var(--mo-base) var(--mo-out),transform var(--mo-fast) var(--mo-out)}
+:root .chip[aria-pressed="true"],:root .m-chips .chip[aria-pressed="true"],:root .m-cats .chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:var(--brand-ink);font-weight:600}
+.chip .n{font-weight:500;opacity:.7;margin-left:0;font-variant-numeric:tabular-nums}
+.chip:focus-visible{outline:2px solid var(--gold-vivo,var(--brand));outline-offset:2px}
+.chip:active{transform:scale(.96)}
+@media (hover:hover){
+  :root .chip:not([aria-pressed="true"]):hover{border-color:color-mix(in srgb,var(--ink) 32%,var(--line));color:var(--ink);background:var(--surface)}
+  :root .chip[aria-pressed="true"]:hover{filter:none;background:color-mix(in srgb,var(--brand) 88%,var(--ink-2))}}
+.m-chips{gap:8px;scrollbar-width:none}
+.m-chips::-webkit-scrollbar{display:none}
+.m-chips .chip{min-height:34px;padding:0 14px}
+.m-cats .chip{min-height:34px}
+/* filtros de várias escolhas: a escolha ganha um visto */
+#panel .chips .chip[aria-pressed="true"]::before{content:"";flex:none;width:9px;height:5px;margin:-3px 1px 0 -3px;border:solid currentColor;border-width:0 0 2px 2px;transform:rotate(-45deg)}
+
+/* ---------- 3. Folha de filtros ---------- */
+#panel .sec>h3{font-size:.72rem!important;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2);margin-bottom:10px!important}
+#panel .chips{gap:8px}
+#panel>.row:last-child:has([data-act="clearfilt"]){position:sticky;bottom:calc(-22px - env(safe-area-inset-bottom,0px));z-index:2;gap:10px;
+  margin:22px -20px calc(-22px - env(safe-area-inset-bottom,0px))!important;padding:12px 20px calc(14px + env(safe-area-inset-bottom,0px));
+  background:var(--surface);border-top:1px solid var(--line)}
+#panel>.row:last-child:has([data-act="clearfilt"]) .btn{min-height:46px;margin:0}
+@media (min-width:720px){#panel>.row:last-child:has([data-act="clearfilt"]){bottom:-22px;margin-bottom:-22px!important;padding-bottom:16px;border-radius:0 0 14px 14px}}
+
+/* ---------- 4. Ícones dentro de molduras: tamanhos exatos e centralizados ---------- */
+.m-ib{height:40px;min-width:40px;border-radius:12px;padding:0 11px;gap:6px}
+.m-ib .i{width:18px;height:18px}
+.ico,.ico.soft{display:grid;place-items:center;flex:none}
+.ico .i{width:20px;height:20px}
+.li>.i:last-child{flex:none}
+/* foto ilustrativa nas miniaturas: um selo legível em vez de um pontinho de 6px */
+:is(.hrow,.m-thumb) .ilus{font-size:0!important;width:20px!important;height:20px!important;padding:0!important;left:4px!important;right:auto!important;bottom:4px!important;
+  border-radius:50%!important;background:rgba(17,19,18,.72)!important;display:grid;place-items:center}
+:is(.hrow,.m-thumb) .ilus::after{content:"i";font:italic 700 11px/1 Georgia,"Times New Roman",serif;color:#F2EFE9}
+.ilus-ic{box-shadow:0 0 0 1px rgba(255,255,255,.18)}
+.ilus{background:rgba(17,19,18,.66)}
+/* estrelas vazias: visíveis no claro e no escuro */
+.star[style*="var(--line)"]{color:color-mix(in srgb,var(--ink) 24%,transparent)!important}
+
+/* login: "Continuar com Google/Apple" eram texto solto no claro (fundo branco, sem contorno) */
+.btn[data-act^="oauth:"]{background:var(--surface)!important;color:var(--ink)!important;border:1px solid var(--line)!important;box-shadow:none!important;
+  transition:border-color var(--mo-base) var(--mo-out),background-color var(--mo-base) var(--mo-out)}
+@media (hover:hover){.btn[data-act^="oauth:"]:hover{border-color:color-mix(in srgb,var(--ink) 32%,var(--line))!important;background:var(--surface-2)!important}}
+#root .sub:has(>[data-act="legal:termos"]){padding-inline:16px}
+
+/* ---------- 5. Textos sobre foto no modo claro ---------- */
+:root:not([data-theme="dark"]) .m-hero-b .m-hero-k{color:#E8D6B0}
+:root:not([data-theme="dark"]) .m-hero-b{text-shadow:0 1px 2px rgba(0,0,0,.25)}
+/* abertura e cartões escuros (passaporte, metas): o dourado escuro do tema claro some sobre o carvão (3,2:1) → dourado claro (8:1) */
+:root:not([data-theme="dark"]) :is(.sp-tag,.phero :is(.eyebrow,.tag,.m-up,.m-lk,.m-sand)){color:#C8B288}
+
+/* ---------- 6. Separadores de metadados: o ponto não aparece sozinho no início da linha ---------- */
+.meta{column-gap:16px;clip-path:inset(-12px -12px -12px -5px)}
+.meta>span{position:relative}
+.meta>span+span::before,.meta>.pr+span::before{position:absolute;left:-8px;top:50%;margin:0!important;transform:translate(-50%,-50%)}
+
+/* ---------- 7. Computador ---------- */
+@media (min-width:720px){
+  .main .sheet-card{margin:22px 0 0!important;padding:0;background:none;border-radius:0}
+  .cats{grid-template-columns:repeat(6,minmax(0,1fr));gap:18px 12px}}
+
+/* ---------- 8. Página jurídica: hierarquia de leitura ---------- */
+.legal h2{font-size:1.02rem;line-height:1.35;letter-spacing:-.01em;margin:24px 0 8px}
+.legal>h2:first-of-type,.legal>p:first-child+h2{margin-top:10px}
+.legal h3{font-size:.92rem;margin:18px 0 6px}
+.legal p,.legal li{font-size:.88rem;line-height:1.62}
+.legal ul{padding-left:20px;margin:8px 0}
+.legal li+li{margin-top:6px}
+
+/* perguntas frequentes (Ajuda): seta própria no lugar do triângulo do navegador, que gira ao abrir */
+#main details.li>summary{list-style:none;display:flex;align-items:center;justify-content:space-between;gap:14px;cursor:pointer;font-weight:600;min-height:28px}
+#main details.li>summary::-webkit-details-marker{display:none}
+#main details.li>summary::after{content:"";flex:none;width:8px;height:8px;margin:0 4px 4px 0;border:solid var(--ink-2);border-width:0 2px 2px 0;transform:rotate(45deg);
+  transition:transform var(--mo-base,260ms) cubic-bezier(.2,.8,.2,1)}
+#main details.li[open]>summary::after{transform:translateY(3px) rotate(-135deg)}
+#main details.li>summary:focus-visible{outline:2px solid var(--gold-vivo,var(--brand));outline-offset:4px;border-radius:6px}
+:root:not([data-motion="reduced"]) #main details.li[open]>:not(summary){animation:pl-fade .28s ease-out}
+
+/* ---------- 9. Painel da empresa ---------- */
+/* Correção: no computador o conteúdo caía na coluna estreita de 230px e o menu na larga (ordem do HTML). */
+@media (min-width:900px){
+  .emp-app>.emp-tabs{grid-column:1;grid-row:2;align-content:start;grid-auto-rows:min-content;height:calc(100vh - 73px);height:calc(100dvh - 73px);
+    border-right:1px solid var(--e-line);padding:18px 12px}
+  .emp-app>.emp-main{grid-column:2;grid-row:2}
+  .emp-tabs button{border-radius:10px;min-height:44px}
+  .emp-tabs button .i{width:18px;height:18px}}
+/* barra de abas do painel: ícones legíveis e um destaque que desliza até a aba escolhida */
+.emp-tabs .i{width:20px;height:20px}
+.emp-tabs button{position:relative;z-index:1;transition:color var(--mo-base) var(--mo-out),transform var(--mo-fast) var(--mo-out)}
+.emp-tabs button:active{transform:scale(.96)}
+.emp-tabs .pl-eind{position:absolute;z-index:0;left:0;top:0;border-radius:10px;background:var(--e-acc-soft);pointer-events:none}
+.emp-tabs:not(.pl-ind-on) button[aria-current="page"]{background:var(--e-acc-soft)}
+@media (hover:hover){.emp-tabs button:not([aria-current="page"]):hover{color:var(--e-ink)}}
+/* aviso "Dados de exemplo": o botão Sair não abre um vão no meio do texto */
+.emp-banner.demo [data-act="emp:demooff"]{display:inline-flex!important;align-items:center;min-height:28px!important;margin:-6px 0!important;padding:0 6px!important;
+  vertical-align:baseline;border-radius:8px;font-weight:600!important;text-decoration:underline;text-underline-offset:2px}
+/* filtros do painel (período, tipo, situação) */
+.emp-seg{scroll-behavior:smooth}
+.emp-pill{min-height:36px;padding:0 14px;display:inline-flex;align-items:center;font-size:.82rem;
+  transition:background-color var(--mo-base) var(--mo-out),border-color var(--mo-base) var(--mo-out),color var(--mo-base) var(--mo-out),transform var(--mo-fast) var(--mo-out)}
+.emp-pill:active{transform:scale(.96)}
+@media (hover:hover){.emp-pill:not([aria-pressed="true"]):not([aria-selected="true"]):hover{border-color:color-mix(in srgb,var(--e-ink) 30%,var(--e-line))}}
+
+/* ---------- 10. Animações que faltavam (todas respeitam "Reduzir animações" e a preferência do sistema) ---------- */
+@keyframes pl-pop{0%{transform:scale(.9)}55%{transform:scale(1.045)}100%{transform:none}}
+@keyframes pl-check{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+@keyframes pl-sw-on{from{transform:translateX(0)}to{transform:translateX(20px)}}
+@keyframes pl-sw-off{from{transform:translateX(20px)}to{transform:translateX(0)}}
+@keyframes pl-swbg{from{opacity:.55}to{opacity:1}}
+@keyframes pl-up{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@keyframes pl-fade{from{opacity:0}to{opacity:1}}
+:root:not([data-motion="reduced"]) .pl-pop{animation:pl-pop .34s cubic-bezier(.2,.8,.2,1)}
+:root:not([data-motion="reduced"]) .pl-pop::before{animation:pl-check .26s .06s cubic-bezier(.2,.8,.2,1) both}
+:root:not([data-motion="reduced"]) .switch.pl-sw-on::after{animation:pl-sw-on var(--mo-base,260ms) cubic-bezier(.2,.8,.2,1)}
+:root:not([data-motion="reduced"]) .switch.pl-sw-off::after{animation:pl-sw-off var(--mo-base,260ms) cubic-bezier(.2,.8,.2,1)}
+:root:not([data-motion="reduced"]) .switch.pl-sw-on,:root:not([data-motion="reduced"]) .switch.pl-sw-off{animation:pl-swbg var(--mo-base,260ms) ease-out}
+:root:not([data-motion="reduced"]) .pv-banner:not([hidden]){animation:pl-up .42s cubic-bezier(.2,.8,.2,1) both}
+:root:not([data-motion="reduced"]) .legal.pl-troca,:root:not([data-motion="reduced"]) .pl-troca{animation:pl-fade .28s ease-out}
+.switch::after{transition:transform var(--mo-base,260ms) cubic-bezier(.2,.8,.2,1)}
+.switch{transition:background-color var(--mo-base,260ms) ease}
+@media (prefers-reduced-motion:reduce){
+  .pl-pop,.pl-pop::before,.switch.pl-sw-on,.switch.pl-sw-off,.switch.pl-sw-on::after,.switch.pl-sw-off::after,.pv-banner,.pl-troca{animation:none!important}
+  .tabs,.emp-seg{scroll-behavior:auto}}
