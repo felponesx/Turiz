@@ -1,13 +1,13 @@
 {
-  "versao": "dddca46f670a",
+  "versao": "26c0b96b55ed",
   "total": 159312,
   "bares": 25414,
   "restaurantes": 133898,
-  "com_foto_real": 193,
+  "com_foto_real": 192,
   "bytes_json": 21155594,
   "escopo": "estado",
   "com_censo_2022": 35081,
-  "bytes_gz": 5654953,
+  "bytes_gz": 5655068,
   "colunas": [
     "id",
     "tipo_bar",
