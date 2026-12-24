@@ -354,4 +354,7 @@ document.addEventListener("click",ev=>{const t=ev.target.closest&&ev.target.clos
     fetch(API_BASE+"/sugestoes",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({tipo:rem?"remocao_imagem":"correcao",nome:p.name,lugar_ref:p.src+":"+id.slice(4),comentario:rem?"Pedido de remoção da foto":"Correção sugerida pelo app"})})
       .then(r=>toast(r.ok?"Recebido. A equipe vai revisar.":"Não foi possível enviar agora.")).catch(()=>toast("Não foi possível enviar agora."))}
 },true);
+/* usados pela camada visual V3 (frontend/v3), que apresenta os mesmos dados com outra estrutura de tela */
+Object.assign(T2,{detalhe,sobreDados,descobertas,faltam,mb,carregarJson,atualizar,contarFacetas,origemTxt,km,rotulo:(f,s)=>rotulo(T2.v,f,s),
+  txt:{EST_TXT,EST_AJUDA,FONTE_TXT,CAMPO_TXT,FAIXA_TXT,TERR_TXT,PARTES_TXT,EV_TXT}});
 })();

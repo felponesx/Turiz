@@ -2,6 +2,10 @@
 
 API que coleta restaurantes, bares e eventos de São Paulo de várias fontes, guarda num banco (SQLite por padrão, Postgres via `DATABASE_URL`) e expõe endpoints para os bots.
 
+## TURIZ V3 (camada visual)
+
+Mesmos dados e regras do V2, com as telas Início, Explorar e Lugar reestruturadas. Veja [docs/v3/VISUAL.md](docs/v3/VISUAL.md). Monte com `python frontend/build_v3.py --v2 <pacote V2> --saida <pasta>`.
+
 ## TURIZ V2
 Camada de inteligência sobre a base existente: busca por intenção, estado de cada informação, confiança explicada, distritos oficiais, roteiros, recomendação com motivo, Central de fontes com 8 estados e avaliações verificadas. Gerar: `python coletar_inteligencia.py` (sem rede e sem IA paga). Endpoints em `/v2/*`. App estático: `frontend/build_v2.py`.
 Documentação em [`docs/v2/`](docs/v2/): [roadmap](docs/v2/TURIZ_ROADMAP.md), [arquitetura](docs/v2/ARQUITETURA.md), [fontes e metodologias](docs/v2/FONTES_E_METODOLOGIAS.md), [auditoria de dados](docs/v2/AUDITORIA_DADOS.md), [instalação](docs/v2/GUIA_DE_INSTALACAO.md), [operação](docs/v2/GUIA_DE_OPERACAO.md), [segurança](docs/v2/SEGURANCA.md) e [status das integrações](docs/v2/STATUS_DAS_INTEGRACOES.md).
