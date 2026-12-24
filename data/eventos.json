@@ -452,7 +452,7 @@
   "gratuito": false,
   "ingresso_url": "https://www.ticket360.com.br/evento/34033/ingressos-para-livinho-fazer-falta-tour",
   "nome_norm": "livinho fazer falta tour",
-  "status": "agendado",
+  "status": "encerrado",
   "fuso": "",
   "data_incerta": false,
   "preco_max": null,
@@ -465,7 +465,7 @@
   "coletado_em": null,
   "visto_em": "2026-12-22T14:20:06.035445",
   "extra": {},
-  "atualizado_em": "2026-12-22T14:20:06.036048"
+  "atualizado_em": "2026-12-24T18:56:00.998527"
  },
  {
   "id": 14,
