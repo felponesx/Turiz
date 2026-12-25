@@ -47,7 +47,7 @@ def test_html_com_titulos_lista_e_ruido_de_loja():
       <h3>Bebidas</h3>
       <table><tr><td>Refrigerante lata</td><td>R$ 8,00</td></tr><tr><td>Suco natural</td><td>R$ 12,00</td></tr></table>
       <button>Adicionar ao carrinho R$ 59,00</button>
-      <footer>CNPJ 00.000.000/0000-00 · Rua X, 100</footer></body></html>"""
+      <footer>CNPJ 12.345.678/0001-00 (dígitos inválidos de propósito) · Rua X, 100</footer></body></html>"""
     r = ci.itens_html(html)
     assert [(i["secao"], i["nome"], i["preco"]) for i in r] == [
         ("Pizzas", "Margherita molho, muçarela e manjericão", 59.0), ("Pizzas", "Calabresa", 62.0),
