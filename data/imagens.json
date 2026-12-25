@@ -12,7 +12,7 @@
   "autor": "",
   "creditos_url": "https://www.gopalarestaurante.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.514815"
+  "atualizado_em": "2026-12-25T14:48:37.740184"
  },
  {
   "id": 2,
@@ -27,7 +27,22 @@
   "autor": "Mauro Cateb",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Japan_House_-_S%C3%A3o_Paulo.jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.515751"
+  "atualizado_em": "2026-12-25T14:48:37.740951"
+ },
+ {
+  "id": 410,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/10102653096",
+  "fonte": "busca_commons",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Japan_House_-_S%C3%A3o_Paulo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Japan_House_-_S%C3%A3o_Paulo.jpg/1280px-Japan_House_-_S%C3%A3o_Paulo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "largura": 3705,
+  "altura": 2854,
+  "licenca": "CC BY-SA 4.0",
+  "autor": "Mauro Cateb",
+  "creditos_url": "https://commons.wikimedia.org/wiki/File:Japan_House_-_S%C3%A3o_Paulo.jpg",
+  "status": "aprovada",
+  "atualizado_em": "2026-12-25T15:01:37.060789"
  },
  {
   "id": 3,
@@ -42,7 +57,7 @@
   "autor": "",
   "creditos_url": "https://urbanitycoffee.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.516171"
+  "atualizado_em": "2026-12-25T14:48:37.741279"
  },
  {
   "id": 4,
@@ -57,7 +72,7 @@
   "autor": "Lgjunior",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Raquel_Tobias_-_Bar_Grandes_Amigos_-_S%C3%A3o_Paulo.jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.516487"
+  "atualizado_em": "2026-12-25T14:48:37.741602"
  },
  {
   "id": 5,
@@ -72,7 +87,7 @@
   "autor": "Lgjunior",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Raquel_Tobias_-_Bar_Grandes_Amigos_-_S%C3%A3o_Paulo_-_SP.jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.516788"
+  "atualizado_em": "2026-12-25T14:48:37.741875"
  },
  {
   "id": 6,
@@ -87,7 +102,7 @@
   "autor": "",
   "creditos_url": "https://1900.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.517049"
+  "atualizado_em": "2026-12-25T14:48:37.742126"
  },
  {
   "id": 7,
@@ -102,7 +117,7 @@
   "autor": "",
   "creditos_url": "https://www.lacaballeriza.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.517301"
+  "atualizado_em": "2026-12-25T14:48:37.742367"
  },
  {
   "id": 8,
@@ -117,7 +132,7 @@
   "autor": "",
   "creditos_url": "https://cervejariadogma.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.517534"
+  "atualizado_em": "2026-12-25T14:48:37.742635"
  },
  {
   "id": 9,
@@ -132,7 +147,7 @@
   "autor": "",
   "creditos_url": "http://www.samosa.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.517779"
+  "atualizado_em": "2026-12-25T14:48:37.742913"
  },
  {
   "id": 10,
@@ -147,7 +162,7 @@
   "autor": "",
   "creditos_url": "https://www.nakato.com.br",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.518003"
+  "atualizado_em": "2026-12-25T14:48:37.743140"
  },
  {
   "id": 11,
@@ -162,7 +177,7 @@
   "autor": "",
   "creditos_url": "https://oburgues.com/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.518224"
+  "atualizado_em": "2026-12-25T14:48:37.743362"
  },
  {
   "id": 12,
@@ -177,7 +192,7 @@
   "autor": "",
   "creditos_url": "https://www.gateriacatcafe.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.518443"
+  "atualizado_em": "2026-12-25T14:48:37.743597"
  },
  {
   "id": 13,
@@ -192,7 +207,7 @@
   "autor": "",
   "creditos_url": "https://selvagemibirapuera.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.518675"
+  "atualizado_em": "2026-12-25T14:48:37.743815"
  },
  {
   "id": 14,
@@ -207,7 +222,7 @@
   "autor": "",
   "creditos_url": "https://www.primobasilico.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.518926"
+  "atualizado_em": "2026-12-25T14:48:37.744057"
  },
  {
   "id": 15,
@@ -222,7 +237,7 @@
   "autor": "Vitor Nisida",
   "creditos_url": "https://www.flickr.com/photos/24061144@N06/54488328747",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.519151"
+  "atualizado_em": "2026-12-25T14:48:37.744274"
  },
  {
   "id": 16,
@@ -237,7 +252,7 @@
   "autor": "Vitor Nisida",
   "creditos_url": "https://www.flickr.com/photos/24061144@N06/54927971204",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.519370"
+  "atualizado_em": "2026-12-25T14:48:37.744504"
  },
  {
   "id": 17,
@@ -252,7 +267,7 @@
   "autor": "Vitor Nisida",
   "creditos_url": "https://www.flickr.com/photos/24061144@N06/54928028200",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.519606"
+  "atualizado_em": "2026-12-25T14:48:37.744725"
  },
  {
   "id": 18,
@@ -267,7 +282,7 @@
   "autor": "",
   "creditos_url": "https://www.oakberry.com/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.519831"
+  "atualizado_em": "2026-12-25T14:48:37.744939"
  },
  {
   "id": 19,
@@ -282,7 +297,7 @@
   "autor": "",
   "creditos_url": "https://bio.site/allsanduba",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.520050"
+  "atualizado_em": "2026-12-25T14:48:37.745154"
  },
  {
   "id": 20,
@@ -297,7 +312,7 @@
   "autor": "",
   "creditos_url": "https://truecoffeeinc.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.520269"
+  "atualizado_em": "2026-12-25T14:48:37.745370"
  },
  {
   "id": 21,
@@ -312,7 +327,7 @@
   "autor": "",
   "creditos_url": "https://comodoroburguer.com/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.520488"
+  "atualizado_em": "2026-12-25T14:48:37.745629"
  },
  {
   "id": 22,
@@ -327,7 +342,7 @@
   "autor": "",
   "creditos_url": "https://patoreisp.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.520722"
+  "atualizado_em": "2026-12-25T14:48:37.745854"
  },
  {
   "id": 23,
@@ -342,7 +357,7 @@
   "autor": "いなり男",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Sukiya_Aioi_Kakiuchi.jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.520940"
+  "atualizado_em": "2026-12-25T14:48:37.746070"
  },
  {
   "id": 24,
@@ -357,7 +372,7 @@
   "autor": "",
   "creditos_url": "https://alyahsweets.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.521158"
+  "atualizado_em": "2026-12-25T14:48:37.746289"
  },
  {
   "id": 25,
@@ -372,7 +387,7 @@
   "autor": "",
   "creditos_url": "https://alyahsweets.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.521372"
+  "atualizado_em": "2026-12-25T14:48:37.746528"
  },
  {
   "id": 26,
@@ -387,7 +402,7 @@
   "autor": "",
   "creditos_url": "https://www.dbresciachurrascaria.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.521596"
+  "atualizado_em": "2026-12-25T14:48:37.746754"
  },
  {
   "id": 27,
@@ -402,7 +417,7 @@
   "autor": "Wilfredo Rodríguez (Wilfredor)",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Famiglia_Mancini,_S%C3%A3o_Paulo,_Brazil.jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.521813"
+  "atualizado_em": "2026-12-25T14:48:37.746970"
  },
  {
   "id": 28,
@@ -417,7 +432,7 @@
   "autor": "",
   "creditos_url": "https://tascadaesquina.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.522029"
+  "atualizado_em": "2026-12-25T14:48:37.747186"
  },
  {
   "id": 29,
@@ -432,7 +447,7 @@
   "autor": "",
   "creditos_url": "https://www.fazendachurrascada.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.522244"
+  "atualizado_em": "2026-12-25T14:48:37.747399"
  },
  {
   "id": 30,
@@ -447,10 +462,10 @@
   "autor": "",
   "creditos_url": "https://www.hotelunique.com/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.522460"
+  "atualizado_em": "2026-12-25T14:48:37.747635"
  },
  {
-  "id": 406,
+  "id": 31,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/12487274936",
   "fonte": "busca_commons",
@@ -462,10 +477,10 @@
   "autor": "CORRETOR-CARVALHO",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Haba%C3%B1ero_Bar_das_Am%C3%A9ricas_-_Rua_Alfredo_Pujol,_1765_-_panoramio.jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T15:09:09.789080"
+  "atualizado_em": "2026-12-25T14:48:37.747857"
  },
  {
-  "id": 398,
+  "id": 32,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/12649964438",
   "fonte": "busca_commons",
@@ -477,10 +492,10 @@
   "autor": "Monica Kaneko",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Clube_Paineiras_do_Morumby.jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T15:09:09.787146"
+  "atualizado_em": "2026-12-25T14:48:37.748084"
  },
  {
-  "id": 400,
+  "id": 33,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/12649964438",
   "fonte": "busca_commons",
@@ -492,10 +507,10 @@
   "autor": "Monica Kaneko",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Clube_Paineiras_do_Morumby_-_7027919095.jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T15:09:09.787628"
+  "atualizado_em": "2026-12-25T14:48:37.748296"
  },
  {
-  "id": 399,
+  "id": 34,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/12649964438",
   "fonte": "busca_commons",
@@ -507,10 +522,10 @@
   "autor": "Monica Kaneko",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Clube_Paineiras_do_Morumby_-_6881818624.jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T15:09:09.787391"
+  "atualizado_em": "2026-12-25T14:48:37.748522"
  },
  {
-  "id": 31,
+  "id": 35,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/12699068942",
   "fonte": "site",
@@ -522,10 +537,10 @@
   "autor": "",
   "creditos_url": "https://www.sukiya-brasil.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.522685"
+  "atualizado_em": "2026-12-25T14:48:37.748737"
  },
  {
-  "id": 32,
+  "id": 36,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/12750164559",
   "fonte": "site",
@@ -537,10 +552,10 @@
   "autor": "",
   "creditos_url": "https://www.lepainquotidien.com/br/pt/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.522899"
+  "atualizado_em": "2026-12-25T14:48:37.748949"
  },
  {
-  "id": 33,
+  "id": 37,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/12861662077",
   "fonte": "site",
@@ -552,10 +567,10 @@
   "autor": "",
   "creditos_url": "https://www.tamashiiramen.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.523121"
+  "atualizado_em": "2026-12-25T14:48:37.749160"
  },
  {
-  "id": 34,
+  "id": 38,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/13134879736",
   "fonte": "site",
@@ -567,10 +582,10 @@
   "autor": "",
   "creditos_url": "https://pediraqui.com/acaidomonge/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.523337"
+  "atualizado_em": "2026-12-25T14:48:37.749369"
  },
  {
-  "id": 35,
+  "id": 39,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/13186393184",
   "fonte": "site",
@@ -582,10 +597,10 @@
   "autor": "",
   "creditos_url": "https://www.pecorino.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.523562"
+  "atualizado_em": "2026-12-25T14:48:37.749591"
  },
  {
-  "id": 36,
+  "id": 40,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/13207211923",
   "fonte": "busca_commons",
@@ -597,10 +612,10 @@
   "autor": "Livros Resistem",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Lorena_Maria.jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.523782"
+  "atualizado_em": "2026-12-25T14:48:37.749802"
  },
  {
-  "id": 37,
+  "id": 41,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/13255955101",
   "fonte": "site",
@@ -612,10 +627,10 @@
   "autor": "",
   "creditos_url": "https://chestmaids.carrd.co/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.523997"
+  "atualizado_em": "2026-12-25T14:48:37.750012"
  },
  {
-  "id": 38,
+  "id": 42,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/13277367201",
   "fonte": "site",
@@ -627,10 +642,10 @@
   "autor": "",
   "creditos_url": "http://carlospizza.com.br",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.524212"
+  "atualizado_em": "2026-12-25T14:48:37.750221"
  },
  {
-  "id": 405,
+  "id": 43,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/13338915904",
   "fonte": "busca_commons",
@@ -642,10 +657,10 @@
   "autor": "Wilfredo Rodríguez (Wilfredor)",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Condom%C3%ADnio_Faria_Lima_Building_in_Feria_Lima_Avenue.jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T15:09:09.788855"
+  "atualizado_em": "2026-12-25T14:48:37.750441"
  },
  {
-  "id": 39,
+  "id": 44,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/13644329464",
   "fonte": "busca_commons",
@@ -657,10 +672,10 @@
   "autor": "MARCO AURÉLIO ESPARZ…",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Avenida_Prestes_Maia_cruzando_a_cidade_de_SP._A_esquerda,_o_edif%C3%ADcio_Mirante_do_Vale,_no_centro_o_Mosteiro_de_S%C3%A3o_Bento_e_a_direita_o_edif%C3%ADcio_colorido_da_Galeria_Pag%C3%A9_vista_do_Edif%C3%ADcio_Altino_Arantes_-_panoramio.jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.524426"
+  "atualizado_em": "2026-12-25T14:48:37.750654"
  },
  {
-  "id": 40,
+  "id": 45,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/13869864806",
   "fonte": "site",
@@ -672,10 +687,10 @@
   "autor": "",
   "creditos_url": "https://www.lojalocal.com/amstel/08691819000154",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.524659"
+  "atualizado_em": "2026-12-25T14:48:37.750868"
  },
  {
-  "id": 41,
+  "id": 46,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/13897949011",
   "fonte": "site",
@@ -687,10 +702,10 @@
   "autor": "",
   "creditos_url": "https://www.parrillasecreta.com.br",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.524880"
+  "atualizado_em": "2026-12-25T14:48:37.751077"
  },
  {
-  "id": 42,
+  "id": 47,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/14165229975",
   "fonte": "site",
@@ -702,10 +717,10 @@
   "autor": "",
   "creditos_url": "https://restaurantepastissimo.com.br",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.525093"
+  "atualizado_em": "2026-12-25T14:48:37.751286"
  },
  {
-  "id": 43,
+  "id": 48,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/14232812863",
   "fonte": "site",
@@ -717,10 +732,10 @@
   "autor": "",
   "creditos_url": "https://bullguer.com/unidades/berrini",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.525304"
+  "atualizado_em": "2026-12-25T14:48:37.751507"
  },
  {
-  "id": 44,
+  "id": 49,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/1424327243",
   "fonte": "site",
@@ -732,10 +747,10 @@
   "autor": "",
   "creditos_url": "https://www.leiriense.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.525515"
+  "atualizado_em": "2026-12-25T14:48:37.751719"
  },
  {
-  "id": 45,
+  "id": 50,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/14345992701",
   "fonte": "site",
@@ -747,10 +762,10 @@
   "autor": "",
   "creditos_url": "https://www.gatopingado.com/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.525742"
+  "atualizado_em": "2026-12-25T14:48:37.751929"
  },
  {
-  "id": 46,
+  "id": 51,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/14355308546",
   "fonte": "site",
@@ -762,10 +777,10 @@
   "autor": "",
   "creditos_url": "https://1908coffeestation.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.525955"
+  "atualizado_em": "2026-12-25T14:48:37.752136"
  },
  {
-  "id": 47,
+  "id": 52,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/14384365101",
   "fonte": "site",
@@ -777,10 +792,10 @@
   "autor": "",
   "creditos_url": "https://www.sushinouveau.com.br",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.526172"
+  "atualizado_em": "2026-12-25T14:48:37.752343"
  },
  {
-  "id": 48,
+  "id": 53,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/14455330958",
   "fonte": "site",
@@ -792,10 +807,10 @@
   "autor": "",
   "creditos_url": "https://bullguer.com/unidades/jardins",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.526386"
+  "atualizado_em": "2026-12-25T14:48:37.752565"
  },
  {
-  "id": 49,
+  "id": 54,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/14455330960",
   "fonte": "site",
@@ -807,10 +822,10 @@
   "autor": "",
   "creditos_url": "https://bullguer.com/unidades/moema",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.526606"
+  "atualizado_em": "2026-12-25T14:48:37.752813"
  },
  {
-  "id": 50,
+  "id": 55,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/14455330962",
   "fonte": "site",
@@ -822,10 +837,10 @@
   "autor": "",
   "creditos_url": "https://bullguer.com/unidades/jardim-paulista",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.526821"
+  "atualizado_em": "2026-12-25T14:48:37.753033"
  },
  {
-  "id": 51,
+  "id": 56,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/14455330963",
   "fonte": "site",
@@ -837,10 +852,10 @@
   "autor": "",
   "creditos_url": "https://bullguer.com/unidades/paraiso",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.527031"
+  "atualizado_em": "2026-12-25T14:48:37.753246"
  },
  {
-  "id": 52,
+  "id": 57,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/14455330964",
   "fonte": "site",
@@ -852,10 +867,10 @@
   "autor": "",
   "creditos_url": "https://bullguer.com/unidades/morumbi",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.527246"
+  "atualizado_em": "2026-12-25T14:48:37.753472"
  },
  {
-  "id": 53,
+  "id": 58,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/14455330965",
   "fonte": "site",
@@ -867,10 +882,10 @@
   "autor": "",
   "creditos_url": "https://bullguer.com/unidades/republica",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.527458"
+  "atualizado_em": "2026-12-25T14:48:37.753687"
  },
  {
-  "id": 54,
+  "id": 59,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/14455330966",
   "fonte": "site",
@@ -882,10 +897,10 @@
   "autor": "",
   "creditos_url": "https://bullguer.com/unidades/santana",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.527680"
+  "atualizado_em": "2026-12-25T14:48:37.753904"
  },
  {
-  "id": 55,
+  "id": 60,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/14455330967",
   "fonte": "site",
@@ -897,10 +912,10 @@
   "autor": "",
   "creditos_url": "https://bullguer.com/unidades/shopping-light",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.527895"
+  "atualizado_em": "2026-12-25T14:48:37.754114"
  },
  {
-  "id": 56,
+  "id": 61,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/14455330970",
   "fonte": "site",
@@ -912,10 +927,10 @@
   "autor": "",
   "creditos_url": "https://bullguer.com/unidades/tatuape",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.528106"
+  "atualizado_em": "2026-12-25T14:48:37.754326"
  },
  {
-  "id": 57,
+  "id": 62,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/14455330971",
   "fonte": "site",
@@ -927,10 +942,10 @@
   "autor": "",
   "creditos_url": "https://bullguer.com/unidades/vila-leopoldina",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.528315"
+  "atualizado_em": "2026-12-25T14:48:37.754548"
  },
  {
-  "id": 58,
+  "id": 63,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/14455330972",
   "fonte": "site",
@@ -942,10 +957,10 @@
   "autor": "",
   "creditos_url": "https://bullguer.com/unidades/vila-nova-conceicao",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.528524"
+  "atualizado_em": "2026-12-25T14:48:37.754761"
  },
  {
-  "id": 59,
+  "id": 64,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/14455330973",
   "fonte": "site",
@@ -957,10 +972,10 @@
   "autor": "",
   "creditos_url": "https://bullguer.com/unidades/vila-olimpia",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.528751"
+  "atualizado_em": "2026-12-25T14:48:37.754971"
  },
  {
-  "id": 60,
+  "id": 65,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/14455331658",
   "fonte": "site",
@@ -972,10 +987,10 @@
   "autor": "",
   "creditos_url": "https://bullguer.com/unidades/vila-mariana",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.528962"
+  "atualizado_em": "2026-12-25T14:48:37.755180"
  },
  {
-  "id": 61,
+  "id": 66,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/14455331659",
   "fonte": "site",
@@ -987,10 +1002,10 @@
   "autor": "",
   "creditos_url": "https://bullguer.com/unidades/mooca-plaza",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.529178"
+  "atualizado_em": "2026-12-25T14:48:37.755391"
  },
  {
-  "id": 62,
+  "id": 67,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/14455331660",
   "fonte": "site",
@@ -1002,10 +1017,10 @@
   "autor": "",
   "creditos_url": "https://bullguer.com/unidades/perdizes",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.529389"
+  "atualizado_em": "2026-12-25T14:48:37.755615"
  },
  {
-  "id": 63,
+  "id": 68,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/14455331661",
   "fonte": "site",
@@ -1017,10 +1032,10 @@
   "autor": "",
   "creditos_url": "https://bullguer.com/unidades/vila-gertrudes",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.529609"
+  "atualizado_em": "2026-12-25T14:48:37.755828"
  },
  {
-  "id": 64,
+  "id": 69,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/14455331665",
   "fonte": "site",
@@ -1032,10 +1047,10 @@
   "autor": "",
   "creditos_url": "https://bullguer.com/unidades/center-norte",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.529822"
+  "atualizado_em": "2026-12-25T14:48:37.756039"
  },
  {
-  "id": 65,
+  "id": 70,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/14455331666",
   "fonte": "site",
@@ -1047,10 +1062,10 @@
   "autor": "",
   "creditos_url": "https://bullguer.com/unidades/cerro-cora",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.530031"
+  "atualizado_em": "2026-12-25T14:48:37.756250"
  },
  {
-  "id": 66,
+  "id": 71,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/14455331667",
   "fonte": "site",
@@ -1062,10 +1077,10 @@
   "autor": "",
   "creditos_url": "https://bullguer.com/unidades/eldorado",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.530252"
+  "atualizado_em": "2026-12-25T14:48:37.756470"
  },
  {
-  "id": 67,
+  "id": 72,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/14455331671",
   "fonte": "site",
@@ -1077,10 +1092,10 @@
   "autor": "",
   "creditos_url": "https://bullguer.com/unidades/jardim-sul",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.530464"
+  "atualizado_em": "2026-12-25T14:48:37.756684"
  },
  {
-  "id": 68,
+  "id": 73,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/1654663498",
   "fonte": "site",
@@ -1092,10 +1107,10 @@
   "autor": "",
   "creditos_url": "https://www.cocobambu.com/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.530689"
+  "atualizado_em": "2026-12-25T14:48:37.756894"
  },
  {
-  "id": 69,
+  "id": 74,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/1722488734",
   "fonte": "site",
@@ -1107,10 +1122,10 @@
   "autor": "",
   "creditos_url": "https://choperiaopcao.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.530903"
+  "atualizado_em": "2026-12-25T14:48:37.757105"
  },
  {
-  "id": 70,
+  "id": 75,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/1738042648",
   "fonte": "site",
@@ -1122,10 +1137,10 @@
   "autor": "",
   "creditos_url": "https://www.baroriginal.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.531113"
+  "atualizado_em": "2026-12-25T14:48:37.757317"
  },
  {
-  "id": 71,
+  "id": 76,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/1770545686",
   "fonte": "busca_commons",
@@ -1137,10 +1152,10 @@
   "autor": "CORRETOR-CARVALHO",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Restaurante_Bom_Sabor_-_Rua_Baronesa_de_Bela_Vista,_737_-_Vila_Congonhas_-_S%C3%A3o_Paulo_-_panoramio.jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.531326"
+  "atualizado_em": "2026-12-25T14:48:37.757558"
  },
  {
-  "id": 404,
+  "id": 77,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/1770545705",
   "fonte": "busca_commons",
@@ -1152,10 +1167,10 @@
   "autor": "CORRETOR-CARVALHO",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Churrascaria_Savana_-_Avenida_Washington_Lu%C3%ADs,_6793_-_Campo_Belo_-_S%C3%A3o_Paulo_-_panoramio.jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T15:09:09.788621"
+  "atualizado_em": "2026-12-25T14:48:37.757786"
  },
  {
-  "id": 72,
+  "id": 78,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/1820943189",
   "fonte": "openverse",
@@ -1167,10 +1182,10 @@
   "autor": "Vitor Nisida",
   "creditos_url": "https://www.flickr.com/photos/24061144@N06/54203022687",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.531539"
+  "atualizado_em": "2026-12-25T14:48:37.758004"
  },
  {
-  "id": 73,
+  "id": 79,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/1820943189",
   "fonte": "openverse",
@@ -1182,10 +1197,10 @@
   "autor": "Vitor Nisida",
   "creditos_url": "https://www.flickr.com/photos/24061144@N06/54204099853",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.531761"
+  "atualizado_em": "2026-12-25T14:48:37.758217"
  },
  {
-  "id": 74,
+  "id": 80,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/1820943189",
   "fonte": "openverse",
@@ -1197,10 +1212,10 @@
   "autor": "Vitor Nisida",
   "creditos_url": "https://www.flickr.com/photos/24061144@N06/54204099873",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.531971"
+  "atualizado_em": "2026-12-25T14:48:37.758428"
  },
  {
-  "id": 75,
+  "id": 81,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/1846164338",
   "fonte": "busca_commons",
@@ -1212,10 +1227,10 @@
   "autor": "Wagner Tamanaha from Sao Paulo, Brazil",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Gyudom,_Ovo_e_Salada_@_Sukiya_(7052225457).jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.532179"
+  "atualizado_em": "2026-12-25T14:48:37.758653"
  },
  {
-  "id": 76,
+  "id": 82,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/1961074314",
   "fonte": "busca_commons",
@@ -1227,10 +1242,10 @@
   "autor": "CORRETOR-CARVALHO",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Bar_do_Lopes_-_Avenida_do_Cursino,_1293_-_panoramio.jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.532390"
+  "atualizado_em": "2026-12-25T14:48:37.758871"
  },
  {
-  "id": 77,
+  "id": 83,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/2283621582",
   "fonte": "site",
@@ -1242,10 +1257,10 @@
   "autor": "",
   "creditos_url": "https://thegarden.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.532617"
+  "atualizado_em": "2026-12-25T14:48:37.759087"
  },
  {
-  "id": 78,
+  "id": 84,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/2299038649",
   "fonte": "site",
@@ -1257,10 +1272,10 @@
   "autor": "",
   "creditos_url": "http://www.excelentissimo.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.532834"
+  "atualizado_em": "2026-12-25T14:48:37.759299"
  },
  {
-  "id": 79,
+  "id": 85,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/2312081049",
   "fonte": "site",
@@ -1272,10 +1287,10 @@
   "autor": "",
   "creditos_url": "http://www.cantinhonobremooca.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.533045"
+  "atualizado_em": "2026-12-25T14:48:37.759534"
  },
  {
-  "id": 80,
+  "id": 86,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/2360726173",
   "fonte": "site",
@@ -1287,10 +1302,10 @@
   "autor": "",
   "creditos_url": "https://www.ibotiramabar.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.533255"
+  "atualizado_em": "2026-12-25T14:48:37.759757"
  },
  {
-  "id": 81,
+  "id": 87,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/2380731344",
   "fonte": "site",
@@ -1302,10 +1317,10 @@
   "autor": "",
   "creditos_url": "https://www.coffeelab.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.533466"
+  "atualizado_em": "2026-12-25T14:48:37.759969"
  },
  {
-  "id": 82,
+  "id": 88,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/2558589778",
   "fonte": "site",
@@ -1317,10 +1332,10 @@
   "autor": "",
   "creditos_url": "https://subastor.com.br",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.533689"
+  "atualizado_em": "2026-12-25T14:48:37.760184"
  },
  {
-  "id": 83,
+  "id": 89,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/2637707882",
   "fonte": "site",
@@ -1332,10 +1347,10 @@
   "autor": "",
   "creditos_url": "https://www.sukiya-brasil.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.533902"
+  "atualizado_em": "2026-12-25T14:48:37.760397"
  },
  {
-  "id": 84,
+  "id": 90,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/2637739286",
   "fonte": "site",
@@ -1347,10 +1362,10 @@
   "autor": "",
   "creditos_url": "http://www.tollocos.com.br",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.534112"
+  "atualizado_em": "2026-12-25T14:48:37.760621"
  },
  {
-  "id": 85,
+  "id": 91,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/2637739286",
   "fonte": "site",
@@ -1362,10 +1377,10 @@
   "autor": "",
   "creditos_url": "http://www.tollocos.com.br",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.534322"
+  "atualizado_em": "2026-12-25T14:48:37.760834"
  },
  {
-  "id": 86,
+  "id": 92,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/2724042714",
   "fonte": "busca_commons",
@@ -1377,10 +1392,10 @@
   "autor": "CORRETOR-CARVALHO",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Par%C3%B3quia_Santa_Rita_de_Cassia_-_Rua_Santa_Rita,_799_-_Pari_-_panoramio.jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.534531"
+  "atualizado_em": "2026-12-25T14:48:37.761046"
  },
  {
-  "id": 87,
+  "id": 93,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/2724042714",
   "fonte": "busca_commons",
@@ -1392,10 +1407,10 @@
   "autor": "CORRETOR-CARVALHO",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Par%C3%B3quia_Santa_Rita_de_Cassia_-_Rua_Santa_Rita,_799_-_Pari_-_panoramio_(1).jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.534759"
+  "atualizado_em": "2026-12-25T14:48:37.761259"
  },
  {
-  "id": 88,
+  "id": 94,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/2939956125",
   "fonte": "site",
@@ -1407,10 +1422,10 @@
   "autor": "",
   "creditos_url": "https://www.fundacaooscaramericano.org.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.534972"
+  "atualizado_em": "2026-12-25T14:48:37.761807"
  },
  {
-  "id": 89,
+  "id": 95,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/2961589538",
   "fonte": "busca_commons",
@@ -1422,10 +1437,10 @@
   "autor": "Wagner Tamanaha from Sao Paulo, Brazil",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Shoyu_Lamen_com_Mini_Kare_@_Karaok%C3%AA_Box_e_Lamen_House_Porque_Sim_(7530555744).jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.535185"
+  "atualizado_em": "2026-12-25T14:48:37.762033"
  },
  {
-  "id": 90,
+  "id": 96,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/2961589538",
   "fonte": "busca_commons",
@@ -1437,10 +1452,10 @@
   "autor": "Wagner Tamanaha from Sao Paulo, Brazil",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Ch%C3%A1_Gelado_@_Karaok%C3%AA_Box_e_Lamen_House_Porque_Sim_(7437014378).jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.535400"
+  "atualizado_em": "2026-12-25T14:48:37.762265"
  },
  {
-  "id": 91,
+  "id": 97,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/2972400179",
   "fonte": "site",
@@ -1452,10 +1467,10 @@
   "autor": "",
   "creditos_url": "https://www.reservacultural.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.535620"
+  "atualizado_em": "2026-12-25T14:48:37.762498"
  },
  {
-  "id": 92,
+  "id": 98,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/2981644654",
   "fonte": "busca_commons",
@@ -1467,10 +1482,10 @@
   "autor": "Alebasi24",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Girl_in_Red_concert_in_Audio_Club_S%C3%A3o_Paulo_(18973).jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.535835"
+  "atualizado_em": "2026-12-25T14:48:37.762745"
  },
  {
-  "id": 93,
+  "id": 99,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/2981644654",
   "fonte": "busca_commons",
@@ -1482,10 +1497,10 @@
   "autor": "Beetlejournal",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Girl_in_Red_concert_in_Audio_S%C3%A3o_Paulo_(41727).jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.536044"
+  "atualizado_em": "2026-12-25T14:48:37.762972"
  },
  {
-  "id": 94,
+  "id": 100,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/2981644654",
   "fonte": "busca_commons",
@@ -1497,10 +1512,10 @@
   "autor": "Beetlejournal",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Girl_in_Red_concert_in_Audio_S%C3%A3o_Paulo_(83601).jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.536646"
+  "atualizado_em": "2026-12-25T14:48:37.763188"
  },
  {
-  "id": 95,
+  "id": 101,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/3107981695",
   "fonte": "site",
@@ -1512,10 +1527,55 @@
   "autor": "",
   "creditos_url": "https://jazznosfundos.net/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.536876"
+  "atualizado_em": "2026-12-25T14:48:37.763406"
  },
  {
-  "id": 96,
+  "id": 414,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/3289733685",
+  "fonte": "busca_commons",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Instituto_de_F%C3%ADsica%2C_USP_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Instituto_de_F%C3%ADsica%2C_USP_2017.jpg/1280px-Instituto_de_F%C3%ADsica%2C_USP_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "largura": 3024,
+  "altura": 4032,
+  "licenca": "CC BY-SA 4.0",
+  "autor": "Photograph by Mike Peel ( www.mikepeel.net ).",
+  "creditos_url": "https://commons.wikimedia.org/wiki/File:Instituto_de_F%C3%ADsica,_USP_2017.jpg",
+  "status": "aprovada",
+  "atualizado_em": "2026-12-25T15:01:37.062311"
+ },
+ {
+  "id": 413,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/3289733685",
+  "fonte": "busca_commons",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/University_of_Sao_Paulo_campus_2016_004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/University_of_Sao_Paulo_campus_2016_004.jpg/1280px-University_of_Sao_Paulo_campus_2016_004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "largura": 4032,
+  "altura": 3024,
+  "licenca": "CC BY-SA 4.0",
+  "autor": "Photograph by Mike Peel ( www.mikepeel.net ).",
+  "creditos_url": "https://commons.wikimedia.org/wiki/File:University_of_Sao_Paulo_campus_2016_004.jpg",
+  "status": "aprovada",
+  "atualizado_em": "2026-12-25T15:01:37.062039"
+ },
+ {
+  "id": 415,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/3289733685",
+  "fonte": "busca_commons",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/At_IFUSP_2018_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/At_IFUSP_2018_04.jpg/1280px-At_IFUSP_2018_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "largura": 4032,
+  "altura": 3024,
+  "licenca": "CC BY-SA 4.0",
+  "autor": "Photograph by Mike Peel ( www.mikepeel.net ).",
+  "creditos_url": "https://commons.wikimedia.org/wiki/File:At_IFUSP_2018_04.jpg",
+  "status": "aprovada",
+  "atualizado_em": "2026-12-25T15:01:37.062611"
+ },
+ {
+  "id": 102,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/3355042933",
   "fonte": "site",
@@ -1527,10 +1587,10 @@
   "autor": "",
   "creditos_url": "https://www.kingofthefork.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.537098"
+  "atualizado_em": "2026-12-25T14:48:37.763636"
  },
  {
-  "id": 97,
+  "id": 103,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/3662888561",
   "fonte": "busca_commons",
@@ -1542,10 +1602,10 @@
   "autor": "Pedro Nardi",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:EPUSP_Bi%C3%AAnio_4.jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.537316"
+  "atualizado_em": "2026-12-25T14:48:37.763855"
  },
  {
-  "id": 98,
+  "id": 104,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/3662888561",
   "fonte": "busca_commons",
@@ -1557,10 +1617,10 @@
   "autor": "Pedro Nardi",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:EPUSP_Bi%C3%AAnio_1.jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.537529"
+  "atualizado_em": "2026-12-25T14:48:37.764066"
  },
  {
-  "id": 99,
+  "id": 105,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/3662888561",
   "fonte": "busca_commons",
@@ -1572,10 +1632,10 @@
   "autor": "Pedro Nardi",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:EPUSP_Bi%C3%AAnio_2.jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.537808"
+  "atualizado_em": "2026-12-25T14:48:37.764278"
  },
  {
-  "id": 100,
+  "id": 106,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/3719540061",
   "fonte": "busca_commons",
@@ -1587,10 +1647,10 @@
   "autor": "Wilfredo Rodríguez (Wilfredor)",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Famiglia_Mancini,_S%C3%A3o_Paulo,_Brazil.jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.538035"
+  "atualizado_em": "2026-12-25T14:48:37.764506"
  },
  {
-  "id": 101,
+  "id": 107,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/3719540067",
   "fonte": "busca_commons",
@@ -1602,10 +1662,10 @@
   "autor": "Wilfredo Rodríguez (Wilfredor)",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Famiglia_Mancini,_S%C3%A3o_Paulo,_Brazil.jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.538253"
+  "atualizado_em": "2026-12-25T14:48:37.764723"
  },
  {
-  "id": 102,
+  "id": 108,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/3841730580",
   "fonte": "busca_commons",
@@ -1617,10 +1677,10 @@
   "autor": "Adriano Makoto Suzuki",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Night_Panorama_-_Vila_Mariana,_S%C3%A3o_Paulo.jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.538474"
+  "atualizado_em": "2026-12-25T14:48:37.764937"
  },
  {
-  "id": 103,
+  "id": 109,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/3841730580",
   "fonte": "busca_commons",
@@ -1632,10 +1692,10 @@
   "autor": "Adriano Makoto Suzuki",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Night_Panorama_-_S%C3%A3o_Paulo.jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.538727"
+  "atualizado_em": "2026-12-25T14:48:37.765152"
  },
  {
-  "id": 104,
+  "id": 110,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/3873686200",
   "fonte": "site",
@@ -1647,100 +1707,100 @@
   "autor": "",
   "creditos_url": "http://www.cafepiupiu.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.538953"
- },
- {
-  "id": 105,
-  "lugar_fonte": "osm",
-  "lugar_fonte_id": "node/3896396751",
-  "fonte": "openverse",
-  "url": "https://live.staticflickr.com/65535/54203022687_a9a80b6352_b.jpg",
-  "thumb_url": "https://api.openverse.org/v1/images/0f4c00e9-9939-4a15-b4c0-c13d9d4b7a3a/thumb/",
-  "largura": 1024,
-  "altura": 683,
-  "licenca": "Public domain",
-  "autor": "Vitor Nisida",
-  "creditos_url": "https://www.flickr.com/photos/24061144@N06/54203022687",
-  "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.539169"
- },
- {
-  "id": 106,
-  "lugar_fonte": "osm",
-  "lugar_fonte_id": "node/3896396751",
-  "fonte": "openverse",
-  "url": "https://live.staticflickr.com/65535/54204099853_1617e2aa3d_b.jpg",
-  "thumb_url": "https://api.openverse.org/v1/images/c3836ac2-88a4-44f3-bad2-48a00e1f3ce4/thumb/",
-  "largura": 1024,
-  "altura": 683,
-  "licenca": "Public domain",
-  "autor": "Vitor Nisida",
-  "creditos_url": "https://www.flickr.com/photos/24061144@N06/54204099853",
-  "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.539382"
- },
- {
-  "id": 107,
-  "lugar_fonte": "osm",
-  "lugar_fonte_id": "node/3896396751",
-  "fonte": "openverse",
-  "url": "https://live.staticflickr.com/65535/54204099873_398c484dc2_b.jpg",
-  "thumb_url": "https://api.openverse.org/v1/images/3f5abe9a-062c-4f64-8260-9f011a207d6b/thumb/",
-  "largura": 683,
-  "altura": 1024,
-  "licenca": "Public domain",
-  "autor": "Vitor Nisida",
-  "creditos_url": "https://www.flickr.com/photos/24061144@N06/54204099873",
-  "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.539618"
- },
- {
-  "id": 108,
-  "lugar_fonte": "osm",
-  "lugar_fonte_id": "node/3977837522",
-  "fonte": "openverse",
-  "url": "https://live.staticflickr.com/65535/54203022687_a9a80b6352_b.jpg",
-  "thumb_url": "https://api.openverse.org/v1/images/0f4c00e9-9939-4a15-b4c0-c13d9d4b7a3a/thumb/",
-  "largura": 1024,
-  "altura": 683,
-  "licenca": "Public domain",
-  "autor": "Vitor Nisida",
-  "creditos_url": "https://www.flickr.com/photos/24061144@N06/54203022687",
-  "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.539840"
- },
- {
-  "id": 109,
-  "lugar_fonte": "osm",
-  "lugar_fonte_id": "node/3977837522",
-  "fonte": "openverse",
-  "url": "https://live.staticflickr.com/65535/54204099853_1617e2aa3d_b.jpg",
-  "thumb_url": "https://api.openverse.org/v1/images/c3836ac2-88a4-44f3-bad2-48a00e1f3ce4/thumb/",
-  "largura": 1024,
-  "altura": 683,
-  "licenca": "Public domain",
-  "autor": "Vitor Nisida",
-  "creditos_url": "https://www.flickr.com/photos/24061144@N06/54204099853",
-  "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.540058"
- },
- {
-  "id": 110,
-  "lugar_fonte": "osm",
-  "lugar_fonte_id": "node/3977837522",
-  "fonte": "openverse",
-  "url": "https://live.staticflickr.com/65535/54204099873_398c484dc2_b.jpg",
-  "thumb_url": "https://api.openverse.org/v1/images/3f5abe9a-062c-4f64-8260-9f011a207d6b/thumb/",
-  "largura": 683,
-  "altura": 1024,
-  "licenca": "Public domain",
-  "autor": "Vitor Nisida",
-  "creditos_url": "https://www.flickr.com/photos/24061144@N06/54204099873",
-  "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.540272"
+  "atualizado_em": "2026-12-25T14:48:37.765374"
  },
  {
   "id": 111,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/3896396751",
+  "fonte": "openverse",
+  "url": "https://live.staticflickr.com/65535/54203022687_a9a80b6352_b.jpg",
+  "thumb_url": "https://api.openverse.org/v1/images/0f4c00e9-9939-4a15-b4c0-c13d9d4b7a3a/thumb/",
+  "largura": 1024,
+  "altura": 683,
+  "licenca": "Public domain",
+  "autor": "Vitor Nisida",
+  "creditos_url": "https://www.flickr.com/photos/24061144@N06/54203022687",
+  "status": "aprovada",
+  "atualizado_em": "2026-12-25T14:48:37.765607"
+ },
+ {
+  "id": 112,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/3896396751",
+  "fonte": "openverse",
+  "url": "https://live.staticflickr.com/65535/54204099853_1617e2aa3d_b.jpg",
+  "thumb_url": "https://api.openverse.org/v1/images/c3836ac2-88a4-44f3-bad2-48a00e1f3ce4/thumb/",
+  "largura": 1024,
+  "altura": 683,
+  "licenca": "Public domain",
+  "autor": "Vitor Nisida",
+  "creditos_url": "https://www.flickr.com/photos/24061144@N06/54204099853",
+  "status": "aprovada",
+  "atualizado_em": "2026-12-25T14:48:37.765820"
+ },
+ {
+  "id": 113,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/3896396751",
+  "fonte": "openverse",
+  "url": "https://live.staticflickr.com/65535/54204099873_398c484dc2_b.jpg",
+  "thumb_url": "https://api.openverse.org/v1/images/3f5abe9a-062c-4f64-8260-9f011a207d6b/thumb/",
+  "largura": 683,
+  "altura": 1024,
+  "licenca": "Public domain",
+  "autor": "Vitor Nisida",
+  "creditos_url": "https://www.flickr.com/photos/24061144@N06/54204099873",
+  "status": "aprovada",
+  "atualizado_em": "2026-12-25T14:48:37.766034"
+ },
+ {
+  "id": 114,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/3977837522",
+  "fonte": "openverse",
+  "url": "https://live.staticflickr.com/65535/54203022687_a9a80b6352_b.jpg",
+  "thumb_url": "https://api.openverse.org/v1/images/0f4c00e9-9939-4a15-b4c0-c13d9d4b7a3a/thumb/",
+  "largura": 1024,
+  "altura": 683,
+  "licenca": "Public domain",
+  "autor": "Vitor Nisida",
+  "creditos_url": "https://www.flickr.com/photos/24061144@N06/54203022687",
+  "status": "aprovada",
+  "atualizado_em": "2026-12-25T14:48:37.766247"
+ },
+ {
+  "id": 115,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/3977837522",
+  "fonte": "openverse",
+  "url": "https://live.staticflickr.com/65535/54204099853_1617e2aa3d_b.jpg",
+  "thumb_url": "https://api.openverse.org/v1/images/c3836ac2-88a4-44f3-bad2-48a00e1f3ce4/thumb/",
+  "largura": 1024,
+  "altura": 683,
+  "licenca": "Public domain",
+  "autor": "Vitor Nisida",
+  "creditos_url": "https://www.flickr.com/photos/24061144@N06/54204099853",
+  "status": "aprovada",
+  "atualizado_em": "2026-12-25T14:48:37.766467"
+ },
+ {
+  "id": 116,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/3977837522",
+  "fonte": "openverse",
+  "url": "https://live.staticflickr.com/65535/54204099873_398c484dc2_b.jpg",
+  "thumb_url": "https://api.openverse.org/v1/images/3f5abe9a-062c-4f64-8260-9f011a207d6b/thumb/",
+  "largura": 683,
+  "altura": 1024,
+  "licenca": "Public domain",
+  "autor": "Vitor Nisida",
+  "creditos_url": "https://www.flickr.com/photos/24061144@N06/54204099873",
+  "status": "aprovada",
+  "atualizado_em": "2026-12-25T14:48:37.766683"
+ },
+ {
+  "id": 117,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4004356862",
   "fonte": "busca_commons",
@@ -1752,10 +1812,10 @@
   "autor": "Daniel Steinman",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Volkswagen_Beetle_(Fusca)_in_the_Bar%C3%A3o_de_Limeira_Street_(Alameda_Bar%C3%A3o_de_Limeira)_near_to_J%C3%BAlio_Mesquita_Square_(Pra%C3%A7a_J%C3%BAlio_Mesquita)_and_in_front_of_the_Biyou%27z_african_restaurant.jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.540480"
+  "atualizado_em": "2026-12-25T14:48:37.766896"
  },
  {
-  "id": 112,
+  "id": 118,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4103937789",
   "fonte": "openverse",
@@ -1767,10 +1827,10 @@
   "autor": "Vitor Nisida",
   "creditos_url": "https://www.flickr.com/photos/24061144@N06/54203022687",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.540714"
+  "atualizado_em": "2026-12-25T14:48:37.767109"
  },
  {
-  "id": 113,
+  "id": 119,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4103937789",
   "fonte": "openverse",
@@ -1782,10 +1842,10 @@
   "autor": "Vitor Nisida",
   "creditos_url": "https://www.flickr.com/photos/24061144@N06/54204099853",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.540928"
+  "atualizado_em": "2026-12-25T14:48:37.767321"
  },
  {
-  "id": 114,
+  "id": 120,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4103937789",
   "fonte": "openverse",
@@ -1797,10 +1857,10 @@
   "autor": "Vitor Nisida",
   "creditos_url": "https://www.flickr.com/photos/24061144@N06/54204099873",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.541141"
+  "atualizado_em": "2026-12-25T14:48:37.767545"
  },
  {
-  "id": 115,
+  "id": 121,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4124598111",
   "fonte": "site",
@@ -1812,10 +1872,10 @@
   "autor": "",
   "creditos_url": "https://ogatoqueri.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.541353"
+  "atualizado_em": "2026-12-25T14:48:37.767759"
  },
  {
-  "id": 116,
+  "id": 122,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4128370893",
   "fonte": "busca_commons",
@@ -1827,10 +1887,10 @@
   "autor": "Carlos Ebert from São Paulo, BrazilGRU",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Look_at_us!_(45535630991).jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.541574"
+  "atualizado_em": "2026-12-25T14:48:37.767977"
  },
  {
-  "id": 117,
+  "id": 123,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4128376190",
   "fonte": "openverse",
@@ -1842,10 +1902,10 @@
   "autor": "Governo do Estado de São Paulo",
   "creditos_url": "https://www.flickr.com/photos/38014693@N04/51558845766",
   "status": "pendente",
-  "atualizado_em": "2026-12-24T14:52:09.541790"
+  "atualizado_em": "2026-12-25T14:48:37.768189"
  },
  {
-  "id": 118,
+  "id": 124,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4128376190",
   "fonte": "openverse",
@@ -1857,10 +1917,10 @@
   "autor": "Governo do Estado de São Paulo",
   "creditos_url": "https://www.flickr.com/photos/38014693@N04/51558845826",
   "status": "pendente",
-  "atualizado_em": "2026-12-24T14:52:09.542000"
+  "atualizado_em": "2026-12-25T14:48:37.768400"
  },
  {
-  "id": 119,
+  "id": 125,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4128376190",
   "fonte": "openverse",
@@ -1872,10 +1932,10 @@
   "autor": "Governo do Estado de São Paulo",
   "creditos_url": "https://www.flickr.com/photos/38014693@N04/51860527744",
   "status": "pendente",
-  "atualizado_em": "2026-12-24T14:52:09.542211"
+  "atualizado_em": "2026-12-25T14:48:37.768624"
  },
  {
-  "id": 120,
+  "id": 126,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4131789673",
   "fonte": "busca_commons",
@@ -1887,10 +1947,10 @@
   "autor": "Wagner Tamanaha from Sao Paulo, Brazil",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Loja_da_Amma_Chocolates_(17567767641).jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.542422"
+  "atualizado_em": "2026-12-25T14:48:37.768836"
  },
  {
-  "id": 121,
+  "id": 127,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4131789673",
   "fonte": "busca_commons",
@@ -1902,10 +1962,10 @@
   "autor": "Wagner Tamanaha from Sao Paulo, Brazil",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Loja_da_Amma_Chocolates_(17567785271).jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.542645"
+  "atualizado_em": "2026-12-25T14:48:37.769046"
  },
  {
-  "id": 122,
+  "id": 128,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4131789673",
   "fonte": "busca_commons",
@@ -1917,10 +1977,10 @@
   "autor": "Wagner Tamanaha from Sao Paulo, Brazil",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Loja_da_Amma_Chocolates_(17541527236).jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.542860"
+  "atualizado_em": "2026-12-25T14:48:37.769262"
  },
  {
-  "id": 123,
+  "id": 129,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4150329895",
   "fonte": "site",
@@ -1932,10 +1992,10 @@
   "autor": "",
   "creditos_url": "https://www.lanchonetedacidade.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.543078"
+  "atualizado_em": "2026-12-25T14:48:37.769487"
  },
  {
-  "id": 124,
+  "id": 130,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4210898997",
   "fonte": "site",
@@ -1947,10 +2007,10 @@
   "autor": "",
   "creditos_url": "https://www.starbucks.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.543294"
+  "atualizado_em": "2026-12-25T14:48:37.769705"
  },
  {
-  "id": 125,
+  "id": 131,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4305213694",
   "fonte": "commons",
@@ -1962,10 +2022,10 @@
   "autor": "Unknown author Unknown author",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Paribar_and_S%C3%A3o_Paulo_city_downtown_area_10.jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.543508"
+  "atualizado_em": "2026-12-25T14:48:37.769919"
  },
  {
-  "id": 126,
+  "id": 132,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4339110864",
   "fonte": "busca_commons",
@@ -1977,10 +2037,10 @@
   "autor": "Slyronit",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Jamie%27s_Italian,_Itaim_Bibi,_Sao_Paulo.jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.543735"
+  "atualizado_em": "2026-12-25T14:48:37.770133"
  },
  {
-  "id": 127,
+  "id": 133,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4341891590",
   "fonte": "site",
@@ -1992,10 +2052,10 @@
   "autor": "",
   "creditos_url": "https://davvero.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.543949"
+  "atualizado_em": "2026-12-25T14:48:37.770349"
  },
  {
-  "id": 128,
+  "id": 134,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4369789880",
   "fonte": "site",
@@ -2007,10 +2067,10 @@
   "autor": "",
   "creditos_url": "https://www.apizzaria.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.544163"
+  "atualizado_em": "2026-12-25T14:48:37.770578"
  },
  {
-  "id": 129,
+  "id": 135,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4394024912",
   "fonte": "commons",
@@ -2022,100 +2082,100 @@
   "autor": "Webysther",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Webysther_20160305155145_-_Bar_e_Lanches_Estad%C3%A3o.jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.544380"
- },
- {
-  "id": 130,
-  "lugar_fonte": "osm",
-  "lugar_fonte_id": "node/4394564604",
-  "fonte": "openverse",
-  "url": "https://live.staticflickr.com/65535/54203022687_a9a80b6352_b.jpg",
-  "thumb_url": "https://api.openverse.org/v1/images/0f4c00e9-9939-4a15-b4c0-c13d9d4b7a3a/thumb/",
-  "largura": 1024,
-  "altura": 683,
-  "licenca": "Public domain",
-  "autor": "Vitor Nisida",
-  "creditos_url": "https://www.flickr.com/photos/24061144@N06/54203022687",
-  "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.544603"
- },
- {
-  "id": 131,
-  "lugar_fonte": "osm",
-  "lugar_fonte_id": "node/4394564604",
-  "fonte": "openverse",
-  "url": "https://live.staticflickr.com/65535/54204099853_1617e2aa3d_b.jpg",
-  "thumb_url": "https://api.openverse.org/v1/images/c3836ac2-88a4-44f3-bad2-48a00e1f3ce4/thumb/",
-  "largura": 1024,
-  "altura": 683,
-  "licenca": "Public domain",
-  "autor": "Vitor Nisida",
-  "creditos_url": "https://www.flickr.com/photos/24061144@N06/54204099853",
-  "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.544820"
- },
- {
-  "id": 132,
-  "lugar_fonte": "osm",
-  "lugar_fonte_id": "node/4394564604",
-  "fonte": "openverse",
-  "url": "https://live.staticflickr.com/65535/54204099873_398c484dc2_b.jpg",
-  "thumb_url": "https://api.openverse.org/v1/images/3f5abe9a-062c-4f64-8260-9f011a207d6b/thumb/",
-  "largura": 683,
-  "altura": 1024,
-  "licenca": "Public domain",
-  "autor": "Vitor Nisida",
-  "creditos_url": "https://www.flickr.com/photos/24061144@N06/54204099873",
-  "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.545031"
- },
- {
-  "id": 133,
-  "lugar_fonte": "osm",
-  "lugar_fonte_id": "node/4477466478",
-  "fonte": "openverse",
-  "url": "https://live.staticflickr.com/65535/54203022687_a9a80b6352_b.jpg",
-  "thumb_url": "https://api.openverse.org/v1/images/0f4c00e9-9939-4a15-b4c0-c13d9d4b7a3a/thumb/",
-  "largura": 1024,
-  "altura": 683,
-  "licenca": "Public domain",
-  "autor": "Vitor Nisida",
-  "creditos_url": "https://www.flickr.com/photos/24061144@N06/54203022687",
-  "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.545244"
- },
- {
-  "id": 134,
-  "lugar_fonte": "osm",
-  "lugar_fonte_id": "node/4477466478",
-  "fonte": "openverse",
-  "url": "https://live.staticflickr.com/65535/54204099853_1617e2aa3d_b.jpg",
-  "thumb_url": "https://api.openverse.org/v1/images/c3836ac2-88a4-44f3-bad2-48a00e1f3ce4/thumb/",
-  "largura": 1024,
-  "altura": 683,
-  "licenca": "Public domain",
-  "autor": "Vitor Nisida",
-  "creditos_url": "https://www.flickr.com/photos/24061144@N06/54204099853",
-  "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.545457"
- },
- {
-  "id": 135,
-  "lugar_fonte": "osm",
-  "lugar_fonte_id": "node/4477466478",
-  "fonte": "openverse",
-  "url": "https://live.staticflickr.com/65535/54204099873_398c484dc2_b.jpg",
-  "thumb_url": "https://api.openverse.org/v1/images/3f5abe9a-062c-4f64-8260-9f011a207d6b/thumb/",
-  "largura": 683,
-  "altura": 1024,
-  "licenca": "Public domain",
-  "autor": "Vitor Nisida",
-  "creditos_url": "https://www.flickr.com/photos/24061144@N06/54204099873",
-  "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.545683"
+  "atualizado_em": "2026-12-25T14:48:37.770795"
  },
  {
   "id": 136,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/4394564604",
+  "fonte": "openverse",
+  "url": "https://live.staticflickr.com/65535/54203022687_a9a80b6352_b.jpg",
+  "thumb_url": "https://api.openverse.org/v1/images/0f4c00e9-9939-4a15-b4c0-c13d9d4b7a3a/thumb/",
+  "largura": 1024,
+  "altura": 683,
+  "licenca": "Public domain",
+  "autor": "Vitor Nisida",
+  "creditos_url": "https://www.flickr.com/photos/24061144@N06/54203022687",
+  "status": "aprovada",
+  "atualizado_em": "2026-12-25T14:48:37.771012"
+ },
+ {
+  "id": 137,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/4394564604",
+  "fonte": "openverse",
+  "url": "https://live.staticflickr.com/65535/54204099853_1617e2aa3d_b.jpg",
+  "thumb_url": "https://api.openverse.org/v1/images/c3836ac2-88a4-44f3-bad2-48a00e1f3ce4/thumb/",
+  "largura": 1024,
+  "altura": 683,
+  "licenca": "Public domain",
+  "autor": "Vitor Nisida",
+  "creditos_url": "https://www.flickr.com/photos/24061144@N06/54204099853",
+  "status": "aprovada",
+  "atualizado_em": "2026-12-25T14:48:37.771228"
+ },
+ {
+  "id": 138,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/4394564604",
+  "fonte": "openverse",
+  "url": "https://live.staticflickr.com/65535/54204099873_398c484dc2_b.jpg",
+  "thumb_url": "https://api.openverse.org/v1/images/3f5abe9a-062c-4f64-8260-9f011a207d6b/thumb/",
+  "largura": 683,
+  "altura": 1024,
+  "licenca": "Public domain",
+  "autor": "Vitor Nisida",
+  "creditos_url": "https://www.flickr.com/photos/24061144@N06/54204099873",
+  "status": "aprovada",
+  "atualizado_em": "2026-12-25T14:48:37.771451"
+ },
+ {
+  "id": 139,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/4477466478",
+  "fonte": "openverse",
+  "url": "https://live.staticflickr.com/65535/54203022687_a9a80b6352_b.jpg",
+  "thumb_url": "https://api.openverse.org/v1/images/0f4c00e9-9939-4a15-b4c0-c13d9d4b7a3a/thumb/",
+  "largura": 1024,
+  "altura": 683,
+  "licenca": "Public domain",
+  "autor": "Vitor Nisida",
+  "creditos_url": "https://www.flickr.com/photos/24061144@N06/54203022687",
+  "status": "aprovada",
+  "atualizado_em": "2026-12-25T14:48:37.771667"
+ },
+ {
+  "id": 140,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/4477466478",
+  "fonte": "openverse",
+  "url": "https://live.staticflickr.com/65535/54204099853_1617e2aa3d_b.jpg",
+  "thumb_url": "https://api.openverse.org/v1/images/c3836ac2-88a4-44f3-bad2-48a00e1f3ce4/thumb/",
+  "largura": 1024,
+  "altura": 683,
+  "licenca": "Public domain",
+  "autor": "Vitor Nisida",
+  "creditos_url": "https://www.flickr.com/photos/24061144@N06/54204099853",
+  "status": "aprovada",
+  "atualizado_em": "2026-12-25T14:48:37.771878"
+ },
+ {
+  "id": 141,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/4477466478",
+  "fonte": "openverse",
+  "url": "https://live.staticflickr.com/65535/54204099873_398c484dc2_b.jpg",
+  "thumb_url": "https://api.openverse.org/v1/images/3f5abe9a-062c-4f64-8260-9f011a207d6b/thumb/",
+  "largura": 683,
+  "altura": 1024,
+  "licenca": "Public domain",
+  "autor": "Vitor Nisida",
+  "creditos_url": "https://www.flickr.com/photos/24061144@N06/54204099873",
+  "status": "aprovada",
+  "atualizado_em": "2026-12-25T14:48:37.772089"
+ },
+ {
+  "id": 142,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4527197091",
   "fonte": "site",
@@ -2127,10 +2187,10 @@
   "autor": "",
   "creditos_url": "https://www.camaroes.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.545904"
+  "atualizado_em": "2026-12-25T14:48:37.772303"
  },
  {
-  "id": 137,
+  "id": 143,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4528875793",
   "fonte": "site",
@@ -2142,10 +2202,10 @@
   "autor": "",
   "creditos_url": "https://www.starbucks.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.546119"
+  "atualizado_em": "2026-12-25T14:48:37.772526"
  },
  {
-  "id": 138,
+  "id": 144,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4528907291",
   "fonte": "site",
@@ -2157,10 +2217,10 @@
   "autor": "",
   "creditos_url": "https://www.starbucks.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.546333"
+  "atualizado_em": "2026-12-25T14:48:37.772780"
  },
  {
-  "id": 139,
+  "id": 145,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4567326571",
   "fonte": "site",
@@ -2172,10 +2232,10 @@
   "autor": "",
   "creditos_url": "https://www.sofacafe.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.546547"
+  "atualizado_em": "2026-12-25T14:48:37.773001"
  },
  {
-  "id": 140,
+  "id": 146,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4632920238",
   "fonte": "openverse",
@@ -2187,10 +2247,10 @@
   "autor": "Vitor Nisida",
   "creditos_url": "https://www.flickr.com/photos/24061144@N06/54203022687",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.546786"
+  "atualizado_em": "2026-12-25T14:48:37.773214"
  },
  {
-  "id": 141,
+  "id": 147,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4632920238",
   "fonte": "openverse",
@@ -2202,10 +2262,10 @@
   "autor": "Vitor Nisida",
   "creditos_url": "https://www.flickr.com/photos/24061144@N06/54204099853",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.547006"
+  "atualizado_em": "2026-12-25T14:48:37.773426"
  },
  {
-  "id": 142,
+  "id": 148,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4632920238",
   "fonte": "openverse",
@@ -2217,10 +2277,10 @@
   "autor": "Vitor Nisida",
   "creditos_url": "https://www.flickr.com/photos/24061144@N06/54204099873",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.547223"
+  "atualizado_em": "2026-12-25T14:48:37.773652"
  },
  {
-  "id": 143,
+  "id": 149,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4644509691",
   "fonte": "busca_commons",
@@ -2232,10 +2292,10 @@
   "autor": "Felipe Fonseca from Ubatuba, Brasil",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Enchente_em_2005_-_sampa_(152751976).jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.547434"
+  "atualizado_em": "2026-12-25T14:48:37.773863"
  },
  {
-  "id": 144,
+  "id": 150,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/465994688",
   "fonte": "site",
@@ -2247,10 +2307,10 @@
   "autor": "",
   "creditos_url": "https://www.elkabong.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.547664"
+  "atualizado_em": "2026-12-25T14:48:37.774073"
  },
  {
-  "id": 145,
+  "id": 151,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/465994688",
   "fonte": "site",
@@ -2262,10 +2322,10 @@
   "autor": "",
   "creditos_url": "https://www.elkabong.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.547883"
+  "atualizado_em": "2026-12-25T14:48:37.774287"
  },
  {
-  "id": 146,
+  "id": 152,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/465994688",
   "fonte": "site",
@@ -2277,10 +2337,10 @@
   "autor": "",
   "creditos_url": "https://www.elkabong.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.548096"
+  "atualizado_em": "2026-12-25T14:48:37.774509"
  },
  {
-  "id": 147,
+  "id": 153,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/465994688",
   "fonte": "site",
@@ -2292,10 +2352,10 @@
   "autor": "",
   "creditos_url": "https://www.elkabong.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.548307"
+  "atualizado_em": "2026-12-25T14:48:37.774727"
  },
  {
-  "id": 148,
+  "id": 154,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/465994688",
   "fonte": "site",
@@ -2307,10 +2367,10 @@
   "autor": "",
   "creditos_url": "https://www.elkabong.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.548518"
+  "atualizado_em": "2026-12-25T14:48:37.774938"
  },
  {
-  "id": 149,
+  "id": 155,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/465994688",
   "fonte": "site",
@@ -2322,10 +2382,10 @@
   "autor": "",
   "creditos_url": "https://www.elkabong.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.548742"
+  "atualizado_em": "2026-12-25T14:48:37.775151"
  },
  {
-  "id": 150,
+  "id": 156,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/465994688",
   "fonte": "site",
@@ -2337,10 +2397,10 @@
   "autor": "",
   "creditos_url": "https://www.elkabong.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.548954"
+  "atualizado_em": "2026-12-25T14:48:37.775364"
  },
  {
-  "id": 151,
+  "id": 157,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/465994688",
   "fonte": "site",
@@ -2352,10 +2412,10 @@
   "autor": "",
   "creditos_url": "https://www.elkabong.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.549164"
+  "atualizado_em": "2026-12-25T14:48:37.775589"
  },
  {
-  "id": 152,
+  "id": 158,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/465994688",
   "fonte": "site",
@@ -2367,10 +2427,10 @@
   "autor": "",
   "creditos_url": "https://www.elkabong.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.549379"
+  "atualizado_em": "2026-12-25T14:48:37.775804"
  },
  {
-  "id": 153,
+  "id": 159,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/465994688",
   "fonte": "site",
@@ -2382,10 +2442,10 @@
   "autor": "",
   "creditos_url": "https://www.elkabong.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.549600"
+  "atualizado_em": "2026-12-25T14:48:37.776018"
  },
  {
-  "id": 154,
+  "id": 160,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/465994688",
   "fonte": "site",
@@ -2397,10 +2457,10 @@
   "autor": "",
   "creditos_url": "https://www.elkabong.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.549814"
+  "atualizado_em": "2026-12-25T14:48:37.776230"
  },
  {
-  "id": 155,
+  "id": 161,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/465994688",
   "fonte": "site",
@@ -2412,10 +2472,10 @@
   "autor": "",
   "creditos_url": "https://www.elkabong.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.550029"
+  "atualizado_em": "2026-12-25T14:48:37.776452"
  },
  {
-  "id": 156,
+  "id": 162,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/465994688",
   "fonte": "site",
@@ -2427,10 +2487,10 @@
   "autor": "",
   "creditos_url": "https://www.elkabong.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.550242"
+  "atualizado_em": "2026-12-25T14:48:37.776668"
  },
  {
-  "id": 157,
+  "id": 163,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4693587385",
   "fonte": "busca_commons",
@@ -2442,10 +2502,10 @@
   "autor": "Paulo Humberto",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Belo_Predio_Classico_da_AV_Ipiranga_X_Av_Rio_Branco_-_Centro_de_Sampa_-_panoramio.jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.550459"
+  "atualizado_em": "2026-12-25T14:48:37.776880"
  },
  {
-  "id": 158,
+  "id": 164,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4693587385",
   "fonte": "busca_commons",
@@ -2457,10 +2517,10 @@
   "autor": "Gabriel Fernandes from São Paulo, Brasil",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Ipiranga_x_rio_branco_(2540119653).jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.550684"
+  "atualizado_em": "2026-12-25T14:48:37.777093"
  },
  {
-  "id": 159,
+  "id": 165,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4693587385",
   "fonte": "busca_commons",
@@ -2472,10 +2532,10 @@
   "autor": "joao batista Shimoto",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Av._Ipiranga._-_panoramio.jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.550896"
+  "atualizado_em": "2026-12-25T14:48:37.777305"
  },
  {
-  "id": 160,
+  "id": 166,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4709741589",
   "fonte": "site",
@@ -2487,10 +2547,10 @@
   "autor": "",
   "creditos_url": "https://www.padariaartesanal.com.br/home",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.551107"
+  "atualizado_em": "2026-12-25T14:48:37.777533"
  },
  {
-  "id": 161,
+  "id": 167,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4726512848",
   "fonte": "site",
@@ -2502,10 +2562,10 @@
   "autor": "",
   "creditos_url": "https://vejasp.abril.com.br/estabelecimento/giardino/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.551317"
+  "atualizado_em": "2026-12-25T14:48:37.777748"
  },
  {
-  "id": 162,
+  "id": 168,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4915679021",
   "fonte": "site",
@@ -2517,10 +2577,55 @@
   "autor": "",
   "creditos_url": "https://www.hamburgueriacalifornia.com/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.551527"
+  "atualizado_em": "2026-12-25T14:48:37.777965"
  },
  {
-  "id": 163,
+  "id": 417,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/4945030022",
+  "fonte": "busca_commons",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Edif%C3%ADcio_Copan_S%C3%A3o_Paulo_Historical_Marker_2017-12082.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Edif%C3%ADcio_Copan_S%C3%A3o_Paulo_Historical_Marker_2017-12082.jpg/1280px-Edif%C3%ADcio_Copan_S%C3%A3o_Paulo_Historical_Marker_2017-12082.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "largura": 4867,
+  "altura": 3894,
+  "licenca": "CC BY-SA 4.0",
+  "autor": "Paul R. Burley",
+  "creditos_url": "https://commons.wikimedia.org/wiki/File:Edif%C3%ADcio_Copan_S%C3%A3o_Paulo_Historical_Marker_2017-12082.jpg",
+  "status": "aprovada",
+  "atualizado_em": "2026-12-25T15:01:37.063179"
+ },
+ {
+  "id": 419,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/4945030022",
+  "fonte": "busca_commons",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Copan_-_panoramio_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Copan_-_panoramio_%283%29.jpg/1280px-Copan_-_panoramio_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "largura": 3456,
+  "altura": 4608,
+  "licenca": "CC BY 3.0",
+  "autor": "Alexandre Possi",
+  "creditos_url": "https://commons.wikimedia.org/wiki/File:Copan_-_panoramio_(3).jpg",
+  "status": "aprovada",
+  "atualizado_em": "2026-12-25T15:01:37.063646"
+ },
+ {
+  "id": 418,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/4945030022",
+  "fonte": "busca_commons",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Copan_-_panoramio_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Copan_-_panoramio_%281%29.jpg/1280px-Copan_-_panoramio_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "largura": 3456,
+  "altura": 4608,
+  "licenca": "CC BY 3.0",
+  "autor": "Alexandre Possi",
+  "creditos_url": "https://commons.wikimedia.org/wiki/File:Copan_-_panoramio_(1).jpg",
+  "status": "aprovada",
+  "atualizado_em": "2026-12-25T15:01:37.063426"
+ },
+ {
+  "id": 169,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4947353959",
   "fonte": "busca_commons",
@@ -2532,10 +2637,10 @@
   "autor": "Paulo Humberto",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Bela_Residencia_Historica_-_Av_Paulista_-_Sao_Paulo_SP_-_panoramio.jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.551751"
+  "atualizado_em": "2026-12-25T14:48:37.778181"
  },
  {
-  "id": 164,
+  "id": 170,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4947353959",
   "fonte": "busca_commons",
@@ -2547,10 +2652,10 @@
   "autor": "Slyronit",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:A_building_with_radio_mast,_Paulista,_Sao_Paulo.jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.551964"
+  "atualizado_em": "2026-12-25T14:48:37.778396"
  },
  {
-  "id": 165,
+  "id": 171,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4947353959",
   "fonte": "busca_commons",
@@ -2562,10 +2667,10 @@
   "autor": "Gabihenriquesg",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Rela%C3%A7%C3%B5es_de_poder_na_Paulista.jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.552173"
+  "atualizado_em": "2026-12-25T14:48:37.778625"
  },
  {
-  "id": 166,
+  "id": 172,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4960843326",
   "fonte": "busca_commons",
@@ -2577,10 +2682,10 @@
   "autor": "Sturm",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Hamburgueria_Paulista.jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.552383"
+  "atualizado_em": "2026-12-25T14:48:37.778849"
  },
  {
-  "id": 167,
+  "id": 173,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4962188946",
   "fonte": "site",
@@ -2592,10 +2697,10 @@
   "autor": "",
   "creditos_url": "https://www.reidomate.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.552605"
+  "atualizado_em": "2026-12-25T14:48:37.779072"
  },
  {
-  "id": 168,
+  "id": 174,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4969386621",
   "fonte": "site",
@@ -2607,10 +2712,10 @@
   "autor": "",
   "creditos_url": "https://www.lafranttine.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.552822"
+  "atualizado_em": "2026-12-25T14:48:37.779288"
  },
  {
-  "id": 169,
+  "id": 175,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4979826272",
   "fonte": "site",
@@ -2622,10 +2727,10 @@
   "autor": "",
   "creditos_url": "https://www.athenasrestaurante.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.553034"
+  "atualizado_em": "2026-12-25T14:48:37.779514"
  },
  {
-  "id": 170,
+  "id": 176,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4979826276",
   "fonte": "site",
@@ -2637,10 +2742,10 @@
   "autor": "",
   "creditos_url": "https://www.athenasrestaurante.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.553245"
+  "atualizado_em": "2026-12-25T14:48:37.779735"
  },
  {
-  "id": 171,
+  "id": 177,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4983814621",
   "fonte": "openverse",
@@ -2652,10 +2757,10 @@
   "autor": "Vitor Nisida",
   "creditos_url": "https://www.flickr.com/photos/24061144@N06/54203022687",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.553454"
+  "atualizado_em": "2026-12-25T14:48:37.779947"
  },
  {
-  "id": 172,
+  "id": 178,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4983814621",
   "fonte": "openverse",
@@ -2667,10 +2772,10 @@
   "autor": "Vitor Nisida",
   "creditos_url": "https://www.flickr.com/photos/24061144@N06/54204099853",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.553678"
+  "atualizado_em": "2026-12-25T14:48:37.780160"
  },
  {
-  "id": 173,
+  "id": 179,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4983814621",
   "fonte": "openverse",
@@ -2682,10 +2787,10 @@
   "autor": "Vitor Nisida",
   "creditos_url": "https://www.flickr.com/photos/24061144@N06/54204099873",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.553894"
+  "atualizado_em": "2026-12-25T14:48:37.780372"
  },
  {
-  "id": 174,
+  "id": 180,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4995327828",
   "fonte": "busca_commons",
@@ -2697,10 +2802,10 @@
   "autor": "Ajmcbarreto",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Cine_Belas_Artes_-_Caf%C3%A9_e_Sala_4.jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.554104"
+  "atualizado_em": "2026-12-25T14:48:37.780597"
  },
  {
-  "id": 175,
+  "id": 181,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4995327828",
   "fonte": "busca_commons",
@@ -2712,10 +2817,10 @@
   "autor": "Ajmcbarreto",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Cine_Belas_Artes_-_Propaganda.jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.554320"
+  "atualizado_em": "2026-12-25T14:48:37.780808"
  },
  {
-  "id": 176,
+  "id": 182,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/4995327828",
   "fonte": "busca_commons",
@@ -2727,10 +2832,10 @@
   "autor": "Cleber Vallin",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Cine_Belas_Artes_vista_Consola%C3%A7%C3%A3o.jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.554532"
+  "atualizado_em": "2026-12-25T14:48:37.781023"
  },
  {
-  "id": 177,
+  "id": 183,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/5045519533",
   "fonte": "openverse",
@@ -2742,10 +2847,10 @@
   "autor": "WWII in View",
   "creditos_url": "https://www.flickr.com/photos/191031534@N08/55169998747",
   "status": "pendente",
-  "atualizado_em": "2026-12-24T14:52:09.554756"
+  "atualizado_em": "2026-12-25T14:48:37.781234"
  },
  {
-  "id": 178,
+  "id": 184,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/5045519533",
   "fonte": "openverse",
@@ -2757,10 +2862,10 @@
   "autor": "WWII in View",
   "creditos_url": "https://www.flickr.com/photos/191031534@N08/55225204490",
   "status": "pendente",
-  "atualizado_em": "2026-12-24T14:52:09.554974"
+  "atualizado_em": "2026-12-25T14:48:37.781453"
  },
  {
-  "id": 179,
+  "id": 185,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/5049076690",
   "fonte": "site",
@@ -2772,10 +2877,10 @@
   "autor": "",
   "creditos_url": "https://www.paradismacarons.com/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.555186"
+  "atualizado_em": "2026-12-25T14:48:37.781668"
  },
  {
-  "id": 180,
+  "id": 186,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/5103818949",
   "fonte": "site",
@@ -2787,10 +2892,10 @@
   "autor": "",
   "creditos_url": "https://gruporubaiyat.com/casa/a-figueira-rubaiyat/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.555397"
+  "atualizado_em": "2026-12-25T14:48:37.781883"
  },
  {
-  "id": 181,
+  "id": 187,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/5138039022",
   "fonte": "site",
@@ -2802,10 +2907,10 @@
   "autor": "",
   "creditos_url": "https://www.cafemartinellimidi.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.555618"
+  "atualizado_em": "2026-12-25T14:48:37.782094"
  },
  {
-  "id": 396,
+  "id": 188,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/5152551221",
   "fonte": "openverse",
@@ -2817,10 +2922,10 @@
   "autor": "Vitor Nisida",
   "creditos_url": "https://www.flickr.com/photos/24061144@N06/54488328747",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T15:09:09.786635"
+  "atualizado_em": "2026-12-25T14:48:37.782306"
  },
  {
-  "id": 397,
+  "id": 189,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/5152551221",
   "fonte": "openverse",
@@ -2832,10 +2937,10 @@
   "autor": "Vitor Nisida",
   "creditos_url": "https://www.flickr.com/photos/24061144@N06/54928028200",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T15:09:09.786886"
+  "atualizado_em": "2026-12-25T14:48:37.782529"
  },
  {
-  "id": 395,
+  "id": 190,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/5152551221",
   "fonte": "busca_commons",
@@ -2847,10 +2952,25 @@
   "autor": "CORRETOR-CARVALHO",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Boteco_S%C3%A3o_Paulo_-_Av._Pomp%C3%A9ia,_2.089_-_panoramio.jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T15:09:09.786334"
+  "atualizado_em": "2026-12-25T14:48:37.782775"
  },
  {
-  "id": 182,
+  "id": 411,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/5152551321",
+  "fonte": "busca_commons",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Jesus%2C_pizza%21_%2845914129002%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Jesus%2C_pizza%21_%2845914129002%29.jpg/1280px-Jesus%2C_pizza%21_%2845914129002%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "largura": 3024,
+  "altura": 1698,
+  "licenca": "CC BY 2.0",
+  "autor": "Carlos Ebert from São Paulo, BrazilGRU",
+  "creditos_url": "https://commons.wikimedia.org/wiki/File:Jesus,_pizza!_(45914129002).jpg",
+  "status": "aprovada",
+  "atualizado_em": "2026-12-25T15:01:37.061381"
+ },
+ {
+  "id": 191,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/5160291825",
   "fonte": "site",
@@ -2862,10 +2982,10 @@
   "autor": "",
   "creditos_url": "https://www.burdog.com.br",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.555832"
+  "atualizado_em": "2026-12-25T14:48:37.782997"
  },
  {
-  "id": 183,
+  "id": 192,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/5180904721",
   "fonte": "busca_commons",
@@ -2877,10 +2997,10 @@
   "autor": "Wagner Tamanaha from Sao Paulo, Brazil",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:X_Salada_com_Chimichurri_@_Sujinho_Hamburgueria_(7578958908).jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.556048"
+  "atualizado_em": "2026-12-25T14:48:37.783209"
  },
  {
-  "id": 184,
+  "id": 193,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/5247952822",
   "fonte": "openverse",
@@ -2892,10 +3012,10 @@
   "autor": "Vitor Nisida",
   "creditos_url": "https://www.flickr.com/photos/24061144@N06/54203022687",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.556262"
+  "atualizado_em": "2026-12-25T14:48:37.783425"
  },
  {
-  "id": 185,
+  "id": 194,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/5247952822",
   "fonte": "openverse",
@@ -2907,10 +3027,10 @@
   "autor": "Vitor Nisida",
   "creditos_url": "https://www.flickr.com/photos/24061144@N06/54204099853",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.556472"
+  "atualizado_em": "2026-12-25T14:48:37.783653"
  },
  {
-  "id": 186,
+  "id": 195,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/5247952822",
   "fonte": "openverse",
@@ -2922,10 +3042,10 @@
   "autor": "Vitor Nisida",
   "creditos_url": "https://www.flickr.com/photos/24061144@N06/54204099873",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.556695"
+  "atualizado_em": "2026-12-25T14:48:37.783865"
  },
  {
-  "id": 392,
+  "id": 196,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/5268615022",
   "fonte": "openverse",
@@ -2937,10 +3057,10 @@
   "autor": "Vitor Nisida",
   "creditos_url": "https://www.flickr.com/photos/24061144@N06/54488328747",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T15:09:09.785131"
+  "atualizado_em": "2026-12-25T14:48:37.784076"
  },
  {
-  "id": 394,
+  "id": 197,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/5268615022",
   "fonte": "openverse",
@@ -2952,10 +3072,10 @@
   "autor": "Vitor Nisida",
   "creditos_url": "https://www.flickr.com/photos/24061144@N06/54927971204",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T15:09:09.786065"
+  "atualizado_em": "2026-12-25T14:48:37.784287"
  },
  {
-  "id": 393,
+  "id": 198,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/5268615022",
   "fonte": "openverse",
@@ -2967,10 +3087,10 @@
   "autor": "Vitor Nisida",
   "creditos_url": "https://www.flickr.com/photos/24061144@N06/54928028200",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T15:09:09.785740"
+  "atualizado_em": "2026-12-25T14:48:37.784509"
  },
  {
-  "id": 187,
+  "id": 199,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/5268991339",
   "fonte": "busca_commons",
@@ -2982,10 +3102,10 @@
   "autor": "Boaventuravinicius",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Im%C3%B3vel_na_Rua_13_de_Setembro_em_2025.jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.556909"
+  "atualizado_em": "2026-12-25T14:48:37.784721"
  },
  {
-  "id": 188,
+  "id": 200,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/5268991339",
   "fonte": "busca_commons",
@@ -2997,10 +3117,10 @@
   "autor": "Boaventuravinicius",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:13_de_maio_em_27_de_Setembro_de_2025.jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.557124"
+  "atualizado_em": "2026-12-25T14:48:37.784933"
  },
  {
-  "id": 189,
+  "id": 201,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/5268991339",
   "fonte": "busca_commons",
@@ -3012,10 +3132,10 @@
   "autor": "Boaventuravinicius",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Edificio_13_de_maio_em_2025.jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.557336"
+  "atualizado_em": "2026-12-25T14:48:37.785149"
  },
  {
-  "id": 190,
+  "id": 202,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/5278298946",
   "fonte": "site",
@@ -3027,10 +3147,10 @@
   "autor": "",
   "creditos_url": "http://www.terracoitalia.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.557558"
+  "atualizado_em": "2026-12-25T14:48:37.785362"
  },
  {
-  "id": 191,
+  "id": 203,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/5278298946",
   "fonte": "commons",
@@ -3042,10 +3162,10 @@
   "autor": "Photograph by Mike Peel ( www.mikepeel.net ).",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Edif%C3%ADcio_It%C3%A1lia_views_2018_033.jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.557774"
+  "atualizado_em": "2026-12-25T14:48:37.785591"
  },
  {
-  "id": 192,
+  "id": 204,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/5323842922",
   "fonte": "site",
@@ -3057,10 +3177,10 @@
   "autor": "",
   "creditos_url": "https://www.jucalemao.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.557986"
+  "atualizado_em": "2026-12-25T14:48:37.785811"
  },
  {
-  "id": 193,
+  "id": 205,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/5480974134",
   "fonte": "site",
@@ -3072,10 +3192,10 @@
   "autor": "",
   "creditos_url": "https://www.subway.com/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.558197"
+  "atualizado_em": "2026-12-25T14:48:37.786025"
  },
  {
-  "id": 194,
+  "id": 206,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/5480974134",
   "fonte": "site",
@@ -3087,10 +3207,10 @@
   "autor": "",
   "creditos_url": "https://www.subway.com/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.558406"
+  "atualizado_em": "2026-12-25T14:48:37.786241"
  },
  {
-  "id": 195,
+  "id": 207,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/5480974134",
   "fonte": "site",
@@ -3102,10 +3222,10 @@
   "autor": "",
   "creditos_url": "https://www.subway.com/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.558633"
+  "atualizado_em": "2026-12-25T14:48:37.786465"
  },
  {
-  "id": 196,
+  "id": 208,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/5480974134",
   "fonte": "site",
@@ -3117,10 +3237,10 @@
   "autor": "",
   "creditos_url": "https://www.subway.com/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.558847"
+  "atualizado_em": "2026-12-25T14:48:37.786682"
  },
  {
-  "id": 197,
+  "id": 209,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/5573896421",
   "fonte": "site",
@@ -3132,10 +3252,10 @@
   "autor": "",
   "creditos_url": "https://www.futurorefeitorio.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.559060"
+  "atualizado_em": "2026-12-25T14:48:37.786895"
  },
  {
-  "id": 198,
+  "id": 210,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/5595301022",
   "fonte": "site",
@@ -3147,10 +3267,10 @@
   "autor": "",
   "creditos_url": "https://www.tchecafe.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.559270"
+  "atualizado_em": "2026-12-25T14:48:37.787106"
  },
  {
-  "id": 199,
+  "id": 211,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/5635273001",
   "fonte": "busca_commons",
@@ -3162,10 +3282,10 @@
   "autor": "Photograph by Mike Peel ( www.mikepeel.net ).",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:At_Brazil_2019_23.jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.559480"
+  "atualizado_em": "2026-12-25T14:48:37.787317"
  },
  {
-  "id": 200,
+  "id": 212,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/5648011827",
   "fonte": "site",
@@ -3177,10 +3297,10 @@
   "autor": "",
   "creditos_url": "https://www.lanchonetedacidade.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.559702"
+  "atualizado_em": "2026-12-25T14:48:37.787545"
  },
  {
-  "id": 201,
+  "id": 213,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/5697206361",
   "fonte": "openverse",
@@ -3192,10 +3312,10 @@
   "autor": "Vitor Nisida",
   "creditos_url": "https://www.flickr.com/photos/24061144@N06/54203022687",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.559916"
+  "atualizado_em": "2026-12-25T14:48:37.787758"
  },
  {
-  "id": 202,
+  "id": 214,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/5697206361",
   "fonte": "openverse",
@@ -3207,10 +3327,10 @@
   "autor": "Vitor Nisida",
   "creditos_url": "https://www.flickr.com/photos/24061144@N06/54204099853",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.560128"
+  "atualizado_em": "2026-12-25T14:48:37.788042"
  },
  {
-  "id": 203,
+  "id": 215,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/5697206361",
   "fonte": "openverse",
@@ -3222,10 +3342,10 @@
   "autor": "Vitor Nisida",
   "creditos_url": "https://www.flickr.com/photos/24061144@N06/54204099873",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.560343"
+  "atualizado_em": "2026-12-25T14:48:37.788262"
  },
  {
-  "id": 402,
+  "id": 216,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/5705143521",
   "fonte": "busca_commons",
@@ -3237,10 +3357,10 @@
   "autor": "Carlos Varela",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Mirante_9_julho_(20991900679).jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T15:09:09.788114"
+  "atualizado_em": "2026-12-25T14:48:37.788505"
  },
  {
-  "id": 403,
+  "id": 217,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/5705143521",
   "fonte": "busca_commons",
@@ -3252,10 +3372,10 @@
   "autor": "Carlos Varela",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Mirante_9_julho_(20557616513).jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T15:09:09.788357"
+  "atualizado_em": "2026-12-25T14:48:37.788737"
  },
  {
-  "id": 401,
+  "id": 218,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/5705143521",
   "fonte": "busca_commons",
@@ -3267,10 +3387,10 @@
   "autor": "Carlos Varela",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Mirante_9_julho_(21168441812).jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T15:09:09.787888"
+  "atualizado_em": "2026-12-25T14:48:37.788955"
  },
  {
-  "id": 204,
+  "id": 219,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/599609996",
   "fonte": "busca_commons",
@@ -3282,10 +3402,10 @@
   "autor": "CORRETOR-CARVALHO",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Lanchonete_Ac%C3%A1cio_-_Rua_Tuiuti,_2469_-_Vila_Gomes_Cardim_-_panoramio.jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.560564"
+  "atualizado_em": "2026-12-25T14:48:37.789170"
  },
  {
-  "id": 205,
+  "id": 220,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/6109038386",
   "fonte": "site",
@@ -3297,10 +3417,10 @@
   "autor": "",
   "creditos_url": "https://www.pastificioprimo.com.br",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.560787"
+  "atualizado_em": "2026-12-25T14:48:37.789393"
  },
  {
-  "id": 206,
+  "id": 221,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/6129501838",
   "fonte": "site",
@@ -3312,10 +3432,10 @@
   "autor": "",
   "creditos_url": "https://www.subway.com",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.561000"
+  "atualizado_em": "2026-12-25T14:48:37.789639"
  },
  {
-  "id": 207,
+  "id": 222,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/6129501838",
   "fonte": "site",
@@ -3327,10 +3447,10 @@
   "autor": "",
   "creditos_url": "https://www.subway.com",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.561212"
+  "atualizado_em": "2026-12-25T14:48:37.789857"
  },
  {
-  "id": 208,
+  "id": 223,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/6129501838",
   "fonte": "site",
@@ -3342,10 +3462,10 @@
   "autor": "",
   "creditos_url": "https://www.subway.com",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.561423"
+  "atualizado_em": "2026-12-25T14:48:37.790071"
  },
  {
-  "id": 209,
+  "id": 224,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/6129501838",
   "fonte": "site",
@@ -3357,10 +3477,10 @@
   "autor": "",
   "creditos_url": "https://www.subway.com",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.561647"
+  "atualizado_em": "2026-12-25T14:48:37.790286"
  },
  {
-  "id": 210,
+  "id": 225,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/6357370285",
   "fonte": "busca_commons",
@@ -3372,10 +3492,10 @@
   "autor": "Joalpe",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Adoniran_Barbosa_-_S%C3%A3o_Paulo_-_20240914120701.jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.561861"
+  "atualizado_em": "2026-12-25T14:48:37.790511"
  },
  {
-  "id": 211,
+  "id": 226,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/6422063345",
   "fonte": "site",
@@ -3387,10 +3507,10 @@
   "autor": "",
   "creditos_url": "https://www.tasteandsee.com.br",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.562072"
+  "atualizado_em": "2026-12-25T14:48:37.790728"
  },
  {
-  "id": 212,
+  "id": 227,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/6443914041",
   "fonte": "site",
@@ -3402,10 +3522,10 @@
   "autor": "",
   "creditos_url": "https://www.letsbeer.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.562283"
+  "atualizado_em": "2026-12-25T14:48:37.790946"
  },
  {
-  "id": 213,
+  "id": 228,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/6463706717",
   "fonte": "site",
@@ -3417,10 +3537,10 @@
   "autor": "",
   "creditos_url": "https://www.fasano.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.562493"
+  "atualizado_em": "2026-12-25T14:48:37.791159"
  },
  {
-  "id": 214,
+  "id": 229,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/6463706717",
   "fonte": "site",
@@ -3432,10 +3552,10 @@
   "autor": "",
   "creditos_url": "https://www.fasano.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.562718"
+  "atualizado_em": "2026-12-25T14:48:37.791373"
  },
  {
-  "id": 215,
+  "id": 230,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/6463717514",
   "fonte": "site",
@@ -3447,10 +3567,10 @@
   "autor": "",
   "creditos_url": "https://nagayama.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.562930"
+  "atualizado_em": "2026-12-25T14:48:37.791606"
  },
  {
-  "id": 216,
+  "id": 231,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/6518491266",
   "fonte": "busca_commons",
@@ -3462,10 +3582,10 @@
   "autor": "emerzon",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Rua_Butant%C3%A3_-_panoramio.jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.563141"
+  "atualizado_em": "2026-12-25T14:48:37.791828"
  },
  {
-  "id": 217,
+  "id": 232,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/6535494790",
   "fonte": "busca_commons",
@@ -3477,10 +3597,10 @@
   "autor": "CORRETOR-CARVALHO",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Rua_Eug%C3%AAnio_de_Medeiros_-_Pinheiros_-_S%C3%A3o_Paulo_-_panoramio_(2).jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.563355"
+  "atualizado_em": "2026-12-25T14:48:37.792044"
  },
  {
-  "id": 218,
+  "id": 233,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/6535494790",
   "fonte": "busca_commons",
@@ -3492,10 +3612,10 @@
   "autor": "CORRETOR-CARVALHO",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Rua_Eug%C3%AAnio_de_Medeiros_-_Pinheiros_-_S%C3%A3o_Paulo_-_panoramio_(1).jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.563588"
+  "atualizado_em": "2026-12-25T14:48:37.792259"
  },
  {
-  "id": 219,
+  "id": 234,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/6535494790",
   "fonte": "busca_commons",
@@ -3507,10 +3627,10 @@
   "autor": "CORRETOR-CARVALHO",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Rua_Eug%C3%AAnio_de_Medeiros_-_Pinheiros_-_S%C3%A3o_Paulo_-_panoramio.jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.563805"
+  "atualizado_em": "2026-12-25T14:48:37.792497"
  },
  {
-  "id": 220,
+  "id": 235,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/6670536620",
   "fonte": "site",
@@ -3522,10 +3642,10 @@
   "autor": "",
   "creditos_url": "https://bullguer.com/unidades/vila-madalena",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.564024"
+  "atualizado_em": "2026-12-25T14:48:37.792757"
  },
  {
-  "id": 221,
+  "id": 236,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/6695152903",
   "fonte": "site",
@@ -3537,10 +3657,10 @@
   "autor": "",
   "creditos_url": "https://www.republicpub.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.564236"
+  "atualizado_em": "2026-12-25T14:48:37.792985"
  },
  {
-  "id": 222,
+  "id": 237,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/6736650585",
   "fonte": "site",
@@ -3552,10 +3672,10 @@
   "autor": "",
   "creditos_url": "https://www.barcharles.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.564449"
+  "atualizado_em": "2026-12-25T14:48:37.793201"
  },
  {
-  "id": 223,
+  "id": 238,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/6789357704",
   "fonte": "site",
@@ -3567,10 +3687,10 @@
   "autor": "",
   "creditos_url": "https://losteriadopiero.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.564672"
+  "atualizado_em": "2026-12-25T14:48:37.793418"
  },
  {
-  "id": 224,
+  "id": 239,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/6812469936",
   "fonte": "busca_commons",
@@ -3582,10 +3702,10 @@
   "autor": "Geogast",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Esta%C3%A7%C3%A3o_Higien%C3%B3polis-Mackenzie_%E2%80%A2_Linha_6_Laranja_%E2%80%A2_S%C3%A3o_Paulo_Metro_%E2%80%A2_constru%C3%A7%C3%A3o_na_Rua_da_Consola%C3%A7%C3%A3o_%E2%80%A2_3.jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.564885"
+  "atualizado_em": "2026-12-25T14:48:37.793669"
  },
  {
-  "id": 225,
+  "id": 240,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/6812469936",
   "fonte": "busca_commons",
@@ -3597,10 +3717,10 @@
   "autor": "Geogast",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Esta%C3%A7%C3%A3o_Higien%C3%B3polis-Mackenzie_%E2%80%A2_Linha_6_Laranja_%E2%80%A2_S%C3%A3o_Paulo_Metro_%E2%80%A2_constru%C3%A7%C3%A3o_na_Rua_da_Consola%C3%A7%C3%A3o_%E2%80%A2_1.jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.565101"
+  "atualizado_em": "2026-12-25T14:48:37.793889"
  },
  {
-  "id": 226,
+  "id": 241,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/6812469936",
   "fonte": "busca_commons",
@@ -3612,10 +3732,10 @@
   "autor": "Geogast",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Esta%C3%A7%C3%A3o_Higien%C3%B3polis-Mackenzie_%E2%80%A2_Linha_6_Laranja_%E2%80%A2_S%C3%A3o_Paulo_Metro_%E2%80%A2_constru%C3%A7%C3%A3o_na_Rua_da_Consola%C3%A7%C3%A3o_%E2%80%A2_2.jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.565314"
+  "atualizado_em": "2026-12-25T14:48:37.794105"
  },
  {
-  "id": 227,
+  "id": 242,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/6873216973",
   "fonte": "openverse",
@@ -3627,10 +3747,10 @@
   "autor": "Vitor Nisida",
   "creditos_url": "https://www.flickr.com/photos/24061144@N06/54203022687",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.565529"
+  "atualizado_em": "2026-12-25T14:48:37.794325"
  },
  {
-  "id": 228,
+  "id": 243,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/6873216973",
   "fonte": "openverse",
@@ -3642,10 +3762,10 @@
   "autor": "Vitor Nisida",
   "creditos_url": "https://www.flickr.com/photos/24061144@N06/54204099853",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.565756"
+  "atualizado_em": "2026-12-25T14:48:37.794564"
  },
  {
-  "id": 229,
+  "id": 244,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/6873216973",
   "fonte": "openverse",
@@ -3657,10 +3777,10 @@
   "autor": "Vitor Nisida",
   "creditos_url": "https://www.flickr.com/photos/24061144@N06/54204099873",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.565974"
+  "atualizado_em": "2026-12-25T14:48:37.794786"
  },
  {
-  "id": 230,
+  "id": 245,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/6873217915",
   "fonte": "site",
@@ -3672,10 +3792,10 @@
   "autor": "",
   "creditos_url": "https://www.botecotodosossantos.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.566188"
+  "atualizado_em": "2026-12-25T14:48:37.795006"
  },
  {
-  "id": 231,
+  "id": 246,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/6903658861",
   "fonte": "busca_commons",
@@ -3687,10 +3807,10 @@
   "autor": "RicardoSAPO©",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Rua_da_Gl%C3%B3ria_-_panoramio.jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.566400"
+  "atualizado_em": "2026-12-25T14:48:37.795223"
  },
  {
-  "id": 232,
+  "id": 247,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/6903658861",
   "fonte": "busca_commons",
@@ -3702,10 +3822,10 @@
   "autor": "Bianca Bueno from São Paulo, Brazil",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Rua_da_Gl%C3%B3ria_-_1914_(10010907).jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.566633"
+  "atualizado_em": "2026-12-25T14:48:37.795449"
  },
  {
-  "id": 233,
+  "id": 248,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/6903658861",
   "fonte": "busca_commons",
@@ -3717,10 +3837,10 @@
   "autor": "Bianca Bueno from São Paulo, Brazil",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Rua_da_Gl%C3%B3ria_-_1887_(10010906).jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.566896"
+  "atualizado_em": "2026-12-25T14:48:37.795679"
  },
  {
-  "id": 234,
+  "id": 249,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/7004330307",
   "fonte": "site",
@@ -3732,10 +3852,10 @@
   "autor": "",
   "creditos_url": "https://www.barastor.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.567146"
+  "atualizado_em": "2026-12-25T14:48:37.795901"
  },
  {
-  "id": 235,
+  "id": 250,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/7021617553",
   "fonte": "openverse",
@@ -3747,10 +3867,10 @@
   "autor": "Vitor Nisida",
   "creditos_url": "https://www.flickr.com/photos/24061144@N06/54203022687",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.567447"
+  "atualizado_em": "2026-12-25T14:48:37.796115"
  },
  {
-  "id": 236,
+  "id": 251,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/7021617553",
   "fonte": "openverse",
@@ -3762,10 +3882,10 @@
   "autor": "Vitor Nisida",
   "creditos_url": "https://www.flickr.com/photos/24061144@N06/54204099853",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.567676"
+  "atualizado_em": "2026-12-25T14:48:37.796328"
  },
  {
-  "id": 237,
+  "id": 252,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/7021617553",
   "fonte": "openverse",
@@ -3777,10 +3897,10 @@
   "autor": "Vitor Nisida",
   "creditos_url": "https://www.flickr.com/photos/24061144@N06/54204099873",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.567896"
+  "atualizado_em": "2026-12-25T14:48:37.796551"
  },
  {
-  "id": 238,
+  "id": 253,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/7021734956",
   "fonte": "busca_commons",
@@ -3792,10 +3912,10 @@
   "autor": "Diego Torres Silvestre from Sao Paulo, Brazil",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Tree_per_Residence_Ratio_(43050041162).jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.568124"
+  "atualizado_em": "2026-12-25T14:48:37.796771"
  },
  {
-  "id": 239,
+  "id": 254,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/7131903485",
   "fonte": "busca_commons",
@@ -3807,10 +3927,10 @@
   "autor": "Oleg Yunakov",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Cr%C3%A8me_caramel_at_NB_Steak_JK.jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.568338"
+  "atualizado_em": "2026-12-25T14:48:37.796983"
  },
  {
-  "id": 240,
+  "id": 255,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/7197410801",
   "fonte": "busca_commons",
@@ -3822,10 +3942,10 @@
   "autor": "Wilfredo Rodríguez (Wilfredor)",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Sa%C3%BAde_flea_market,_S%C3%A3o_Paulo,_Brazil_02.jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.568562"
+  "atualizado_em": "2026-12-25T14:48:37.797196"
  },
  {
-  "id": 241,
+  "id": 256,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/7197410801",
   "fonte": "busca_commons",
@@ -3837,10 +3957,10 @@
   "autor": "Wilfredo Rodríguez (Wilfredor)",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Spices_of_Sa%C3%BAde_flea_market,_S%C3%A3o_Paulo,_Brazil.jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.568779"
+  "atualizado_em": "2026-12-25T14:48:37.797406"
  },
  {
-  "id": 242,
+  "id": 257,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/7234959580",
   "fonte": "site",
@@ -3852,10 +3972,10 @@
   "autor": "",
   "creditos_url": "https://www.restaurantemaraja.com/contato",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.568994"
+  "atualizado_em": "2026-12-25T14:48:37.797639"
  },
  {
-  "id": 243,
+  "id": 258,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/745702341",
   "fonte": "openverse",
@@ -3867,10 +3987,10 @@
   "autor": "Vitor Nisida",
   "creditos_url": "https://www.flickr.com/photos/24061144@N06/54203022687",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.569211"
+  "atualizado_em": "2026-12-25T14:48:37.797859"
  },
  {
-  "id": 244,
+  "id": 259,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/745702341",
   "fonte": "openverse",
@@ -3882,10 +4002,10 @@
   "autor": "Vitor Nisida",
   "creditos_url": "https://www.flickr.com/photos/24061144@N06/54204099853",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.569423"
+  "atualizado_em": "2026-12-25T14:48:37.798074"
  },
  {
-  "id": 245,
+  "id": 260,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/745702341",
   "fonte": "openverse",
@@ -3897,10 +4017,10 @@
   "autor": "Vitor Nisida",
   "creditos_url": "https://www.flickr.com/photos/24061144@N06/54204099873",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.569646"
+  "atualizado_em": "2026-12-25T14:48:37.798285"
  },
  {
-  "id": 246,
+  "id": 261,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/7460754541",
   "fonte": "openverse",
@@ -3912,10 +4032,10 @@
   "autor": "Vitor Nisida",
   "creditos_url": "https://www.flickr.com/photos/24061144@N06/54203022687",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.569859"
+  "atualizado_em": "2026-12-25T14:48:37.798506"
  },
  {
-  "id": 247,
+  "id": 262,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/7460754541",
   "fonte": "openverse",
@@ -3927,10 +4047,10 @@
   "autor": "Vitor Nisida",
   "creditos_url": "https://www.flickr.com/photos/24061144@N06/54204099853",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.570067"
+  "atualizado_em": "2026-12-25T14:48:37.798721"
  },
  {
-  "id": 248,
+  "id": 263,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/7460754541",
   "fonte": "openverse",
@@ -3942,10 +4062,10 @@
   "autor": "Vitor Nisida",
   "creditos_url": "https://www.flickr.com/photos/24061144@N06/54204099873",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.570275"
+  "atualizado_em": "2026-12-25T14:48:37.798931"
  },
  {
-  "id": 249,
+  "id": 264,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/7850807416",
   "fonte": "site",
@@ -3957,10 +4077,10 @@
   "autor": "",
   "creditos_url": "http://www.karaokekampai.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.570489"
+  "atualizado_em": "2026-12-25T14:48:37.799144"
  },
  {
-  "id": 250,
+  "id": 265,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/8423184669",
   "fonte": "openverse",
@@ -3972,10 +4092,10 @@
   "autor": "Vitor Nisida",
   "creditos_url": "https://www.flickr.com/photos/24061144@N06/54203022687",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.570746"
+  "atualizado_em": "2026-12-25T14:48:37.799363"
  },
  {
-  "id": 251,
+  "id": 266,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/8423184669",
   "fonte": "openverse",
@@ -3987,10 +4107,10 @@
   "autor": "Vitor Nisida",
   "creditos_url": "https://www.flickr.com/photos/24061144@N06/54204099853",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.570964"
+  "atualizado_em": "2026-12-25T14:48:37.799592"
  },
  {
-  "id": 252,
+  "id": 267,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/8423184669",
   "fonte": "openverse",
@@ -4002,10 +4122,10 @@
   "autor": "Vitor Nisida",
   "creditos_url": "https://www.flickr.com/photos/24061144@N06/54204099873",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.571177"
+  "atualizado_em": "2026-12-25T14:48:37.799805"
  },
  {
-  "id": 253,
+  "id": 268,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/8425982197",
   "fonte": "site",
@@ -4017,10 +4137,10 @@
   "autor": "",
   "creditos_url": "http://www.lafortunata.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.571389"
+  "atualizado_em": "2026-12-25T14:48:37.800018"
  },
  {
-  "id": 254,
+  "id": 269,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/8677637936",
   "fonte": "openverse",
@@ -4032,10 +4152,10 @@
   "autor": "Vitor Nisida",
   "creditos_url": "https://www.flickr.com/photos/24061144@N06/54203022687",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.571614"
+  "atualizado_em": "2026-12-25T14:48:37.800232"
  },
  {
-  "id": 255,
+  "id": 270,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/8677637936",
   "fonte": "openverse",
@@ -4047,10 +4167,10 @@
   "autor": "Vitor Nisida",
   "creditos_url": "https://www.flickr.com/photos/24061144@N06/54204099853",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.571833"
+  "atualizado_em": "2026-12-25T14:48:37.800453"
  },
  {
-  "id": 256,
+  "id": 271,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/8677637936",
   "fonte": "openverse",
@@ -4062,10 +4182,10 @@
   "autor": "Vitor Nisida",
   "creditos_url": "https://www.flickr.com/photos/24061144@N06/54204099873",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.572045"
+  "atualizado_em": "2026-12-25T14:48:37.800668"
  },
  {
-  "id": 257,
+  "id": 272,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/8791812381",
   "fonte": "site",
@@ -4077,10 +4197,10 @@
   "autor": "",
   "creditos_url": "https://www.thecoffee.jp/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.572258"
+  "atualizado_em": "2026-12-25T14:48:37.800882"
  },
  {
-  "id": 258,
+  "id": 273,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/8825298645",
   "fonte": "site",
@@ -4092,10 +4212,25 @@
   "autor": "",
   "creditos_url": "https://www.mais1cafe.com.br",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.572473"
+  "atualizado_em": "2026-12-25T14:48:37.801106"
  },
  {
-  "id": 259,
+  "id": 412,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/9506789988",
+  "fonte": "busca_commons",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Jacu_na_USP.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Jacu_na_USP.jpg/1280px-Jacu_na_USP.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "largura": 1929,
+  "altura": 2144,
+  "licenca": "CC BY 4.0",
+  "autor": "Marília Spada Mastrocolla",
+  "creditos_url": "https://commons.wikimedia.org/wiki/File:Jacu_na_USP.jpg",
+  "status": "aprovada",
+  "atualizado_em": "2026-12-25T15:01:37.061740"
+ },
+ {
+  "id": 274,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/9674272030",
   "fonte": "site",
@@ -4107,10 +4242,10 @@
   "autor": "",
   "creditos_url": "https://labraciera.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.572724"
+  "atualizado_em": "2026-12-25T14:48:37.801322"
  },
  {
-  "id": 260,
+  "id": 275,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/9842072720",
   "fonte": "site",
@@ -4122,10 +4257,10 @@
   "autor": "",
   "creditos_url": "https://www.donamanjerico.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.572941"
+  "atualizado_em": "2026-12-25T14:48:37.801547"
  },
  {
-  "id": 261,
+  "id": 276,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/9848226599",
   "fonte": "site",
@@ -4137,10 +4272,10 @@
   "autor": "",
   "creditos_url": "https://www.crio.cafe/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.573155"
+  "atualizado_em": "2026-12-25T14:48:37.801761"
  },
  {
-  "id": 262,
+  "id": 277,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/9848263544",
   "fonte": "busca_commons",
@@ -4152,10 +4287,10 @@
   "autor": "Cmmeurer",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:TRICOLED_Sesc_Avenida_Paulista.jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.573368"
+  "atualizado_em": "2026-12-25T14:48:37.801975"
  },
  {
-  "id": 263,
+  "id": 278,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/9848263544",
   "fonte": "busca_commons",
@@ -4167,10 +4302,10 @@
   "autor": "Tet",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Vista_de_S%C3%A3o_Paulo_a_a_partir_do_Mirante_do_SESC_Paulista_20221118.jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.573594"
+  "atualizado_em": "2026-12-25T14:48:37.802189"
  },
  {
-  "id": 264,
+  "id": 279,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "node/9848263544",
   "fonte": "busca_commons",
@@ -4182,10 +4317,10 @@
   "autor": "Nathália Yukimi Uchiyama Tsuno",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Avenida_Paulista_do_Mirante_do_SESC_em_2025.jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.573814"
+  "atualizado_em": "2026-12-25T14:48:37.802403"
  },
  {
-  "id": 265,
+  "id": 280,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "relation/20352813",
   "fonte": "busca_commons",
@@ -4197,10 +4332,10 @@
   "autor": "CORRETOR-CARVALHO",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Bar_Dom_Ramiro_-_Rua_Doutor_C%C3%A9sar,_105_-_panoramio.jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.574036"
+  "atualizado_em": "2026-12-25T14:48:37.802628"
  },
  {
-  "id": 266,
+  "id": 281,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1038285408",
   "fonte": "openverse",
@@ -4212,10 +4347,10 @@
   "autor": "Vitor Nisida",
   "creditos_url": "https://www.flickr.com/photos/24061144@N06/54203022687",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.574250"
+  "atualizado_em": "2026-12-25T14:48:37.802887"
  },
  {
-  "id": 267,
+  "id": 282,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1038285408",
   "fonte": "openverse",
@@ -4227,10 +4362,10 @@
   "autor": "Vitor Nisida",
   "creditos_url": "https://www.flickr.com/photos/24061144@N06/54204099853",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.574464"
+  "atualizado_em": "2026-12-25T14:48:37.803107"
  },
  {
-  "id": 268,
+  "id": 283,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1038285408",
   "fonte": "openverse",
@@ -4242,10 +4377,10 @@
   "autor": "Vitor Nisida",
   "creditos_url": "https://www.flickr.com/photos/24061144@N06/54204099873",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.574689"
+  "atualizado_em": "2026-12-25T14:48:37.803321"
  },
  {
-  "id": 269,
+  "id": 284,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1058336450",
   "fonte": "site",
@@ -4257,10 +4392,10 @@
   "autor": "",
   "creditos_url": "https://degaspompeia.com.br",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.574906"
+  "atualizado_em": "2026-12-25T14:48:37.803547"
  },
  {
-  "id": 270,
+  "id": 285,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1062175770",
   "fonte": "site",
@@ -4272,10 +4407,10 @@
   "autor": "",
   "creditos_url": "https://www.pastificioprimo.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.575121"
+  "atualizado_em": "2026-12-25T14:48:37.803763"
  },
  {
-  "id": 271,
+  "id": 286,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1087736689",
   "fonte": "site",
@@ -4287,10 +4422,10 @@
   "autor": "",
   "creditos_url": "https://www.pontochicperdizes.com.br",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.575334"
+  "atualizado_em": "2026-12-25T14:48:37.803977"
  },
  {
-  "id": 272,
+  "id": 287,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1098840750",
   "fonte": "openverse",
@@ -4302,10 +4437,10 @@
   "autor": "Vitor Nisida",
   "creditos_url": "https://www.flickr.com/photos/24061144@N06/54203022687",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.575560"
+  "atualizado_em": "2026-12-25T14:48:37.804191"
  },
  {
-  "id": 273,
+  "id": 288,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1098840750",
   "fonte": "openverse",
@@ -4317,10 +4452,10 @@
   "autor": "Vitor Nisida",
   "creditos_url": "https://www.flickr.com/photos/24061144@N06/54204099853",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.575782"
+  "atualizado_em": "2026-12-25T14:48:37.804404"
  },
  {
-  "id": 274,
+  "id": 289,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1098840750",
   "fonte": "openverse",
@@ -4332,10 +4467,10 @@
   "autor": "Vitor Nisida",
   "creditos_url": "https://www.flickr.com/photos/24061144@N06/54204099873",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.575999"
+  "atualizado_em": "2026-12-25T14:48:37.804629"
  },
  {
-  "id": 275,
+  "id": 290,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1125862168",
   "fonte": "site",
@@ -4347,10 +4482,10 @@
   "autor": "",
   "creditos_url": "https://cervejariadogma.com.br",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.576213"
+  "atualizado_em": "2026-12-25T14:48:37.804844"
  },
  {
-  "id": 276,
+  "id": 291,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1148905649",
   "fonte": "site",
@@ -4362,10 +4497,10 @@
   "autor": "",
   "creditos_url": "https://doryosushibar.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.576426"
+  "atualizado_em": "2026-12-25T14:48:37.805059"
  },
  {
-  "id": 277,
+  "id": 292,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1169949480",
   "fonte": "site",
@@ -4377,10 +4512,10 @@
   "autor": "",
   "creditos_url": "https://www.santograo.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.576665"
+  "atualizado_em": "2026-12-25T14:48:37.805271"
  },
  {
-  "id": 278,
+  "id": 293,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1171316458",
   "fonte": "site",
@@ -4392,10 +4527,10 @@
   "autor": "",
   "creditos_url": "http://www.ludusluderia.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.576883"
+  "atualizado_em": "2026-12-25T14:48:37.805504"
  },
  {
-  "id": 279,
+  "id": 294,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1171316459",
   "fonte": "site",
@@ -4407,10 +4542,10 @@
   "autor": "",
   "creditos_url": "https://pizzaria.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.577103"
+  "atualizado_em": "2026-12-25T14:48:37.805723"
  },
  {
-  "id": 280,
+  "id": 295,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1180734344",
   "fonte": "site",
@@ -4422,10 +4557,10 @@
   "autor": "",
   "creditos_url": "https://piraja.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.577321"
+  "atualizado_em": "2026-12-25T14:48:37.805936"
  },
  {
-  "id": 281,
+  "id": 296,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1184220321",
   "fonte": "openverse",
@@ -4437,10 +4572,10 @@
   "autor": "Vitor Nisida",
   "creditos_url": "https://www.flickr.com/photos/24061144@N06/54203022687",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.577541"
+  "atualizado_em": "2026-12-25T14:48:37.806147"
  },
  {
-  "id": 282,
+  "id": 297,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1184220321",
   "fonte": "openverse",
@@ -4452,10 +4587,10 @@
   "autor": "Vitor Nisida",
   "creditos_url": "https://www.flickr.com/photos/24061144@N06/54204099853",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.577770"
+  "atualizado_em": "2026-12-25T14:48:37.806358"
  },
  {
-  "id": 283,
+  "id": 298,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1184220321",
   "fonte": "openverse",
@@ -4467,10 +4602,10 @@
   "autor": "Vitor Nisida",
   "creditos_url": "https://www.flickr.com/photos/24061144@N06/54204099873",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.577986"
+  "atualizado_em": "2026-12-25T14:48:37.806584"
  },
  {
-  "id": 284,
+  "id": 299,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1195150581",
   "fonte": "busca_commons",
@@ -4482,10 +4617,10 @@
   "autor": "Isabella S Carvalho",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Parque_da_%C3%81gua_Branca_(12).jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.578201"
+  "atualizado_em": "2026-12-25T14:48:37.806795"
  },
  {
-  "id": 285,
+  "id": 300,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1195150581",
   "fonte": "busca_commons",
@@ -4497,10 +4632,10 @@
   "autor": "Governo do Estado de São Paulo",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Imagens_Gerais_do_Parque_da_%C3%81gua_Branca_(47974652192).jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.578419"
+  "atualizado_em": "2026-12-25T14:48:37.807009"
  },
  {
-  "id": 286,
+  "id": 301,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1195150581",
   "fonte": "busca_commons",
@@ -4512,10 +4647,10 @@
   "autor": "Isabella S Carvalho",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Parque_da_%C3%81gua_Branca_(17).jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.578652"
+  "atualizado_em": "2026-12-25T14:48:37.807227"
  },
  {
-  "id": 287,
+  "id": 302,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1212050537",
   "fonte": "busca_commons",
@@ -4527,10 +4662,10 @@
   "autor": "Wagner Tamanaha from Sao Paulo, Brazil",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Suco_de_Laranja_@_Padaria_Baronesa_(6912865890).jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.578870"
+  "atualizado_em": "2026-12-25T14:48:37.807450"
  },
  {
-  "id": 288,
+  "id": 303,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1214069153",
   "fonte": "site",
@@ -4542,10 +4677,10 @@
   "autor": "",
   "creditos_url": "https://labraciera.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.579086"
+  "atualizado_em": "2026-12-25T14:48:37.807671"
  },
  {
-  "id": 289,
+  "id": 304,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1214538180",
   "fonte": "site",
@@ -4557,10 +4692,10 @@
   "autor": "",
   "creditos_url": "https://thecoffee.jp/shortcut/brasil/sao-paulo/the-coffee-alameda-jau",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.579304"
+  "atualizado_em": "2026-12-25T14:48:37.807895"
  },
  {
-  "id": 290,
+  "id": 305,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1216824051",
   "fonte": "busca_commons",
@@ -4572,10 +4707,10 @@
   "autor": "Fernando Cesar Nox from Jundiaí, Brasil",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:File_by_Fernando_Cesar_Nox_036.jpeg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.579521"
+  "atualizado_em": "2026-12-25T14:48:37.808109"
  },
  {
-  "id": 291,
+  "id": 306,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1216824051",
   "fonte": "busca_commons",
@@ -4587,10 +4722,10 @@
   "autor": "Wagner Tamanaha from Sao Paulo, Brazil",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:X_Salada_com_Chimichurri_@_Sujinho_Hamburgueria_(7578958908).jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.579752"
+  "atualizado_em": "2026-12-25T14:48:37.808326"
  },
  {
-  "id": 292,
+  "id": 307,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1216824065",
   "fonte": "busca_commons",
@@ -4602,10 +4737,10 @@
   "autor": "Fernando Cesar Nox from Jundiaí, Brasil",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:File_by_Fernando_Cesar_Nox_036.jpeg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.579967"
+  "atualizado_em": "2026-12-25T14:48:37.808550"
  },
  {
-  "id": 293,
+  "id": 308,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1216824065",
   "fonte": "busca_commons",
@@ -4617,10 +4752,10 @@
   "autor": "Wagner Tamanaha from Sao Paulo, Brazil",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:X_Salada_com_Chimichurri_@_Sujinho_Hamburgueria_(7578958908).jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.580194"
+  "atualizado_em": "2026-12-25T14:48:37.808770"
  },
  {
-  "id": 294,
+  "id": 309,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1217661402",
   "fonte": "site",
@@ -4632,10 +4767,10 @@
   "autor": "",
   "creditos_url": "https://whatsmenu.com.br/restauranteelaine",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.580412"
+  "atualizado_em": "2026-12-25T14:48:37.808988"
  },
  {
-  "id": 295,
+  "id": 310,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1217908989",
   "fonte": "site",
@@ -4647,10 +4782,10 @@
   "autor": "",
   "creditos_url": "https://www.lellis.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.580639"
+  "atualizado_em": "2026-12-25T14:48:37.809202"
  },
  {
-  "id": 296,
+  "id": 311,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1217908989",
   "fonte": "site",
@@ -4662,10 +4797,10 @@
   "autor": "",
   "creditos_url": "https://www.lellis.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.580858"
+  "atualizado_em": "2026-12-25T14:48:37.809416"
  },
  {
-  "id": 297,
+  "id": 312,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1218157405",
   "fonte": "site",
@@ -4677,10 +4812,10 @@
   "autor": "",
   "creditos_url": "https://www.starbucks.com.br",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.581072"
+  "atualizado_em": "2026-12-25T14:48:37.809642"
  },
  {
-  "id": 298,
+  "id": 313,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1219671767",
   "fonte": "site",
@@ -4692,10 +4827,10 @@
   "autor": "",
   "creditos_url": "https://wecoffee.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.581285"
+  "atualizado_em": "2026-12-25T14:48:37.809855"
  },
  {
-  "id": 299,
+  "id": 314,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1225726934",
   "fonte": "site",
@@ -4707,10 +4842,10 @@
   "autor": "",
   "creditos_url": "https://www.sushimarvegano.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.581503"
+  "atualizado_em": "2026-12-25T14:48:37.810067"
  },
  {
-  "id": 300,
+  "id": 315,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1227203767",
   "fonte": "site",
@@ -4722,10 +4857,10 @@
   "autor": "",
   "creditos_url": "http://www.labraciera.com.br/;https://labraciera.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.581731"
+  "atualizado_em": "2026-12-25T14:48:37.810277"
  },
  {
-  "id": 301,
+  "id": 316,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1227212494",
   "fonte": "site",
@@ -4737,10 +4872,10 @@
   "autor": "",
   "creditos_url": "https://www.suplicycafes.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.581947"
+  "atualizado_em": "2026-12-25T14:48:37.810498"
  },
  {
-  "id": 302,
+  "id": 317,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1227212494",
   "fonte": "site",
@@ -4752,10 +4887,10 @@
   "autor": "",
   "creditos_url": "https://www.suplicycafes.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.582164"
+  "atualizado_em": "2026-12-25T14:48:37.810713"
  },
  {
-  "id": 303,
+  "id": 318,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1227212494",
   "fonte": "site",
@@ -4767,10 +4902,10 @@
   "autor": "",
   "creditos_url": "https://www.suplicycafes.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.582379"
+  "atualizado_em": "2026-12-25T14:48:37.810925"
  },
  {
-  "id": 304,
+  "id": 319,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1227212494",
   "fonte": "site",
@@ -4782,10 +4917,10 @@
   "autor": "",
   "creditos_url": "https://www.suplicycafes.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.582612"
+  "atualizado_em": "2026-12-25T14:48:37.811133"
  },
  {
-  "id": 305,
+  "id": 320,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1228465378",
   "fonte": "site",
@@ -4797,10 +4932,10 @@
   "autor": "",
   "creditos_url": "http://www.pateosaborpaulista.com.br",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.582830"
+  "atualizado_em": "2026-12-25T14:48:37.811348"
  },
  {
-  "id": 306,
+  "id": 321,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1228647881",
   "fonte": "site",
@@ -4812,10 +4947,10 @@
   "autor": "",
   "creditos_url": "https://boladossucos.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.583049"
+  "atualizado_em": "2026-12-25T14:48:37.811571"
  },
  {
-  "id": 307,
+  "id": 322,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1251674385",
   "fonte": "commons",
@@ -4827,10 +4962,10 @@
   "autor": "Giulia Granchi",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Resid%C3%AAncia_Vilanova_Artigas_II_09.jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.583267"
+  "atualizado_em": "2026-12-25T14:48:37.811788"
  },
  {
-  "id": 308,
+  "id": 323,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1311352107",
   "fonte": "busca_commons",
@@ -4842,10 +4977,10 @@
   "autor": "Wagner Tamanaha from Sao Paulo, Brazil",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Suco_de_Laranja_@_Via_Castelli_(7107608885).jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.583484"
+  "atualizado_em": "2026-12-25T14:48:37.812001"
  },
  {
-  "id": 309,
+  "id": 324,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1311352107",
   "fonte": "busca_commons",
@@ -4857,10 +4992,10 @@
   "autor": "Wagner Tamanaha from Sao Paulo, Brazil",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Pimentas_@_Via_Castelli_(7107611663).jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.583715"
+  "atualizado_em": "2026-12-25T14:48:37.812226"
  },
  {
-  "id": 310,
+  "id": 325,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1323882466",
   "fonte": "busca_commons",
@@ -4872,10 +5007,10 @@
   "autor": "paulisson miura from Cuiabá, Brasil",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:%22Alguma_coisa_acontece...%22_(5298374079).jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.583936"
+  "atualizado_em": "2026-12-25T14:48:37.812457"
  },
  {
-  "id": 311,
+  "id": 326,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1323882466",
   "fonte": "busca_commons",
@@ -4887,10 +5022,10 @@
   "autor": "Paulo Humberto",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Predio_Classico_da_Av_Ipiranga_X_Av_Sao_Joao_-_Centro_de_Sampa_-_panoramio.jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.584151"
+  "atualizado_em": "2026-12-25T14:48:37.812695"
  },
  {
-  "id": 312,
+  "id": 327,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1352391390",
   "fonte": "openverse",
@@ -4902,10 +5037,10 @@
   "autor": "Vitor Nisida",
   "creditos_url": "https://www.flickr.com/photos/24061144@N06/54203022687",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.584365"
+  "atualizado_em": "2026-12-25T14:48:37.812929"
  },
  {
-  "id": 313,
+  "id": 328,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1352391390",
   "fonte": "openverse",
@@ -4917,10 +5052,10 @@
   "autor": "Vitor Nisida",
   "creditos_url": "https://www.flickr.com/photos/24061144@N06/54204099853",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.584589"
+  "atualizado_em": "2026-12-25T14:48:37.813146"
  },
  {
-  "id": 314,
+  "id": 329,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1352391390",
   "fonte": "openverse",
@@ -4932,10 +5067,10 @@
   "autor": "Vitor Nisida",
   "creditos_url": "https://www.flickr.com/photos/24061144@N06/54204099873",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.584806"
+  "atualizado_em": "2026-12-25T14:48:37.813358"
  },
  {
-  "id": 315,
+  "id": 330,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1353488907",
   "fonte": "site",
@@ -4947,10 +5082,10 @@
   "autor": "",
   "creditos_url": "https://www.restaurantehospedaria.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.585021"
+  "atualizado_em": "2026-12-25T14:48:37.813587"
  },
  {
-  "id": 316,
+  "id": 331,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1376188419",
   "fonte": "site",
@@ -4962,10 +5097,10 @@
   "autor": "",
   "creditos_url": "https://quintaldoespeto.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.585236"
+  "atualizado_em": "2026-12-25T14:48:37.813803"
  },
  {
-  "id": 317,
+  "id": 332,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1384382704",
   "fonte": "busca_commons",
@@ -4977,10 +5112,10 @@
   "autor": "y.naomi from São Paulo, Brazil",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Balsa_-_Farol_Aceso_vol._IV_(30523438534).jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.585449"
+  "atualizado_em": "2026-12-25T14:48:37.814020"
  },
  {
-  "id": 318,
+  "id": 333,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1422562001",
   "fonte": "site",
@@ -4992,10 +5127,10 @@
   "autor": "",
   "creditos_url": "http://www.eltranvia.com.br",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.585676"
+  "atualizado_em": "2026-12-25T14:48:37.814233"
  },
  {
-  "id": 319,
+  "id": 334,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1442932704",
   "fonte": "site",
@@ -5007,10 +5142,10 @@
   "autor": "",
   "creditos_url": "https://www.achapa.com.br",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.585893"
+  "atualizado_em": "2026-12-25T14:48:37.814463"
  },
  {
-  "id": 320,
+  "id": 335,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1442932707",
   "fonte": "site",
@@ -5022,10 +5157,10 @@
   "autor": "",
   "creditos_url": "https://www.ilpastaio.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.586114"
+  "atualizado_em": "2026-12-25T14:48:37.814682"
  },
  {
-  "id": 321,
+  "id": 336,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1456040011",
   "fonte": "busca_commons",
@@ -5037,10 +5172,25 @@
   "autor": "Victor de Andrade Lopes",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Jo%C3%A3o_Carlos_Saad.jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.586332"
+  "atualizado_em": "2026-12-25T14:48:37.814894"
  },
  {
-  "id": 322,
+  "id": 416,
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "way/1474021082",
+  "fonte": "busca_commons",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Lago_do_SESC_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Lago_do_SESC_-_panoramio.jpg/1280px-Lago_do_SESC_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "largura": 2592,
+  "altura": 1944,
+  "licenca": "CC BY 3.0",
+  "autor": "RicardoSAPO©",
+  "creditos_url": "https://commons.wikimedia.org/wiki/File:Lago_do_SESC_-_panoramio.jpg",
+  "status": "aprovada",
+  "atualizado_em": "2026-12-25T15:01:37.062906"
+ },
+ {
+  "id": 337,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1491838148",
   "fonte": "busca_commons",
@@ -5052,10 +5202,10 @@
   "autor": "Jcornelius",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Bel%C3%A9m_station_(Linha_3-Vermelha),_SP,_2026-02-27_(1).jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.586560"
+  "atualizado_em": "2026-12-25T14:48:37.815105"
  },
  {
-  "id": 323,
+  "id": 338,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1491838148",
   "fonte": "busca_commons",
@@ -5067,10 +5217,10 @@
   "autor": "Jcornelius",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Bel%C3%A9m_station_(Linha_3-Vermelha),_SP,_2026-02-27_(3).jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.586783"
+  "atualizado_em": "2026-12-25T14:48:37.815316"
  },
  {
-  "id": 324,
+  "id": 339,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1491838148",
   "fonte": "busca_commons",
@@ -5082,10 +5232,10 @@
   "autor": "AmabileCaballero",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Metro_Bel%C3%A9m_-_S%C3%A3o_Paulo_-_Hor%C3%A1rio_de_pico.jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.587008"
+  "atualizado_em": "2026-12-25T14:48:37.815540"
  },
  {
-  "id": 325,
+  "id": 340,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1504220722",
   "fonte": "busca_commons",
@@ -5097,10 +5247,10 @@
   "autor": "Jcornelius",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Sa%C3%BAde_metro_station_(Linha_1-Azul),_SP,_2025-05-30_(7).jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.587233"
+  "atualizado_em": "2026-12-25T14:48:37.815754"
  },
  {
-  "id": 326,
+  "id": 341,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1504220722",
   "fonte": "busca_commons",
@@ -5112,10 +5262,10 @@
   "autor": "Vn.reis",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Loja_Ultrafarma_(S%C3%A3o_Paulo,_2020).jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.587449"
+  "atualizado_em": "2026-12-25T14:48:37.815965"
  },
  {
-  "id": 327,
+  "id": 342,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1504220722",
   "fonte": "busca_commons",
@@ -5127,10 +5277,10 @@
   "autor": "Jcornelius",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Sa%C3%BAde_metro_station_(Linha_1-Azul),_SP,_2025-05-30_(6).jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.587677"
+  "atualizado_em": "2026-12-25T14:48:37.816180"
  },
  {
-  "id": 328,
+  "id": 343,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1531285442",
   "fonte": "busca_commons",
@@ -5142,10 +5292,10 @@
   "autor": "Wilfredo Rodríguez (Wilfredor)",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Sa%C3%BAde_flea_market,_S%C3%A3o_Paulo,_Brazil_02.jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.587897"
+  "atualizado_em": "2026-12-25T14:48:37.816395"
  },
  {
-  "id": 329,
+  "id": 344,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1531285442",
   "fonte": "busca_commons",
@@ -5157,10 +5307,10 @@
   "autor": "Wilfredo Rodríguez (Wilfredor)",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Spices_of_Sa%C3%BAde_flea_market,_S%C3%A3o_Paulo,_Brazil.jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.588115"
+  "atualizado_em": "2026-12-25T14:48:37.816618"
  },
  {
-  "id": 330,
+  "id": 345,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1557419754",
   "fonte": "site",
@@ -5172,10 +5322,10 @@
   "autor": "",
   "creditos_url": "https://oizumisushi.com",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.588340"
+  "atualizado_em": "2026-12-25T14:48:37.816837"
  },
  {
-  "id": 331,
+  "id": 346,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1563600198",
   "fonte": "site",
@@ -5187,10 +5337,10 @@
   "autor": "",
   "creditos_url": "http://wa.me/5511958450983",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.588570"
+  "atualizado_em": "2026-12-25T14:48:37.817049"
  },
  {
-  "id": 332,
+  "id": 347,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1563600198",
   "fonte": "site",
@@ -5202,10 +5352,10 @@
   "autor": "",
   "creditos_url": "http://wa.me/5511958450983",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.588840"
+  "atualizado_em": "2026-12-25T14:48:37.817262"
  },
  {
-  "id": 333,
+  "id": 348,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1563600198",
   "fonte": "site",
@@ -5217,10 +5367,10 @@
   "autor": "",
   "creditos_url": "http://wa.me/5511958450983",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.589094"
+  "atualizado_em": "2026-12-25T14:48:37.817485"
  },
  {
-  "id": 334,
+  "id": 349,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1563600198",
   "fonte": "site",
@@ -5232,10 +5382,10 @@
   "autor": "",
   "creditos_url": "http://wa.me/5511958450983",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.589319"
+  "atualizado_em": "2026-12-25T14:48:37.817703"
  },
  {
-  "id": 335,
+  "id": 350,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1563600198",
   "fonte": "site",
@@ -5247,10 +5397,10 @@
   "autor": "",
   "creditos_url": "http://wa.me/5511958450983",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.589539"
+  "atualizado_em": "2026-12-25T14:48:37.817937"
  },
  {
-  "id": 336,
+  "id": 351,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1563600198",
   "fonte": "site",
@@ -5262,10 +5412,10 @@
   "autor": "",
   "creditos_url": "http://wa.me/5511958450983",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.589797"
+  "atualizado_em": "2026-12-25T14:48:37.818156"
  },
  {
-  "id": 337,
+  "id": 352,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1563600198",
   "fonte": "site",
@@ -5277,10 +5427,10 @@
   "autor": "",
   "creditos_url": "http://wa.me/5511958450983",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.590021"
+  "atualizado_em": "2026-12-25T14:48:37.818371"
  },
  {
-  "id": 338,
+  "id": 353,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1563600198",
   "fonte": "site",
@@ -5292,10 +5442,10 @@
   "autor": "",
   "creditos_url": "http://wa.me/5511958450983",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.590240"
+  "atualizado_em": "2026-12-25T14:48:37.818601"
  },
  {
-  "id": 339,
+  "id": 354,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1563600198",
   "fonte": "site",
@@ -5307,10 +5457,10 @@
   "autor": "",
   "creditos_url": "http://wa.me/5511958450983",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.590461"
+  "atualizado_em": "2026-12-25T14:48:37.818814"
  },
  {
-  "id": 340,
+  "id": 355,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1563600198",
   "fonte": "site",
@@ -5322,10 +5472,10 @@
   "autor": "",
   "creditos_url": "http://wa.me/5511958450983",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.590692"
+  "atualizado_em": "2026-12-25T14:48:37.819027"
  },
  {
-  "id": 341,
+  "id": 356,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1563600198",
   "fonte": "site",
@@ -5337,10 +5487,10 @@
   "autor": "",
   "creditos_url": "http://wa.me/5511958450983",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.590915"
+  "atualizado_em": "2026-12-25T14:48:37.819239"
  },
  {
-  "id": 342,
+  "id": 357,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/1576198686",
   "fonte": "site",
@@ -5352,10 +5502,10 @@
   "autor": "",
   "creditos_url": "https://1908coffeestation.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.591140"
+  "atualizado_em": "2026-12-25T14:48:37.819460"
  },
  {
-  "id": 343,
+  "id": 358,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/222065667",
   "fonte": "site",
@@ -5367,10 +5517,10 @@
   "autor": "",
   "creditos_url": "http://www.pracasaolourenco.com.br",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.591358"
+  "atualizado_em": "2026-12-25T14:48:37.819677"
  },
  {
-  "id": 344,
+  "id": 359,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/270895986",
   "fonte": "busca_commons",
@@ -5382,10 +5532,10 @@
   "autor": "CORRETOR-CARVALHO",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Habib%27s_-_Avenida_Engenheiro_Armando_de_Arruda_Pereira,_2285_-_Jabaquara_-_panoramio.jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.591591"
+  "atualizado_em": "2026-12-25T14:48:37.819889"
  },
  {
-  "id": 345,
+  "id": 360,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/283667282",
   "fonte": "busca_commons",
@@ -5397,10 +5547,10 @@
   "autor": "CORRETOR-CARVALHO",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Ragazzo_-_Gentil_de_Moura_-_Rua_Vergueiro,_6487_-_panoramio.jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.591816"
+  "atualizado_em": "2026-12-25T14:48:37.820101"
  },
  {
-  "id": 346,
+  "id": 361,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/304375141",
   "fonte": "busca_commons",
@@ -5412,10 +5562,10 @@
   "autor": "CORRETOR-CARVALHO",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Boteco_S%C3%A3o_Bento_Itaim_-_Rua_Leopoldo_Couto_Magalh%C3%A3es_Jr_x_Jo%C3%A3o_Cacheira_-_panoramio.jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.592038"
+  "atualizado_em": "2026-12-25T14:48:37.820315"
  },
  {
-  "id": 347,
+  "id": 362,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/372287478",
   "fonte": "site",
@@ -5427,10 +5577,10 @@
   "autor": "",
   "creditos_url": "https://novilhodeprata.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.592260"
+  "atualizado_em": "2026-12-25T14:48:37.820538"
  },
  {
-  "id": 348,
+  "id": 363,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/381354464",
   "fonte": "openverse",
@@ -5442,10 +5592,10 @@
   "autor": "Vitor Nisida",
   "creditos_url": "https://www.flickr.com/photos/24061144@N06/54203022687",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.592477"
+  "atualizado_em": "2026-12-25T14:48:37.820750"
  },
  {
-  "id": 349,
+  "id": 364,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/381354464",
   "fonte": "openverse",
@@ -5457,10 +5607,10 @@
   "autor": "Vitor Nisida",
   "creditos_url": "https://www.flickr.com/photos/24061144@N06/54204099853",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.592707"
+  "atualizado_em": "2026-12-25T14:48:37.820967"
  },
  {
-  "id": 350,
+  "id": 365,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/381354464",
   "fonte": "openverse",
@@ -5472,10 +5622,10 @@
   "autor": "Vitor Nisida",
   "creditos_url": "https://www.flickr.com/photos/24061144@N06/54204099873",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.592929"
+  "atualizado_em": "2026-12-25T14:48:37.821180"
  },
  {
-  "id": 351,
+  "id": 366,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/421137076",
   "fonte": "busca_commons",
@@ -5487,10 +5637,10 @@
   "autor": "Monica Kaneko from Sao Paulo, Brasil",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Espagueti_com_linguica_calabresa_(6923596103).jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.593151"
+  "atualizado_em": "2026-12-25T14:48:37.821394"
  },
  {
-  "id": 352,
+  "id": 367,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/421150784",
   "fonte": "site",
@@ -5502,10 +5652,10 @@
   "autor": "",
   "creditos_url": "https://www.solardarepublica.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.593368"
+  "atualizado_em": "2026-12-25T14:48:37.821618"
  },
  {
-  "id": 353,
+  "id": 368,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/421540631",
   "fonte": "busca_commons",
@@ -5517,10 +5667,10 @@
   "autor": "Wagner Tamanaha from Sao Paulo, Brazil",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Suco_de_Laranja_@_Ang%C3%A9lica_Paes_Doces_(7164171910).jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.593596"
+  "atualizado_em": "2026-12-25T14:48:37.821829"
  },
  {
-  "id": 354,
+  "id": 369,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/421541761",
   "fonte": "site",
@@ -5532,10 +5682,10 @@
   "autor": "",
   "creditos_url": "https://labraciera.com.br",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.593821"
+  "atualizado_em": "2026-12-25T14:48:37.822039"
  },
  {
-  "id": 355,
+  "id": 370,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/423241877",
   "fonte": "site",
@@ -5547,10 +5697,10 @@
   "autor": "",
   "creditos_url": "https://www.dbrescia.com.br",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.594039"
+  "atualizado_em": "2026-12-25T14:48:37.822253"
  },
  {
-  "id": 356,
+  "id": 371,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/427410157",
   "fonte": "site",
@@ -5562,10 +5712,10 @@
   "autor": "",
   "creditos_url": "https://acasamadal.com/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.594261"
+  "atualizado_em": "2026-12-25T14:48:37.822475"
  },
  {
-  "id": 357,
+  "id": 372,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/428827421",
   "fonte": "busca_commons",
@@ -5577,10 +5727,10 @@
   "autor": "MARCO AURÉLIO ESPARZ…",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Parte_do_col%C3%A9gio_Marista_Arquidiocesano_(Arqui)_e_pr%C3%A9dios_da_regi%C3%A3o_do_Metr%C3%B4_Santa_Cruz_-_panoramio.jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.594478"
+  "atualizado_em": "2026-12-25T14:48:37.822717"
  },
  {
-  "id": 358,
+  "id": 373,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/428827421",
   "fonte": "busca_commons",
@@ -5592,10 +5742,10 @@
   "autor": "MARCO AURÉLIO ESPARZ…",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Rua_Domingos_de_Morais_e_regi%C3%A3o_da_Santa_Cruz_vista_do_Shopping_Metr%C3%B4_Santa_Cruz_-_panoramio.jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.594717"
+  "atualizado_em": "2026-12-25T14:48:37.822946"
  },
  {
-  "id": 359,
+  "id": 374,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/428827421",
   "fonte": "busca_commons",
@@ -5607,10 +5757,10 @@
   "autor": "MARCO AURÉLIO ESPARZ…",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Rua_Domingos_de_Morais_e_Zona_Sul_de_SP_visto_do_Shopping_Metr%C3%B4_Santa_Cruz_-_panoramio.jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.594938"
+  "atualizado_em": "2026-12-25T14:48:37.823166"
  },
  {
-  "id": 360,
+  "id": 375,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/428827710",
   "fonte": "openverse",
@@ -5622,10 +5772,10 @@
   "autor": "Vitor Nisida",
   "creditos_url": "https://www.flickr.com/photos/24061144@N06/54203022687",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.595156"
+  "atualizado_em": "2026-12-25T14:48:37.823379"
  },
  {
-  "id": 361,
+  "id": 376,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/428827710",
   "fonte": "openverse",
@@ -5637,10 +5787,10 @@
   "autor": "Vitor Nisida",
   "creditos_url": "https://www.flickr.com/photos/24061144@N06/54204099853",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.595373"
+  "atualizado_em": "2026-12-25T14:48:37.823606"
  },
  {
-  "id": 362,
+  "id": 377,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/428827710",
   "fonte": "openverse",
@@ -5652,10 +5802,10 @@
   "autor": "Vitor Nisida",
   "creditos_url": "https://www.flickr.com/photos/24061144@N06/54204099873",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.595602"
+  "atualizado_em": "2026-12-25T14:48:37.823817"
  },
  {
-  "id": 363,
+  "id": 378,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/431397800",
   "fonte": "busca_commons",
@@ -5667,10 +5817,10 @@
   "autor": "Wagner Tamanaha from Sao Paulo, Brazil",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Macarrao_Apimentafo_Com_Frutos_Do_Mar_@_Rong_He_(7192360992).jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.595824"
+  "atualizado_em": "2026-12-25T14:48:37.824027"
  },
  {
-  "id": 364,
+  "id": 379,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/440962614",
   "fonte": "site",
@@ -5682,10 +5832,10 @@
   "autor": "",
   "creditos_url": "https://chefbenon.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.596047"
+  "atualizado_em": "2026-12-25T14:48:37.824238"
  },
  {
-  "id": 365,
+  "id": 380,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/450165411",
   "fonte": "busca_commons",
@@ -5697,10 +5847,10 @@
   "autor": "Carlos Varela",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Racionais_MC%27s,_Carioca_Club_em_S%C3%A3o_Paulo.jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.596265"
+  "atualizado_em": "2026-12-25T14:48:37.824457"
  },
  {
-  "id": 366,
+  "id": 381,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/450691341",
   "fonte": "osm_image",
@@ -5712,10 +5862,10 @@
   "autor": "",
   "creditos_url": "",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.596488"
+  "atualizado_em": "2026-12-25T14:48:37.824676"
  },
  {
-  "id": 367,
+  "id": 382,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/464246240",
   "fonte": "openverse",
@@ -5727,10 +5877,10 @@
   "autor": "Associação Japonesa de Santos (AJS)",
   "creditos_url": "https://www.flickr.com/photos/43915307@N05/15221911858",
   "status": "pendente",
-  "atualizado_em": "2026-12-24T14:52:09.596723"
+  "atualizado_em": "2026-12-25T14:48:37.824888"
  },
  {
-  "id": 368,
+  "id": 383,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/464246240",
   "fonte": "openverse",
@@ -5742,10 +5892,10 @@
   "autor": "Associação Japonesa de Santos (AJS)",
   "creditos_url": "https://www.flickr.com/photos/43915307@N05/15385434216",
   "status": "pendente",
-  "atualizado_em": "2026-12-24T14:52:09.596952"
+  "atualizado_em": "2026-12-25T14:48:37.825098"
  },
  {
-  "id": 369,
+  "id": 384,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/464246240",
   "fonte": "openverse",
@@ -5757,10 +5907,10 @@
   "autor": "Associação Japonesa de Santos (AJS)",
   "creditos_url": "https://www.flickr.com/photos/43915307@N05/15405260491",
   "status": "pendente",
-  "atualizado_em": "2026-12-24T14:52:09.597182"
+  "atualizado_em": "2026-12-25T14:48:37.825314"
  },
  {
-  "id": 370,
+  "id": 385,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/464247862",
   "fonte": "site",
@@ -5772,10 +5922,10 @@
   "autor": "",
   "creditos_url": "http://jokerclub.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.597404"
+  "atualizado_em": "2026-12-25T14:48:37.825550"
  },
  {
-  "id": 371,
+  "id": 386,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/464248333",
   "fonte": "openverse",
@@ -5787,10 +5937,10 @@
   "autor": "Vitor Nisida",
   "creditos_url": "https://www.flickr.com/photos/24061144@N06/54203022687",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.597641"
+  "atualizado_em": "2026-12-25T14:48:37.825766"
  },
  {
-  "id": 372,
+  "id": 387,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/464248333",
   "fonte": "openverse",
@@ -5802,10 +5952,10 @@
   "autor": "Vitor Nisida",
   "creditos_url": "https://www.flickr.com/photos/24061144@N06/54204099853",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.597863"
+  "atualizado_em": "2026-12-25T14:48:37.825977"
  },
  {
-  "id": 373,
+  "id": 388,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/464248333",
   "fonte": "openverse",
@@ -5817,10 +5967,10 @@
   "autor": "Vitor Nisida",
   "creditos_url": "https://www.flickr.com/photos/24061144@N06/54204099873",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.598079"
+  "atualizado_em": "2026-12-25T14:48:37.826187"
  },
  {
-  "id": 407,
+  "id": 389,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/468862576",
   "fonte": "busca_commons",
@@ -5832,10 +5982,10 @@
   "autor": "CORRETOR-CARVALHO",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Habib%27s_-_Avenida_Salim_Farah_Maluf,_3400_-_panoramio.jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T15:09:09.789305"
+  "atualizado_em": "2026-12-25T14:48:37.826395"
  },
  {
-  "id": 408,
+  "id": 390,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/468862576",
   "fonte": "busca_commons",
@@ -5847,10 +5997,10 @@
   "autor": "CORRETOR-CARVALHO",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Habib%27s_-_Avenida_Salim_Farah_Maluf,_3400_-_panoramio_(1).jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T15:09:09.789543"
+  "atualizado_em": "2026-12-25T14:48:37.826645"
  },
  {
-  "id": 409,
+  "id": 391,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/468862576",
   "fonte": "busca_commons",
@@ -5862,10 +6012,10 @@
   "autor": "CORRETOR-CARVALHO",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Habib%27s_-_Avenida_Salim_Farah_Maluf,_3400_-_panoramio_(2).jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T15:09:09.789736"
+  "atualizado_em": "2026-12-25T14:48:37.826862"
  },
  {
-  "id": 374,
+  "id": 392,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/519786219",
   "fonte": "busca_commons",
@@ -5877,10 +6027,10 @@
   "autor": "CORRETOR-CARVALHO",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Rua_Xerentes_-_Perdizes_-_panoramio.jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.598296"
+  "atualizado_em": "2026-12-25T14:48:37.827075"
  },
  {
-  "id": 375,
+  "id": 393,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/519786219",
   "fonte": "busca_commons",
@@ -5892,10 +6042,10 @@
   "autor": "CORRETOR-CARVALHO",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Perdizes_Pizzaria,Restaurante,_Churrascaria_e_Choppperia_-_Rua_Padre_Chico,_45_-_Perdizes_-_panoramio.jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.598519"
+  "atualizado_em": "2026-12-25T14:48:37.827285"
  },
  {
-  "id": 376,
+  "id": 394,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/519786219",
   "fonte": "busca_commons",
@@ -5907,10 +6057,10 @@
   "autor": "CORRETOR-CARVALHO",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Perdizes_Pizzaria,Restaurante,_Churrascaria_e_Choppperia_-_Rua_Padre_Chico,_45_-_Perdizes_-_panoramio_(1).jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.598749"
+  "atualizado_em": "2026-12-25T14:48:37.827525"
  },
  {
-  "id": 377,
+  "id": 395,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/520695555",
   "fonte": "osm_image",
@@ -5922,10 +6072,10 @@
   "autor": "",
   "creditos_url": "",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.598970"
+  "atualizado_em": "2026-12-25T14:48:37.827752"
  },
  {
-  "id": 378,
+  "id": 396,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/548586013",
   "fonte": "busca_commons",
@@ -5937,10 +6087,10 @@
   "autor": "Gabriel Fernandes from São Paulo, Brasil",
   "creditos_url": "https://commons.wikimedia.org/wiki/File:Bar%C3%A3o_de_limeira_(3354998047).jpg",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.599190"
+  "atualizado_em": "2026-12-25T14:48:37.827974"
  },
  {
-  "id": 379,
+  "id": 397,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/553187300",
   "fonte": "site",
@@ -5952,10 +6102,10 @@
   "autor": "",
   "creditos_url": "https://www.sisenor.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.599408"
+  "atualizado_em": "2026-12-25T14:48:37.828194"
  },
  {
-  "id": 380,
+  "id": 398,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/553187300",
   "fonte": "site",
@@ -5967,10 +6117,10 @@
   "autor": "",
   "creditos_url": "https://www.sisenor.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.599636"
+  "atualizado_em": "2026-12-25T14:48:37.828405"
  },
  {
-  "id": 381,
+  "id": 399,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/563892004",
   "fonte": "site",
@@ -5982,10 +6132,10 @@
   "autor": "",
   "creditos_url": "https://francispizzas.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.599856"
+  "atualizado_em": "2026-12-25T14:48:37.828633"
  },
  {
-  "id": 382,
+  "id": 400,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/696032967",
   "fonte": "site",
@@ -5997,10 +6147,10 @@
   "autor": "",
   "creditos_url": "https://www.tembui.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.600075"
+  "atualizado_em": "2026-12-25T14:48:37.828858"
  },
  {
-  "id": 383,
+  "id": 401,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/714078089",
   "fonte": "site",
@@ -6012,10 +6162,10 @@
   "autor": "",
   "creditos_url": "https://www.jardineiragrill.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.600291"
+  "atualizado_em": "2026-12-25T14:48:37.829075"
  },
  {
-  "id": 384,
+  "id": 402,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/749867552",
   "fonte": "site",
@@ -6027,10 +6177,10 @@
   "autor": "",
   "creditos_url": "https://www.chinalake.com.br/",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.600508"
+  "atualizado_em": "2026-12-25T14:48:37.829288"
  },
  {
-  "id": 385,
+  "id": 403,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/754965479",
   "fonte": "openverse",
@@ -6042,10 +6192,10 @@
   "autor": "Vitor Nisida",
   "creditos_url": "https://www.flickr.com/photos/24061144@N06/54203022687",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.600746"
+  "atualizado_em": "2026-12-25T14:48:37.829521"
  },
  {
-  "id": 386,
+  "id": 404,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/754965479",
   "fonte": "openverse",
@@ -6057,10 +6207,10 @@
   "autor": "Vitor Nisida",
   "creditos_url": "https://www.flickr.com/photos/24061144@N06/54204099853",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.600966"
+  "atualizado_em": "2026-12-25T14:48:37.829744"
  },
  {
-  "id": 387,
+  "id": 405,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/754965479",
   "fonte": "openverse",
@@ -6072,10 +6222,10 @@
   "autor": "Vitor Nisida",
   "creditos_url": "https://www.flickr.com/photos/24061144@N06/54204099873",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.601182"
+  "atualizado_em": "2026-12-25T14:48:37.829957"
  },
  {
-  "id": 388,
+  "id": 406,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/931152807",
   "fonte": "osm_image",
@@ -6087,10 +6237,10 @@
   "autor": "",
   "creditos_url": "",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.601399"
+  "atualizado_em": "2026-12-25T14:48:37.830171"
  },
  {
-  "id": 389,
+  "id": 407,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/997246175",
   "fonte": "openverse",
@@ -6102,10 +6252,10 @@
   "autor": "Vitor Nisida",
   "creditos_url": "https://www.flickr.com/photos/24061144@N06/54203022687",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.601624"
+  "atualizado_em": "2026-12-25T14:48:37.830385"
  },
  {
-  "id": 390,
+  "id": 408,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/997246175",
   "fonte": "openverse",
@@ -6117,10 +6267,10 @@
   "autor": "Vitor Nisida",
   "creditos_url": "https://www.flickr.com/photos/24061144@N06/54204099853",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.601842"
+  "atualizado_em": "2026-12-25T14:48:37.830612"
  },
  {
-  "id": 391,
+  "id": 409,
   "lugar_fonte": "osm",
   "lugar_fonte_id": "way/997246175",
   "fonte": "openverse",
@@ -6132,6 +6282,6 @@
   "autor": "Vitor Nisida",
   "creditos_url": "https://www.flickr.com/photos/24061144@N06/54204099873",
   "status": "aprovada",
-  "atualizado_em": "2026-12-24T14:52:09.602017"
+  "atualizado_em": "2026-12-25T14:48:37.830784"
  }
 ]
