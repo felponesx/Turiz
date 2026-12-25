@@ -427,9 +427,9 @@
   "local_id": 8,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-12-23T23:14:25.221110",
+  "visto_em": "2026-12-25T06:25:21.684356",
   "extra": {},
-  "atualizado_em": "2026-12-23T23:14:25.221316"
+  "atualizado_em": "2026-12-25T06:25:21.684557"
  },
  {
   "id": 13,
@@ -535,9 +535,9 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-12-23T23:14:29.821503",
+  "visto_em": "2026-12-25T06:25:27.905629",
   "extra": {},
-  "atualizado_em": "2026-12-23T23:14:29.821697"
+  "atualizado_em": "2026-12-25T06:25:27.905841"
  },
  {
   "id": 16,
@@ -571,9 +571,9 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-12-23T23:14:09.658023",
+  "visto_em": "2026-12-25T06:25:06.599535",
   "extra": {},
-  "atualizado_em": "2026-12-23T23:14:09.658244"
+  "atualizado_em": "2026-12-25T06:25:06.599745"
  },
  {
   "id": 17,
@@ -751,9 +751,9 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-12-23T23:14:32.123396",
+  "visto_em": "2026-12-25T06:25:30.223839",
   "extra": {},
-  "atualizado_em": "2026-12-23T23:14:32.123600"
+  "atualizado_em": "2026-12-25T06:25:30.224045"
  },
  {
   "id": 22,
@@ -2095,11 +2095,11 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": "2026-11-19T20:46:44.783824",
-  "visto_em": "2026-12-23T23:15:06.252714",
+  "visto_em": "2026-12-25T06:26:03.644017",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-23T23:15:06.252907"
+  "atualizado_em": "2026-12-25T06:26:03.644207"
  },
  {
   "id": 58,
@@ -3805,11 +3805,11 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": "2026-11-28T20:19:22.720017",
-  "visto_em": "2026-12-23T23:13:46.084861",
+  "visto_em": "2026-12-25T06:24:34.858923",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-23T23:13:46.086381"
+  "atualizado_em": "2026-12-25T06:24:34.859630"
  },
  {
   "id": 103,
@@ -3843,11 +3843,11 @@
   "local_id": 38,
   "organizador_id": null,
   "coletado_em": "2026-11-28T20:19:24.988867",
-  "visto_em": "2026-12-23T23:13:50.682191",
+  "visto_em": "2026-12-25T06:24:39.543235",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-23T23:13:50.682654"
+  "atualizado_em": "2026-12-25T06:24:39.543435"
  },
  {
   "id": 104,
@@ -3866,7 +3866,7 @@
   "lugar_fonte_id": "node/9709143834",
   "categoria": "",
   "imagem_url": "https://images.ticket360.com.br/images.ticket360/eventos/principal/33265-20260525141819.webp",
-  "preco_min": 1086.4,
+  "preco_min": 977.76,
   "gratuito": false,
   "ingresso_url": "https://www.ticket360.com.br/evento/33265/ingressos-para-reveillon-hotel-sheraton-sp",
   "nome_norm": "reveillon hotel sheraton sp",
@@ -3881,11 +3881,11 @@
   "local_id": 39,
   "organizador_id": null,
   "coletado_em": "2026-11-28T20:19:27.284563",
-  "visto_em": "2026-12-23T23:14:50.092568",
+  "visto_em": "2026-12-25T06:25:46.774323",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-23T23:14:50.092776"
+  "atualizado_em": "2026-12-25T06:25:46.775796"
  },
  {
   "id": 105,
@@ -3904,7 +3904,7 @@
   "lugar_fonte_id": "",
   "categoria": "festivais",
   "imagem_url": "https://images.ticket360.com.br/images.ticket360/eventos/principal/32943-20261216175926.webp",
-  "preco_min": 726.0,
+  "preco_min": 693.0,
   "gratuito": false,
   "ingresso_url": "https://www.ticket360.com.br/evento/32943/ingressos-para-reveillon-sampa-festival-2027",
   "nome_norm": "reveillon sampa festival 2027",
@@ -3919,11 +3919,11 @@
   "local_id": 40,
   "organizador_id": null,
   "coletado_em": "2026-11-29T20:41:50.089137",
-  "visto_em": "2026-12-23T23:14:52.406837",
+  "visto_em": "2026-12-25T06:25:49.242312",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-23T23:14:52.407026"
+  "atualizado_em": "2026-12-25T06:25:49.242818"
  },
  {
   "id": 106,
@@ -3957,11 +3957,11 @@
   "local_id": 5,
   "organizador_id": null,
   "coletado_em": "2026-11-29T20:41:52.349660",
-  "visto_em": "2026-12-23T23:14:54.724104",
+  "visto_em": "2026-12-25T06:25:51.550306",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-23T23:14:54.724294"
+  "atualizado_em": "2026-12-25T06:25:51.550502"
  },
  {
   "id": 107,
@@ -3995,11 +3995,11 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": "2026-11-29T20:41:54.528125",
-  "visto_em": "2026-12-23T23:14:07.275315",
+  "visto_em": "2026-12-25T06:25:04.128041",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-23T23:14:07.275518"
+  "atualizado_em": "2026-12-25T06:25:04.128244"
  },
  {
   "id": 108,
@@ -4033,11 +4033,11 @@
   "local_id": 5,
   "organizador_id": null,
   "coletado_em": "2026-11-29T20:41:56.679287",
-  "visto_em": "2026-12-23T23:14:17.450101",
+  "visto_em": "2026-12-25T06:25:13.563993",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-23T23:14:17.450312"
+  "atualizado_em": "2026-12-25T06:25:13.564188"
  },
  {
   "id": 109,
@@ -4299,11 +4299,11 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": "2026-12-02T02:59:10.735344",
-  "visto_em": "2026-12-23T23:14:34.655596",
+  "visto_em": "2026-12-25T06:25:32.549752",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-23T23:14:34.655793"
+  "atualizado_em": "2026-12-25T06:25:32.549958"
  },
  {
   "id": 116,
@@ -4337,11 +4337,11 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": "2026-12-02T02:59:48.782962",
-  "visto_em": "2026-12-23T23:14:59.349274",
+  "visto_em": "2026-12-25T06:25:56.378857",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-23T23:14:59.349470"
+  "atualizado_em": "2026-12-25T06:25:56.379064"
  },
  {
   "id": 117,
@@ -4831,11 +4831,11 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": "2026-12-05T20:42:09.567290",
-  "visto_em": "2026-12-23T23:14:36.932537",
+  "visto_em": "2026-12-25T06:25:34.865931",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-23T23:14:36.932734"
+  "atualizado_em": "2026-12-25T06:25:34.866150"
  },
  {
   "id": 130,
@@ -5211,11 +5211,11 @@
   "local_id": 5,
   "organizador_id": null,
   "coletado_em": "2026-12-08T18:46:49.825443",
-  "visto_em": "2026-12-23T23:14:56.997625",
+  "visto_em": "2026-12-25T06:25:53.852509",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-23T23:14:56.997818"
+  "atualizado_em": "2026-12-25T06:25:53.852727"
  },
  {
   "id": 140,
@@ -5553,11 +5553,11 @@
   "local_id": 7,
   "organizador_id": null,
   "coletado_em": "2026-12-13T04:41:17.488504",
-  "visto_em": "2026-12-23T23:15:01.672112",
+  "visto_em": "2026-12-25T06:25:58.739573",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-23T23:15:01.672305"
+  "atualizado_em": "2026-12-25T06:25:58.739780"
  },
  {
   "id": 149,
@@ -5591,11 +5591,11 @@
   "local_id": 5,
   "organizador_id": null,
   "coletado_em": "2026-12-13T04:41:22.513670",
-  "visto_em": "2026-12-23T23:15:09.729449",
+  "visto_em": "2026-12-25T06:26:06.011501",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-23T23:15:09.729643"
+  "atualizado_em": "2026-12-25T06:26:06.011758"
  },
  {
   "id": 150,
@@ -5629,11 +5629,11 @@
   "local_id": 6,
   "organizador_id": null,
   "coletado_em": "2026-12-13T04:41:24.825799",
-  "visto_em": "2026-12-23T23:14:19.760623",
+  "visto_em": "2026-12-25T06:25:16.345949",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-23T23:14:19.760818"
+  "atualizado_em": "2026-12-25T06:25:16.346146"
  },
  {
   "id": 151,
@@ -5857,11 +5857,11 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": "2026-12-14T14:30:18.289832",
-  "visto_em": "2026-12-23T23:14:41.657502",
+  "visto_em": "2026-12-25T06:25:39.759973",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-23T23:14:41.657693"
+  "atualizado_em": "2026-12-25T06:25:39.760162"
  },
  {
   "id": 157,
@@ -6427,18 +6427,18 @@
   "local_id": 8,
   "organizador_id": null,
   "coletado_em": "2026-12-17T13:26:34.617113",
-  "visto_em": "2026-12-23T23:14:27.521564",
+  "visto_em": "2026-12-25T06:25:25.538942",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-23T23:14:27.521762"
+  "atualizado_em": "2026-12-25T06:25:25.539138"
  },
  {
   "id": 172,
   "fonte": "ticket360",
   "fonte_id": "47e82375302a89f0a156",
   "titulo": "A Melhor Segunda do Mundo com Xanddy Harmonia",
-  "descricao": "XANDDY HARMONIA – A MELHOR SEGUNDA DO MUNDO Segunda-feira, 25 de janeiro de 2027 · Feriado em São Paulo · Varanda Estaiada Segunda-feira, feriado do aniversário de São Paulo, e o Xanddy Harmonia no Varanda Estaiada. Tem jeito melhor de começar a semana? Um dos maiores nomes do pagode baiano traz os sucessos que…",
+  "descricao": "Pré-venda encerrada. Venda geral no dia 05/01/2027, às 19h. XANDDY HARMONIA – A MELHOR SEGUNDA DO MUNDO Segunda-feira, 25 de janeiro de 2027 · Feriado em São Paulo · Varanda Estaiada Segunda-feira, feriado do aniversário de São Paulo, e o Xanddy Harmonia no Varanda Estaiada. Tem jeito melhor de começar a semana? Um…",
   "inicio": "2027-01-25T00:00:00",
   "fim": "2027-01-25T00:00:00",
   "local_nome": "Varanda Estaiada",
@@ -6465,11 +6465,11 @@
   "local_id": 2,
   "organizador_id": null,
   "coletado_em": "2026-12-17T13:27:20.692034",
-  "visto_em": "2026-12-23T23:15:12.034685",
+  "visto_em": "2026-12-25T06:26:08.418065",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-23T23:15:12.034878"
+  "atualizado_em": "2026-12-25T06:26:08.418859"
  },
  {
   "id": 173,
@@ -6503,11 +6503,11 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": "2026-12-18T22:11:49.871324",
-  "visto_em": "2026-12-23T23:14:39.371024",
+  "visto_em": "2026-12-25T06:25:37.246589",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-23T23:14:39.371302"
+  "atualizado_em": "2026-12-25T06:25:37.246859"
  },
  {
   "id": 174,
@@ -6807,10 +6807,10 @@
   "local_id": 9,
   "organizador_id": null,
   "coletado_em": "2026-12-23T23:15:03.948191",
-  "visto_em": "2026-12-23T23:15:03.949724",
+  "visto_em": "2026-12-25T06:26:01.039975",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-23T23:19:21.588995"
+  "atualizado_em": "2026-12-25T06:26:01.040174"
  }
 ]
