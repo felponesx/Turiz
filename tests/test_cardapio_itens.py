@@ -192,3 +192,54 @@ def test_titulo_com_letras_espacadas():
     assert ci._secao_limpa("C H I L E") == "CHILE"
     assert ci._secao_limpa("CHAMPAGN E S & ESPUMANT E S") == "CHAMPAGNES & ESPUMANTES"
     assert ci._secao_limpa("VINHO E CERVEJA") == "VINHO E CERVEJA"
+
+
+# ---- formatos de página vistos em sites reais (texto de exemplo, sem dados de nenhum lugar) ----
+
+def test_titulo_pequeno_e_o_nome_do_prato_com_preco_e_descricao_embaixo():
+    # WordPress com h5: "##### Nome" / "R$48" / descrição. Sem isso, nome e descrição saíam trocados
+    html = "<h3>Caipirinhas</h3>" + "".join(f"<h5>{n}</h5><p>R${p}</p><p>{d}</p>" for n, p, d in [
+        ("Clássica", 30, "Limão e açúcar"), ("Da Casa", 34, "Caju, gengibre e rapadura"), ("Tropical", 34, "Maracujá e limão cravo"),
+        ("Verde", 32, "Limão Taiti e capim santo"), ("Rosa", 32, "Morango e manjericão")])
+    r = ci.itens_html(html)
+    assert [(i["nome"], i["preco"], i["descricao"]) for i in r] == [
+        ("Clássica", 30.0, "Limão e açúcar"), ("Da Casa", 34.0, "Caju, gengibre e rapadura"), ("Tropical", 34.0, "Maracujá e limão cravo"),
+        ("Verde", 32.0, "Limão Taiti e capim santo"), ("Rosa", 32.0, "Morango e manjericão")]
+
+
+def test_nomes_em_lista_e_precos_em_lista_so_pareiam_quando_a_quantidade_bate():
+    linhas = ["§§Doses", "Uísque A ...", "Uísque B ...", "Uísque C ..", "R$ 30,00", "R$ 38,00", "R$ 35,00",
+              "§§Cervejas", "Cerveja 1 330ml", "Cerveja 2 600ml", "R$ 13,00 R$ 21,00",
+              "§§Outros", "Licor X", "Licor Y", "Licor Z", "R$ 17,00", "R$ 18,00",           # 3 nomes, 2 preços: não pareia
+              "§§Porções", "Batata frita R$ 30,00", "Mandioca frita R$ 32,00"]
+    r = ci.itens_de_linhas(linhas)
+    assert [(i["nome"], i["preco"]) for i in r] == [("Uísque A", 30.0), ("Uísque B", 38.0), ("Uísque C", 35.0),
+                                                    ("Cerveja 1 330ml", 13.0), ("Cerveja 2 600ml", 21.0),
+                                                    ("Batata frita", 30.0), ("Mandioca frita", 32.0)]
+
+
+def test_linha_quebrada_no_meio_do_prato_e_texto_de_apresentacao_da_secao():
+    linhas = ["§§Quentes", "YAKISSOBA Legumes 56,00", "CURRY Arroz colorido com legumes 49,00", "e curry",
+              "BIFUM Macarrão de arroz com legumes,", "cogumelos e curry 68,00", "ROLINHO primavera de 28,00", "legumes 3 unidades",
+              "§§Doces", "Por unidade, no balcão. Pergunte pelos sabores do dia, que mudam toda semana conforme a estação.",
+              "Cannoli R$ 10,00", "Mousse R$ 12,00"]
+    r = {i["nome"]: i for i in ci.itens_de_linhas(linhas)}
+    assert r["CURRY Arroz colorido com legumes e curry"]["preco"] == 49.0
+    assert r["BIFUM Macarrão de arroz com legumes, cogumelos e curry"]["preco"] == 68.0
+    assert r["ROLINHO primavera de legumes 3 unidades"]["preco"] == 28.0
+    assert r["Cannoli"]["descricao"] == "" and r["ROLINHO primavera de legumes 3 unidades"]["descricao"] == ""   # apresentação não vira descrição
+
+
+def test_descricao_de_varias_linhas_nao_empurra_o_nome_para_fora():
+    linhas = ["§§Cervejas"]
+    for n, p in [("Belga Dubbel 750ml", 160), ("Belga Tripel 750ml", 180), ("Pilsen 473ml", 25), ("Stout 473ml", 38)]:
+        linhas += [n, "Cerveja de cor escura, com tendência ao rubi. É", "produzida com seis maltes, que dão aroma rico.",
+                   "Notas de mel, amêndoas e chocolate.", f"R$ {p}"]
+    linhas += ["§§Drinks", "GIN TÔNICA", "O sabor do gin com a água tônica neste drink simples e refrescante de sempre.", "R$ 35",
+               "Negroni", "Gin, vermute e bitter, envelhecido em barril de carvalho por pelo menos um mês.", "R$ 38",
+               "Água de coco", "R$ 18", "Política de privacidade · Utilizamos cookies para melhorar a navegação no site"]
+    r = ci.itens_de_linhas(linhas)
+    assert [(i["secao"], i["nome"], i["preco"]) for i in r] == [
+        ("Cervejas", "Belga Dubbel 750ml", 160.0), ("Cervejas", "Belga Tripel 750ml", 180.0), ("Cervejas", "Pilsen 473ml", 25.0),
+        ("Cervejas", "Stout 473ml", 38.0), ("Drinks", "Gin Tônica", 35.0), ("Drinks", "Negroni", 38.0), ("Drinks", "Água de coco", 18.0)]
+    assert r[0]["descricao"].startswith("Cerveja de cor escura") and r[-1]["descricao"] == ""   # aviso de cookies não é descrição

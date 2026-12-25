@@ -89,7 +89,13 @@ def itens_do_jsonld(html: str):
                 if isinstance(it, dict) and it.get("name"):
                     itens.append({"secao": str(sec.get("name", "")), "nome": str(it["name"]), "descricao": str(it.get("description", "")),
                                   "preco": _preco(it.get("offers"))})
-    return url, itens[:300]
+    vistos, unicos = set(), []
+    for i in itens:                                        # o mesmo prato publicado duas vezes na mesma seção entra uma vez
+        k = (i["secao"].strip().lower(), i["nome"].strip().lower(), i["preco"])
+        if k not in vistos:
+            vistos.add(k)
+            unicos.append(i)
+    return url, unicos[:300]
 
 
 def buscar(html: str, base_url: str, menu_osm: str = "") -> list[dict]:
