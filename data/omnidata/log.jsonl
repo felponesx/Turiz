@@ -1,15 +1,3 @@
-{"quando": "2026-12-07T01:26:51+00:00", "nivel": "info", "modulo": "editorial", "evento": "sondagem", "veiculo": "Prazeres da Mesa", "resultado": "bloqueado: proibido pelo robots.txt"}
-{"quando": "2026-12-07T01:26:55+00:00", "nivel": "info", "modulo": "editorial", "evento": "sondagem", "veiculo": "Revista Menu", "resultado": "erro_rede: DecodingError"}
-{"quando": "2026-12-07T01:26:55+00:00", "nivel": "info", "modulo": "editorial", "evento": "sondagem", "veiculo": "CNN Brasil — Viagem & Gastronomia", "resultado": "bloqueado: proibido pelo robots.txt"}
-{"quando": "2026-12-07T01:26:56+00:00", "nivel": "info", "modulo": "editorial", "evento": "sondagem", "veiculo": "Exame Casual", "resultado": "bloqueado: proibido pelo robots.txt"}
-{"quando": "2026-12-07T01:26:56+00:00", "nivel": "info", "modulo": "editorial", "evento": "sondagem", "veiculo": "Gastrolândia", "resultado": "bloqueado: proibido pelo robots.txt"}
-{"quando": "2026-12-07T01:26:56+00:00", "nivel": "info", "modulo": "editorial", "evento": "sondagem", "veiculo": "Casa e Comida", "resultado": "bloqueado: não resolveu o host: gaierror"}
-{"quando": "2026-12-07T01:26:57+00:00", "nivel": "info", "modulo": "editorial", "evento": "sondagem", "veiculo": "g1 São Paulo", "resultado": "bloqueado: proibido pelo robots.txt"}
-{"quando": "2026-12-07T01:26:57+00:00", "nivel": "info", "modulo": "editorial", "evento": "sondagem", "veiculo": "Folha — Cotidiano", "resultado": "bloqueado: proibido pelo robots.txt"}
-{"quando": "2026-12-07T01:26:59+00:00", "nivel": "info", "modulo": "editorial", "evento": "sondagem", "veiculo": "Agência SP (Governo do Estado)", "resultado": "bloqueado: proibido pelo robots.txt"}
-{"quando": "2026-12-07T01:26:59+00:00", "nivel": "info", "modulo": "editorial", "evento": "sondagem", "veiculo": "Veja São Paulo", "resultado": "bloqueado: proibido pelo robots.txt"}
-{"quando": "2026-12-07T01:26:59+00:00", "nivel": "info", "modulo": "editorial", "evento": "sondagem", "veiculo": "Estadão — São Paulo", "resultado": "bloqueado: proibido pelo robots.txt"}
-{"quando": "2026-12-07T01:26:59+00:00", "nivel": "info", "modulo": "editorial", "evento": "sondagem", "veiculo": "CNN Brasil", "resultado": "bloqueado: proibido pelo robots.txt"}
 {"quando": "2026-12-07T01:30:06+00:00", "nivel": "info", "modulo": "editorial", "evento": "sondagem", "veiculo": "Veja São Paulo — Comer & Beber", "resultado": "sem_itens"}
 {"quando": "2026-12-07T01:30:07+00:00", "nivel": "info", "modulo": "editorial", "evento": "sondagem", "veiculo": "Veja São Paulo", "resultado": "ok"}
 {"quando": "2026-12-07T01:30:09+00:00", "nivel": "info", "modulo": "editorial", "evento": "sondagem", "veiculo": "Folha — Comida", "resultado": "ok"}
@@ -598,3 +586,15 @@
 {"quando": "2026-12-25T02:37:46+00:00", "nivel": "info", "modulo": "motor", "evento": "etapa mudancas concluída", "duracao_s": 1.42}
 {"quando": "2026-12-25T02:37:46+00:00", "nivel": "info", "modulo": "motor", "evento": "etapa monitoramento concluída", "duracao_s": 0.0}
 {"quando": "2026-12-25T02:37:46+00:00", "nivel": "info", "modulo": "motor", "evento": "etapa insights concluída", "duracao_s": 0.01}
+{"quando": "2026-12-25T17:15:28+00:00", "nivel": "info", "modulo": "enriquecimento", "evento": "execução", "visitados": 0, "oficiais": 0, "nao_confirmados": 0, "agregadores": 0, "bloqueados_robots": 0, "erros": 0, "campos_extraidos": 0, "mudancas": 0}
+{"quando": "2026-12-25T17:17:11+00:00", "nivel": "info", "modulo": "descoberta_sites", "evento": "execução", "alvos": 1500, "dominios_testados": 1224, "dns_sem_resposta": 0, "dominios_existentes": 51, "minutos": 1.6, "adiados": 865, "paginas_visitadas": 1200, "oficiais": 0, "redes": 0, "provaveis": 0, "campos_extraidos": 0, "eventos": 0, "redes_sociais": 0, "observacoes_retiradas": 0, "observacoes_rebaixadas": 0, "eventos_exportados": 0}
+{"quando": "2026-12-25T17:17:40+00:00", "nivel": "info", "modulo": "wikidata", "evento": "execução", "itens": 47, "casados": 26, "candidatos": 21, "com_site": 19, "com_redes": 22, "premiados": 12, "fechados": 0, "campos": 53, "consultas_ok": 1, "consultas_com_falha": []}
+{"quando": "2026-12-25T17:17:46+00:00", "nivel": "info", "modulo": "social", "evento": "execução", "links_publicados": 1238, "youtube_sem_chave_novos": 0}
+{"quando": "2026-12-25T17:17:51+00:00", "nivel": "info", "modulo": "motor", "evento": "etapa fontes concluída", "duracao_s": 1.58}
+{"quando": "2026-12-25T17:17:55+00:00", "nivel": "info", "modulo": "motor", "evento": "etapa entidades concluída", "duracao_s": 3.87}
+{"quando": "2026-12-25T17:18:00+00:00", "nivel": "info", "modulo": "motor", "evento": "etapa proveniencia concluída", "duracao_s": 4.62}
+{"quando": "2026-12-25T17:18:02+00:00", "nivel": "info", "modulo": "motor", "evento": "etapa qualidade concluída", "duracao_s": 2.13}
+{"quando": "2026-12-25T17:18:05+00:00", "nivel": "info", "modulo": "motor", "evento": "etapa base concluída", "duracao_s": 3.26}
+{"quando": "2026-12-25T17:18:07+00:00", "nivel": "info", "modulo": "motor", "evento": "etapa mudancas concluída", "duracao_s": 1.59}
+{"quando": "2026-12-25T17:18:07+00:00", "nivel": "info", "modulo": "motor", "evento": "etapa monitoramento concluída", "duracao_s": 0.0}
+{"quando": "2026-12-25T17:18:07+00:00", "nivel": "info", "modulo": "motor", "evento": "etapa insights concluída", "duracao_s": 0.02}
