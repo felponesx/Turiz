@@ -81,7 +81,7 @@ def test_pdf_com_texto_e_pdf_invalido():
 
 def test_nao_guarda_dados_pessoais_nem_cnpj():
     linhas = ["Combo 1 R$ 30,00", "Combo 2 R$ 35,00", "Combo 3 R$ 40,00", "Combo 4 R$ 45,00",
-              "CNPJ 00.000.000/0000-00 R$ 0,00", "Fale com (11) 98888-7777 R$ 10,00", "contato@bar.com R$ 1,00"]
+              "CNPJ 12.345.678/0001-00 R$ 0,00", "Fale com (11) 98888-7777 R$ 10,00", "contato@bar.com R$ 1,00"]
     nomes = [i["nome"] for i in ci.itens_de_linhas(linhas)]
     assert nomes == ["Combo 1", "Combo 2", "Combo 3", "Combo 4"]
 
