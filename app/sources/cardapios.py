@@ -5,8 +5,13 @@ O que guardamos (nunca o arquivo):
   osm_tag   - tag `website:menu` / `menu:url` do OpenStreetMap, status "confirmado".
   link_site - link "Cardápio"/"Menu" na página inicial (próprio site, plataforma de cardápio, PDF ou imagem), status "provavel".
 
-Respeita robots.txt, visita só a página inicial de cada site e não segue Instagram/Facebook (bloqueiam bots e
-os termos proíbem raspagem). Plataformas de delivery (iFood etc.) entram só como LINK; não lemos o conteúdo delas.
+  pagina_site / pdf_site - o bot abriu a página de cardápio (ou o PDF) achada no próprio site e leu os pratos e preços
+              (app/sources/cardapio_itens.py), para o app mostrar o cardápio sem mandar a pessoa para fora. Status "provavel".
+
+Respeita robots.txt em CADA endereço visitado (página inicial, página do cardápio e PDF), no máximo MAX_PAGINAS por site,
+e não segue Instagram/Facebook (bloqueiam bots e os termos proíbem raspagem). Plataformas de delivery (iFood etc.) entram
+só como LINK; não lemos o conteúdo delas. Os pratos só são lidos quando o nome do lugar aparece no endereço ou na página
+(o site cadastrado no OSM às vezes é de outro estabelecimento). TripAdvisor e agregadores não são fonte (termos e robots.txt).
 """
 import re
 import time
@@ -14,7 +19,15 @@ from urllib.parse import urljoin, urlparse
 import httpx
 from bs4 import BeautifulSoup
 from collections import Counter
+import unicodedata
+from . import cardapio_itens as ci
 from .sites import cliente_http, itens_jsonld, robots_detalhe
+
+MAX_PAGINAS = 3                       # por site, além da página inicial: página(s) do cardápio e um PDF
+_GENERICAS = set("""restaurante restaurant bar pub cafe cafeteria coffee lanchonete lanches pizzaria pizza padaria
+    confeitaria doceria sorveteria hamburgueria burger burguer churrascaria sushi temakeria cozinha casa grill espeto
+    boteco botequim choperia cervejaria emporio mercearia bistro trattoria cantina the and dos das del della unidade
+    loja sao paulo""".split())
 
 PLATAFORMAS = {
     "goomer": ("goomer.app", "goomer.com.br"), "menudino": ("menudino.com",), "anotaai": ("anota.ai",),
@@ -121,10 +134,86 @@ def buscar(html: str, base_url: str, menu_osm: str = "") -> list[dict]:
     return achados[:3]
 
 
+def _sem_acento(t: str) -> str:
+    return "".join(c for c in unicodedata.normalize("NFD", (t or "").lower()) if unicodedata.category(c) != "Mn")
+
+
+def nome_confere(nome: str, url: str, texto: str = "") -> bool:
+    """O site é deste lugar? Alguma palavra própria do nome (4+ letras, fora as genéricas) aparece no domínio ou no texto.
+    Sem nome informado, não dá para conferir e o bot segue como antes."""
+    if not (nome or "").strip():
+        return True
+    palavras = [w for w in re.findall(r"[a-z0-9]{4,}", _sem_acento(nome)) if w not in _GENERICAS]
+    if not palavras:
+        return True
+    dom = re.sub(r"[^a-z0-9]", "", _host(url))
+    alvo = _sem_acento(texto)
+    return any(w in dom or re.search(r"\b" + re.escape(w) + r"\b", alvo) for w in palavras)
+
+
+def _baixar(client, url: str):
+    """-> (tipo, conteúdo) com tipo 'pdf' | 'html' | ''. Limita o tamanho e respeita robots.txt deste endereço."""
+    rb, _ = robots_detalhe(url, client)
+    if rb != "ok":
+        return "robots", b""
+    with client.stream("GET", url) as r:
+        r.raise_for_status()
+        ct = (r.headers.get("content-type") or "").lower()
+        dados = b""
+        for parte in r.iter_bytes():
+            dados += parte
+            if len(dados) > ci.MAX_PDF_BYTES:
+                return "", b""
+    if "pdf" in ct or dados[:5] == b"%PDF-":
+        return "pdf", dados
+    if "html" in ct or dados.lstrip()[:1] == b"<":
+        return "html", dados
+    return "", b""
+
+
+def ler_itens(client, url: str, nome: str = "", visitadas: set | None = None, st: dict | None = None):
+    """Abre a página do cardápio (ou o PDF) e lê os pratos. -> (itens, origem). Segue no máximo um PDF citado na página."""
+    visitadas = visitadas if visitadas is not None else set()
+    st = st if st is not None else Counter()
+    if url in visitadas or len(visitadas) >= MAX_PAGINAS:
+        return [], ""
+    visitadas.add(url)
+    tipo, dados = _baixar(client, url)
+    if tipo == "robots":
+        st["paginas_bloqueadas_robots"] += 1
+        return [], ""
+    if tipo == "pdf":
+        st["pdfs_lidos"] += 1
+        itens = ci.itens_pdf(dados)
+        if not itens:
+            st["pdfs_sem_texto_ou_sem_precos"] += 1
+        return itens, "pdf_site" if itens else ""
+    if tipo != "html":
+        return [], ""
+    st["paginas_lidas"] += 1
+    html = dados.decode("utf-8", "replace")
+    if not nome_confere(nome, url, BeautifulSoup(html, "html.parser").get_text(" ")):
+        st["nome_nao_confere"] += 1
+        return [], ""
+    _, itens = itens_do_jsonld(html)
+    if itens:
+        return itens, "jsonld"
+    itens = ci.itens_html(html)
+    if itens:
+        return itens, "pagina_site"
+    for a in BeautifulSoup(html, "html.parser").find_all("a", href=True):     # cardápio em PDF citado na página
+        alvo = urljoin(url, a["href"].strip())
+        if re.search(r"\.pdf(\?|$)", alvo, re.I) and (_PALAVRA.search(a.get_text(" ", strip=True)) or _PALAVRA.search(alvo)):
+            return ler_itens(client, alvo, nome, visitadas, st)
+    return [], ""
+
+
 def coletar(lugares: list[dict], client=None, pausa=1.0, limite=None, progresso=None):
     """lugares: [{'fonte','fonte_id','site','menu_osm'}]. Retorna (registros, stats)."""
     client = client or cliente_http(20)
-    saida, st = [], {"visitados": 0, "bloqueados_robots": 0, "robots_sem_resposta": 0, "motivos_sem_resposta": Counter(), "falhas": 0, "ignorados_rede_social": 0, "com_cardapio": 0}
+    saida, st = [], Counter({"visitados": 0, "bloqueados_robots": 0, "robots_sem_resposta": 0, "falhas": 0, "ignorados_rede_social": 0,
+                             "com_cardapio": 0, "com_itens": 0})
+    st["motivos_sem_resposta"] = Counter()
     alvo = lugares[:limite]
     for n, l in enumerate(alvo, 1):
         site = (l.get("site") or "").strip()
@@ -146,6 +235,7 @@ def coletar(lugares: list[dict], client=None, pausa=1.0, limite=None, progresso=
                         r.raise_for_status()
                         st["visitados"] += 1
                         achados = buscar(r.text, str(r.url), osm_menu)
+                        _ler_pratos(client, l, r.text, str(r.url), achados, st)
                 except httpx.HTTPError:
                     st["falhas"] += 1
                 time.sleep(pausa)
@@ -153,9 +243,38 @@ def coletar(lugares: list[dict], client=None, pausa=1.0, limite=None, progresso=
             achados = buscar("", osm_menu, osm_menu)
         if achados:
             st["com_cardapio"] += 1
+        if any(a.get("itens") for a in achados):
+            st["com_itens"] += 1
         if progresso:
             host = _host(site if site.startswith("http") else "https://" + site) if site else "OpenStreetMap"
             progresso(n, len(alvo), host, itens=[f"{host}: cardápio ({achados[0].get('plataforma', 'site')})"] if achados else (), captados=1 if achados else 0)
         for a in achados:
             saida.append({"lugar_fonte": l["fonte"], "lugar_fonte_id": l["fonte_id"], **a})
     return saida, st
+
+
+def _ler_pratos(client, lugar: dict, html_inicio: str, url_inicio: str, achados: list[dict], st) -> None:
+    """Completa os cardápios achados com os pratos e preços lidos do próprio site. Altera `achados`."""
+    nome = lugar.get("nome") or ""
+    if achados and any(a["itens"] for a in achados):
+        return                                             # o site já publica o cardápio em schema.org
+    if not nome_confere(nome, url_inicio, BeautifulSoup(html_inicio, "html.parser").get_text(" ")):
+        st["nome_nao_confere"] += 1
+        return
+    visitadas = {url_inicio}
+    for a in achados:
+        if a["plataforma"] not in ("proprio", "pdf") or a["itens"]:
+            continue
+        try:
+            itens, origem = ler_itens(client, a["url"], nome, visitadas, st)
+        except httpx.HTTPError:
+            st["falhas_cardapio"] += 1
+            continue
+        if itens:
+            a["itens"], a["origem"] = itens, origem
+            if origem == "jsonld":
+                a["status"] = "confirmado"
+            return
+    itens = ci.itens_html(html_inicio)                     # cardápio na própria página inicial
+    if itens and not achados:
+        achados.append({"url": url_inicio, "plataforma": "proprio", "origem": "pagina_site", "itens": itens, "status": "provavel"})

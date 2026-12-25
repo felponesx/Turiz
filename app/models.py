@@ -82,7 +82,7 @@ class Imagem(Base):
     id: Mapped[int] = mapped_column(primary_key=True)
     lugar_fonte: Mapped[str] = mapped_column(String(30), index=True)
     lugar_fonte_id: Mapped[str] = mapped_column(String(200), index=True)
-    fonte: Mapped[str] = mapped_column(String(30), index=True)  # commons | osm_image | site
+    fonte: Mapped[str] = mapped_column(String(30), index=True)  # commons | osm_image | site | galeria (ambiente/fachada do site oficial)
     url: Mapped[str] = mapped_column(String(600))
     thumb_url: Mapped[str] = mapped_column(String(600), default="")
     largura: Mapped[int | None] = mapped_column(nullable=True)

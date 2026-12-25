@@ -6,8 +6,8 @@ on:
         description: "Disparar o próximo bot da cadeia ao terminar (o Core passa false)"
         default: "true"
       fontes:
-        description: "Fontes (commons site)"
-        default: "commons site"
+        description: "Fontes (commons site galeria)"
+        default: "commons site galeria"
       limite_sites:
         description: "Máximo de sites a visitar (vazio = todos)"
         default: ""
@@ -31,7 +31,7 @@ jobs:
       - run: pip install -r requirements.txt
       - name: Coletar imagens
         run: |
-          python coletar_imagens.py ${{ inputs.fontes || 'commons site' }} ${{ inputs.limite_sites && format('--limite-sites {0}', inputs.limite_sites) || '' }}
+          python coletar_imagens.py ${{ inputs.fontes || 'commons site galeria' }} ${{ inputs.limite_sites && format('--limite-sites {0}', inputs.limite_sites) || '' }}
       - name: Commitar dados
         if: always()
         run: |

@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
-"""Bot de imagens. Ex.: python coletar_imagens.py commons site [--limite-sites 200]
+"""Bot de imagens. Ex.: python coletar_imagens.py commons site galeria [--limite-sites 200]
+  commons - fotos livres do Wikimedia Commons; site - imagem de capa (og:image) do site oficial;
+  galeria - fotos do ambiente e da fachada nas páginas de galeria/ambiente do site oficial (app/sources/galerias.py).
 Guarda referências em data/imagens.json (versionado)."""
 import argparse
 import json
@@ -9,7 +11,8 @@ from app.db import Base, SessionLocal, engine
 from app.ingest import upsert
 from app.models import Imagem, Lugar
 from app.restaurar import restaurar
-from app.sources import imagens
+from app.sources import galerias, imagens
+from app.sources.sites import sites_descobertos
 from bots.status import bot
 
 
@@ -22,7 +25,7 @@ def exportar(db):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("fontes", nargs="+", choices=["commons", "site"])
+    ap.add_argument("fontes", nargs="+", choices=["commons", "site", "galeria"])
     ap.add_argument("--limite-sites", type=int, default=None, help="máximo de sites a visitar (teste)")
     a = ap.parse_args()
     with bot("imagens") as rep:
@@ -34,7 +37,11 @@ def _executar(a, rep):
     __import__("app.migrar", fromlist=["x"]).upgrade_head()
     restaurar()  # garante lugares e imagens atuais no banco
     falhas = []
-    faixas = {"commons": (0, 15), "site": (15, 100)} if len(a.fontes) > 1 else {a.fontes[0]: (0, 100)}
+    pesos = {"commons": 15, "site": 35, "galeria": 50}
+    tot_p, ini, faixas = sum(pesos[f] for f in a.fontes), 0, {}
+    for f in a.fontes:                                     # faixa de progresso de cada fonte, proporcional ao trabalho
+        faixas[f] = (round(ini * 100 / tot_p), round((ini + pesos[f]) * 100 / tot_p))
+        ini += pesos[f]
     with SessionLocal() as db:
         for f in a.fontes:
             try:
@@ -44,6 +51,16 @@ def _executar(a, rep):
                         r = upsert(db, Imagem, imagens.coletar_commons())
                         print("commons", r)
                         rep.progresso(1, 1, atual="Wikimedia Commons")
+                        rep.contar(novos=r["novos"], atualizados=r["atualizados"])
+                    elif f == "galeria":
+                        extra = sites_descobertos()      # para quem não tem site no cadastro: o oficial achado pelo OMNIDATA
+                        ls = [{"fonte": l.fonte, "fonte_id": l.fonte_id, "site": l.site or extra.get((l.fonte, l.fonte_id), ""), "nome": l.nome or ""}
+                              for l in db.scalars(select(Lugar))]
+                        ls = [l for l in ls if l["site"]]
+                        rep.definir(sites_para_visitar=len({galerias._host(l["site"]) for l in ls}))
+                        regs, stats = galerias.coletar(ls, limite=a.limite_sites, progresso=rep.callback())
+                        r = upsert(db, Imagem, regs)
+                        print("galeria", r, stats)
                         rep.contar(novos=r["novos"], atualizados=r["atualizados"])
                     else:
                         ls = [{"fonte": l.fonte, "fonte_id": l.fonte_id, "site": l.site} for l in db.scalars(select(Lugar).where(Lugar.site != ""))]

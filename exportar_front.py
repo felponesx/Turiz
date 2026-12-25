@@ -88,13 +88,30 @@ def _ler_json(caminho: Path):
         return None
 
 
+def url_foto(url) -> str:
+    """Mesma normalização do bot de fotos (coletar_fotos.py) para comparar com a URL guardada no índice."""
+    return re.sub(r"^http://", "https://", str(url or "").strip()).replace(" ", "%20")
+
+
+def foto_do_indice(indice: dict, por_url: dict, im: dict) -> dict | None:
+    """Entrada do índice de fotos baixadas para esta imagem. O índice é chaveado pelo id da imagem, mas os ids mudam quando
+    data/imagens.json é exportado de novo; por isso a entrada só vale se a URL bater, e senão procura pela URL."""
+    u = url_foto(im.get("url"))
+    th = indice.get(str(im.get("id")))
+    if isinstance(th, dict) and (th.get("url") == u or "url" not in th):     # índice antigo, sem a URL: vale o id
+        return th
+    return por_url.get(u)
+
+
 def carregar_fotos_reais(data_dir: Path = DATA_DIR) -> dict[tuple[str, str], str]:
-    """{(lugar_fonte, lugar_fonte_id): arquivo}: só imagens APROVADAS que já foram baixadas (fotos/indice.json é indexado pelo id da IMAGEM)."""
+    """{(lugar_fonte, lugar_fonte_id): arquivo}: só imagens APROVADAS que já foram baixadas (fotos/indice.json, conferido pela URL)."""
     indice = _ler_json(data_dir / "fotos" / "indice.json") or {}
+    indice = indice if isinstance(indice, dict) else {}
+    por_url = {v["url"]: v for v in indice.values() if isinstance(v, dict) and v.get("url")}
     imagens = _ler_json(data_dir / "imagens.json") or []
     out: dict[tuple[str, str], str] = {}
     for im in imagens if isinstance(imagens, list) else []:
-        th = indice.get(str(im.get("id"))) if isinstance(indice, dict) else None
+        th = foto_do_indice(indice, por_url, im)
         if im.get("status") == "aprovada" and th and th.get("arquivo"):
             out.setdefault((im.get("lugar_fonte"), im.get("lugar_fonte_id")), th["arquivo"])
     return out

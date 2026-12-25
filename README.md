@@ -29,7 +29,7 @@ Endpoints: `GET /lugares` (filtros `tipo`, `q`, `bairro`, `culinaria`, `aberto_a
 `.github/workflows/coleta.yml` roda toda segunda (ou manualmente) e commita os snapshots em `data/`. Configure os secrets `GOOGLE_PLACES_API_KEY` e `EVENTBRITE_TOKEN` no repositório.
 
 ## Bot de imagens
-`python coletar_imagens.py commons site` reúne **referências** de fotos (url, autor, licença) em `data/imagens.json`; não baixa nem republica arquivos.
+`python coletar_imagens.py commons site galeria` reúne **referências** de fotos (url, autor, licença) em `data/imagens.json`; não baixa nem republica arquivos. A fonte `galeria` abre as páginas de galeria/ambiente do site oficial (respeitando robots.txt) para achar fotos do ambiente e da fachada.
 
 | Fonte | Origem | Status padrão |
 |---|---|---|

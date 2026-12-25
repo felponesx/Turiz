@@ -110,6 +110,8 @@ def main(pasta, dst):
     rows2 = [x for _, x in sorted(rows2, key=lambda t: (t[0], t[1][12], t[1][2], t[1][0]))]   # se faltar espaço, sai o fim da fila
     html = open(dst, encoding="utf-8").read()
     idx = json.load(open(f"{pasta}/fotos/indice.json", encoding="utf-8")) if os.path.exists(f"{pasta}/fotos/indice.json") else {}
+    # o índice é chaveado pelo id da imagem, que muda quando data/imagens.json é exportado de novo: só vale se a URL bater
+    idx_url = {v["url"]: v for v in idx.values() if isinstance(v, dict) and v.get("url")}
     nota = notas_fotos(pasta)
     imgs = {}
     for i in json.load(open(f"{pasta}/imagens.json", encoding="utf-8")):
@@ -119,6 +121,8 @@ def main(pasta, dst):
         i["url"] = re.sub(r"^http://", "https://", (i.get("url") or "").strip()).replace(" ", "%20")   # a página é https: imagem http seria bloqueada
         if k is None or i.get("status") == "rejeitada" or not re.match(r"^https://[^\s\"'<>]+$", i["url"]): continue
         th = idx.get(str(i["id"]))
+        if not (isinstance(th, dict) and (th.get("url") == i["url"] or "url" not in th)):
+            th = idx_url.get(i["url"])
         src = i["url"]
         if th and os.path.exists(f"{pasta}/fotos/{th['arquivo']}"):       # miniatura local embutida: não depende do site de origem nem de CSP
             src = data_uri(f"{pasta}/fotos/{th['arquivo']}")

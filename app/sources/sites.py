@@ -236,3 +236,17 @@ def coletar(config_path="sources.yml", client=None, pausa=1.0, progresso=None):
         if progresso:
             progresso(n + 1, len(ativos), s["url"], itens=[f"{x['nome']}" for x in lugares[-2:]] if lugares else ())
     return lugares, eventos, ignorados
+
+
+def sites_descobertos(caminho="data/omnidata/sites_descobertos.json") -> dict:
+    """{(fonte, fonte_id): url} dos sites que o OMNIDATA confirmou como oficiais (ou da rede) com prova de nome e de local."""
+    try:
+        d = json.load(open(caminho, encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+    out = {}
+    for ref, v in ((d or {}).get("lugares") or {}).items():
+        if (v or {}).get("status") in ("oficial", "rede") and str(v.get("url", "")).startswith("http") and ":" in ref:
+            fonte, fid = ref.split(":", 1)
+            out[(fonte, fid)] = v["url"]
+    return out

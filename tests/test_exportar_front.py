@@ -45,6 +45,17 @@ def test_foto_real_so_de_imagem_aprovada_e_baixada(tmp_path):
     assert E.carregar_fotos_reais(d) == {("osm", "a"): "1.jpg"}
 
 
+def test_foto_real_confere_a_url_quando_os_ids_das_imagens_mudam(tmp_path):
+    # imagens.json foi exportado de novo e os ids mudaram: o id 1 agora é de outro lugar. A foto baixada segue a URL, não o id.
+    d = tmp_path / "data"
+    (d / "fotos").mkdir(parents=True)
+    (d / "imagens.json").write_text(json.dumps([{"id": 1, "lugar_fonte": "osm", "lugar_fonte_id": "b", "status": "aprovada", "url": "http://b.com/f.jpg"},
+                                                {"id": 7, "lugar_fonte": "osm", "lugar_fonte_id": "a", "status": "aprovada", "url": "https://a.com/x y.jpg"}]))
+    (d / "fotos" / "indice.json").write_text(json.dumps({"1": {"arquivo": "a.jpg", "url": "https://a.com/x%20y.jpg"},
+                                                         "9": {"arquivo": "b.jpg", "url": "https://b.com/f.jpg"}}))
+    assert E.carregar_fotos_reais(d) == {("osm", "a"): "a.jpg", ("osm", "b"): "b.jpg"}
+
+
 def test_exportar_gera_arquivos_deterministicos(tmp_path):
     d = tmp_path / "data"
     d.mkdir()
