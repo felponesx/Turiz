@@ -1,0 +1,6 @@
+{
+ "erro_robots": "URLError(TimeoutError('timed out'))",
+ "robots_status": null,
+ "robots": "",
+ "api_status": "não consultada (robots)"
+}
