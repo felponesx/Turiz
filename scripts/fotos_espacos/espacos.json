@@ -1,0 +1,446 @@
+[
+ {
+  "nome": "Distrito Anhembi",
+  "endereco": "Avenida Olavo Fontoura, 1209 São Paulo, SP",
+  "eventos": 48,
+  "foto": false
+ },
+ {
+  "nome": "Centro de Convenções Rebouças",
+  "endereco": "Av. Rebouças 600",
+  "eventos": 14,
+  "foto": false
+ },
+ {
+  "nome": "Teatro UNICID",
+  "endereco": "Av. Imperatriz Leopoldina, 550 – São Paulo/SP",
+  "eventos": 13,
+  "foto": false
+ },
+ {
+  "nome": "Carioca Club Pinheiros",
+  "endereco": "Rua Cardeal Arcoverde, 2899 - Pinheiros - São Paulo",
+  "eventos": 11,
+  "foto": false
+ },
+ {
+  "nome": "Bourbon Street Music Club",
+  "endereco": "R. dos Chanés, 127 - Moema São Paulo-SP",
+  "eventos": 9,
+  "foto": false
+ },
+ {
+  "nome": "Novotel São Paulo Center Norte",
+  "endereco": "Av. Zaki Narchi, 500 - Vila Guilherme, São Paulo - SP",
+  "eventos": 9,
+  "foto": false
+ },
+ {
+  "nome": "Casa Natura Musical",
+  "endereco": "R. Artur de Azevedo, 2134 Pinheiros, São Paulo – SP",
+  "eventos": 8,
+  "foto": false
+ },
+ {
+  "nome": "Audio",
+  "endereco": "Av. Francisco Matarazzo, 694",
+  "eventos": 7,
+  "foto": false
+ },
+ {
+  "nome": "Teatro Jardim Sul",
+  "endereco": "Rua Itacaiúna, 61, Piso 2 Shopping Jardim Sul, Vila Andrade São Paulo, SP",
+  "eventos": 7,
+  "foto": false
+ },
+ {
+  "nome": "Sambódromo do Anhembi",
+  "endereco": "Av. Olavo Fontoura, 1209",
+  "eventos": 6,
+  "foto": false
+ },
+ {
+  "nome": "Teatro Bradesco",
+  "endereco": "Bourbon Shopping Săo Paulo - Rua Palestra Itália, 500 - Loja 263, 3° Piso - Perdizes",
+  "eventos": 5,
+  "foto": false
+ },
+ {
+  "nome": "Tivoli Mofarrej - São Paulo",
+  "endereco": "Alameda Santos, 1437 Cerqueira César",
+  "eventos": 5,
+  "foto": false
+ },
+ {
+  "nome": "InterContinental São Paulo",
+  "endereco": "Alameda Santos, 1.123 - Jardim Paulista",
+  "eventos": 5,
+  "foto": false
+ },
+ {
+  "nome": "Tokio Marine Hall",
+  "endereco": "R. Bragança Paulista, 1.281 - Santo Amaro",
+  "eventos": 5,
+  "foto": false
+ },
+ {
+  "nome": "Centro de Eventos São Luís",
+  "endereco": "Rua Luís Coelho, 323 – Consolação",
+  "eventos": 5,
+  "foto": false
+ },
+ {
+  "nome": "Bar Templo",
+  "endereco": "Rua Guaimbé, 322 - Mooca - São Paulo - SP",
+  "eventos": 4,
+  "foto": false
+ },
+ {
+  "nome": "CTN - Centro de Tradições Nordestinas",
+  "endereco": "Rua Jacofer, 615",
+  "eventos": 4,
+  "foto": false
+ },
+ {
+  "nome": "Vários lugares da cidade",
+  "endereco": "",
+  "eventos": 4,
+  "foto": false
+ },
+ {
+  "nome": "Suhai Music Hall",
+  "endereco": "Av. das Nações Unidas, 22540 - Jurubatuba, São Paulo - SP",
+  "eventos": 4,
+  "foto": false
+ },
+ {
+  "nome": "Teatro Santa Cruz",
+  "endereco": "R. Domingos de Morais,2564 - Shopping Metrô Santa, São Paulo - São Paulo",
+  "eventos": 3,
+  "foto": false
+ },
+ {
+  "nome": "Cine Joia",
+  "endereco": "Praça Carlos Gomes, 82 - Centro Histórico de São Paulo, São Paulo -",
+  "eventos": 3,
+  "foto": false
+ },
+ {
+  "nome": "Teatro Fernando Torres",
+  "endereco": "Rua Padre Estevão Pernet, 588, São Paulo - São Paulo",
+  "eventos": 3,
+  "foto": false
+ },
+ {
+  "nome": "Teatro Gamaro",
+  "endereco": "Rua Doutor Almeida Lima, 1176, Ao lado da faculdade Anhembi Morumbi , Mooca São Paulo, SP",
+  "eventos": 3,
+  "foto": false
+ },
+ {
+  "nome": "Terra SP",
+  "endereco": "Av. Salim Antônio Curiati, 160 – São Paulo",
+  "eventos": 3,
+  "foto": false
+ },
+ {
+  "nome": "Sheraton São Paulo WTC Hotel",
+  "endereco": "Avenida das Nações Unidas, 12559, Anfiteatro, Plenária e Salas Multidisciplinares São Paulo, SP",
+  "eventos": 3,
+  "foto": false
+ },
+ {
+  "nome": "Espaço Center 3",
+  "endereco": "Avenida Paulista, 2064, Espaço Center 3, Cerqueira Cesar São Paulo, SP",
+  "eventos": 3,
+  "foto": false
+ },
+ {
+  "nome": "Grand Hyatt São Paulo",
+  "endereco": "Av. das Nações Unidas, 13.301 - Vila Cordeiro, São Paulo - SP",
+  "eventos": 3,
+  "foto": false
+ },
+ {
+  "nome": "Wyndham São Paulo Ibirapuera Hotel",
+  "endereco": "Avenida Ibirapuera 2927 São Paulo-SP",
+  "eventos": 3,
+  "foto": false
+ },
+ {
+  "nome": "Renaissance São Paulo Hotel",
+  "endereco": "Alameda Santos, 2233 Jardim Paulista São Paulo, SP",
+  "eventos": 3,
+  "foto": false
+ },
+ {
+  "nome": "Amcham Business Center",
+  "endereco": "Rua da Paz, 1431 São Paulo, SP",
+  "eventos": 3,
+  "foto": false
+ },
+ {
+  "nome": "Blue Tree Premium Morumbi",
+  "endereco": "Avenida Roque Petroni Júnior, 1000 Jardim das Acacias São Paulo, SP",
+  "eventos": 3,
+  "foto": false
+ },
+ {
+  "nome": "The Cavern Pub",
+  "endereco": "Rua Olimpíadas, 360, Vila Olímpia, São Paulo–SP",
+  "eventos": 2,
+  "foto": false
+ },
+ {
+  "nome": "Hangar 110",
+  "endereco": "Rua Rodolfo Miranda, 110",
+  "eventos": 2,
+  "foto": false
+ },
+ {
+  "nome": "Vibra São Paulo",
+  "endereco": "Avenida das Nações Unidas, 17955 – Vila Almeida, São Paulo – SP",
+  "eventos": 2,
+  "foto": false
+ },
+ {
+  "nome": "Cubo Itaú",
+  "endereco": "Alameda Vicente Pinzon, 54 Vila Olímpia São Paulo, SP",
+  "eventos": 2,
+  "foto": false
+ },
+ {
+  "nome": "Holiday Inn Parque Anhembi",
+  "endereco": "R. Profº Milton Rodrigues, 100 - Parque Anhembi São Paulo-SP",
+  "eventos": 2,
+  "foto": false
+ },
+ {
+  "nome": "Milenium Centro de Convenções",
+  "endereco": "Endereço Rua Dr. Bacelar, 1.043 Bairro: Vila Clementino São Paulo-SP",
+  "eventos": 2,
+  "foto": false
+ },
+ {
+  "nome": "Pullman São Paulo Vila Olímpia",
+  "endereco": "R. Olimpíadas, 205 - Vila Olímpia São Paulo-SP",
+  "eventos": 2,
+  "foto": false
+ },
+ {
+  "nome": "Espaço Immensità",
+  "endereco": "Av. Luiz Dumont Villares, 392 Santana, São Paulo",
+  "eventos": 2,
+  "foto": false
+ },
+ {
+  "nome": "Hotel Panamby São Paulo",
+  "endereco": "Avenida Ordem e Progresso, 115 São Paulo, SP",
+  "eventos": 2,
+  "foto": false
+ },
+ {
+  "nome": "Camarote Paulista",
+  "endereco": "Av. Paulista, 2230",
+  "eventos": 1,
+  "foto": false
+ },
+ {
+  "nome": "Sheraton WTC",
+  "endereco": "Av. das Nações Unidas, 12.559",
+  "eventos": 1,
+  "foto": false
+ },
+ {
+  "nome": "Sonora Garden (Canindé)",
+  "endereco": "Rua Comendador Nestor Pereira, 33",
+  "eventos": 1,
+  "foto": false
+ },
+ {
+  "nome": "JazzB",
+  "endereco": "Rua General Jardim, 43 Vila Buarque São Paulo, SP",
+  "eventos": 1,
+  "foto": false
+ },
+ {
+  "nome": "Teatro Bibi Ferreira",
+  "endereco": "Avenida Brigadeiro Luís Antônio, 931 Bela Vista São Paulo, SP",
+  "eventos": 1,
+  "foto": false
+ },
+ {
+  "nome": "Teatro Youtube",
+  "endereco": "Av. Paulista, 2073 - Cerqueira César, São Paulo - SP",
+  "eventos": 1,
+  "foto": false
+ },
+ {
+  "nome": "Shopping Metro Tatuapé",
+  "endereco": "Rua Domingos Agostim, 91, São Paulo - São Paulo",
+  "eventos": 1,
+  "foto": false
+ },
+ {
+  "nome": "Casa Rockambole",
+  "endereco": "R. Belmiro Braga, 119 - Pinheiros, São Paulo - SP",
+  "eventos": 1,
+  "foto": false
+ },
+ {
+  "nome": "Teatro Ítalo Brasileiro",
+  "endereco": "Avenida João Dias 2046",
+  "eventos": 1,
+  "foto": false
+ },
+ {
+  "nome": "Brasas SP",
+  "endereco": "Av. Almirante Delamare, 3013",
+  "eventos": 1,
+  "foto": false
+ },
+ {
+  "nome": "Teatro Renault",
+  "endereco": "Av. Brigadeiro Luís Antônio, 411 - República, São Paulo - SP",
+  "eventos": 1,
+  "foto": false
+ },
+ {
+  "nome": "Varanda Estaiada",
+  "endereco": "Av. Doutor Chucri Zaidan, 155",
+  "eventos": 1,
+  "foto": false
+ },
+ {
+  "nome": "Bona Casa de Música",
+  "endereco": "Rua Álvaro Anes, 43 – Pinheiros – São Paulo – SP",
+  "eventos": 1,
+  "foto": false
+ },
+ {
+  "nome": "Teatro Cultura Artística",
+  "endereco": "Rua Nestor Pestana, 196 - Consolação, São Paulo",
+  "eventos": 1,
+  "foto": false
+ },
+ {
+  "nome": "Fino da Bossa",
+  "endereco": "Av. Brig. Faria Lima, 473 – Pinheiros, São Paulo.",
+  "eventos": 1,
+  "foto": false
+ },
+ {
+  "nome": "Komplexo Tempo",
+  "endereco": "Av. Henry Ford 485",
+  "eventos": 1,
+  "foto": false
+ },
+ {
+  "nome": "Estância Alto da Serra",
+  "endereco": "Estrada Névio Carlone, 03",
+  "eventos": 1,
+  "foto": false
+ },
+ {
+  "nome": "Teatro Mooca",
+  "endereco": "Rua Capitão Pacheco e Chaves, 313 - Vila Prudente - São Paulo / SP",
+  "eventos": 1,
+  "foto": false
+ },
+ {
+  "nome": "Concentração Bloco Balaco Baco",
+  "endereco": "Rua Professor Tamandaré Toledo, 190",
+  "eventos": 1,
+  "foto": false
+ },
+ {
+  "nome": "Hcor",
+  "endereco": "Auditório Dr. Adib Jatene (R. Des. Eliseu Guilherme, 130 - Paraíso, São Paulo - SP",
+  "eventos": 1,
+  "foto": false
+ },
+ {
+  "nome": "Hospital Alemão Oswaldo Cruz",
+  "endereco": "Rua 13 de Maio, 1.815, Torre E - 1º Subsolo - Bela Vista",
+  "eventos": 1,
+  "foto": false
+ },
+ {
+  "nome": "Auditório AXIA Ibirapuera",
+  "endereco": "Avenida Pedro Álvares Cabral, 0 São Paulo, SP",
+  "eventos": 1,
+  "foto": false
+ },
+ {
+  "nome": "Auri Faria Lima – Teatro Dulce Auriemo",
+  "endereco": "Rua Elvira Ferraz, 440 – Vila Olímpia, São Paulo/SP",
+  "eventos": 1,
+  "foto": false
+ },
+ {
+  "nome": "MZ Arena",
+  "endereco": "Alameda Vicente Pinzon, 51, 13° andar São Paulo, SP",
+  "eventos": 1,
+  "foto": false
+ },
+ {
+  "nome": "Auditório Plaza Centenário",
+  "endereco": "Avenida das Nações Unidas, 12995 Cidade Monções São Paulo, SP",
+  "eventos": 1,
+  "foto": false
+ },
+ {
+  "nome": "Hotel Intercity Paulista",
+  "endereco": "Rua Haddock Lobo, 294 São Paulo, SP",
+  "eventos": 1,
+  "foto": false
+ },
+ {
+  "nome": "Fundação Bienal de São Paulo",
+  "endereco": "Av. Pedro Álvares Cabral, s/n - Parque do Ibirapuera - Portão 3",
+  "eventos": 1,
+  "foto": false
+ },
+ {
+  "nome": "Casa Higienópolis",
+  "endereco": "Avenida Higienópolis, 758 Higienópolis São Paulo, SP",
+  "eventos": 1,
+  "foto": false
+ },
+ {
+  "nome": "Meliá Ibirapuera",
+  "endereco": "Av. Ibirapuera, 2534 - Indianópolis, São Paulo - SP",
+  "eventos": 1,
+  "foto": false
+ },
+ {
+  "nome": "Centro Cultural Tendal da Lapa",
+  "endereco": "Rua Guaicurus, 1100 - Lapa",
+  "eventos": 1,
+  "foto": false
+ },
+ {
+  "nome": "Unique",
+  "endereco": "Av. Brigadeiro Luís Antônio, 4700 – Jardim Paulista – São Paulo/SP",
+  "eventos": 1,
+  "foto": false
+ },
+ {
+  "nome": "Palácio Tangará",
+  "endereco": "R. Dep. Laércio Corte, 1501 - Vila Andrade, São Paulo - SP",
+  "eventos": 1,
+  "foto": false
+ },
+ {
+  "nome": "FECAP",
+  "endereco": "FECAP - Fundação Escola de Comércio Álvares Penteado - Campus Liberdade",
+  "eventos": 1,
+  "foto": false
+ },
+ {
+  "nome": "Av. Paulista, 967",
+  "endereco": "Avenida Paulista, 967, Auditório - 9º andar, Bela Vista São Paulo, SP",
+  "eventos": 1,
+  "foto": false
+ }
+]
