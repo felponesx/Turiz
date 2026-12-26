@@ -82,3 +82,10 @@ No protótipo (sem servidor) o painel mostra “Prévia sem servidor” e nenhum
   Global Privacy Control continuam respeitados. A Política de privacidade e a de cookies do app já descrevem essa medição (ver `docs/privacidade/cookies.md`);
   a revisão jurídica continua pendente. Consequência: os números do painel contam só quem permitiu a medição (subcontagem esperada).
 - **Risco residual**: eventos anônimos podem ser inflados por quem controla muitos aparelhos (e a própria equipe da empresa, ao abrir o perfil do seu lugar, gera uma visualização); há limite por visitante/dia e por IP, mas não há como provar “pessoa real” sem identificar pessoas.
+
+## Meu restaurante: entrada, equipe e nota (migração 0007)
+- `POST /empreendedor/entrar` `{cnpj, senha, codigo?}`: o CNPJ escolhe o restaurante e a senha PESSOAL identifica quem entra. Sem senha compartilhada.
+- Equipe de no máximo 5 pessoas (quem cadastrou + 4), por convite de uso único.
+- `POST /xp/notas` responde `cnpj_confere` quando o lugar tem restaurante verificado com CNPJ. Se não confere, a nota vai para revisão.
+- O CNPJ continua sem ser gravado. Quem cadastrou o CNPJ antes da migração 0007 precisa informar de novo para a conferência da nota.
+- Só funciona com o servidor no ar; o app publicado como artefato ainda não tem servidor.

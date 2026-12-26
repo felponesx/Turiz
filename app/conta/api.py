@@ -123,10 +123,16 @@ def login(b: Login, request: Request, response: Response, db: Session = Depends(
             _auditar(db, request, u, "login", "falha", "mfa")
             raise erro
         mfa_ok = True
+    return concluir_login(db, u, b.senha, request, response, mfa_ok, b.retornar_token)
+
+
+def concluir_login(db: Session, u: Usuario, senha: str, request: Request, response: Response, mfa_ok: bool, retornar_token: bool) -> dict:
+    """Parte comum depois de a identidade ser conferida (e-mail ou CNPJ): sessão, registro e aviso de aparelho novo."""
+    ip = cliente_ip(request)
     anteriores = {x for (x,) in db.execute(select(Sessao.ip_hash).where(Sessao.usuario_id == u.id))}
     u.falhas_login, u.bloqueado_ate, u.ultimo_login_em = 0, None, agora()
     if senhas.precisa_rehash(u.senha_hash):
-        u.senha_hash = senhas.hash_senha(b.senha)
+        u.senha_hash = senhas.hash_senha(senha)
     db.commit()
     token = sessoes.criar(db, u, request, mfa_ok)
     novo = bool(anteriores) and ip_hash(ip) not in anteriores
@@ -136,7 +142,7 @@ def login(b: Login, request: Request, response: Response, db: Session = Depends(
         notificar(db, u.id, "seguranca", "Novo acesso à sua conta", f"Entrada em um dispositivo novo ({disp}). Se não foi você, troque sua senha e encerre as sessões.",
                   chave=f"login:{u.id}:{ip_hash(ip)}:{agora():%Y%m%d}", link="security", email_tipo="alerta_login")
     corpo = {"usuario": _usuario_dict(u), "mfa_configuracao_necessaria": u.papel == "admin" and not u.mfa_ativo}
-    if b.retornar_token:
+    if retornar_token:
         corpo["token"] = token                         # clientes não-navegador (app nativo): usam Authorization: Bearer
     else:
         sessoes.definir_cookies(response, request, token)

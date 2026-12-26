@@ -25,6 +25,7 @@ PERMISSOES = {
     "colaborador": {"ver_empresa", "ver_metricas", "gerir_itens", "gerir_publicacoes", "confirmar_cupom"},
 }
 MAX_EMPRESAS_POR_USUARIO = 10
+MAX_EQUIPE = 5                       # quem cadastrou + 4 pessoas
 
 
 @dataclass

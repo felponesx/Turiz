@@ -20,6 +20,7 @@ class Empresa(Base):
     nome_comercial: Mapped[str] = mapped_column(String(160), default="")
     razao_social: Mapped[str] = mapped_column(String(200), default="")
     cnpj_hash: Mapped[str | None] = mapped_column(String(64), nullable=True, unique=True)      # HMAC; o número nunca é guardado
+    cnpj_emitente_hash: Mapped[str | None] = mapped_column(String(64), nullable=True)           # para conferir o emitente da nota
     identificacao_alternativa: Mapped[str] = mapped_column(String(200), default="")             # quando não há CNPJ (ex.: MEI em formalização)
     categoria: Mapped[str] = mapped_column(String(60), default="", index=True)
     subcategoria: Mapped[str] = mapped_column(String(60), default="")

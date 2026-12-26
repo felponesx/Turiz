@@ -83,8 +83,9 @@ DOCUMENTO = Limitador(_env_int("TURIZ_LIM_DOCUMENTO", 12), 3600, 120, 3600)  # d
 ANALITICO = Limitador(_env_int("TURIZ_LIM_ANALITICO", 180), 60)              # eventos anônimos do app (por IP)
 RESGATE = Limitador(_env_int("TURIZ_LIM_RESGATE", 20), 3600, 60, 3600)       # resgate de cupom (por usuário)
 XP = Limitador(_env_int("TURIZ_LIM_XP", 10), 3600, 120, 3600)                 # notas fiscais para XP (por usuário)
+CNPJ_ENTRADA = Limitador(_env_int("TURIZ_LIM_CNPJ_ENTRADA", 30), 3600, 120, 3600)   # falhas por CNPJ; o login por e-mail continua livre
 SENSIVEL = Limitador(_env_int("TURIZ_LIM_SENSIVEL", 5), 900, 120, 3600)       # desativar MFA, excluir conta (por usuário)
-TODOS = (LEITURA, CARA, ESCRITA, AUTH_FALHA, LOGIN_CONTA, CADASTRO, RECUPERACAO, UPLOAD, MIDIA, DOCUMENTO, ANALITICO, RESGATE, XP, SENSIVEL)
+TODOS = (LEITURA, CARA, ESCRITA, AUTH_FALHA, LOGIN_CONTA, CADASTRO, RECUPERACAO, UPLOAD, MIDIA, DOCUMENTO, ANALITICO, RESGATE, XP, SENSIVEL, CNPJ_ENTRADA)
 
 
 def reiniciar_todos():

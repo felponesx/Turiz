@@ -17,11 +17,12 @@ from ..seguranca.auditoria import registrar
 from ..seguranca.chaves import exigir_escopo
 from ..seguranca.entrada import IdPositivo, like, LIKE_ESCAPE
 from ..seguranca.modelos import Usuario
+from ..seguranca.notas import hash_emitente
 from . import midia as armazem
 from . import schemas as S
 from .modelos import (Empresa, EmpresaConvite, EmpresaDocumento, EmpresaHistorico, EmpresaItem, EmpresaMembro, EmpresaMidia, EmpresaNotificacao,
                       EmpresaPublicacao, EmpresaCampanha, EmpresaVerificacao, agora)
-from .permissoes import MAX_EMPRESAS_POR_USUARIO, PERMISSOES, Ctx, cnpj_valido, com_permissao, hash_cnpj
+from .permissoes import MAX_EMPRESAS_POR_USUARIO, MAX_EQUIPE, PERMISSOES, Ctx, cnpj_valido, com_permissao, hash_cnpj
 from .servicos import (CATEGORIAS_NOTIF, empresa_dict, empresa_publica, gerar_notificacoes_de_estado, iso, notificar, pendencias_cadastro, purgar_empresa,
                        registrar_hist, resumo_empresa, utc)
 
@@ -85,14 +86,15 @@ def _aplicar(db: Session, e: Empresa, dados: dict) -> list[str]:
     if "cnpj" in dados:
         bruto = dados.pop("cnpj")
         if not bruto:
-            novo = None
+            novo = emitente = None
         else:
             d = cnpj_valido(bruto)
             if d is None:
                 raise HTTPException(422, "CNPJ inválido")
-            novo = hash_cnpj(d)
+            novo, emitente = hash_cnpj(d), hash_emitente(d)
             if db.scalar(select(Empresa.id).where(Empresa.cnpj_hash == novo, Empresa.id != e.id)):
                 raise HTTPException(409, "Este CNPJ já está cadastrado no Turiz. Se você é o responsável, fale com o suporte.")
+        e.cnpj_emitente_hash = emitente
         if novo != e.cnpj_hash:
             e.cnpj_hash = novo
             mudou.append("cnpj")
@@ -297,10 +299,16 @@ def remover_membro(usuario_id: IdPositivo, request: Request, ctx: Ctx = Depends(
     return {"ok": True}
 
 
+def _tamanho_equipe(db: Session, empresa_id: int) -> int:
+    return db.scalar(select(func.count(EmpresaMembro.id)).where(EmpresaMembro.empresa_id == empresa_id)) or 0
+
+
 @router.post("/empresas/{empresa_id}/convites", status_code=201)
 def criar_convite(b: S.ConviteEntrada, request: Request, ctx: Ctx = Depends(com_permissao("gerir_membros"))):
     """Convite por código de uso único, para a pessoa já ter conta no Turiz. O código aparece UMA vez (só o hash é guardado)."""
     db = ctx.db
+    if _tamanho_equipe(db, ctx.empresa.id) >= MAX_EQUIPE:
+        raise HTTPException(409, f"A equipe já tem {MAX_EQUIPE} pessoas. Remova alguém antes de convidar.")
     abertos = db.scalar(select(func.count(EmpresaConvite.id)).where(EmpresaConvite.empresa_id == ctx.empresa.id, EmpresaConvite.usado_em.is_(None),
                                                                     EmpresaConvite.revogado_em.is_(None), EmpresaConvite.expira_em > agora())) or 0
     if abertos >= 20:
@@ -345,6 +353,8 @@ def aceitar_convite(b: S.AceitarConvite, request: Request, a: Autenticado = Depe
         raise HTTPException(404, "Convite inválido ou expirado")
     if db.scalar(select(EmpresaMembro.id).where(EmpresaMembro.empresa_id == e.id, EmpresaMembro.usuario_id == a.usuario.id)):
         raise HTTPException(409, "Você já faz parte desta empresa")
+    if _tamanho_equipe(db, e.id) >= MAX_EQUIPE:
+        raise HTTPException(409, f"A equipe desta empresa já tem {MAX_EQUIPE} pessoas")
     db.add(EmpresaMembro(empresa_id=e.id, usuario_id=a.usuario.id, papel=c.papel))
     c.usado_por, c.usado_em = a.usuario.id, agora()
     db.commit()

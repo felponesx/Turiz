@@ -5,5 +5,5 @@ api_analitico (eventos anônimos, visão geral, mercado, marketing), api_publico
 
 
 def routers():
-    from . import api_analitico, api_catalogo, api_empresa, api_publico
-    return [api_empresa.router, api_catalogo.router, api_analitico.router, api_analitico.router_evento, api_publico.router]
+    from . import api_analitico, api_catalogo, api_empresa, api_entrada, api_publico
+    return [api_entrada.router, api_empresa.router, api_catalogo.router, api_analitico.router, api_analitico.router_evento, api_publico.router]

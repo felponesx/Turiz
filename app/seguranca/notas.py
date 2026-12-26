@@ -44,10 +44,17 @@ _UF = {"11": "RO", "12": "AC", "13": "AM", "14": "RR", "15": "PA", "16": "AP", "
        "27": "AL", "28": "SE", "29": "BA", "31": "MG", "32": "ES", "33": "RJ", "35": "SP", "41": "PR", "42": "SC", "43": "RS", "50": "MS", "51": "MT", "52": "GO", "53": "DF"}
 
 
+def _hmac(rotulo: str, valor: str) -> str:
+    return hmac.new(config.segredo_hmac(), f"{rotulo}:{valor}".encode(), hashlib.sha256).hexdigest()
+
+
+def hash_emitente(cnpj14: str) -> str:
+    """O mesmo código que sai da chave de uma nota emitida por este CNPJ. O número não é guardado."""
+    return _hmac("emitente", cnpj14)
+
+
 def validar(texto: str) -> NotaValidada | None:
     chave = extrair_chave(texto)
     if not chave or chave[:2] not in _UF:
         return None
-    seg = config.segredo_hmac()
-    h = lambda rotulo, v: hmac.new(seg, f"{rotulo}:{v}".encode(), hashlib.sha256).hexdigest()
-    return NotaValidada(h("nota", chave), h("emitente", chave[6:20]), _UF[chave[:2]], chave[2:6])
+    return NotaValidada(_hmac("nota", chave), hash_emitente(chave[6:20]), _UF[chave[:2]], chave[2:6])

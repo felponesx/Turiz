@@ -4,6 +4,7 @@ O aparelho lê o QR Code e envia SÓ o texto lido. Aqui: extraímos e conferimos
 (a chave e o CNPJ do emitente nunca são gravados nem registrados em log), recusamos a MESMA nota para qualquer conta, avaliamos sinais
 de fraude (sem banir ninguém sozinho) e o XP fica PENDENTE até a validação: a consulta à base oficial da SEFAZ ainda não está integrada,
 então uma pessoa da equipe confirma (chave de API com escopo `moderacao`). Nenhuma imagem da nota sai do aparelho."""
+import hmac
 import re
 from datetime import timedelta
 from fastapi import APIRouter, Depends, HTTPException, Query, Request
@@ -14,6 +15,7 @@ from sqlalchemy.orm import Session
 from ..conta import sessoes
 from ..conta.sessoes import Autenticado, agora, utc
 from ..db import get_db
+from ..empreendedor.modelos import Empresa
 from ..notificacoes.servico import notificar
 from ..seguranca import fraude, limites, notas
 from ..seguranca.auditoria import registrar
@@ -36,6 +38,15 @@ def _dict(e: ExperienciaXP) -> dict:
 class Nota(BaseModel):
     texto_qr: str = Field(max_length=1000)
     lugar: str = Field(max_length=60)
+
+
+def _emitente_confere(db: Session, lugar: str, hash_nota_emitente: str) -> bool | None:
+    """True/False só quando o lugar tem um restaurante VERIFICADO com CNPJ; None quando não há com o que comparar."""
+    m = re.fullmatch(r"api-(\d{1,9})", lugar)
+    if not m:
+        return None
+    esperado = db.scalar(select(Empresa.cnpj_emitente_hash).where(Empresa.lugar_id == int(m[1]), Empresa.status_verificacao == "verificada"))
+    return None if not esperado else hmac.compare_digest(esperado, hash_nota_emitente)
 
 
 @router.post("/notas", status_code=201)
@@ -67,6 +78,9 @@ def registrar_nota(b: Nota, request: Request, a: Autenticado = Depends(sessoes.s
         motivos.append("data de emissão no futuro")
     elif (int(aamm[:2]) * 12 + int(aamm[2:])) - (int(v.ano_mes[:2]) * 12 + int(v.ano_mes[2:])) > 3:
         motivos.append("nota emitida há mais de 3 meses")
+    confere = _emitente_confere(db, b.lugar, v.hash_emitente)
+    if confere is False:
+        motivos.append("o CNPJ da nota não é o do estabelecimento")
     lugar_novo = db.scalar(select(ExperienciaXP.id).where(ExperienciaXP.usuario_id == uid, ExperienciaXP.lugar_ref == b.lugar)) is None
     pontos = PONTOS_BASE + (PONTOS_LUGAR_NOVO if lugar_novo else 0)
     status = "revisao" if parecer.acao in (fraude.REVISAR, fraude.RETER_XP) or motivos != list(parecer.motivos) else "pendente"
@@ -80,7 +94,8 @@ def registrar_nota(b: Nota, request: Request, a: Autenticado = Depends(sessoes.s
         raise HTTPException(409, "Esta nota fiscal já foi usada. Cada nota vale uma única vez.")
     registrar(db, request, ator=f"usuario:{uid}", escopo="xp", resultado="alerta" if status == "revisao" else "ok", detalhe=f"nota_registrada {status}", rota=request.url.path)
     notificar(db, uid, "xp", "Experiência recebida", f"{pontos} XP ficam pendentes até a validação da nota.", chave=f"xp:{e.id}:recebida", link="history")
-    return {**_dict(e), "mensagem": "Nota recebida. O XP fica pendente até a validação."}
+    aviso = {True: " A nota é do CNPJ deste estabelecimento.", False: " O CNPJ da nota não é o deste estabelecimento; a equipe vai conferir."}
+    return {**_dict(e), "cnpj_confere": confere, "mensagem": "Nota recebida. O XP fica pendente até a validação." + aviso.get(confere, "")}
 
 
 @router.get("")
