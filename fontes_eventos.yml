@@ -1,5 +1,5 @@
 # Cadastro de fontes de eventos do TURIZ. Cada fonte é um conector independente; uma falha não afeta as outras.
-# Campos: slug, nome, conector (ticketmaster | jsonld | feed_json | feed_xml | rss | planilha | navegador), ativo, intervalo_horas, prioridade
+# Campos: slug, nome, conector (ticketmaster | jsonld | feed_json | feed_xml | rss | planilha | navegador | prefeitura_sp), ativo, intervalo_horas, prioridade
 #         (maior vence em conflito de campos), autorizacao (autorizada | pendente | bloqueada | nao_requer), config, observacao.
 # NUNCA coloque chaves/tokens aqui: use variáveis de ambiente (ex.: TICKETMASTER_API_KEY) e `chave_env` na config.
 # Organizadores/parceiros: acrescente uma entrada `feed_json`/`feed_xml`/`rss`/`planilha` com `url` (ou `arquivo`) e `mapa` (campo Turiz -> caminho no feed).
@@ -76,6 +76,16 @@ fontes:
              preco_min: preco_min, gratuito: gratuito, ingresso_url: ingresso_url, categoria: categoria, organizador: organizador}
       padroes: {cidade: São Paulo, estado: SP, pais: BR, fuso: America/Sao_Paulo}
     observacao: "Sem chave: só eventos com data, de sites cujo nome E endereço/telefone/CEP batem com o lugar."
+
+  - slug: prefeitura-sp
+    nome: Prefeitura de São Paulo
+    conector: prefeitura_sp
+    ativo: true
+    intervalo_horas: 24
+    prioridade: 65
+    autorizacao: nao_requer       # páginas públicas; robots.txt permite e o coletor o respeita
+    config: {meses: 2, max_paginas: 60, pausa: 3}
+    observacao: "Ficha de serviço das notícias e programação das bibliotecas. O Sampa+Cultura não é lido (robots.txt não permite)."
 
   # Exemplos desativados (copie e preencha com o parceiro):
   - slug: exemplo-organizador-json

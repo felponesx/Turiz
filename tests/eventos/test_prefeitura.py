@@ -1,0 +1,53 @@
+"""Conector da Prefeitura. Páginas SIMULADAS no formato do site; não validam o site real."""
+from datetime import datetime, timezone
+
+import httpx
+
+from app.eventos.conectores import REGISTRO
+from app.eventos.conectores import prefeitura as P
+from app.eventos.conectores.base import Contexto, Estatisticas, Requisitor
+
+URL = P.BASE + "/web/cultura/w/programacao-cultural-da-biblioteca-simulada-janeiro"
+
+
+def pag(corpo, titulo="Programação Simulada"):
+    return f'<p>Segunda-feira, 21 de Dezembro de 2026 | Horário: 10:00</p><p class="psp-news-title">{titulo}</p><div class="psp-news-text">{corpo}</div>'
+
+
+BIBLIOTECA = pag("<p><strong>Peça Simulada</strong> - com Grupo<br>Dia 08/01/2027<br>Teatro.</p>"
+                 "<p><strong>Jogos Simulados</strong><br>16 de janeiro, das 11h às 17h (sábado)<br>Encontro gratuito.</p>"
+                 "<p><strong>Passinho</strong><br>Segundas às 15h</p>"
+                 "<p><strong>Serviço:</strong></p><p>Biblioteca Pública Municipal Simulada<br>Endereço: Rua Um, 1 - Centro<br>CEP - 01000-000</p>")
+NOTICIA = pag("<p><b>Serviço – Festa Simulada<br>Quando:</b> 31 de dezembro de 2026<br><b>Local:</b> Avenida Paulista, altura do 100<br>"
+              "<b>Entrada:</b> gratuita<br><b>Programação:</b></p><p>8h – Abertura<br>13h – Outra</p>")
+
+
+def test_biblioteca_so_o_que_tem_data():
+    a, b = P.extrair(URL, BIBLIOTECA)
+    assert a.titulo == "Peça Simulada" and a.data_incerta and a.gratuito is None
+    assert a.local.nome.endswith("Simulada") and a.local.endereco.startswith("Rua Um") and a.local.cep == "01000-000"
+    assert b.titulo == "Jogos Simulados" and (b.inicio.hour, b.fim.hour) == (11, 17) and b.inicio.year == 2027 and b.gratuito
+
+
+def test_noticia_com_ficha_de_servico():
+    (e,) = P.extrair(P.BASE + "/web/cultura/w/festa", NOTICIA)
+    assert e.titulo == "Festa Simulada" and e.inicio.hour == 8 and e.gratuito and e.local.nome == "Avenida Paulista"
+
+
+def test_periodo_e_pagina_sem_ficha_sao_ignorados():
+    assert P.extrair(URL, NOTICIA.replace("31 de dezembro de 2026", "24 e 25 de dezembro de 2026, 26 de dezembro de 2026")) == []
+    assert P.extrair(URL, pag("<p>Só um texto de notícia sem ficha.</p>")) == []
+
+
+def test_conector_segue_links_e_respeita_robots():
+    def resposta(req):
+        p = req.url.path
+        if p == "/robots.txt":
+            return httpx.Response(200, text="User-agent: *\nDisallow: /privado")
+        if p == "/web/cultura":
+            return httpx.Response(200, text=f'<a href="{URL}">ler</a><a href="/web/cultura/w/concursos">x</a>')
+        return httpx.Response(200, text=BIBLIOTECA) if p.endswith("simulada-janeiro") else httpx.Response(404)
+    st = Estatisticas()
+    ctx = Contexto(slug="prefeitura-sp", config={"pausa": 0}, stats=st, agora=datetime(2026, 12, 26, tzinfo=timezone.utc),
+                   requisitor=Requisitor(client=httpx.Client(transport=httpx.MockTransport(resposta)), intervalo=0, stats=st))
+    assert [e.titulo for e in REGISTRO["prefeitura_sp"]().coletar(ctx)] == ["Peça Simulada", "Jogos Simulados"]
