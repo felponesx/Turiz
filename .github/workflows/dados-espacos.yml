@@ -1,0 +1,24 @@
+name: Dados dos espaços (horários e estações)
+on:
+  push:
+    branches: [claude/dados-espacos]
+    paths: [scripts/dados_espacos/robo.py, scripts/dados_espacos/espacos.json, .github/workflows/dados-espacos.yml]
+permissions:
+  contents: write
+jobs:
+  dados:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: python scripts/dados_espacos/robo.py
+      - name: Enviar o resultado para este ramo
+        run: |
+          git config user.name bot-turiz
+          git config user.email bot-turiz@users.noreply.github.com
+          git add scripts/dados_espacos/saida.json
+          git diff --cached --quiet && exit 0
+          git commit -q -m "dados: horários e estações"
+          git push -q origin HEAD:claude/dados-espacos

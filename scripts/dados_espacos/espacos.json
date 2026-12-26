@@ -1,0 +1,602 @@
+[
+ {
+  "nome": "Theatro Municipal de São Paulo",
+  "lat": -23.5453,
+  "lon": -46.6386,
+  "endereco": "Praça Ramos de Azevedo, s/n"
+ },
+ {
+  "nome": "Juventus Live Hall",
+  "lat": -23.572155,
+  "lon": -46.589,
+  "endereco": "Rua Juventus, 690"
+ },
+ {
+  "nome": "Bar Templo",
+  "lat": -23.5641,
+  "lon": -46.594406,
+  "endereco": "Rua Guaimbé, 322 - Mooca - São Paulo - SP"
+ },
+ {
+  "nome": "Camarote Paulista",
+  "lat": -23.557441,
+  "lon": -46.660694,
+  "endereco": "Av. Paulista, 2230"
+ },
+ {
+  "nome": "Sheraton WTC",
+  "lat": -23.609067,
+  "lon": -46.69624,
+  "endereco": "Av. das Nações Unidas, 12.559"
+ },
+ {
+  "nome": "Sonora Garden (Canindé)",
+  "lat": -23.52007,
+  "lon": -46.61912,
+  "endereco": "Rua Comendador Nestor Pereira, 33"
+ },
+ {
+  "nome": "Avenida Paulista",
+  "lat": -23.5614,
+  "lon": -46.6559,
+  "endereco": "Largada: Av. Paulista, 2.000/Chegada: Av. Paulista, 900"
+ },
+ {
+  "nome": "Bourbon Street Music Club",
+  "lat": -23.612698,
+  "lon": -46.669014,
+  "endereco": "R. dos Chanés, 127 - Moema São Paulo-SP"
+ },
+ {
+  "nome": "JazzB",
+  "lat": -23.544863,
+  "lon": -46.644867,
+  "endereco": "Rua General Jardim, 43 Vila Buarque São Paulo, SP"
+ },
+ {
+  "nome": "Teatro Bibi Ferreira",
+  "lat": -23.557987,
+  "lon": -46.641068,
+  "endereco": "Avenida Brigadeiro Luís Antônio, 931 Bela Vista São Paulo, SP"
+ },
+ {
+  "nome": "Canto da Ema",
+  "lat": -23.561934,
+  "lon": -46.694809,
+  "endereco": "Avenida Brigadeiro Faria Lima , 364 Pinheiros São Paulo, SP"
+ },
+ {
+  "nome": "Blue Note São Paulo",
+  "lat": -23.55855,
+  "lon": -46.659836,
+  "endereco": "Av. Paulista, 2073 - Bela Vista, São Paulo - SP"
+ },
+ {
+  "nome": "Teatro Youtube",
+  "lat": -23.558683,
+  "lon": -46.659889,
+  "endereco": "Av. Paulista, 2073 - Cerqueira César, São Paulo - SP"
+ },
+ {
+  "nome": "Audio",
+  "lat": -23.528276,
+  "lon": -46.669686,
+  "endereco": "Av. Francisco Matarazzo, 694"
+ },
+ {
+  "nome": "Teatro Santa Cruz",
+  "lat": -23.59897,
+  "lon": -46.637009,
+  "endereco": "R. Domingos de Morais,2564 - Shopping Metrô Santa, São Paulo - São Paulo"
+ },
+ {
+  "nome": "Cine Joia",
+  "lat": -23.553097,
+  "lon": -46.635399,
+  "endereco": "Praça Carlos Gomes, 82 - Centro Histórico de São Paulo, São Paulo -"
+ },
+ {
+  "nome": "Teatro UNICID",
+  "lat": -23.527733,
+  "lon": -46.73428,
+  "endereco": "Av. Imperatriz Leopoldina, 550 – São Paulo/SP"
+ },
+ {
+  "nome": "Shopping Metro Tatuapé",
+  "lat": -23.541574,
+  "lon": -46.576656,
+  "endereco": "Rua Domingos Agostim, 91, São Paulo - São Paulo"
+ },
+ {
+  "nome": "Carioca Club Pinheiros",
+  "lat": -23.569304,
+  "lon": -46.694923,
+  "endereco": "Rua Cardeal Arcoverde, 2899 - Pinheiros - São Paulo"
+ },
+ {
+  "nome": "The Cavern Pub",
+  "lat": -23.595446,
+  "lon": -46.686756,
+  "endereco": "Rua Olimpíadas, 360, Vila Olímpia, São Paulo–SP"
+ },
+ {
+  "nome": "Teatro Bradesco",
+  "lat": -23.526108,
+  "lon": -46.681038,
+  "endereco": "Bourbon Shopping Săo Paulo - Rua Palestra Itália, 500 - Loja 263, 3° Piso - Perdizes"
+ },
+ {
+  "nome": "Villa Country",
+  "lat": -23.52717,
+  "lon": -46.670426,
+  "endereco": "Av. Francisco Matarazzo, 774"
+ },
+ {
+  "nome": "MASP",
+  "lat": -23.56542,
+  "lon": -46.651482,
+  "endereco": "No Auditório do MASP: Av. Paulista, 1578 - Bela Vista, São Paulo - SP"
+ },
+ {
+  "nome": "Distrito Anhembi",
+  "lat": -23.5147,
+  "lon": -46.6381,
+  "endereco": "Avenida Olavo Fontoura, 1209 São Paulo, SP"
+ },
+ {
+  "nome": "Teatro Jardim Sul",
+  "lat": -23.63085,
+  "lon": -46.735828,
+  "endereco": "Rua Itacaiúna, 61, Piso 2 Shopping Jardim Sul, Vila Andrade São Paulo, SP"
+ },
+ {
+  "nome": "Teatro Fernando Torres",
+  "lat": -23.542509,
+  "lon": -46.569443,
+  "endereco": "Rua Padre Estevão Pernet, 588, São Paulo - São Paulo"
+ },
+ {
+  "nome": "Casa Rockambole",
+  "lat": -23.559702,
+  "lon": -46.687313,
+  "endereco": "R. Belmiro Braga, 119 - Pinheiros, São Paulo - SP"
+ },
+ {
+  "nome": "Teatro Gamaro",
+  "lat": -23.551657,
+  "lon": -46.610344,
+  "endereco": "Rua Doutor Almeida Lima, 1176, Ao lado da faculdade Anhembi Morumbi , Mooca São Paulo, SP"
+ },
+ {
+  "nome": "Terra SP",
+  "lat": -23.672016,
+  "lon": -46.69593,
+  "endereco": "Av. Salim Antônio Curiati, 160 – São Paulo"
+ },
+ {
+  "nome": "Hangar 110",
+  "lat": -23.525599,
+  "lon": -46.632301,
+  "endereco": "Rua Rodolfo Miranda, 110"
+ },
+ {
+  "nome": "Mercado Livre Arena Pacaembu",
+  "lat": -23.547441,
+  "lon": -46.665062,
+  "endereco": "Praça Charles Miller - Pacaembu, São Paulo - SP"
+ },
+ {
+  "nome": "BTG Pactual Hall",
+  "lat": -23.651157,
+  "lon": -46.720943,
+  "endereco": "R. Bento Branco de Andrade Filho,722, São Paulo - São Paulo"
+ },
+ {
+  "nome": "Casa Natura Musical",
+  "lat": -23.567907,
+  "lon": -46.690712,
+  "endereco": "R. Artur de Azevedo, 2134 Pinheiros, São Paulo – SP"
+ },
+ {
+  "nome": "Espaço Unimed",
+  "lat": -23.527601,
+  "lon": -46.667879,
+  "endereco": "Rua Tagipuru, 795"
+ },
+ {
+  "nome": "Vibra São Paulo",
+  "lat": -23.647606,
+  "lon": -46.723824,
+  "endereco": "Avenida das Nações Unidas, 17955 – Vila Almeida, São Paulo – SP"
+ },
+ {
+  "nome": "Theatro São Pedro",
+  "lat": -23.532282,
+  "lon": -46.65377,
+  "endereco": "Rua Barra Funda, 171 - Barra Funda, São Paulo"
+ },
+ {
+  "nome": "WTC Events Center",
+  "lat": -23.609051,
+  "lon": -46.696419,
+  "endereco": "Av. das Nações Unidas, 12551"
+ },
+ {
+  "nome": "Autódromo de Interlagos",
+  "lat": -23.7036,
+  "lon": -46.6997,
+  "endereco": "Av. Sen. Teotônio Vilela, 261 - Interlagos, São Paulo - SP"
+ },
+ {
+  "nome": "APCD",
+  "lat": -23.515343,
+  "lon": -46.626842,
+  "endereco": "Rua Voluntários da Pátria, 547 - Santana - São Paulo, SP"
+ },
+ {
+  "nome": "Teatro Ítalo Brasileiro",
+  "lat": -23.644703,
+  "lon": -46.720032,
+  "endereco": "Avenida João Dias 2046"
+ },
+ {
+  "nome": "Brasas SP",
+  "lat": -23.610505,
+  "lon": -46.582729,
+  "endereco": "Av. Almirante Delamare, 3013"
+ },
+ {
+  "nome": "CTN - Centro de Tradições Nordestinas",
+  "lat": -23.510209,
+  "lon": -46.678814,
+  "endereco": "Rua Jacofer, 615"
+ },
+ {
+  "nome": "Teatro Renault",
+  "lat": -23.55423,
+  "lon": -46.638592,
+  "endereco": "Av. Brigadeiro Luís Antônio, 411 - República, São Paulo - SP"
+ },
+ {
+  "nome": "Varanda Estaiada",
+  "lat": -23.614236,
+  "lon": -46.695666,
+  "endereco": "Av. Doutor Chucri Zaidan, 155"
+ },
+ {
+  "nome": "Vários lugares da cidade",
+  "lat": null,
+  "lon": null,
+  "endereco": ""
+ },
+ {
+  "nome": "Parque Ibirapuera",
+  "lat": -23.589897,
+  "lon": -46.660221,
+  "endereco": "Av Pedro Álvares Cabral sem número"
+ },
+ {
+  "nome": "Bona Casa de Música",
+  "lat": -23.563002,
+  "lon": -46.692524,
+  "endereco": "Rua Álvaro Anes, 43 – Pinheiros – São Paulo – SP"
+ },
+ {
+  "nome": "São Paulo Expo",
+  "lat": -23.650883,
+  "lon": -46.633362,
+  "endereco": "Rodovia dos Imigrantes, s/n – Km 1,5, Vila Água Funda, São Paulo – SP"
+ },
+ {
+  "nome": "Expo Center Norte",
+  "lat": -23.510649,
+  "lon": -46.612156,
+  "endereco": "R. José Bernardo Pinto, 333 - Vila Guilherme São Paulo-SP"
+ },
+ {
+  "nome": "Cubo Itaú",
+  "lat": -23.596622,
+  "lon": -46.686634,
+  "endereco": "Alameda Vicente Pinzon, 54 Vila Olímpia São Paulo, SP"
+ },
+ {
+  "nome": "Teatro Cultura Artística",
+  "lat": -23.549179,
+  "lon": -46.645638,
+  "endereco": "Rua Nestor Pestana, 196 - Consolação, São Paulo"
+ },
+ {
+  "nome": "Sheraton São Paulo WTC Hotel",
+  "lat": -23.608017,
+  "lon": -46.697552,
+  "endereco": "Avenida das Nações Unidas, 12559, Anfiteatro, Plenária e Salas Multidisciplinares São Paulo, SP"
+ },
+ {
+  "nome": "Fino da Bossa",
+  "lat": -23.562922,
+  "lon": -46.694248,
+  "endereco": "Av. Brig. Faria Lima, 473 – Pinheiros, São Paulo."
+ },
+ {
+  "nome": "Mosteiro de São Bento – São Paulo",
+  "lat": -23.543667,
+  "lon": -46.63406,
+  "endereco": "Largo São Bento, s/nº - Centro Histórico de São Paulo, São Paulo"
+ },
+ {
+  "nome": "Komplexo Tempo",
+  "lat": -23.570461,
+  "lon": -46.600182,
+  "endereco": "Av. Henry Ford 485"
+ },
+ {
+  "nome": "Estância Alto da Serra",
+  "lat": -23.791631,
+  "lon": -46.506887,
+  "endereco": "Estrada Névio Carlone, 03"
+ },
+ {
+  "nome": "Nubank Parque",
+  "lat": -23.527479,
+  "lon": -46.678566,
+  "endereco": "Av. Francisco Matarazzo, 1705 - Água Branca, 05001200 São Paulo"
+ },
+ {
+  "nome": "Teatro Mooca",
+  "lat": -23.58028,
+  "lon": -46.594082,
+  "endereco": "Rua Capitão Pacheco e Chaves, 313 - Vila Prudente - São Paulo / SP"
+ },
+ {
+  "nome": "Sambódromo do Anhembi",
+  "lat": -23.516032,
+  "lon": -46.643236,
+  "endereco": "Av. Olavo Fontoura, 1209"
+ },
+ {
+  "nome": "Concentração Bloco Balaco Baco",
+  "lat": -23.583659,
+  "lon": -46.675604,
+  "endereco": "Rua Professor Tamandaré Toledo, 190"
+ },
+ {
+  "nome": "Suhai Music Hall",
+  "lat": -23.678463,
+  "lon": -46.698895,
+  "endereco": "Av. das Nações Unidas, 22540 - Jurubatuba, São Paulo - SP"
+ },
+ {
+  "nome": "Memorial da América Latina",
+  "lat": -23.527096,
+  "lon": -46.66544,
+  "endereco": "Avenida Mário de Andrade, 664 São Paulo, SP"
+ },
+ {
+  "nome": "Transamerica Expo Center",
+  "lat": -23.649235,
+  "lon": -46.718864,
+  "endereco": "Av. Dr. Mario Villas Boas Rodrigues, 387 - Santo Amaro"
+ },
+ {
+  "nome": "Centro de Convenções Frei Caneca",
+  "lat": -23.554047,
+  "lon": -46.652493,
+  "endereco": "Rua Frei Caneca, 569 Bela Vista São Paulo, SP"
+ },
+ {
+  "nome": "Centro de Convenções Rebouças",
+  "lat": -23.557884,
+  "lon": -46.668251,
+  "endereco": "Av. Rebouças 600"
+ },
+ {
+  "nome": "Tivoli Mofarrej - São Paulo",
+  "lat": -23.563961,
+  "lon": -46.655964,
+  "endereco": "Alameda Santos, 1437 Cerqueira César"
+ },
+ {
+  "nome": "InterContinental São Paulo",
+  "lat": -23.565731,
+  "lon": -46.653988,
+  "endereco": "Alameda Santos, 1.123 - Jardim Paulista"
+ },
+ {
+  "nome": "Hcor",
+  "lat": -23.573034,
+  "lon": -46.643749,
+  "endereco": "Auditório Dr. Adib Jatene (R. Des. Eliseu Guilherme, 130 - Paraíso, São Paulo - SP"
+ },
+ {
+  "nome": "Estádio do MorumBIS",
+  "lat": -23.599529,
+  "lon": -46.721352,
+  "endereco": "Praça Roberto Gomes Pedrosa, 1 - Morumbi, São Paulo - SP"
+ },
+ {
+  "nome": "Holiday Inn Parque Anhembi",
+  "lat": -23.516615,
+  "lon": -46.639404,
+  "endereco": "R. Profº Milton Rodrigues, 100 - Parque Anhembi São Paulo-SP"
+ },
+ {
+  "nome": "Hospital Alemão Oswaldo Cruz",
+  "lat": -23.571089,
+  "lon": -46.642708,
+  "endereco": "Rua 13 de Maio, 1.815, Torre E - 1º Subsolo - Bela Vista"
+ },
+ {
+  "nome": "Auditório AXIA Ibirapuera",
+  "lat": -23.585691,
+  "lon": -46.656445,
+  "endereco": "Avenida Pedro Álvares Cabral, 0 São Paulo, SP"
+ },
+ {
+  "nome": "Pro Magno Centro de Eventos",
+  "lat": -23.508501,
+  "lon": -46.667427,
+  "endereco": "Av. Pfa. Ida Kolb, 513 - Jardim das Laranjeiras, São Paulo - SP"
+ },
+ {
+  "nome": "Auri Faria Lima – Teatro Dulce Auriemo",
+  "lat": null,
+  "lon": null,
+  "endereco": "Rua Elvira Ferraz, 440 – Vila Olímpia, São Paulo/SP"
+ },
+ {
+  "nome": "Espaço Center 3",
+  "lat": -23.557905,
+  "lon": -46.659145,
+  "endereco": "Avenida Paulista, 2064, Espaço Center 3, Cerqueira Cesar São Paulo, SP"
+ },
+ {
+  "nome": "MZ Arena",
+  "lat": -23.596405,
+  "lon": -46.68544,
+  "endereco": "Alameda Vicente Pinzon, 51, 13° andar São Paulo, SP"
+ },
+ {
+  "nome": "Tokio Marine Hall",
+  "lat": -23.638271,
+  "lon": -46.720181,
+  "endereco": "R. Bragança Paulista, 1.281 - Santo Amaro"
+ },
+ {
+  "nome": "Grand Hyatt São Paulo",
+  "lat": -23.61643,
+  "lon": -46.698513,
+  "endereco": "Av. das Nações Unidas, 13.301 - Vila Cordeiro, São Paulo - SP"
+ },
+ {
+  "nome": "Centro de Eventos São Luís",
+  "lat": -23.556023,
+  "lon": -46.660522,
+  "endereco": "Rua Luís Coelho, 323 – Consolação"
+ },
+ {
+  "nome": "Novotel São Paulo Center Norte",
+  "lat": -23.512119,
+  "lon": -46.620739,
+  "endereco": "Av. Zaki Narchi, 500 - Vila Guilherme, São Paulo - SP"
+ },
+ {
+  "nome": "Milenium Centro de Convenções",
+  "lat": -23.603544,
+  "lon": -46.648312,
+  "endereco": "Endereço Rua Dr. Bacelar, 1.043 Bairro: Vila Clementino São Paulo-SP"
+ },
+ {
+  "nome": "Pullman São Paulo Vila Olímpia",
+  "lat": -23.595726,
+  "lon": -46.684471,
+  "endereco": "R. Olimpíadas, 205 - Vila Olímpia São Paulo-SP"
+ },
+ {
+  "nome": "Auditório Plaza Centenário",
+  "lat": -23.605598,
+  "lon": -46.696152,
+  "endereco": "Avenida das Nações Unidas, 12995 Cidade Monções São Paulo, SP"
+ },
+ {
+  "nome": "Wyndham São Paulo Ibirapuera Hotel",
+  "lat": -23.608833,
+  "lon": -46.666412,
+  "endereco": "Avenida Ibirapuera 2927 São Paulo-SP"
+ },
+ {
+  "nome": "Renaissance São Paulo Hotel",
+  "lat": -23.558393,
+  "lon": -46.66188,
+  "endereco": "Alameda Santos, 2233 Jardim Paulista São Paulo, SP"
+ },
+ {
+  "nome": "Hotel Intercity Paulista",
+  "lat": -23.555811,
+  "lon": -46.659653,
+  "endereco": "Rua Haddock Lobo, 294 São Paulo, SP"
+ },
+ {
+  "nome": "Pavilhão da Bienal Parque Ibirapuera",
+  "lat": -23.587927,
+  "lon": -46.65374,
+  "endereco": "Av. Pedro Álvares Cabral, s/n - Ibirapuera, São Paulo - SP"
+ },
+ {
+  "nome": "Espaço Immensità",
+  "lat": -23.498306,
+  "lon": -46.612328,
+  "endereco": "Av. Luiz Dumont Villares, 392 Santana, São Paulo"
+ },
+ {
+  "nome": "Fundação Bienal de São Paulo",
+  "lat": -23.587927,
+  "lon": -46.65374,
+  "endereco": "Av. Pedro Álvares Cabral, s/n - Parque do Ibirapuera - Portão 3"
+ },
+ {
+  "nome": "Hotel Panamby São Paulo",
+  "lat": -23.51914,
+  "lon": -46.667786,
+  "endereco": "Avenida Ordem e Progresso, 115 São Paulo, SP"
+ },
+ {
+  "nome": "Casa Higienópolis",
+  "lat": -23.547533,
+  "lon": -46.661793,
+  "endereco": "Avenida Higienópolis, 758 Higienópolis São Paulo, SP"
+ },
+ {
+  "nome": "Meliá Ibirapuera",
+  "lat": -23.60561,
+  "lon": -46.664593,
+  "endereco": "Av. Ibirapuera, 2534 - Indianópolis, São Paulo - SP"
+ },
+ {
+  "nome": "Amcham Business Center",
+  "lat": -23.629593,
+  "lon": -46.702541,
+  "endereco": "Rua da Paz, 1431 São Paulo, SP"
+ },
+ {
+  "nome": "Blue Tree Premium Morumbi",
+  "lat": -23.622887,
+  "lon": -46.696468,
+  "endereco": "Avenida Roque Petroni Júnior, 1000 Jardim das Acacias São Paulo, SP"
+ },
+ {
+  "nome": "Centro Cultural Tendal da Lapa",
+  "lat": -23.52156,
+  "lon": -46.69646,
+  "endereco": "Rua Guaicurus, 1100 - Lapa"
+ },
+ {
+  "nome": "Unique",
+  "lat": -23.581776,
+  "lon": -46.666695,
+  "endereco": "Av. Brigadeiro Luís Antônio, 4700 – Jardim Paulista – São Paulo/SP"
+ },
+ {
+  "nome": "Palácio Tangará",
+  "lat": -23.632076,
+  "lon": -46.722672,
+  "endereco": "R. Dep. Laércio Corte, 1501 - Vila Andrade, São Paulo - SP"
+ },
+ {
+  "nome": "Jockey Club de São Paulo",
+  "lat": -23.573723,
+  "lon": -46.701122,
+  "endereco": "Avenida Lineu de Paula Machado, 1263 São Paulo, SP"
+ },
+ {
+  "nome": "FECAP",
+  "lat": -23.557358,
+  "lon": -46.63681,
+  "endereco": "FECAP - Fundação Escola de Comércio Álvares Penteado - Campus Liberdade"
+ },
+ {
+  "nome": "Av. Paulista, 967",
+  "lat": -23.565496,
+  "lon": -46.651978,
+  "endereco": "Avenida Paulista, 967, Auditório - 9º andar, Bela Vista São Paulo, SP"
+ }
+]
