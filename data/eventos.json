@@ -427,9 +427,9 @@
   "local_id": 8,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-12-25T06:25:21.684356",
+  "visto_em": "2026-12-26T13:26:33.232476",
   "extra": {},
-  "atualizado_em": "2026-12-25T06:25:21.684557"
+  "atualizado_em": "2026-12-26T13:26:33.232667"
  },
  {
   "id": 13,
@@ -535,9 +535,9 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-12-25T06:25:27.905629",
+  "visto_em": "2026-12-26T13:26:37.582660",
   "extra": {},
-  "atualizado_em": "2026-12-25T06:25:27.905841"
+  "atualizado_em": "2026-12-26T13:26:37.582829"
  },
  {
   "id": 16,
@@ -571,9 +571,9 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-12-25T06:25:06.599535",
+  "visto_em": "2026-12-26T13:26:20.046810",
   "extra": {},
-  "atualizado_em": "2026-12-25T06:25:06.599745"
+  "atualizado_em": "2026-12-26T13:26:20.046983"
  },
  {
   "id": 17,
@@ -751,9 +751,9 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-12-25T06:25:30.223839",
+  "visto_em": "2026-12-26T13:26:40.073203",
   "extra": {},
-  "atualizado_em": "2026-12-25T06:25:30.224045"
+  "atualizado_em": "2026-12-26T13:26:40.073363"
  },
  {
   "id": 22,
@@ -2095,11 +2095,11 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": "2026-11-19T20:46:44.783824",
-  "visto_em": "2026-12-25T06:26:03.644017",
+  "visto_em": "2026-12-26T13:27:11.179909",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-25T06:26:03.644207"
+  "atualizado_em": "2026-12-26T13:27:11.180070"
  },
  {
   "id": 58,
@@ -3790,7 +3790,7 @@
   "lugar_fonte_id": "5e87afae7224f74e",
   "categoria": "shows",
   "imagem_url": "https://images.ticket360.com.br/images.ticket360/eventos/principal/34572-20261125140216.webp",
-  "preco_min": 84.0,
+  "preco_min": 96.0,
   "gratuito": false,
   "ingresso_url": "https://www.ticket360.com.br/evento/34572/ingressos-para-sorriso-maroto",
   "nome_norm": "sorriso maroto",
@@ -3805,11 +3805,11 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": "2026-11-28T20:19:22.720017",
-  "visto_em": "2026-12-25T06:24:34.858923",
+  "visto_em": "2026-12-26T13:25:48.781577",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-25T06:24:34.859630"
+  "atualizado_em": "2026-12-26T13:25:48.782821"
  },
  {
   "id": 103,
@@ -3843,11 +3843,11 @@
   "local_id": 38,
   "organizador_id": null,
   "coletado_em": "2026-11-28T20:19:24.988867",
-  "visto_em": "2026-12-25T06:24:39.543235",
+  "visto_em": "2026-12-26T13:25:53.124317",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-25T06:24:39.543435"
+  "atualizado_em": "2026-12-26T13:25:53.124759"
  },
  {
   "id": 104,
@@ -3866,7 +3866,7 @@
   "lugar_fonte_id": "node/9709143834",
   "categoria": "",
   "imagem_url": "https://images.ticket360.com.br/images.ticket360/eventos/principal/33265-20260525141819.webp",
-  "preco_min": 977.76,
+  "preco_min": 1086.4,
   "gratuito": false,
   "ingresso_url": "https://www.ticket360.com.br/evento/33265/ingressos-para-reveillon-hotel-sheraton-sp",
   "nome_norm": "reveillon hotel sheraton sp",
@@ -3881,11 +3881,11 @@
   "local_id": 39,
   "organizador_id": null,
   "coletado_em": "2026-11-28T20:19:27.284563",
-  "visto_em": "2026-12-25T06:25:46.774323",
+  "visto_em": "2026-12-26T13:26:55.544960",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-25T06:25:46.775796"
+  "atualizado_em": "2026-12-26T13:26:55.545384"
  },
  {
   "id": 105,
@@ -3919,11 +3919,11 @@
   "local_id": 40,
   "organizador_id": null,
   "coletado_em": "2026-11-29T20:41:50.089137",
-  "visto_em": "2026-12-25T06:25:49.242312",
+  "visto_em": "2026-12-26T13:26:57.937408",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-25T06:25:49.242818"
+  "atualizado_em": "2026-12-26T13:26:57.937590"
  },
  {
   "id": 106,
@@ -3957,11 +3957,11 @@
   "local_id": 5,
   "organizador_id": null,
   "coletado_em": "2026-11-29T20:41:52.349660",
-  "visto_em": "2026-12-25T06:25:51.550306",
+  "visto_em": "2026-12-26T13:27:00.181917",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-25T06:25:51.550502"
+  "atualizado_em": "2026-12-26T13:27:00.182077"
  },
  {
   "id": 107,
@@ -3995,11 +3995,11 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": "2026-11-29T20:41:54.528125",
-  "visto_em": "2026-12-25T06:25:04.128041",
+  "visto_em": "2026-12-26T13:26:17.666645",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-25T06:25:04.128244"
+  "atualizado_em": "2026-12-26T13:26:17.666819"
  },
  {
   "id": 108,
@@ -4033,11 +4033,11 @@
   "local_id": 5,
   "organizador_id": null,
   "coletado_em": "2026-11-29T20:41:56.679287",
-  "visto_em": "2026-12-25T06:25:13.563993",
+  "visto_em": "2026-12-26T13:26:26.644654",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-25T06:25:13.564188"
+  "atualizado_em": "2026-12-26T13:26:26.644797"
  },
  {
   "id": 109,
@@ -4299,11 +4299,11 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": "2026-12-02T02:59:10.735344",
-  "visto_em": "2026-12-25T06:25:32.549752",
+  "visto_em": "2026-12-26T13:26:42.231916",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-25T06:25:32.549958"
+  "atualizado_em": "2026-12-26T13:26:42.232082"
  },
  {
   "id": 116,
@@ -4337,11 +4337,11 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": "2026-12-02T02:59:48.782962",
-  "visto_em": "2026-12-25T06:25:56.378857",
+  "visto_em": "2026-12-26T13:27:04.521573",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-25T06:25:56.379064"
+  "atualizado_em": "2026-12-26T13:27:04.521743"
  },
  {
   "id": 117,
@@ -4831,11 +4831,11 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": "2026-12-05T20:42:09.567290",
-  "visto_em": "2026-12-25T06:25:34.865931",
+  "visto_em": "2026-12-26T13:26:44.400595",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-25T06:25:34.866150"
+  "atualizado_em": "2026-12-26T13:26:44.400764"
  },
  {
   "id": 130,
@@ -5211,11 +5211,11 @@
   "local_id": 5,
   "organizador_id": null,
   "coletado_em": "2026-12-08T18:46:49.825443",
-  "visto_em": "2026-12-25T06:25:53.852509",
+  "visto_em": "2026-12-26T13:27:02.306787",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-25T06:25:53.852727"
+  "atualizado_em": "2026-12-26T13:27:02.306956"
  },
  {
   "id": 140,
@@ -5553,11 +5553,11 @@
   "local_id": 7,
   "organizador_id": null,
   "coletado_em": "2026-12-13T04:41:17.488504",
-  "visto_em": "2026-12-25T06:25:58.739573",
+  "visto_em": "2026-12-26T13:27:06.762769",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-25T06:25:58.739780"
+  "atualizado_em": "2026-12-26T13:27:06.762937"
  },
  {
   "id": 149,
@@ -5591,11 +5591,11 @@
   "local_id": 5,
   "organizador_id": null,
   "coletado_em": "2026-12-13T04:41:22.513670",
-  "visto_em": "2026-12-25T06:26:06.011501",
+  "visto_em": "2026-12-26T13:27:13.427678",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-25T06:26:06.011758"
+  "atualizado_em": "2026-12-26T13:27:13.427845"
  },
  {
   "id": 150,
@@ -5629,11 +5629,11 @@
   "local_id": 6,
   "organizador_id": null,
   "coletado_em": "2026-12-13T04:41:24.825799",
-  "visto_em": "2026-12-25T06:25:16.345949",
+  "visto_em": "2026-12-26T13:26:28.931828",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-25T06:25:16.346146"
+  "atualizado_em": "2026-12-26T13:26:28.931992"
  },
  {
   "id": 151,
@@ -5857,11 +5857,11 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": "2026-12-14T14:30:18.289832",
-  "visto_em": "2026-12-25T06:25:39.759973",
+  "visto_em": "2026-12-26T13:26:48.735979",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-25T06:25:39.760162"
+  "atualizado_em": "2026-12-26T13:26:48.736154"
  },
  {
   "id": 157,
@@ -6427,11 +6427,11 @@
   "local_id": 8,
   "organizador_id": null,
   "coletado_em": "2026-12-17T13:26:34.617113",
-  "visto_em": "2026-12-25T06:25:25.538942",
+  "visto_em": "2026-12-26T13:26:35.392813",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-25T06:25:25.539138"
+  "atualizado_em": "2026-12-26T13:26:35.392981"
  },
  {
   "id": 172,
@@ -6465,11 +6465,11 @@
   "local_id": 2,
   "organizador_id": null,
   "coletado_em": "2026-12-17T13:27:20.692034",
-  "visto_em": "2026-12-25T06:26:08.418065",
+  "visto_em": "2026-12-26T13:27:15.611810",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-25T06:26:08.418859"
+  "atualizado_em": "2026-12-26T13:27:15.611978"
  },
  {
   "id": 173,
@@ -6503,11 +6503,11 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": "2026-12-18T22:11:49.871324",
-  "visto_em": "2026-12-25T06:25:37.246589",
+  "visto_em": "2026-12-26T13:26:46.554708",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-25T06:25:37.246859"
+  "atualizado_em": "2026-12-26T13:26:46.554883"
  },
  {
   "id": 174,
@@ -6807,10 +6807,124 @@
   "local_id": 9,
   "organizador_id": null,
   "coletado_em": "2026-12-23T23:15:03.948191",
-  "visto_em": "2026-12-25T06:26:01.039975",
+  "visto_em": "2026-12-26T13:27:08.966027",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-25T06:26:01.040174"
+  "atualizado_em": "2026-12-26T13:27:08.966167"
+ },
+ {
+  "id": 182,
+  "fonte": "visitesaopaulo",
+  "fonte_id": "aec7ef072f81c565ff3b",
+  "titulo": "Terreiro de Crioulo no Bar Templo",
+  "descricao": "",
+  "inicio": "2026-12-28T00:00:00",
+  "fim": "2026-12-28T00:00:00",
+  "local_nome": "Bar Templo",
+  "endereco": "Rua Guaimbé, 322 - Mooca - São Paulo - SP, São Paulo",
+  "lat": null,
+  "lon": null,
+  "url": "https://visitesaopaulo.com/evento/terreiro-de-crioulo-no-bar-templo-2026/",
+  "lugar_fonte": "receita",
+  "lugar_fonte_id": "041ef74f22643b8b",
+  "categoria": "",
+  "imagem_url": "",
+  "preco_min": null,
+  "gratuito": false,
+  "ingresso_url": "",
+  "nome_norm": "terreiro de crioulo no bar templo",
+  "status": "agendado",
+  "fuso": "",
+  "data_incerta": false,
+  "preco_max": null,
+  "moeda": "",
+  "classificacao_indicativa": "",
+  "acessibilidade": "",
+  "url_oficial": "https://visitesaopaulo.com/evento/terreiro-de-crioulo-no-bar-templo-2026/",
+  "local_id": 67,
+  "organizador_id": null,
+  "coletado_em": "2026-12-26T13:28:04.928579",
+  "visto_em": "2026-12-26T13:28:04.929636",
+  "extra": {
+   "prioridade": 40
+  },
+  "atualizado_em": "2026-12-26T13:32:26.714322"
+ },
+ {
+  "id": 183,
+  "fonte": "visitesaopaulo",
+  "fonte_id": "52d797c41bed532ee5fd",
+  "titulo": "Corrida Internacional de São Silvestre",
+  "descricao": "",
+  "inicio": "2026-12-31T00:00:00",
+  "fim": "2026-12-31T00:00:00",
+  "local_nome": "Avenida Paulista",
+  "endereco": "Largada: Av. Paulista, 2.000/Chegada: Av. Paulista, 900, São Paulo",
+  "lat": null,
+  "lon": null,
+  "url": "https://visitesaopaulo.com/evento/corrida-internacional-de-sao-silvestre-2026/",
+  "lugar_fonte": "",
+  "lugar_fonte_id": "",
+  "categoria": "",
+  "imagem_url": "",
+  "preco_min": null,
+  "gratuito": false,
+  "ingresso_url": "",
+  "nome_norm": "corrida internacional de sao silvestre",
+  "status": "agendado",
+  "fuso": "",
+  "data_incerta": false,
+  "preco_max": null,
+  "moeda": "",
+  "classificacao_indicativa": "",
+  "acessibilidade": "",
+  "url_oficial": "https://visitesaopaulo.com/evento/corrida-internacional-de-sao-silvestre-2026/",
+  "local_id": 68,
+  "organizador_id": null,
+  "coletado_em": "2026-12-26T13:29:06.767138",
+  "visto_em": "2026-12-26T13:29:06.767614",
+  "extra": {
+   "prioridade": 40
+  },
+  "atualizado_em": "2026-12-26T13:29:06.767951"
+ },
+ {
+  "id": 184,
+  "fonte": "visitesaopaulo",
+  "fonte_id": "fcb68893cb815022a2da",
+  "titulo": "Indiana Nomma Jazz Quarteto no JazzB: Tributo a Billie Holiday",
+  "descricao": "ndiana Nomma Jazz Quarteto no JazzB: Tributo a Billie Holiday\n\nSábado, 02 de janeiro de 2027, às 21h\n\nO JazzB recebe o Indiana Nomma Jazz Quarteto. A cantora hondurenha-brasileira apresenta um espetáculo em homenagem a Billie Holiday, uma das vozes mais importantes da história do jazz.\n\nSobre o Show O repertório percorre clássicos eternizados por Billie Holiday, interpretados em formato de quarteto. O programa inclui canções emblemáticas como \"Lady Sings the Blues\", \"Strange Fruit\", \"God Bless the Child\", \"My Man\", \"Them There Eyes\", \"Fine and Mellow\" e \"Blue Moon\", entre outros temas marcantes da trajetória da homenageada.\n\nSobre a Artista Nascida em Honduras, Indiana Nomma soma 30 anos de carreira internacional e é reconhecida por sua versatilidade no jazz e na música latino-americana. A sua discografia conta com sete álbuns lançados, dos quais três foram finalistas do Prêmio da Música Brasileira — com destaque para \"Unexpected\", gravado em parceria com o pianista Osmar Milito, trabalho que evidencia sua atuação no universo jazzístico.\n\nFormação\n\nIndiana Nomma – Voz\nDaniel Grajew: Piano\nNilton Leonarde: baixo\nLael Medina: Bateria",
+  "inicio": "2027-01-02T00:00:00",
+  "fim": "2027-01-02T00:00:00",
+  "local_nome": "JazzB",
+  "endereco": "Rua General Jardim, 43 Vila Buarque\n\nSão Paulo, SP, São Paulo",
+  "lat": null,
+  "lon": null,
+  "url": "https://visitesaopaulo.com/evento/indiana-nomma-jazz-quarteto-no-jazzb-tributo-a-billie-holiday-2027/",
+  "lugar_fonte": "",
+  "lugar_fonte_id": "",
+  "categoria": "shows",
+  "imagem_url": "",
+  "preco_min": null,
+  "gratuito": false,
+  "ingresso_url": "",
+  "nome_norm": "indiana nomma jazz quarteto no jazzb tributo a billie holiday",
+  "status": "agendado",
+  "fuso": "",
+  "data_incerta": false,
+  "preco_max": null,
+  "moeda": "",
+  "classificacao_indicativa": "",
+  "acessibilidade": "",
+  "url_oficial": "https://visitesaopaulo.com/evento/indiana-nomma-jazz-quarteto-no-jazzb-tributo-a-billie-holiday-2027/",
+  "local_id": 69,
+  "organizador_id": null,
+  "coletado_em": "2026-12-26T13:29:35.092818",
+  "visto_em": "2026-12-26T13:29:35.093250",
+  "extra": {
+   "prioridade": 40
+  },
+  "atualizado_em": "2026-12-26T13:29:35.096250"
  }
 ]
