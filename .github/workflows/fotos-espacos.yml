@@ -2,7 +2,7 @@ name: Fotos dos espaços de evento (candidatas)
 on:
   push:
     branches: [claude/fotos-espacos]
-    paths: [scripts/fotos_espacos/robo.py, scripts/fotos_espacos/espacos.json, .github/workflows/fotos-espacos.yml]
+    paths: [scripts/fotos_espacos/robo.py, scripts/fotos_espacos/faltam.json, scripts/fotos_espacos/sites.py, .github/workflows/fotos-espacos.yml]
 permissions:
   contents: write
 concurrency:
@@ -22,7 +22,7 @@ jobs:
         run: |
           git config user.name bot-turiz
           git config user.email bot-turiz@users.noreply.github.com
-          git add scripts/fotos_espacos/saida
+          git add scripts/fotos_espacos/saida2
           git diff --cached --quiet && exit 0
           git commit -q -m "fotos: candidatas dos espaços"
           git push -q origin HEAD:claude/fotos-espacos

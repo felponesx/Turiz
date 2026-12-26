@@ -1,0 +1,402 @@
+[
+ {
+  "nome": "Theatro Municipal de São Paulo",
+  "foto": false,
+  "hora": true
+ },
+ {
+  "nome": "Juventus Live Hall",
+  "foto": false,
+  "hora": true
+ },
+ {
+  "nome": "Bar Templo",
+  "foto": true,
+  "hora": true
+ },
+ {
+  "nome": "Camarote Paulista",
+  "foto": true,
+  "hora": true
+ },
+ {
+  "nome": "Sheraton WTC",
+  "foto": true,
+  "hora": true
+ },
+ {
+  "nome": "Sonora Garden (Canindé)",
+  "foto": true,
+  "hora": true
+ },
+ {
+  "nome": "Bourbon Street Music Club",
+  "foto": true,
+  "hora": false
+ },
+ {
+  "nome": "JazzB",
+  "foto": true,
+  "hora": true
+ },
+ {
+  "nome": "Teatro Bibi Ferreira",
+  "foto": true,
+  "hora": true
+ },
+ {
+  "nome": "Teatro Youtube",
+  "foto": false,
+  "hora": true
+ },
+ {
+  "nome": "Audio",
+  "foto": true,
+  "hora": true
+ },
+ {
+  "nome": "Teatro Santa Cruz",
+  "foto": true,
+  "hora": true
+ },
+ {
+  "nome": "Cine Joia",
+  "foto": true,
+  "hora": true
+ },
+ {
+  "nome": "Teatro UNICID",
+  "foto": true,
+  "hora": false
+ },
+ {
+  "nome": "Carioca Club Pinheiros",
+  "foto": false,
+  "hora": true
+ },
+ {
+  "nome": "The Cavern Pub",
+  "foto": true,
+  "hora": true
+ },
+ {
+  "nome": "Teatro Bradesco",
+  "foto": true,
+  "hora": false
+ },
+ {
+  "nome": "Teatro Jardim Sul",
+  "foto": true,
+  "hora": true
+ },
+ {
+  "nome": "Teatro Fernando Torres",
+  "foto": true,
+  "hora": true
+ },
+ {
+  "nome": "Casa Rockambole",
+  "foto": true,
+  "hora": true
+ },
+ {
+  "nome": "Teatro Gamaro",
+  "foto": false,
+  "hora": true
+ },
+ {
+  "nome": "Terra SP",
+  "foto": true,
+  "hora": true
+ },
+ {
+  "nome": "Hangar 110",
+  "foto": true,
+  "hora": true
+ },
+ {
+  "nome": "Mercado Livre Arena Pacaembu",
+  "foto": false,
+  "hora": true
+ },
+ {
+  "nome": "Casa Natura Musical",
+  "foto": true,
+  "hora": false
+ },
+ {
+  "nome": "Vibra São Paulo",
+  "foto": true,
+  "hora": true
+ },
+ {
+  "nome": "Theatro São Pedro",
+  "foto": false,
+  "hora": true
+ },
+ {
+  "nome": "WTC Events Center",
+  "foto": false,
+  "hora": true
+ },
+ {
+  "nome": "Autódromo de Interlagos",
+  "foto": false,
+  "hora": true
+ },
+ {
+  "nome": "APCD",
+  "foto": false,
+  "hora": true
+ },
+ {
+  "nome": "Teatro Ítalo Brasileiro",
+  "foto": true,
+  "hora": true
+ },
+ {
+  "nome": "Brasas SP",
+  "foto": true,
+  "hora": true
+ },
+ {
+  "nome": "CTN - Centro de Tradições Nordestinas",
+  "foto": true,
+  "hora": false
+ },
+ {
+  "nome": "Teatro Renault",
+  "foto": true,
+  "hora": false
+ },
+ {
+  "nome": "Varanda Estaiada",
+  "foto": true,
+  "hora": true
+ },
+ {
+  "nome": "Bona Casa de Música",
+  "foto": true,
+  "hora": true
+ },
+ {
+  "nome": "São Paulo Expo",
+  "foto": false,
+  "hora": true
+ },
+ {
+  "nome": "Cubo Itaú",
+  "foto": true,
+  "hora": true
+ },
+ {
+  "nome": "Teatro Cultura Artística",
+  "foto": true,
+  "hora": true
+ },
+ {
+  "nome": "Sheraton São Paulo WTC Hotel",
+  "foto": true,
+  "hora": true
+ },
+ {
+  "nome": "Fino da Bossa",
+  "foto": true,
+  "hora": true
+ },
+ {
+  "nome": "Komplexo Tempo",
+  "foto": true,
+  "hora": true
+ },
+ {
+  "nome": "Estância Alto da Serra",
+  "foto": false,
+  "hora": true
+ },
+ {
+  "nome": "Nubank Parque",
+  "foto": false,
+  "hora": true
+ },
+ {
+  "nome": "Teatro Mooca",
+  "foto": true,
+  "hora": true
+ },
+ {
+  "nome": "Sambódromo do Anhembi",
+  "foto": false,
+  "hora": true
+ },
+ {
+  "nome": "Suhai Music Hall",
+  "foto": true,
+  "hora": true
+ },
+ {
+  "nome": "Transamerica Expo Center",
+  "foto": false,
+  "hora": true
+ },
+ {
+  "nome": "Centro de Convenções Frei Caneca",
+  "foto": false,
+  "hora": true
+ },
+ {
+  "nome": "Centro de Convenções Rebouças",
+  "foto": false,
+  "hora": true
+ },
+ {
+  "nome": "Tivoli Mofarrej - São Paulo",
+  "foto": true,
+  "hora": true
+ },
+ {
+  "nome": "InterContinental São Paulo",
+  "foto": true,
+  "hora": true
+ },
+ {
+  "nome": "Estádio do MorumBIS",
+  "foto": false,
+  "hora": true
+ },
+ {
+  "nome": "Holiday Inn Parque Anhembi",
+  "foto": true,
+  "hora": true
+ },
+ {
+  "nome": "Auditório AXIA Ibirapuera",
+  "foto": true,
+  "hora": true
+ },
+ {
+  "nome": "Auri Faria Lima – Teatro Dulce Auriemo",
+  "foto": true,
+  "hora": true
+ },
+ {
+  "nome": "Espaço Center 3",
+  "foto": true,
+  "hora": true
+ },
+ {
+  "nome": "MZ Arena",
+  "foto": true,
+  "hora": true
+ },
+ {
+  "nome": "Tokio Marine Hall",
+  "foto": true,
+  "hora": false
+ },
+ {
+  "nome": "Grand Hyatt São Paulo",
+  "foto": true,
+  "hora": true
+ },
+ {
+  "nome": "Centro de Eventos São Luís",
+  "foto": true,
+  "hora": true
+ },
+ {
+  "nome": "Novotel São Paulo Center Norte",
+  "foto": true,
+  "hora": true
+ },
+ {
+  "nome": "Milenium Centro de Convenções",
+  "foto": true,
+  "hora": true
+ },
+ {
+  "nome": "Pullman São Paulo Vila Olímpia",
+  "foto": true,
+  "hora": true
+ },
+ {
+  "nome": "Auditório Plaza Centenário",
+  "foto": true,
+  "hora": true
+ },
+ {
+  "nome": "Wyndham São Paulo Ibirapuera Hotel",
+  "foto": true,
+  "hora": true
+ },
+ {
+  "nome": "Renaissance São Paulo Hotel",
+  "foto": true,
+  "hora": true
+ },
+ {
+  "nome": "Hotel Intercity Paulista",
+  "foto": true,
+  "hora": true
+ },
+ {
+  "nome": "Espaço Immensità",
+  "foto": true,
+  "hora": true
+ },
+ {
+  "nome": "Fundação Bienal de São Paulo",
+  "foto": true,
+  "hora": true
+ },
+ {
+  "nome": "Hotel Panamby São Paulo",
+  "foto": false,
+  "hora": true
+ },
+ {
+  "nome": "Casa Higienópolis",
+  "foto": true,
+  "hora": true
+ },
+ {
+  "nome": "Meliá Ibirapuera",
+  "foto": true,
+  "hora": true
+ },
+ {
+  "nome": "Amcham Business Center",
+  "foto": true,
+  "hora": true
+ },
+ {
+  "nome": "Blue Tree Premium Morumbi",
+  "foto": true,
+  "hora": true
+ },
+ {
+  "nome": "Centro Cultural Tendal da Lapa",
+  "foto": true,
+  "hora": true
+ },
+ {
+  "nome": "Unique",
+  "foto": true,
+  "hora": true
+ },
+ {
+  "nome": "Palácio Tangará",
+  "foto": true,
+  "hora": true
+ },
+ {
+  "nome": "Jockey Club de São Paulo",
+  "foto": false,
+  "hora": true
+ },
+ {
+  "nome": "FECAP",
+  "foto": true,
+  "hora": true
+ }
+]
