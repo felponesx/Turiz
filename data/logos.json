@@ -1,5 +1,5 @@
 {
-"gerado_em": "2026-12-25T15:40:13+00:00",
+"gerado_em": "2026-12-26T14:53:08+00:00",
 "logos": {
 "osm:node/10015683256": {
 "altura": 71,
@@ -1561,6 +1561,19 @@
 "status": "pendente",
 "url_origem": "https://aqueijaria.com.br/brand/a-queijaria-logo.png"
 },
+"osm:node/5322369576": {
+"altura": 88,
+"arquivo": "cd9469d96c67.webp",
+"confianca": 0.5,
+"em": "2026-12-26",
+"largura": 192,
+"licenca": "Public domain",
+"metodo": "commons",
+"nome": "Subway",
+"pagina": "https://commons.wikimedia.org/wiki/File:Subway_logo_(with_slogan).svg",
+"status": "pendente",
+"url_origem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Subway_logo_%28with_slogan%29.svg/500px-Subway_logo_%28with_slogan%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
 "osm:node/5359986823": {
 "altura": 180,
 "arquivo": "a85755563e41.webp",
@@ -2067,6 +2080,19 @@
 "pagina": "https://labraciera.com.br/",
 "status": "pendente",
 "url_origem": "https://labraciera.com.br/apple-touch-icon.png"
+},
+"osm:node/9717887169": {
+"altura": 88,
+"arquivo": "cd9469d96c67.webp",
+"confianca": 0.5,
+"em": "2026-12-26",
+"largura": 192,
+"licenca": "Public domain",
+"metodo": "commons",
+"nome": "Subway",
+"pagina": "https://commons.wikimedia.org/wiki/File:Subway_logo_(with_slogan).svg",
+"status": "pendente",
+"url_origem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Subway_logo_%28with_slogan%29.svg/500px-Subway_logo_%28with_slogan%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
 },
 "osm:node/9842072720": {
 "altura": 151,
@@ -3577,6 +3603,7 @@
 "osm:node/10102653095": "2026-12-20",
 "osm:node/10102653096": "2026-12-25",
 "osm:node/10121749217": "2026-12-20",
+"osm:node/10173790606": "2026-12-26",
 "osm:node/10187063144": "2026-12-20",
 "osm:node/10235748146": "2026-12-20",
 "osm:node/10247962171": "2026-12-23",
@@ -3650,6 +3677,7 @@
 "osm:node/12405135052": "2026-12-20",
 "osm:node/12405135055": "2026-12-20",
 "osm:node/12409668701": "2026-12-20",
+"osm:node/12423217867": "2026-12-26",
 "osm:node/12444706101": "2026-12-20",
 "osm:node/12469595301": "2026-12-20",
 "osm:node/12469626101": "2026-12-20",
@@ -3670,6 +3698,7 @@
 "osm:node/12848933702": "2026-12-20",
 "osm:node/12861662077": "2026-12-20",
 "osm:node/12899675165": "2026-12-20",
+"osm:node/12988628145": "2026-12-26",
 "osm:node/13018083176": "2026-12-20",
 "osm:node/13134879736": "2026-12-20",
 "osm:node/13141694987": "2026-12-20",
@@ -3755,6 +3784,8 @@
 "osm:node/2360726173": "2026-12-20",
 "osm:node/2380731344": "2026-12-20",
 "osm:node/2419408204": "2026-12-20",
+"osm:node/2428249229": "2026-12-26",
+"osm:node/2428249759": "2026-12-26",
 "osm:node/2558589778": "2026-12-20",
 "osm:node/2610217600": "2026-12-20",
 "osm:node/2637707882": "2026-12-21",
@@ -3921,6 +3952,7 @@
 "osm:node/5279560021": "2026-12-20",
 "osm:node/5288683121": "2026-12-20",
 "osm:node/5294424550": "2026-12-20",
+"osm:node/5322369576": "2026-12-26",
 "osm:node/5323842922": "2026-12-20",
 "osm:node/5326457142": "2026-12-20",
 "osm:node/5359986823": "2026-12-20",
@@ -4021,6 +4053,7 @@
 "osm:node/9506789988": "2026-12-25",
 "osm:node/9674272030": "2026-12-20",
 "osm:node/9694502083": "2026-12-20",
+"osm:node/9717887169": "2026-12-26",
 "osm:node/9842072720": "2026-12-20",
 "osm:node/9848226599": "2026-12-20",
 "osm:node/9848258296": "2026-12-20",
@@ -4110,6 +4143,7 @@
 "osm:way/1384382704": "2026-12-20",
 "osm:way/1384779206": "2026-12-20",
 "osm:way/1409290025": "2026-12-20",
+"osm:way/1409293771": "2026-12-26",
 "osm:way/1411026522": "2026-12-20",
 "osm:way/1415735477": "2026-12-20",
 "osm:way/1421737373": "2026-12-20",
@@ -4173,6 +4207,8 @@
 "osm:way/449262109": "2026-12-20",
 "osm:way/450165411": "2026-12-20",
 "osm:way/450691341": "2026-12-20",
+"osm:way/457506931": "2026-12-26",
+"osm:way/457506932": "2026-12-26",
 "osm:way/458971453": "2026-12-20",
 "osm:way/464247862": "2026-12-20",
 "osm:way/464248333": "2026-12-23",
