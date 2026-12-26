@@ -2,18 +2,40 @@ name: Sondagem da agenda da Prefeitura
 on:
   push:
     branches: [claude/prefeitura-eventos]
-    paths: [scripts/sonda_prefeitura/sonda.py, .github/workflows/sonda-prefeitura.yml]
+    paths: [.github/workflows/sonda-prefeitura.yml]
 permissions:
   contents: write
 jobs:
-  sonda:
+  ensaio:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
-      - run: python3 scripts/sonda_prefeitura/sonda.py
+      - uses: actions/checkout@v4
+        with: { ref: claude/eventos-prefeitura, path: robo }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Rodar o robô de eventos só com a Prefeitura (nada vai para a main)
+        run: |
+          mkdir -p scripts/sonda_prefeitura/saida
+          cd robo
+          pip install -q -r requirements.txt
+          python restaurar.py > ../scripts/sonda_prefeitura/saida/ensaio.log 2>&1
+          python coletar_eventos.py rodar --fonte prefeitura-sp --forcar >> ../scripts/sonda_prefeitura/saida/ensaio.log 2>&1 || true
+          git status --short data >> ../scripts/sonda_prefeitura/saida/ensaio.log
+          grep -rl "prefeitura-sp" data | head >> ../scripts/sonda_prefeitura/saida/ensaio.log || true
+          python - <<'PY' >> ../scripts/sonda_prefeitura/saida/ensaio.log
+          from sqlalchemy import select
+          from app.db import SessionLocal
+          from app.models import Evento
+          from app.eventos.consulta import serializar
+          with SessionLocal() as db:
+              evs = [e for e in serializar(db, list(db.scalars(select(Evento))), completo=True) if "refeitura" in str(e)]
+          import json
+          print(len(evs)); print(json.dumps(evs[:8], ensure_ascii=False, default=str)[:6000])
+          PY
       - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add scripts/sonda_prefeitura/saida
-          git commit -m "prefeitura: resultado da sondagem" && git push || echo "nada a salvar"
+          git add scripts/sonda_prefeitura/saida/ensaio.log
+          git commit -m "prefeitura: ensaio do robô" && git push || echo "nada a salvar"
