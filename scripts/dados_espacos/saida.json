@@ -1,0 +1,1032 @@
+{
+ "espacos": {
+  "Theatro Municipal de São Paulo": {
+   "lat": -23.5452804,
+   "lon": -46.6386378,
+   "horario": "",
+   "osm": "https://www.openstreetmap.org/way/46927931"
+  },
+  "Sheraton WTC": {
+   "lat": -23.6089102,
+   "lon": -46.695981,
+   "horario": "",
+   "osm": "https://www.openstreetmap.org/node/11817576080"
+  },
+  "Avenida Paulista": {
+   "lat": -23.5575814,
+   "lon": -46.6606235,
+   "horario": "",
+   "osm": "https://www.openstreetmap.org/way/1313063053"
+  },
+  "Bourbon Street Music Club": {
+   "lat": -23.6126513,
+   "lon": -46.6689334,
+   "horario": "Tu-Su 19:30-02:00",
+   "osm": "https://www.openstreetmap.org/way/521401843"
+  },
+  "Teatro Bibi Ferreira": {
+   "lat": -23.5580671,
+   "lon": -46.6409724,
+   "horario": "",
+   "osm": "https://www.openstreetmap.org/way/423508935"
+  },
+  "Canto da Ema": {
+   "lat": -23.5619164,
+   "lon": -46.6948483,
+   "horario": "",
+   "osm": "https://www.openstreetmap.org/node/9690988517"
+  },
+  "Teatro Youtube": {
+   "lat": -23.5592181,
+   "lon": -46.6604527,
+   "horario": "",
+   "osm": "https://www.openstreetmap.org/node/14080506981"
+  },
+  "Cine Joia": {
+   "lat": -23.5533079,
+   "lon": -46.635924,
+   "horario": "",
+   "osm": "https://www.openstreetmap.org/way/424630894"
+  },
+  "Shopping Metro Tatuapé": {
+   "lat": -23.541689,
+   "lon": -46.5770464,
+   "horario": "Mo-Sa 10:00-22:00; Su 14:00-20:00; PH 14:00-20:00",
+   "osm": "https://www.openstreetmap.org/way/17925935"
+  },
+  "Teatro Bradesco": {
+   "lat": -23.5261736,
+   "lon": -46.6804331,
+   "horario": "",
+   "osm": "https://www.openstreetmap.org/node/1784841566"
+  },
+  "MASP": {
+   "lat": -23.5614984,
+   "lon": -46.6559642,
+   "horario": "Tu-Su 10:00-18:00; Th 10:00-20:00",
+   "osm": "https://www.openstreetmap.org/way/1370081491"
+  },
+  "Distrito Anhembi": {
+   "lat": -23.5161121,
+   "lon": -46.6425553,
+   "horario": "",
+   "osm": "https://www.openstreetmap.org/way/1298219727"
+  },
+  "Teatro Fernando Torres": {
+   "lat": -23.542648,
+   "lon": -46.5694127,
+   "horario": "",
+   "osm": "https://www.openstreetmap.org/node/2344650705"
+  },
+  "Teatro Gamaro": {
+   "lat": -23.5517347,
+   "lon": -46.6102726,
+   "horario": "",
+   "osm": "https://www.openstreetmap.org/node/11774635983"
+  },
+  "Mercado Livre Arena Pacaembu": {
+   "lat": -23.5485641,
+   "lon": -46.6653519,
+   "horario": "",
+   "osm": "https://www.openstreetmap.org/way/666148829"
+  },
+  "BTG Pactual Hall": {
+   "lat": -23.6510407,
+   "lon": -46.7210922,
+   "horario": "",
+   "osm": "https://www.openstreetmap.org/node/14079330890"
+  },
+  "Casa Natura Musical": {
+   "lat": -23.5679567,
+   "lon": -46.6908336,
+   "horario": "",
+   "osm": "https://www.openstreetmap.org/node/7179057690"
+  },
+  "Espaço Unimed": {
+   "lat": -23.5280411,
+   "lon": -46.6680132,
+   "horario": "",
+   "osm": "https://www.openstreetmap.org/way/376406888"
+  },
+  "Vibra São Paulo": {
+   "lat": -23.648223,
+   "lon": -46.72432,
+   "horario": "",
+   "osm": "https://www.openstreetmap.org/relation/22232180"
+  },
+  "Theatro São Pedro": {
+   "lat": -23.5324015,
+   "lon": -46.6537798,
+   "horario": "",
+   "osm": "https://www.openstreetmap.org/way/1031641386"
+  },
+  "Autódromo de Interlagos": {
+   "lat": -23.7018189,
+   "lon": -46.696924,
+   "horario": "",
+   "osm": "https://www.openstreetmap.org/relation/2560355"
+  },
+  "Teatro Renault": {
+   "lat": -23.5542235,
+   "lon": -46.6382481,
+   "horario": "Tu-Sa 12:00-20:00; Su 13:00-20:00; PH 13:00-20:00",
+   "osm": "https://www.openstreetmap.org/way/217333507"
+  },
+  "Parque Ibirapuera": {
+   "lat": -23.5877126,
+   "lon": -46.6585214,
+   "horario": "05:00-24:00",
+   "osm": "https://www.openstreetmap.org/way/125450993"
+  },
+  "São Paulo Expo": {
+   "lat": -23.645074,
+   "lon": -46.6295436,
+   "horario": "",
+   "osm": "https://www.openstreetmap.org/way/49734449"
+  },
+  "Expo Center Norte": {
+   "lat": -23.5102917,
+   "lon": -46.612085,
+   "horario": "",
+   "osm": "https://www.openstreetmap.org/way/222841863"
+  },
+  "Cubo Itaú": {
+   "lat": -23.5966594,
+   "lon": -46.6865907,
+   "horario": "",
+   "osm": "https://www.openstreetmap.org/node/11135386540"
+  },
+  "Teatro Cultura Artística": {
+   "lat": -23.5491702,
+   "lon": -46.6459075,
+   "horario": "",
+   "osm": "https://www.openstreetmap.org/way/204071644"
+  },
+  "Sheraton São Paulo WTC Hotel": {
+   "lat": -23.6089102,
+   "lon": -46.695981,
+   "horario": "",
+   "osm": "https://www.openstreetmap.org/node/11817576080"
+  },
+  "Mosteiro de São Bento – São Paulo": {
+   "lat": -23.5433858,
+   "lon": -46.6341649,
+   "horario": "Mo-Fr 06:00-18:00; Th off; Sa-Su 06:00-12:00,16:00-18:00",
+   "osm": "https://www.openstreetmap.org/relation/4611189"
+  },
+  "Estância Alto da Serra": {
+   "lat": -23.7932439,
+   "lon": -46.5089097,
+   "horario": "",
+   "osm": "https://www.openstreetmap.org/way/1081021088"
+  },
+  "Nubank Parque": {
+   "lat": -23.5274971,
+   "lon": -46.6785281,
+   "horario": "",
+   "osm": "https://www.openstreetmap.org/way/231044849"
+  },
+  "Sambódromo do Anhembi": {
+   "lat": -23.516492,
+   "lon": -46.6452063,
+   "horario": "",
+   "osm": "https://www.openstreetmap.org/way/203621979"
+  },
+  "Memorial da América Latina": {
+   "lat": -23.5275414,
+   "lon": -46.6654403,
+   "horario": "Tu-Su 09:00-18:00",
+   "osm": "https://www.openstreetmap.org/relation/4466370"
+  },
+  "Transamerica Expo Center": {
+   "lat": -23.6488913,
+   "lon": -46.7187124,
+   "horario": "",
+   "osm": "https://www.openstreetmap.org/relation/1676407"
+  },
+  "Centro de Convenções Frei Caneca": {
+   "lat": -23.5537927,
+   "lon": -46.6527566,
+   "horario": "",
+   "osm": "https://www.openstreetmap.org/node/9711932319"
+  },
+  "Centro de Convenções Rebouças": {
+   "lat": -23.5578447,
+   "lon": -46.6680344,
+   "horario": "",
+   "osm": "https://www.openstreetmap.org/node/5119087522"
+  },
+  "Tivoli Mofarrej - São Paulo": {
+   "lat": -23.5641063,
+   "lon": -46.655812,
+   "horario": "",
+   "osm": "https://www.openstreetmap.org/way/563180088"
+  },
+  "InterContinental São Paulo": {
+   "lat": -23.5661209,
+   "lon": -46.6543782,
+   "horario": "",
+   "osm": "https://www.openstreetmap.org/way/412788229"
+  },
+  "Hcor": {
+   "lat": -23.5743656,
+   "lon": -46.6433623,
+   "horario": "24/7",
+   "osm": "https://www.openstreetmap.org/node/14409258701"
+  },
+  "Estádio do MorumBIS": {
+   "lat": -23.6001016,
+   "lon": -46.7201264,
+   "horario": "",
+   "osm": "https://www.openstreetmap.org/way/715674760"
+  },
+  "Holiday Inn Parque Anhembi": {
+   "lat": -23.5166445,
+   "lon": -46.6387644,
+   "horario": "",
+   "osm": "https://www.openstreetmap.org/relation/17793104"
+  },
+  "Hospital Alemão Oswaldo Cruz": {
+   "lat": -23.5692685,
+   "lon": -46.6429812,
+   "horario": "",
+   "osm": "https://www.openstreetmap.org/way/369787169"
+  },
+  "Tokio Marine Hall": {
+   "lat": -23.6387522,
+   "lon": -46.7206428,
+   "horario": "",
+   "osm": "https://www.openstreetmap.org/way/1258845669"
+  },
+  "Grand Hyatt São Paulo": {
+   "lat": -23.6165465,
+   "lon": -46.6975882,
+   "horario": "",
+   "osm": "https://www.openstreetmap.org/way/456656118"
+  },
+  "Pullman São Paulo Vila Olímpia": {
+   "lat": -23.5959053,
+   "lon": -46.6843542,
+   "horario": "",
+   "osm": "https://www.openstreetmap.org/way/756949913"
+  },
+  "Renaissance São Paulo Hotel": {
+   "lat": -23.5589611,
+   "lon": -46.662371,
+   "horario": "",
+   "osm": "https://www.openstreetmap.org/way/1441910454"
+  },
+  "Hotel Intercity Paulista": {
+   "lat": -23.5557453,
+   "lon": -46.6597169,
+   "horario": "",
+   "osm": "https://www.openstreetmap.org/way/405786412"
+  },
+  "Hotel Panamby São Paulo": {
+   "lat": -23.5191538,
+   "lon": -46.6676814,
+   "horario": "",
+   "osm": "https://www.openstreetmap.org/node/7041160063"
+  },
+  "Meliá Ibirapuera": {
+   "lat": -23.6056275,
+   "lon": -46.664618,
+   "horario": "",
+   "osm": "https://www.openstreetmap.org/way/521403586"
+  },
+  "Blue Tree Premium Morumbi": {
+   "lat": -23.6227687,
+   "lon": -46.6963688,
+   "horario": "",
+   "osm": "https://www.openstreetmap.org/way/314131041"
+  },
+  "Palácio Tangará": {
+   "lat": -23.6318149,
+   "lon": -46.7225683,
+   "horario": "",
+   "osm": "https://www.openstreetmap.org/node/11779813452"
+  },
+  "FECAP": {
+   "lat": -23.5572348,
+   "lon": -46.6371259,
+   "horario": "Mo-Fr 07:30-21:50; Sa 08:00-16:50",
+   "osm": "https://www.openstreetmap.org/way/431397415"
+  }
+ },
+ "estacoes": [
+  {
+   "n": "Vila Madalena",
+   "lat": -23.5465,
+   "lon": -46.69112,
+   "t": "metro"
+  },
+  {
+   "n": "Anhangabaú",
+   "lat": -23.54774,
+   "lon": -46.63935,
+   "t": "metro"
+  },
+  {
+   "n": "Brás",
+   "lat": -23.54786,
+   "lon": -46.61592,
+   "t": "metro"
+  },
+  {
+   "n": "Pedro II",
+   "lat": -23.5497,
+   "lon": -46.62598,
+   "t": "metro"
+  },
+  {
+   "n": "Tamanduateí",
+   "lat": -23.59261,
+   "lon": -46.58945,
+   "t": "trem"
+  },
+  {
+   "n": "Tamanduateí",
+   "lat": -23.59278,
+   "lon": -46.58951,
+   "t": "metro"
+  },
+  {
+   "n": "Ipiranga",
+   "lat": -23.58249,
+   "lon": -46.59663,
+   "t": "trem"
+  },
+  {
+   "n": "Cidade Jardim",
+   "lat": -23.58524,
+   "lon": -46.69118,
+   "t": "trem"
+  },
+  {
+   "n": "Ceasa",
+   "lat": -23.53749,
+   "lon": -46.74253,
+   "t": "trem"
+  },
+  {
+   "n": "Villa Lobos - Jaguaré",
+   "lat": -23.54599,
+   "lon": -46.73285,
+   "t": "trem"
+  },
+  {
+   "n": "Cidade Universitária",
+   "lat": -23.5576,
+   "lon": -46.71187,
+   "t": "trem"
+  },
+  {
+   "n": "Pinheiros",
+   "lat": -23.56643,
+   "lon": -46.70306,
+   "t": "trem"
+  },
+  {
+   "n": "Hebraica - Rebouças",
+   "lat": -23.57357,
+   "lon": -46.69864,
+   "t": "trem"
+  },
+  {
+   "n": "Berrini - Casas Bahia",
+   "lat": -23.60471,
+   "lon": -46.69678,
+   "t": "trem"
+  },
+  {
+   "n": "Morumbi - Claro",
+   "lat": -23.62159,
+   "lon": -46.70164,
+   "t": "trem"
+  },
+  {
+   "n": "Vila Olímpia",
+   "lat": -23.59337,
+   "lon": -46.69273,
+   "t": "trem"
+  },
+  {
+   "n": "Granja Julieta",
+   "lat": -23.62753,
+   "lon": -46.712,
+   "t": "trem"
+  },
+  {
+   "n": "Socorro",
+   "lat": -23.66326,
+   "lon": -46.71096,
+   "t": "trem"
+  },
+  {
+   "n": "Jurubatuba- Senac",
+   "lat": -23.6773,
+   "lon": -46.70231,
+   "t": "trem"
+  },
+  {
+   "n": "Autódromo",
+   "lat": -23.70598,
+   "lon": -46.68832,
+   "t": "trem"
+  },
+  {
+   "n": "Primavera - Interlagos",
+   "lat": -23.72287,
+   "lon": -46.69177,
+   "t": "trem"
+  },
+  {
+   "n": "Grajaú",
+   "lat": -23.73639,
+   "lon": -46.697,
+   "t": "trem"
+  },
+  {
+   "n": "Vila das Belezas",
+   "lat": -23.64025,
+   "lon": -46.74577,
+   "t": "metro"
+  },
+  {
+   "n": "Sé",
+   "lat": -23.55044,
+   "lon": -46.63345,
+   "t": "metro"
+  },
+  {
+   "n": "Tatuapé",
+   "lat": -23.54025,
+   "lon": -46.57664,
+   "t": "metro"
+  },
+  {
+   "n": "Pinheiros",
+   "lat": -23.56725,
+   "lon": -46.70195,
+   "t": "metro"
+  },
+  {
+   "n": "Presidente Altino",
+   "lat": -23.53123,
+   "lon": -46.76174,
+   "t": "trem"
+  },
+  {
+   "n": "Osasco",
+   "lat": -23.5277,
+   "lon": -46.77592,
+   "t": "trem"
+  },
+  {
+   "n": "Sacomã",
+   "lat": -23.60128,
+   "lon": -46.60256,
+   "t": "metro"
+  },
+  {
+   "n": "Largo Treze",
+   "lat": -23.65446,
+   "lon": -46.71017,
+   "t": "metro"
+  },
+  {
+   "n": "Utinga",
+   "lat": -23.62618,
+   "lon": -46.54406,
+   "t": "trem"
+  },
+  {
+   "n": "Alto do Ipiranga",
+   "lat": -23.60224,
+   "lon": -46.61249,
+   "t": "metro"
+  },
+  {
+   "n": "Vila Aurora",
+   "lat": -23.43791,
+   "lon": -46.74727,
+   "t": "trem"
+  },
+  {
+   "n": "Perus",
+   "lat": -23.40492,
+   "lon": -46.7537,
+   "t": "trem"
+  },
+  {
+   "n": "Caieiras",
+   "lat": -23.36615,
+   "lon": -46.75165,
+   "t": "trem"
+  },
+  {
+   "n": "Dom Bosco",
+   "lat": -23.54177,
+   "lon": -46.44813,
+   "t": "trem"
+  },
+  {
+   "n": "São Caetano do Sul - Prefeito Walter Braido",
+   "lat": -23.61006,
+   "lon": -46.57006,
+   "t": "trem"
+  },
+  {
+   "n": "José Bonifácio",
+   "lat": -23.53912,
+   "lon": -46.43167,
+   "t": "trem"
+  },
+  {
+   "n": "Antonio Gianetti Neto",
+   "lat": -23.55441,
+   "lon": -46.38363,
+   "t": "trem"
+  },
+  {
+   "n": "Ferraz de Vasconcelos",
+   "lat": -23.54081,
+   "lon": -46.36838,
+   "t": "trem"
+  },
+  {
+   "n": "Lapa - Senac",
+   "lat": -23.51998,
+   "lon": -46.69918,
+   "t": "trem"
+  },
+  {
+   "n": "Palmeiras-Barra Funda",
+   "lat": -23.52546,
+   "lon": -46.66751,
+   "t": "trem"
+  },
+  {
+   "n": "Palmeiras - Barra Funda",
+   "lat": -23.52597,
+   "lon": -46.66747,
+   "t": "metro"
+  },
+  {
+   "n": "Domingos de Moraes",
+   "lat": -23.51879,
+   "lon": -46.72167,
+   "t": "trem"
+  },
+  {
+   "n": "Imperatriz Leopoldina",
+   "lat": -23.52372,
+   "lon": -46.7376,
+   "t": "trem"
+  },
+  {
+   "n": "Comandante Sampaio",
+   "lat": -23.52575,
+   "lon": -46.79571,
+   "t": "trem"
+  },
+  {
+   "n": "Santa Terezinha",
+   "lat": -23.51662,
+   "lon": -46.84796,
+   "t": "trem"
+  },
+  {
+   "n": "Carapicuíba",
+   "lat": -23.51854,
+   "lon": -46.83528,
+   "t": "trem"
+  },
+  {
+   "n": "General Miguel Costa",
+   "lat": -23.52346,
+   "lon": -46.8159,
+   "t": "trem"
+  },
+  {
+   "n": "Engenheiro Manoel Feio",
+   "lat": -23.47923,
+   "lon": -46.36778,
+   "t": "trem"
+  },
+  {
+   "n": "Jardim Romano",
+   "lat": -23.48503,
+   "lon": -46.38574,
+   "t": "trem"
+  },
+  {
+   "n": "Itaim Paulista",
+   "lat": -23.49398,
+   "lon": -46.40216,
+   "t": "trem"
+  },
+  {
+   "n": "Jardim Helena - Vila Mara",
+   "lat": -23.49269,
+   "lon": -46.42147,
+   "t": "trem"
+  },
+  {
+   "n": "Comendador Ermelino",
+   "lat": -23.48511,
+   "lon": -46.48229,
+   "t": "trem"
+  },
+  {
+   "n": "Paraíso",
+   "lat": -23.57539,
+   "lon": -46.64096,
+   "t": "metro"
+  },
+  {
+   "n": "Vergueiro - Sebrae",
+   "lat": -23.56882,
+   "lon": -46.63992,
+   "t": "metro"
+  },
+  {
+   "n": "Conceição",
+   "lat": -23.63501,
+   "lon": -46.64129,
+   "t": "metro"
+  },
+  {
+   "n": "Chácara Klabin",
+   "lat": -23.59268,
+   "lon": -46.63068,
+   "t": "metro"
+  },
+  {
+   "n": "Adolfo Pinheiro - Unisa",
+   "lat": -23.65007,
+   "lon": -46.70421,
+   "t": "metro"
+  },
+  {
+   "n": "Tucuruvi",
+   "lat": -23.48007,
+   "lon": -46.60327,
+   "t": "metro"
+  },
+  {
+   "n": "Ana Rosa",
+   "lat": -23.58144,
+   "lon": -46.63838,
+   "t": "metro"
+  },
+  {
+   "n": "Vila Prudente",
+   "lat": -23.58443,
+   "lon": -46.58194,
+   "t": "metro"
+  },
+  {
+   "n": "Brigadeiro",
+   "lat": -23.56859,
+   "lon": -46.64776,
+   "t": "metro"
+  },
+  {
+   "n": "Jabaquara - Comitê Paralímpico Brasileiro",
+   "lat": -23.64634,
+   "lon": -46.64105,
+   "t": "metro"
+  },
+  {
+   "n": "Vila Mariana",
+   "lat": -23.58915,
+   "lon": -46.63466,
+   "t": "metro"
+  },
+  {
+   "n": "Jardim São Paulo - Ayrton Senna",
+   "lat": -23.4924,
+   "lon": -46.61701,
+   "t": "metro"
+  },
+  {
+   "n": "Júlio Prestes",
+   "lat": -23.53322,
+   "lon": -46.64056,
+   "t": "trem"
+  },
+  {
+   "n": "Brás",
+   "lat": -23.54533,
+   "lon": -46.61644,
+   "t": "trem"
+  },
+  {
+   "n": "Engenheiro Goulart",
+   "lat": -23.49809,
+   "lon": -46.5199,
+   "t": "trem"
+  },
+  {
+   "n": "Alto da Boa Vista",
+   "lat": -23.64163,
+   "lon": -46.69942,
+   "t": "metro"
+  },
+  {
+   "n": "Brooklin",
+   "lat": -23.6268,
+   "lon": -46.68813,
+   "t": "metro"
+  },
+  {
+   "n": "Borba Gato",
+   "lat": -23.63347,
+   "lon": -46.69287,
+   "t": "metro"
+  },
+  {
+   "n": "Tiradentes",
+   "lat": -23.53091,
+   "lon": -46.63254,
+   "t": "metro"
+  },
+  {
+   "n": "São Judas",
+   "lat": -23.62558,
+   "lon": -46.64082,
+   "t": "metro"
+  },
+  {
+   "n": "Saúde – Ultrafarma",
+   "lat": -23.61843,
+   "lon": -46.6392,
+   "t": "metro"
+  },
+  {
+   "n": "Praça da Árvore",
+   "lat": -23.61057,
+   "lon": -46.6379,
+   "t": "metro"
+  },
+  {
+   "n": "Santa Cruz",
+   "lat": -23.59903,
+   "lon": -46.63667,
+   "t": "metro"
+  },
+  {
+   "n": "Trianon-Masp",
+   "lat": -23.56331,
+   "lon": -46.6542,
+   "t": "metro"
+  },
+  {
+   "n": "Guapituba",
+   "lat": -23.6921,
+   "lon": -46.44872,
+   "t": "trem"
+  },
+  {
+   "n": "Clínicas",
+   "lat": -23.55405,
+   "lon": -46.67088,
+   "t": "metro"
+  },
+  {
+   "n": "Capão Redondo",
+   "lat": -23.65917,
+   "lon": -46.768,
+   "t": "metro"
+  },
+  {
+   "n": "Butantã",
+   "lat": -23.5719,
+   "lon": -46.70809,
+   "t": "metro"
+  },
+  {
+   "n": "Marechal Deodoro",
+   "lat": -23.53398,
+   "lon": -46.6559,
+   "t": "metro"
+  },
+  {
+   "n": "Santuário Nossa Senhora de Fátima - Sumaré",
+   "lat": -23.55103,
+   "lon": -46.67759,
+   "t": "metro"
+  },
+  {
+   "n": "Luz",
+   "lat": -23.53539,
+   "lon": -46.63444,
+   "t": "metro"
+  },
+  {
+   "n": "Belém",
+   "lat": -23.54287,
+   "lon": -46.58962,
+   "t": "metro"
+  },
+  {
+   "n": "Bresser-Mooca",
+   "lat": -23.5465,
+   "lon": -46.60693,
+   "t": "metro"
+  },
+  {
+   "n": "Santa Cecília",
+   "lat": -23.53932,
+   "lon": -46.64896,
+   "t": "metro"
+  },
+  {
+   "n": "Artur Alvim",
+   "lat": -23.54024,
+   "lon": -46.48471,
+   "t": "metro"
+  },
+  {
+   "n": "Penha - Lojas Besni",
+   "lat": -23.53349,
+   "lon": -46.54267,
+   "t": "metro"
+  },
+  {
+   "n": "Vila Matilde",
+   "lat": -23.53192,
+   "lon": -46.53087,
+   "t": "metro"
+  },
+  {
+   "n": "Guilhermina-Esperança",
+   "lat": -23.5293,
+   "lon": -46.51664,
+   "t": "metro"
+  },
+  {
+   "n": "Patriarca • Vila Ré",
+   "lat": -23.53105,
+   "lon": -46.50158,
+   "t": "metro"
+  },
+  {
+   "n": "Japão - Liberdade",
+   "lat": -23.55523,
+   "lon": -46.63586,
+   "t": "metro"
+  },
+  {
+   "n": "São Bento",
+   "lat": -23.54404,
+   "lon": -46.63432,
+   "t": "metro"
+  },
+  {
+   "n": "Carrão – Assaí Atacadista",
+   "lat": -23.53789,
+   "lon": -46.56426,
+   "t": "metro"
+  },
+  {
+   "n": "Corinthians-Itaquera",
+   "lat": -23.5423,
+   "lon": -46.47121,
+   "t": "metro"
+  },
+  {
+   "n": "São Paulo – Morumbi",
+   "lat": -23.58614,
+   "lon": -46.72391,
+   "t": "metro"
+  },
+  {
+   "n": "Rio Grande da Serra",
+   "lat": -23.74338,
+   "lon": -46.3918,
+   "t": "trem"
+  },
+  {
+   "n": "Quitaúna",
+   "lat": -23.52272,
+   "lon": -46.80707,
+   "t": "trem"
+  },
+  {
+   "n": "Guaianases",
+   "lat": -23.54233,
+   "lon": -46.4157,
+   "t": "trem"
+  },
+  {
+   "n": "Prefeito Saladino",
+   "lat": -23.63837,
+   "lon": -46.5367,
+   "t": "trem"
+  },
+  {
+   "n": "Prefeito Celso Daniel - Santo André",
+   "lat": -23.6521,
+   "lon": -46.52818,
+   "t": "trem"
+  },
+  {
+   "n": "Juventus - Mooca",
+   "lat": -23.55801,
+   "lon": -46.60816,
+   "t": "trem"
+  },
+  {
+   "n": "Mauá",
+   "lat": -23.66826,
+   "lon": -46.46155,
+   "t": "trem"
+  },
+  {
+   "n": "São Joaquim",
+   "lat": -23.56182,
+   "lon": -46.63866,
+   "t": "metro"
+  },
+  {
+   "n": "Campo Limpo",
+   "lat": -23.64929,
+   "lon": -46.75895,
+   "t": "metro"
+  },
+  {
+   "n": "João Dias",
+   "lat": -23.63992,
+   "lon": -46.72351,
+   "t": "trem"
+  },
+  {
+   "n": "Mendes - Vila Natal",
+   "lat": -23.75424,
+   "lon": -46.70924,
+   "t": "trem"
+  },
+  {
+   "n": "Vila Sônia - Professora Elizabeth Tenreiro",
+   "lat": -23.59343,
+   "lon": -46.73481,
+   "t": "metro"
+  },
+  {
+   "n": "Varginha",
+   "lat": -23.7702,
+   "lon": -46.71195,
+   "t": "trem"
+  },
+  {
+   "n": "Estação Santo André-Prefeito Celso Daniel",
+   "lat": -23.65232,
+   "lon": -46.52829,
+   "t": "trem"
+  },
+  {
+   "n": "Estação de Metrô Capão Redondo",
+   "lat": -23.66383,
+   "lon": -46.77029,
+   "t": "metro"
+  },
+  {
+   "n": "Armênia",
+   "lat": -23.52515,
+   "lon": -46.62888,
+   "t": "metro"
+  },
+  {
+   "n": "Portuguesa-Tietê",
+   "lat": -23.51624,
+   "lon": -46.6254,
+   "t": "metro"
+  },
+  {
+   "n": "Carandiru",
+   "lat": -23.50913,
+   "lon": -46.6252,
+   "t": "metro"
+  },
+  {
+   "n": "Santana",
+   "lat": -23.50244,
+   "lon": -46.62509,
+   "t": "metro"
+  },
+  {
+   "n": "Parada Inglesa",
+   "lat": -23.48702,
+   "lon": -46.60893,
+   "t": "metro"
+  },
+  {
+   "n": "Juventus - Mooca",
+   "lat": -23.55812,
+   "lon": -46.60847,
+   "t": "trem"
+  }
+ ]
+}
