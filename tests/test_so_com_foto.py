@@ -94,6 +94,12 @@ def test_evento_sem_foto_fica_fora(tmp_path, monkeypatch, capsys):
     assert "eventos_sem_foto_fora_do_app=1" in capsys.readouterr().out
 
 
+def test_prefeitura_liberada_sem_foto():
+    import build_api_all
+    cfg = build_api_all.fontes_sem_foto()
+    assert cfg == {"prefeitura-sp"}
+
+
 def test_extras_so_com_foto(tmp_path, monkeypatch):
     import build_api_extra
     d = dados(tmp_path)

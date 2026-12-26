@@ -15,3 +15,5 @@ publicacao:
   # Decisão do dono do projeto em 2026-12-16: nenhum lugar ou evento é publicado no app sem foto PRÓPRIA aprovada
   # (foto ilustrativa não conta). Os demais continuam no banco e aparecem assim que o robô de pesquisa ou outro bot achar a foto.
   so_com_foto_propria: true
+  # Exceção (decisão do dono do projeto em 2026-12-26): eventos destas fontes entram no app mesmo sem foto.
+  fontes_sem_foto: [prefeitura-sp]

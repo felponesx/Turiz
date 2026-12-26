@@ -32,7 +32,8 @@ def main(pasta, dst):
     c_l, f_l, a_l = agrupa("categoria_links"), agrupa("fonte_links"), agrupa("artista_links")
     artistas = {x["id"]: x["nome"] for x in snap["artistas"]}
     agora = datetime.now(timezone.utc) - timedelta(hours=3)
-    from build_api_all import so_com_foto
+    from build_api_all import fontes_sem_foto, so_com_foto
+    liberadas = fontes_sem_foto()
     exigir_foto, sem_foto = so_com_foto(), 0      # evento sem foto própria não é publicado (politicas.yml)
     out = []
     for e in snap["eventos"]:
@@ -46,7 +47,7 @@ def main(pasta, dst):
         if ini < agora and not (fim and fim >= agora):
             continue
         im = foto_ev(pasta, e)
-        if exigir_foto and not (im.startswith("data:image/") or re.match(r"^https?://[^\s\"'<>]+$", im or "")):
+        if exigir_foto and not liberadas.intersection(r["fonte"] for r in f_l.get(e["id"], [])) and not (im.startswith("data:image/") or re.match(r"^https?://[^\s\"'<>]+$", im or "")):
             sem_foto += 1
             continue
         L = locais.get(e.get("local_id")) or {}

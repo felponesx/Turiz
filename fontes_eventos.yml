@@ -84,7 +84,7 @@ fontes:
     intervalo_horas: 24
     prioridade: 65
     autorizacao: nao_requer       # páginas públicas; robots.txt permite e o coletor o respeita
-    config: {meses: 2, max_paginas: 60, pausa: 3}
+    config: {meses: 2, max_paginas: 60, pausa: 3, geocodificar: true}
     observacao: "Ficha de serviço das notícias e programação das bibliotecas. O Sampa+Cultura não é lido (robots.txt não permite)."
 
   # Exemplos desativados (copie e preencha com o parceiro):

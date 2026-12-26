@@ -51,3 +51,17 @@ def test_conector_segue_links_e_respeita_robots():
     ctx = Contexto(slug="prefeitura-sp", config={"pausa": 0}, stats=st, agora=datetime(2026, 12, 26, tzinfo=timezone.utc),
                    requisitor=Requisitor(client=httpx.Client(transport=httpx.MockTransport(resposta)), intervalo=0, stats=st))
     assert [e.titulo for e in REGISTRO["prefeitura_sp"]().coletar(ctx)] == ["Peça Simulada", "Jogos Simulados"]
+
+
+def test_coordenada_so_dentro_da_regiao():
+    def resposta(req):
+        lat = "-23.53" if "Jaricunas" in req.url.params["q"] else "-3.0"
+        return httpx.Response(200, json=[{"lat": lat, "lon": "-46.70"}])
+    st = Estatisticas()
+    ctx = Contexto(slug="p", config={"pausa_geo": 0}, stats=st, requisitor=Requisitor(client=httpx.Client(transport=httpx.MockTransport(resposta)), intervalo=0, stats=st))
+    dentro = P.LocalBruto(nome="B", endereco="Rua Jaricunas, 458 - Vila Romana")
+    fora = P.LocalBruto(nome="Avenida Paulista", endereco="altura do número 2.355, perto do metrô")
+    P.geocodificar(ctx, dentro, {})
+    P.geocodificar(ctx, fora, {})
+    assert (dentro.lat, dentro.lon) == (-23.53, -46.70) and fora.lat is None
+    assert P.consulta_endereco(fora) == "Avenida Paulista 2355, São Paulo, Brasil"

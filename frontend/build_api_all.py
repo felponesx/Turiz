@@ -29,6 +29,16 @@ def bloco(html, nome, ident, payload):
     assert html.count("<!--/API-DATA-->") == 1
     return html.replace("<!--/API-DATA-->", "<!--/API-DATA-->\n" + novo), len(blob)
 
+def fontes_sem_foto():
+    """politicas.yml -> publicacao.fontes_sem_foto: fontes de evento liberadas sem foto própria (ex.: órgão público)."""
+    try:
+        import yaml
+        cfg = yaml.safe_load(open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "politicas.yml"), encoding="utf-8")) or {}
+    except (OSError, ImportError):
+        return set()
+    return set((cfg.get("publicacao") or {}).get("fontes_sem_foto") or [])
+
+
 def so_com_foto():
     """politicas.yml -> publicacao.so_com_foto_propria (decisão do dono do projeto em 2026-12-16): lugar ou evento sem foto
     própria aprovada não é publicado. Foto ilustrativa não conta. TURIZ_SO_COM_FOTO=0/1 tem prioridade (testes, rodadas locais)."""

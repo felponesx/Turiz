@@ -19,6 +19,7 @@ from ..bruto import EventoBruto, LocalBruto
 from .base import Conector, Contexto, ErroFonte, FonteBloqueada, registrar
 
 BASE = "https://prefeitura.sp.gov.br"
+NOMINATIM = "https://nominatim.openstreetmap.org/search"   # política: no máximo 1 pedido por segundo, cliente identificado
 FUSO = ZoneInfo("America/Sao_Paulo")
 MESES = ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto", "setembro", "outubro", "novembro", "dezembro"]
 _MES = "|".join(MESES)
@@ -152,6 +153,38 @@ def extrair(url: str, html: str) -> list[EventoBruto]:
     return out
 
 
+def consulta_endereco(local: LocalBruto) -> str:
+    """'Rua Jaricunas, 458 - Vila Romana' -> 'Rua Jaricunas 458, São Paulo'. Na ficha de notícia, a rua vem no nome do local."""
+    rua = re.search(r"^([^,]+),\s*(\d+)", local.endereco)
+    if rua:
+        return f"{rua[1]} {rua[2]}, São Paulo, Brasil"
+    numero = re.search(r"número\s+([\d.]+)", local.endereco)
+    if numero and local.nome:
+        return f"{local.nome} {numero[1].replace('.', '')}, São Paulo, Brasil"
+    return ""
+
+
+def geocodificar(ctx: Contexto, local: LocalBruto, cache: dict) -> None:
+    """Completa lat/lon pelo endereço publicado. Falhou ou caiu fora da região: fica sem coordenada."""
+    q = consulta_endereco(local)
+    if not q:
+        return
+    if q not in cache:
+        cache[q] = None
+        time.sleep(float(ctx.config.get("pausa_geo", 1.1)))
+        try:
+            r = ctx.requisitor.client.get(NOMINATIM, params={"format": "jsonv2", "q": q, "limit": 1, "countrycodes": "br"})
+            ctx.stats.requisicoes += 1
+            achado = r.json()[0] if r.status_code == 200 else None
+            lat, lon = float(achado["lat"]), float(achado["lon"])
+            if -24.1 < lat < -23.3 and -47.0 < lon < -46.3:
+                cache[q] = (lat, lon)
+        except Exception:  # noqa: BLE001 - sem coordenada não se descarta o evento
+            ctx.stats.avisos.append("endereço sem coordenada")
+    if cache[q]:
+        local.lat, local.lon = cache[q]
+
+
 def links(html: str, padrao: str) -> list[str]:
     achados = (urljoin(BASE, a["href"].split("#")[0].split("?")[0]) for a in BeautifulSoup(html, "html.parser").find_all("a", href=True))
     return list(dict.fromkeys(u for u in achados if u.startswith(BASE + "/web/cultura/w/") and re.search(padrao, _slug(u))))
@@ -171,7 +204,7 @@ class PrefeituraSP(Conector):
             m, a = (hoje.month - 1 + k) % 12, hoje.year + (hoje.month - 1 + k) // 12
             mensais.append(f"{BASE}/web/cultura/w/programa%C3%A7%C3%A3o-regional-do-m%C3%AAs-de-{MESES[m].replace('ç', '%C3%A7')}-{a}")
         fila = [(u, 0) for u in [*mensais, f"{BASE}/web/cultura"]]
-        vistos, lidas, n = set(), 0, 0
+        vistos, lidas, n, coordenadas = set(), 0, 0, {}
         while fila and lidas < maximo:
             url, nivel = fila.pop(0)
             if unquote(url) in vistos:
@@ -197,6 +230,8 @@ class PrefeituraSP(Conector):
                 fila += [(u, 1) for u in links(r.text, r"^programacao-cultural-da-biblioteca|gratuit|reveillon|aniversario|virada")]
             for ev in extrair(url, r.text):
                 if ev.inicio.date() >= hoje.date():
+                    if c.get("geocodificar"):
+                        geocodificar(ctx, ev.local, coordenadas)
                     yield ev
                     n += 1
                     if ctx.limite and n >= ctx.limite:
