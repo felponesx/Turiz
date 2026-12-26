@@ -1,11 +1,3 @@
-{"quando": "2026-12-07T01:30:06+00:00", "nivel": "info", "modulo": "editorial", "evento": "sondagem", "veiculo": "Veja São Paulo — Comer & Beber", "resultado": "sem_itens"}
-{"quando": "2026-12-07T01:30:07+00:00", "nivel": "info", "modulo": "editorial", "evento": "sondagem", "veiculo": "Veja São Paulo", "resultado": "ok"}
-{"quando": "2026-12-07T01:30:09+00:00", "nivel": "info", "modulo": "editorial", "evento": "sondagem", "veiculo": "Folha — Comida", "resultado": "ok"}
-{"quando": "2026-12-07T01:30:11+00:00", "nivel": "info", "modulo": "editorial", "evento": "sondagem", "veiculo": "Folha — Guia Folha", "resultado": "http_404"}
-{"quando": "2026-12-07T01:30:13+00:00", "nivel": "info", "modulo": "editorial", "evento": "sondagem", "veiculo": "Estadão — Paladar", "resultado": "ok"}
-{"quando": "2026-12-07T01:30:20+00:00", "nivel": "info", "modulo": "editorial", "evento": "sondagem", "veiculo": "Estadão — Paladar (antigo)", "resultado": "bloqueado: redirecionamentos demais"}
-{"quando": "2026-12-07T01:30:24+00:00", "nivel": "info", "modulo": "editorial", "evento": "sondagem", "veiculo": "Prazeres da Mesa", "resultado": "ok"}
-{"quando": "2026-12-07T01:30:28+00:00", "nivel": "info", "modulo": "editorial", "evento": "sondagem", "veiculo": "Revista Menu", "resultado": "ok"}
 {"quando": "2026-12-07T01:30:30+00:00", "nivel": "info", "modulo": "editorial", "evento": "sondagem", "veiculo": "CNN Brasil — Viagem & Gastronomia", "resultado": "http_404"}
 {"quando": "2026-12-07T01:30:32+00:00", "nivel": "info", "modulo": "editorial", "evento": "sondagem", "veiculo": "Exame Casual", "resultado": "http_404"}
 {"quando": "2026-12-07T01:30:35+00:00", "nivel": "info", "modulo": "editorial", "evento": "sondagem", "veiculo": "Gastrolândia", "resultado": "ok"}
@@ -598,3 +590,11 @@
 {"quando": "2026-12-25T17:18:07+00:00", "nivel": "info", "modulo": "motor", "evento": "etapa mudancas concluída", "duracao_s": 1.59}
 {"quando": "2026-12-25T17:18:07+00:00", "nivel": "info", "modulo": "motor", "evento": "etapa monitoramento concluída", "duracao_s": 0.0}
 {"quando": "2026-12-25T17:18:07+00:00", "nivel": "info", "modulo": "motor", "evento": "etapa insights concluída", "duracao_s": 0.02}
+{"quando": "2026-12-26T02:22:47+00:00", "nivel": "info", "modulo": "motor", "evento": "etapa fontes concluída", "duracao_s": 1.48}
+{"quando": "2026-12-26T02:22:51+00:00", "nivel": "info", "modulo": "motor", "evento": "etapa entidades concluída", "duracao_s": 3.88}
+{"quando": "2026-12-26T02:22:56+00:00", "nivel": "info", "modulo": "motor", "evento": "etapa proveniencia concluída", "duracao_s": 4.71}
+{"quando": "2026-12-26T02:22:58+00:00", "nivel": "info", "modulo": "motor", "evento": "etapa qualidade concluída", "duracao_s": 2.16}
+{"quando": "2026-12-26T02:23:01+00:00", "nivel": "info", "modulo": "motor", "evento": "etapa base concluída", "duracao_s": 3.26}
+{"quando": "2026-12-26T02:23:03+00:00", "nivel": "info", "modulo": "motor", "evento": "etapa mudancas concluída", "duracao_s": 1.59}
+{"quando": "2026-12-26T02:23:03+00:00", "nivel": "info", "modulo": "motor", "evento": "etapa monitoramento concluída", "duracao_s": 0.0}
+{"quando": "2026-12-26T02:23:03+00:00", "nivel": "info", "modulo": "motor", "evento": "etapa insights concluída", "duracao_s": 0.02}
