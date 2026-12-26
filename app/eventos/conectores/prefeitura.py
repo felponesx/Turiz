@@ -204,7 +204,7 @@ class PrefeituraSP(Conector):
             m, a = (hoje.month - 1 + k) % 12, hoje.year + (hoje.month - 1 + k) // 12
             mensais.append(f"{BASE}/web/cultura/w/programa%C3%A7%C3%A3o-regional-do-m%C3%AAs-de-{MESES[m].replace('ç', '%C3%A7')}-{a}")
         fila = [(u, 0) for u in [*mensais, f"{BASE}/web/cultura"]]
-        vistos, lidas, n, coordenadas = set(), 0, 0, {}
+        vistos, lidas, n, coordenadas, recusas = set(), 0, 0, {}, []
         while fila and lidas < maximo:
             url, nivel = fila.pop(0)
             if unquote(url) in vistos:
@@ -223,7 +223,18 @@ class PrefeituraSP(Conector):
             ctx.stats.requisicoes += 1
             ctx.stats.paginas += 1
             if r.status_code in (401, 403, 429):
-                raise FonteBloqueada(f"acesso negado (HTTP {r.status_code})")
+                # Recusa é respeitada: a página não é pedida de novo. Numa página ligada, segue para a próxima;
+                # numa página principal, com 429 ou na terceira recusa, para de vez e guarda o que já foi lido.
+                recusas.append(r.status_code)
+                motivo = f"acesso negado (HTTP {r.status_code}) em {unquote(url)[len(BASE):]}"
+                ctx.stats.avisos.append(motivo)
+                print("prefeitura-sp:", motivo)
+                if nivel == 0 or r.status_code == 429 or len(recusas) >= 3:
+                    if not n:
+                        raise FonteBloqueada(motivo)
+                    return
+                time.sleep(pausa)
+                continue
             if r.status_code != 200:
                 continue                                                       # mês ainda não publicado
             if nivel == 0:

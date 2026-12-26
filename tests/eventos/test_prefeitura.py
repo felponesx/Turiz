@@ -3,6 +3,7 @@ from datetime import datetime, timezone
 
 import httpx
 
+from app.eventos.bruto import EventoBruto
 from app.eventos.conectores import REGISTRO
 from app.eventos.conectores import prefeitura as P
 from app.eventos.conectores.base import Contexto, Estatisticas, Requisitor
@@ -65,3 +66,23 @@ def test_coordenada_so_dentro_da_regiao():
     P.geocodificar(ctx, fora, {})
     assert (dentro.lat, dentro.lon) == (-23.53, -46.70) and fora.lat is None
     assert P.consulta_endereco(fora) == "Avenida Paulista 2355, São Paulo, Brasil"
+
+
+def test_recusa_em_pagina_ligada_nao_perde_o_resto(monkeypatch):
+    monkeypatch.setattr(P.sites, "permitido", lambda u, c: True)
+    pedidos = []
+    def resposta(req):
+        caminho = req.url.path
+        pedidos.append(caminho)
+        if caminho == "/web/cultura":
+            return httpx.Response(200, text='<a href="/web/cultura/w/show-gratuito-a">a</a><a href="/web/cultura/w/show-gratuito-b">b</a>')
+        if caminho.endswith("-a"):
+            return httpx.Response(403)
+        if caminho.endswith("-b"):
+            return httpx.Response(200, text="ok")
+        return httpx.Response(404)
+    monkeypatch.setattr(P, "extrair", lambda u, h: [EventoBruto(fonte="prefeitura-sp", fonte_id=u, titulo="x", url=u, inicio=datetime(2099, 1, 1, tzinfo=timezone.utc))] if u.endswith("-b") else [])
+    st = Estatisticas()
+    ctx = Contexto(slug="p", config={"pausa": 0, "meses": 1}, stats=st, requisitor=Requisitor(client=httpx.Client(transport=httpx.MockTransport(resposta)), intervalo=0, stats=st))
+    assert [e.titulo for e in P.PrefeituraSP().coletar(ctx)] == ["x"]
+    assert sum(c.endswith("-a") for c in pedidos) == 1
