@@ -1,6 +1,26 @@
 {
- "erro_robots": "URLError(TimeoutError('timed out'))",
- "robots_status": null,
- "robots": "",
- "api_status": "não consultada (robots)"
+ "robots": [
+  200,
+  "User-Agent: *\nDisallow:\nSitemap: https://capital.sp.gov.br/sitemap.xml"
+ ],
+ "/web/cultura/w/programa%C3%A7%C3%A3o-regional-do-m%C3%AAs-de-janeiro-2027": [
+  200,
+  191978
+ ],
+ "/web/cultura/w/programa%C3%A7%C3%A3o-cultural-da-biblioteca-clarice-lispector-janeiro": [
+  200,
+  191222
+ ],
+ "/web/cultura/w/programa%C3%A7%C3%A3o-cultural-da-biblioteca-ch%C3%A1cara-do-castelo-janeiro": [
+  200,
+  191644
+ ],
+ "/web/cultura/w/r%C3%A9veillon-na-paulista-2027-traz-grande-variedade-musical-com-eletr%C3%B4nica-gospel-sertanejo-brega-pop-samba-pagode-e-mpb-no-mesmo-dia": [
+  200,
+  201238
+ ],
+ "/web/cultura": [
+  200,
+  180287
+ ]
 }
