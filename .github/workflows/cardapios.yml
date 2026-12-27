@@ -18,7 +18,7 @@ jobs:
   cardapios:
     runs-on: ubuntu-latest
     env:
-      TURIZ_STATUS_PUBLICAR: "1"            # painel de bots: publica o progresso no branch bot-status
+      TURIZ_STATUS_PUBLICAR: "0"            # painel de bots: publica o progresso no branch bot-status
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
     timeout-minutes: 120
     steps:
@@ -28,12 +28,11 @@ jobs:
       - run: pip install -r requirements.txt
       - name: Buscar cardápios oficiais
         run: python coletar_cardapios.py ${{ inputs.limite_sites && format('--limite-sites {0}', inputs.limite_sites) || '' }}
-      - name: Commitar dados
-        if: always()
+      - name: Commitar no proprio ramo (nunca na main)
+        if: always() && github.ref != 'refs/heads/main'
         run: |
-          scripts/commitar_dados.sh "dados: cardapios $(date -u +%F)" data/cardapios.json
-      - name: Disparar o próximo bot da cadeia (fotos)
-        if: always() && !cancelled() && inputs.encadear != 'false'
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: gh workflow run fotos.yml --ref main || echo "não consegui disparar o próximo bot"
+          git config user.name bot-turiz
+          git config user.email bot-turiz@users.noreply.github.com
+          git add data/cardapios.json
+          git diff --cached --quiet || git commit -q -m "dados: cardapios com itens $(date -u +%F)"
+          git push -q origin HEAD:${GITHUB_REF_NAME}
