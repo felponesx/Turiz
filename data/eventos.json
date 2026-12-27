@@ -427,9 +427,9 @@
   "local_id": 8,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-12-26T13:26:33.232476",
+  "visto_em": "2026-12-27T13:37:24.646577",
   "extra": {},
-  "atualizado_em": "2026-12-26T13:26:33.232667"
+  "atualizado_em": "2026-12-27T13:37:24.646795"
  },
  {
   "id": 13,
@@ -535,9 +535,9 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-12-26T13:26:37.582660",
+  "visto_em": "2026-12-27T13:37:29.074945",
   "extra": {},
-  "atualizado_em": "2026-12-26T13:26:37.582829"
+  "atualizado_em": "2026-12-27T13:37:29.075175"
  },
  {
   "id": 16,
@@ -571,9 +571,9 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-12-26T13:26:20.046810",
+  "visto_em": "2026-12-27T13:37:09.255979",
   "extra": {},
-  "atualizado_em": "2026-12-26T13:26:20.046983"
+  "atualizado_em": "2026-12-27T13:37:09.256217"
  },
  {
   "id": 17,
@@ -751,9 +751,9 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-12-26T13:26:40.073203",
+  "visto_em": "2026-12-27T13:37:31.243804",
   "extra": {},
-  "atualizado_em": "2026-12-26T13:26:40.073363"
+  "atualizado_em": "2026-12-27T13:37:31.244014"
  },
  {
   "id": 22,
@@ -2095,11 +2095,11 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": "2026-11-19T20:46:44.783824",
-  "visto_em": "2026-12-26T13:27:11.179909",
+  "visto_em": "2026-12-27T13:38:00.144455",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-26T13:27:11.180070"
+  "atualizado_em": "2026-12-27T13:38:00.144665"
  },
  {
   "id": 58,
@@ -3794,7 +3794,7 @@
   "gratuito": false,
   "ingresso_url": "https://www.ticket360.com.br/evento/34572/ingressos-para-sorriso-maroto",
   "nome_norm": "sorriso maroto",
-  "status": "agendado",
+  "status": "encerrado",
   "fuso": "",
   "data_incerta": false,
   "preco_max": null,
@@ -3809,7 +3809,7 @@
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-26T13:25:48.782821"
+  "atualizado_em": "2026-12-27T13:38:32.601415"
  },
  {
   "id": 103,
@@ -3843,11 +3843,11 @@
   "local_id": 38,
   "organizador_id": null,
   "coletado_em": "2026-11-28T20:19:24.988867",
-  "visto_em": "2026-12-26T13:25:53.124317",
+  "visto_em": "2026-12-27T13:36:40.242950",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-26T13:25:53.124759"
+  "atualizado_em": "2026-12-27T13:36:40.243633"
  },
  {
   "id": 104,
@@ -3881,11 +3881,11 @@
   "local_id": 39,
   "organizador_id": null,
   "coletado_em": "2026-11-28T20:19:27.284563",
-  "visto_em": "2026-12-26T13:26:55.544960",
+  "visto_em": "2026-12-27T13:37:46.714275",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-26T13:26:55.545384"
+  "atualizado_em": "2026-12-27T13:37:46.714488"
  },
  {
   "id": 105,
@@ -3919,11 +3919,11 @@
   "local_id": 40,
   "organizador_id": null,
   "coletado_em": "2026-11-29T20:41:50.089137",
-  "visto_em": "2026-12-26T13:26:57.937408",
+  "visto_em": "2026-12-27T13:37:49.124237",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-26T13:26:57.937590"
+  "atualizado_em": "2026-12-27T13:37:49.124446"
  },
  {
   "id": 106,
@@ -3957,11 +3957,11 @@
   "local_id": 5,
   "organizador_id": null,
   "coletado_em": "2026-11-29T20:41:52.349660",
-  "visto_em": "2026-12-26T13:27:00.181917",
+  "visto_em": "2026-12-27T13:37:51.273436",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-26T13:27:00.182077"
+  "atualizado_em": "2026-12-27T13:37:51.273645"
  },
  {
   "id": 107,
@@ -3995,11 +3995,11 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": "2026-11-29T20:41:54.528125",
-  "visto_em": "2026-12-26T13:26:17.666645",
+  "visto_em": "2026-12-27T13:37:07.096346",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-26T13:26:17.666819"
+  "atualizado_em": "2026-12-27T13:37:07.096561"
  },
  {
   "id": 108,
@@ -4033,11 +4033,11 @@
   "local_id": 5,
   "organizador_id": null,
   "coletado_em": "2026-11-29T20:41:56.679287",
-  "visto_em": "2026-12-26T13:26:26.644654",
+  "visto_em": "2026-12-27T13:37:15.934520",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-26T13:26:26.644797"
+  "atualizado_em": "2026-12-27T13:37:15.934748"
  },
  {
   "id": 109,
@@ -4299,11 +4299,11 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": "2026-12-02T02:59:10.735344",
-  "visto_em": "2026-12-26T13:26:42.231916",
+  "visto_em": "2026-12-27T13:37:33.484682",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-26T13:26:42.232082"
+  "atualizado_em": "2026-12-27T13:37:33.484895"
  },
  {
   "id": 116,
@@ -4337,11 +4337,11 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": "2026-12-02T02:59:48.782962",
-  "visto_em": "2026-12-26T13:27:04.521573",
+  "visto_em": "2026-12-27T13:37:22.453938",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-26T13:27:04.521743"
+  "atualizado_em": "2026-12-27T13:37:22.454219"
  },
  {
   "id": 117,
@@ -4831,11 +4831,11 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": "2026-12-05T20:42:09.567290",
-  "visto_em": "2026-12-26T13:26:44.400595",
+  "visto_em": "2026-12-27T13:37:35.757615",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-26T13:26:44.400764"
+  "atualizado_em": "2026-12-27T13:37:35.757838"
  },
  {
   "id": 130,
@@ -5211,11 +5211,11 @@
   "local_id": 5,
   "organizador_id": null,
   "coletado_em": "2026-12-08T18:46:49.825443",
-  "visto_em": "2026-12-26T13:27:02.306787",
+  "visto_em": "2026-12-27T13:37:53.430862",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-26T13:27:02.306956"
+  "atualizado_em": "2026-12-27T13:37:53.431136"
  },
  {
   "id": 140,
@@ -5553,11 +5553,11 @@
   "local_id": 7,
   "organizador_id": null,
   "coletado_em": "2026-12-13T04:41:17.488504",
-  "visto_em": "2026-12-26T13:27:06.762769",
+  "visto_em": "2026-12-27T13:37:55.774390",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-26T13:27:06.762937"
+  "atualizado_em": "2026-12-27T13:37:55.774599"
  },
  {
   "id": 149,
@@ -5591,11 +5591,11 @@
   "local_id": 5,
   "organizador_id": null,
   "coletado_em": "2026-12-13T04:41:22.513670",
-  "visto_em": "2026-12-26T13:27:13.427678",
+  "visto_em": "2026-12-27T13:38:02.333023",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-26T13:27:13.427845"
+  "atualizado_em": "2026-12-27T13:38:02.333251"
  },
  {
   "id": 150,
@@ -5629,11 +5629,11 @@
   "local_id": 6,
   "organizador_id": null,
   "coletado_em": "2026-12-13T04:41:24.825799",
-  "visto_em": "2026-12-26T13:26:28.931828",
+  "visto_em": "2026-12-27T13:37:18.135249",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-26T13:26:28.931992"
+  "atualizado_em": "2026-12-27T13:37:18.135476"
  },
  {
   "id": 151,
@@ -5857,11 +5857,11 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": "2026-12-14T14:30:18.289832",
-  "visto_em": "2026-12-26T13:26:48.735979",
+  "visto_em": "2026-12-27T13:37:40.187431",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-26T13:26:48.736154"
+  "atualizado_em": "2026-12-27T13:37:40.187643"
  },
  {
   "id": 157,
@@ -6427,11 +6427,11 @@
   "local_id": 8,
   "organizador_id": null,
   "coletado_em": "2026-12-17T13:26:34.617113",
-  "visto_em": "2026-12-26T13:26:35.392813",
+  "visto_em": "2026-12-27T13:37:26.822109",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-26T13:26:35.392981"
+  "atualizado_em": "2026-12-27T13:37:26.822325"
  },
  {
   "id": 172,
@@ -6465,11 +6465,11 @@
   "local_id": 2,
   "organizador_id": null,
   "coletado_em": "2026-12-17T13:27:20.692034",
-  "visto_em": "2026-12-26T13:27:15.611810",
+  "visto_em": "2026-12-27T13:38:04.598336",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-26T13:27:15.611978"
+  "atualizado_em": "2026-12-27T13:38:04.598548"
  },
  {
   "id": 173,
@@ -6503,11 +6503,11 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": "2026-12-18T22:11:49.871324",
-  "visto_em": "2026-12-26T13:26:46.554708",
+  "visto_em": "2026-12-27T13:37:38.025817",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-26T13:26:46.554883"
+  "atualizado_em": "2026-12-27T13:37:38.026027"
  },
  {
   "id": 174,
@@ -6807,11 +6807,11 @@
   "local_id": 9,
   "organizador_id": null,
   "coletado_em": "2026-12-23T23:15:03.948191",
-  "visto_em": "2026-12-26T13:27:08.966027",
+  "visto_em": "2026-12-27T13:37:57.943968",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-26T13:27:08.966167"
+  "atualizado_em": "2026-12-27T13:37:57.944211"
  },
  {
   "id": 182,
@@ -6845,11 +6845,11 @@
   "local_id": 67,
   "organizador_id": null,
   "coletado_em": "2026-12-26T13:28:04.928579",
-  "visto_em": "2026-12-26T13:28:04.929636",
+  "visto_em": "2026-12-27T13:38:09.400595",
   "extra": {
    "prioridade": 40
   },
-  "atualizado_em": "2026-12-26T13:32:26.714322"
+  "atualizado_em": "2026-12-27T13:38:09.400809"
  },
  {
   "id": 183,
@@ -6883,11 +6883,11 @@
   "local_id": 68,
   "organizador_id": null,
   "coletado_em": "2026-12-26T13:29:06.767138",
-  "visto_em": "2026-12-26T13:29:06.767614",
+  "visto_em": "2026-12-27T13:38:21.831687",
   "extra": {
    "prioridade": 40
   },
-  "atualizado_em": "2026-12-26T13:29:06.767951"
+  "atualizado_em": "2026-12-27T13:38:21.831909"
  },
  {
   "id": 184,
@@ -6921,10 +6921,48 @@
   "local_id": 69,
   "organizador_id": null,
   "coletado_em": "2026-12-26T13:29:35.092818",
-  "visto_em": "2026-12-26T13:29:35.093250",
+  "visto_em": "2026-12-27T13:38:27.568767",
   "extra": {
    "prioridade": 40
   },
-  "atualizado_em": "2026-12-26T13:29:35.096250"
+  "atualizado_em": "2026-12-27T13:38:27.568985"
+ },
+ {
+  "id": 185,
+  "fonte": "visitesaopaulo",
+  "fonte_id": "464a9f7929ea19396650",
+  "titulo": "Réveillon Bourbon Street",
+  "descricao": "",
+  "inicio": "2026-12-31T00:00:00",
+  "fim": "2026-12-31T00:00:00",
+  "local_nome": "Bourbon Street Music Club",
+  "endereco": "R. dos Chanés, 127 - Moema\nSão Paulo-SP, São Paulo",
+  "lat": null,
+  "lon": null,
+  "url": "https://visitesaopaulo.com/evento/reveillon-bourbon-street-2026/",
+  "lugar_fonte": "osm",
+  "lugar_fonte_id": "node/9969076355",
+  "categoria": "",
+  "imagem_url": "",
+  "preco_min": null,
+  "gratuito": false,
+  "ingresso_url": "",
+  "nome_norm": "reveillon bourbon street",
+  "status": "agendado",
+  "fuso": "",
+  "data_incerta": false,
+  "preco_max": null,
+  "moeda": "",
+  "classificacao_indicativa": "",
+  "acessibilidade": "",
+  "url_oficial": "https://visitesaopaulo.com/evento/reveillon-bourbon-street-2026/",
+  "local_id": 70,
+  "organizador_id": null,
+  "coletado_em": "2026-12-27T13:38:15.043126",
+  "visto_em": "2026-12-27T13:38:15.044767",
+  "extra": {
+   "prioridade": 40
+  },
+  "atualizado_em": "2026-12-27T13:42:51.546029"
  }
 ]
