@@ -1,11 +1,3 @@
-{"quando": "2026-12-07T01:38:32+00:00", "nivel": "info", "modulo": "editorial", "evento": "sondagem", "veiculo": "Folha — Cotidiano", "resultado": "ok"}
-{"quando": "2026-12-07T01:38:38+00:00", "nivel": "info", "modulo": "editorial", "evento": "sondagem", "veiculo": "Agência SP (Governo do Estado)", "resultado": "ok"}
-{"quando": "2026-12-07T01:38:38+00:00", "nivel": "info", "modulo": "editorial", "evento": "sondagem", "veiculo": "Veja São Paulo", "resultado": "ok"}
-{"quando": "2026-12-07T01:38:39+00:00", "nivel": "info", "modulo": "editorial", "evento": "sondagem", "veiculo": "Estadão — São Paulo", "resultado": "ok"}
-{"quando": "2026-12-07T01:38:39+00:00", "nivel": "info", "modulo": "editorial", "evento": "sondagem", "veiculo": "CNN Brasil", "resultado": "bloqueado: proibido pelo robots.txt"}
-{"quando": "2026-12-07T01:47:15+00:00", "nivel": "info", "modulo": "enriquecimento", "evento": "execução", "visitados": 40, "oficiais": 19, "nao_confirmados": 15, "agregadores": 11, "bloqueados_robots": 5, "erros": 6, "campos_extraidos": 3, "mudancas": 0, "dominios_inexistentes": 4}
-{"quando": "2026-12-07T01:47:20+00:00", "nivel": "info", "modulo": "social", "evento": "execução", "links_publicados": 389}
-{"quando": "2026-12-07T01:47:24+00:00", "nivel": "info", "modulo": "motor", "evento": "etapa fontes concluída", "duracao_s": 1.5}
 {"quando": "2026-12-07T01:47:25+00:00", "nivel": "info", "modulo": "motor", "evento": "etapa entidades concluída", "duracao_s": 0.59}
 {"quando": "2026-12-07T01:47:26+00:00", "nivel": "info", "modulo": "motor", "evento": "etapa proveniencia concluída", "duracao_s": 0.77}
 {"quando": "2026-12-07T01:47:26+00:00", "nivel": "info", "modulo": "motor", "evento": "etapa qualidade concluída", "duracao_s": 0.36}
@@ -598,3 +590,11 @@
 {"quando": "2026-12-27T17:11:15+00:00", "nivel": "info", "modulo": "motor", "evento": "etapa mudancas concluída", "duracao_s": 1.5}
 {"quando": "2026-12-27T17:11:15+00:00", "nivel": "info", "modulo": "motor", "evento": "etapa monitoramento concluída", "duracao_s": 0.0}
 {"quando": "2026-12-27T17:11:15+00:00", "nivel": "info", "modulo": "motor", "evento": "etapa insights concluída", "duracao_s": 0.01}
+{"quando": "2026-12-28T02:11:56+00:00", "nivel": "info", "modulo": "motor", "evento": "etapa fontes concluída", "duracao_s": 2.38}
+{"quando": "2026-12-28T02:11:59+00:00", "nivel": "info", "modulo": "motor", "evento": "etapa entidades concluída", "duracao_s": 2.9}
+{"quando": "2026-12-28T02:12:03+00:00", "nivel": "info", "modulo": "motor", "evento": "etapa proveniencia concluída", "duracao_s": 3.83}
+{"quando": "2026-12-28T02:12:05+00:00", "nivel": "info", "modulo": "motor", "evento": "etapa qualidade concluída", "duracao_s": 1.79}
+{"quando": "2026-12-28T02:12:08+00:00", "nivel": "info", "modulo": "motor", "evento": "etapa base concluída", "duracao_s": 3.06}
+{"quando": "2026-12-28T02:12:09+00:00", "nivel": "info", "modulo": "motor", "evento": "etapa mudancas concluída", "duracao_s": 1.43}
+{"quando": "2026-12-28T02:12:09+00:00", "nivel": "info", "modulo": "motor", "evento": "etapa monitoramento concluída", "duracao_s": 0.0}
+{"quando": "2026-12-28T02:12:09+00:00", "nivel": "info", "modulo": "motor", "evento": "etapa insights concluída", "duracao_s": 0.01}
