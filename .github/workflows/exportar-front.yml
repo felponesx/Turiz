@@ -18,7 +18,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: main                     # o estado atual, não o commit que disparou o workflow anterior
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with: { python-version: "3.12" }
       - run: pip install pyyaml
       - name: Exportar (só lê data/; não grava CNPJ nem dado pessoal)
