@@ -54,7 +54,11 @@ def main(minutos: int = 50) -> None:
                     c = boas[0]
                     imagem = Image.open(io.BytesIO(pedir(lambda: baixar(cliente, c["thumb_url"])))).convert("RGB")
                     ImageOps.fit(imagem, SAIDA, Image.LANCZOS).save(PASTA / f"{ident}.jpg", "JPEG", quality=68, optimize=True)
-                    feitos[ident] = {"autor": c["autor"], "licenca": c["licenca"], "pagina": c["creditos_url"], "nome": nome}
+                    if ident.startswith("inc-"):  # destaques: guarda até 6 opções para escolher a melhor
+                        for k, outra in enumerate(boas[1:], 1):
+                            foto = Image.open(io.BytesIO(pedir(lambda: baixar(cliente, outra["thumb_url"])))).convert("RGB")
+                            ImageOps.fit(foto, SAIDA, Image.LANCZOS).save(PASTA / f"{ident}-{k}.jpg", "JPEG", quality=68, optimize=True)
+                    feitos[ident] = {"outras": [{"autor": o["autor"], "licenca": o["licenca"], "pagina": o["creditos_url"]} for o in boas[1:]] if ident.startswith("inc-") else [], "autor": c["autor"], "licenca": c["licenca"], "pagina": c["creditos_url"], "nome": nome}
             except (httpx.HTTPError, OSError) as e:
                 print("falhou", ident, type(e).__name__, flush=True)
             if n % 25 == 0:
