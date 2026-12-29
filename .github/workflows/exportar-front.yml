@@ -15,7 +15,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           ref: main                     # o estado atual, não o commit que disparou o workflow anterior
       - uses: actions/setup-python@v5
