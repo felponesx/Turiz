@@ -1,0 +1,361 @@
+{
+ "em": "2026-12-29",
+ "nota": "Fotos de sites oficiais revisadas a olho e colocadas no app (exp/fotos-comer.json). Sem autorização formal registrada.",
+ "fotos": {
+  "156": {
+   "nome": "Divino Fogão",
+   "arquivo": "156.jpg",
+   "pagina": "https://divinofogao.com.br/"
+  },
+  "193": {
+   "nome": "Fazenda Churrascada",
+   "arquivo": "193.jpg",
+   "pagina": "https://www.fazendachurrascada.com.br/"
+  },
+  "351": {
+   "nome": "The Good Cop",
+   "arquivo": "351.jpg",
+   "pagina": "https://www.thegoodcopdonut.com/"
+  },
+  "446": {
+   "nome": "Padaria Leiriense",
+   "arquivo": "446.jpg",
+   "pagina": "https://www.leiriense.com.br/"
+  },
+  "455": {
+   "nome": "Choperia Opção",
+   "arquivo": "455.jpg",
+   "pagina": "https://balcaodacerveja.com.br/entender/choperia-opcao/"
+  },
+  "460": {
+   "nome": "Bar Original",
+   "arquivo": "460.jpg",
+   "pagina": "https://baroriginal.com.br/"
+  },
+  "508": {
+   "nome": "The Garden",
+   "arquivo": "508.jpg",
+   "pagina": "https://thegarden.com.br/"
+  },
+  "548": {
+   "nome": "SubAstor",
+   "arquivo": "548.jpg",
+   "pagina": "https://subastor.com.br"
+  },
+  "578": {
+   "nome": "Inferno Club",
+   "arquivo": "578.jpg",
+   "pagina": "http://www.infernoclub.com.br/"
+  },
+  "785": {
+   "nome": "O Gato Que Ri",
+   "arquivo": "785.jpg",
+   "pagina": "https://www.ogatoqueri.com.br/"
+  },
+  "789": {
+   "nome": "America",
+   "arquivo": "789.jpg",
+   "pagina": "https://restauranteamerica.com.br/"
+  },
+  "851": {
+   "nome": "Jamie's Italian",
+   "arquivo": "851.jpg",
+   "pagina": "https://www.jamiesitalian.com.br/en/ji-sao-paulo/"
+  },
+  "860": {
+   "nome": "Due Cuochi Cucina",
+   "arquivo": "860.jpg",
+   "pagina": "https://duecuochi.com.br/"
+  },
+  "879": {
+   "nome": "Lamen Kazu",
+   "arquivo": "879.jpg",
+   "pagina": "https://lamenkazu.com.br/"
+  },
+  "883": {
+   "nome": "Tanuki Sushi",
+   "arquivo": "883.jpg",
+   "pagina": "https://tanukisushi.com.br/"
+  },
+  "900": {
+   "nome": "Consulado da Bahia",
+   "arquivo": "900.jpg",
+   "pagina": "https://www.consuladodabahia.com.br/"
+  },
+  "905": {
+   "nome": "Empanadas Bar",
+   "arquivo": "905.jpg",
+   "pagina": "https://empanadasbar.com.br/"
+  },
+  "921": {
+   "nome": "Oficina de Pizzas",
+   "arquivo": "921.jpg",
+   "pagina": "http://www.oficinadepizzas.com.br"
+  },
+  "932": {
+   "nome": "Camarões",
+   "arquivo": "932.jpg",
+   "pagina": "https://camaroes.com.br/"
+  },
+  "996": {
+   "nome": "Carlino Restaurante",
+   "arquivo": "996.jpg",
+   "pagina": "https://www.ristorantecarlino.com.br/"
+  },
+  "1011": {
+   "nome": "Confeitaria Christina",
+   "arquivo": "1011.jpg",
+   "pagina": "http://confeitariachristina.com.br/"
+  },
+  "1065": {
+   "nome": "Giardino",
+   "arquivo": "1065.jpg",
+   "pagina": "https://vejasp.abril.com.br/estabelecimento/giardino/"
+  },
+  "1094": {
+   "nome": "Taberna da esquina",
+   "arquivo": "1094.jpg",
+   "pagina": "https://tabernadaesquina.com/"
+  },
+  "1180": {
+   "nome": "Casa da Coxinha Vegana",
+   "arquivo": "1180.jpg",
+   "pagina": "https://casadacoxinhavegana.com.br/"
+  },
+  "1202": {
+   "nome": "Paulista Burger",
+   "arquivo": "1202.jpg",
+   "pagina": "http://www.paulistaburger.com.br/"
+  },
+  "1238": {
+   "nome": "Manai Gastronomia",
+   "arquivo": "1238.jpg",
+   "pagina": "https://manaigastronomia.com.br/"
+  },
+  "1297": {
+   "nome": "Raful",
+   "arquivo": "1297.jpg",
+   "pagina": "https://raful.com.br/"
+  },
+  "1327": {
+   "nome": "Fitó",
+   "arquivo": "1327.jpg",
+   "pagina": "https://www.grupofito.com.br/"
+  },
+  "1481": {
+   "nome": "Pop Vegan Food",
+   "arquivo": "1481.jpg",
+   "pagina": "https://popveganfood.com.br/"
+  },
+  "1609": {
+   "nome": "Brodo",
+   "arquivo": "1609.jpg",
+   "pagina": "https://www.brodo.com.br/"
+  },
+  "1638": {
+   "nome": "Nagayama",
+   "arquivo": "1638.jpg",
+   "pagina": "https://nagayama.com.br/"
+  },
+  "1697": {
+   "nome": "Ristorantino",
+   "arquivo": "1697.jpg",
+   "pagina": "https://gruppotrevisani.com.br/casas/ristorantino-jardins/"
+  },
+  "1774": {
+   "nome": "Feirinha Bar",
+   "arquivo": "1774.jpg",
+   "pagina": "https://www.feirinhabar.com.br/"
+  },
+  "1793": {
+   "nome": "Bar Astor",
+   "arquivo": "1793.jpg",
+   "pagina": "https://barastor.com.br/"
+  },
+  "1924": {
+   "nome": "Vicolo Nostro",
+   "arquivo": "1924.jpg",
+   "pagina": "https://www.vicolonostro.com.br#horarios"
+  },
+  "1954": {
+   "nome": "Mais1 Café",
+   "arquivo": "1954.jpg",
+   "pagina": "https://mais1cafe.com.br/"
+  },
+  "2020": {
+   "nome": "Café Crio",
+   "arquivo": "2020.jpg",
+   "pagina": "https://crio.cafe/"
+  },
+  "2035": {
+   "nome": "Olivio",
+   "arquivo": "2035.jpg",
+   "pagina": "https://www.oliviobar.com.br/"
+  },
+  "2067": {
+   "nome": "1900 Pizzeria",
+   "arquivo": "2067.jpg",
+   "pagina": "https://1900.com.br/"
+  },
+  "2094": {
+   "nome": "Miski",
+   "arquivo": "2094.jpg",
+   "pagina": "https://miski.com.br/"
+  },
+  "2095": {
+   "nome": "Dr. Tchê La Parrilla de La Villa",
+   "arquivo": "2095.jpg",
+   "pagina": "https://www.drtche.com.br/"
+  },
+  "2152": {
+   "nome": "Primo Basilico",
+   "arquivo": "2152.jpg",
+   "pagina": "https://www.primobasilico.com.br/"
+  },
+  "2388": {
+   "nome": "Pizzaria Charles",
+   "arquivo": "2388.jpg",
+   "pagina": "https://site.charlespizzaria.com.br/"
+  },
+  "2459": {
+   "nome": "Insalata",
+   "arquivo": "2459.jpg",
+   "pagina": "https://insalata.com.br/"
+  },
+  "2480": {
+   "nome": "Le Pain Quotidien",
+   "arquivo": "2480.jpg",
+   "pagina": "https://www.lepainquotidien.com/br/pt"
+  },
+  "2486": {
+   "nome": "Bar Kintaro",
+   "arquivo": "2486.jpg",
+   "pagina": "https://www.kintaro.com.br"
+  },
+  "2611": {
+   "nome": "Santo Colomba",
+   "arquivo": "2611.jpg",
+   "pagina": "http://santocolomba.com.br"
+  },
+  "2690": {
+   "nome": "Rosina Empório e Gastronomia",
+   "arquivo": "2690.jpg",
+   "pagina": "https://rosinaemporio.com.br"
+  },
+  "2693": {
+   "nome": "Restaurante Pastissimo",
+   "arquivo": "2693.jpg",
+   "pagina": "https://restaurantepastissimo.com.br"
+  },
+  "2743": {
+   "nome": "Spot Paulista",
+   "arquivo": "2743.jpg",
+   "pagina": "http://restaurantespot.com.br/"
+  },
+  "2789": {
+   "nome": "Maracujá",
+   "arquivo": "2789.jpg",
+   "pagina": "https://restaurantemaracuja.com.br/"
+  },
+  "2797": {
+   "nome": "Big Kahuna",
+   "arquivo": "2797.jpg",
+   "pagina": "https://www.bigkahunaburger.com.br"
+  },
+  "2879": {
+   "nome": "Chef Benon",
+   "arquivo": "2879.jpg",
+   "pagina": "https://chefbenon.com.br/"
+  },
+  "3013": {
+   "nome": "Ruella Bistrô",
+   "arquivo": "3013.jpg",
+   "pagina": "https://ruella.com.br/"
+  },
+  "3016": {
+   "nome": "Tembuí Restaurante",
+   "arquivo": "3016.jpg",
+   "pagina": "https://www.tembui.com.br/"
+  },
+  "3073": {
+   "nome": "Degas Pompéia",
+   "arquivo": "3073.jpg",
+   "pagina": "https://degaspompeia.com.br"
+  },
+  "3219": {
+   "nome": "Pirajá",
+   "arquivo": "3219.jpg",
+   "pagina": "https://piraja.com.br/"
+  },
+  "3255": {
+   "nome": "Esfiha Imigrantes",
+   "arquivo": "3255.jpg",
+   "pagina": "https://esfihaimigrantes.com.br/"
+  },
+  "3327": {
+   "nome": "Casella",
+   "arquivo": "3327.jpg",
+   "pagina": "https://www.pizzariacasella.com.br/"
+  },
+  "3356": {
+   "nome": "Café Bistrô Paraná",
+   "arquivo": "3356.jpg",
+   "pagina": "https://cafebistroparana.com/"
+  },
+  "3377": {
+   "nome": "Margherita Pizzeria",
+   "arquivo": "3377.jpg",
+   "pagina": "https://margherita.com.br/"
+  },
+  "3480": {
+   "nome": "Mestiço",
+   "arquivo": "3480.jpg",
+   "pagina": "https://www.mestico.com.br/"
+  },
+  "3500": {
+   "nome": "Good Market",
+   "arquivo": "3500.jpg",
+   "pagina": "https://agoodmarket.com.br/"
+  },
+  "3516": {
+   "nome": "Achapa Hamburgers",
+   "arquivo": "3516.jpg",
+   "pagina": "https://achapa.com.br/"
+  },
+  "3569": {
+   "nome": "Oizumi Sushi",
+   "arquivo": "3569.jpg",
+   "pagina": "https://oizumisushi.com"
+  },
+  "4175": {
+   "nome": "Pizzaria do Dudu",
+   "arquivo": "4175.jpg",
+   "pagina": "https://pizzariadodudu.com.br/"
+  },
+  "4358": {
+   "nome": "Mocotó",
+   "arquivo": "4358.jpg",
+   "pagina": "https://mocoto.com.br/"
+  },
+  "24102": {
+   "nome": "Restaurante Barskiy Dom",
+   "arquivo": "24102.jpg",
+   "pagina": "https://barskiydom.com.br/"
+  },
+  "24104": {
+   "nome": "Sushi Nouveau",
+   "arquivo": "24104.jpg",
+   "pagina": "https://sushinouveau.com.br/"
+  },
+  "24111": {
+   "nome": "Ju Cozinha",
+   "arquivo": "24111.jpg",
+   "pagina": "https://www.jucozinha.com.br/"
+  },
+  "80260": {
+   "nome": "Salhô Gastronomia",
+   "arquivo": "80260.jpg",
+   "pagina": "https://salho.com.br/"
+  }
+ }
+}

@@ -28,17 +28,17 @@
 "url_origem": "https://espacoformigueiro.com.br/arquivos/images/favicon.png"
 },
 "osm:node/10274164429": {
-"altura": 88,
-"arquivo": "a7e08c1a3d65.webp",
-"confianca": 0.9,
-"em": "2026-12-20",
-"largura": 192,
+"altura": 124,
+"arquivo": "1f104f61a3a9.webp",
+"confianca": 1.0,
+"em": "2026-12-29",
+"largura": 184,
 "licenca": "marca do estabelecimento",
-"metodo": "site_jsonld",
+"metodo": "recorte_placa",
 "nome": "1900 Pizzeria",
 "pagina": "https://1900.com.br/",
 "status": "aprovada",
-"url_origem": "https://www.1900.com.br/assets/webp/footer-2.webp"
+"url_origem": "https://1900.com.br/"
 },
 "osm:node/10274184390": {
 "altura": 139,
@@ -54,17 +54,17 @@
 "url_origem": "https://www.lellis.com/utils/imgs/lellis-favicon.png?v=20261120"
 },
 "osm:node/1059511085": {
-"altura": 180,
-"arquivo": "e24d727fa3ed.webp",
-"confianca": 0.6,
-"em": "2026-12-20",
-"largura": 180,
+"altura": 109,
+"arquivo": "b153f6e26fe8.webp",
+"confianca": 1.0,
+"em": "2026-12-29",
+"largura": 192,
 "licenca": "marca do estabelecimento",
-"metodo": "site_icone",
+"metodo": "foto_logo",
 "nome": "La Cabaleriza",
 "pagina": "https://www.lacaballeriza.com.br/",
-"status": "pendente",
-"url_origem": "https://static.wixstatic.com/media/bfa108_fe7243cd0d374ac899606ffb7e94f8e7.jpg/v1/fill/w_180%2Ch_180%2Clg_1%2Cusm_0.66_1.00_0.01/bfa108_fe7243cd0d374ac899606ffb7e94f8e7.jpg"
+"status": "aprovada",
+"url_origem": "https://www.lacaballeriza.com.br/"
 },
 "osm:node/10598908336": {
 "altura": 66,
@@ -119,17 +119,17 @@
 "url_origem": "https://static.wixstatic.com/media/74d146_0561bd97c68b4509a0936499fbe35e49%7Emv2.jpg/v1/fill/w_180%2Ch_180%2Clg_1%2Cusm_0.66_1.00_0.01/74d146_0561bd97c68b4509a0936499fbe35e49%7Emv2.jpg"
 },
 "osm:node/10812435805": {
-"altura": 180,
-"arquivo": "524aed61f36d.webp",
-"confianca": 0.6,
-"em": "2026-12-20",
+"altura": 146,
+"arquivo": "9c679e04873a.webp",
+"confianca": 1.0,
+"em": "2026-12-29",
 "largura": 180,
 "licenca": "marca do estabelecimento",
-"metodo": "site_icone",
+"metodo": "site_oficial",
 "nome": "Gateria Cat Cafe",
 "pagina": "https://gateriacatcafe.com.br/",
-"status": "pendente",
-"url_origem": "https://gateriacatcafe.com.br/wp-content/uploads/2022/05/cropped-pet-cafe-14-112801-180x180.webp"
+"status": "aprovada",
+"url_origem": "https://gateriacatcafe.com.br/"
 },
 "osm:node/10929723118": {
 "altura": 192,
@@ -145,17 +145,17 @@
 "url_origem": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Fillmore-county-historical-society-logo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
 },
 "osm:node/10969885713": {
-"altura": 143,
-"arquivo": "c73dc035cd32.webp",
-"confianca": 0.6,
-"em": "2026-12-20",
-"largura": 143,
+"altura": 142,
+"arquivo": "d068f8b76f60.webp",
+"confianca": 1.0,
+"em": "2026-12-29",
+"largura": 142,
 "licenca": "marca do estabelecimento",
-"metodo": "site_icone",
+"metodo": "site_oficial",
 "nome": "Restaurante Selvagem",
 "pagina": "https://selvagemibirapuera.com.br/",
-"status": "pendente",
-"url_origem": "https://selvagemibirapuera.com.br/wp-content/uploads/2022/07/cropped-ico-selvagem-180x180.png"
+"status": "aprovada",
+"url_origem": "https://selvagemibirapuera.com.br/"
 },
 "osm:node/11079440680": {
 "altura": 192,
@@ -182,6 +182,19 @@
 "pagina": "https://www.oakberry.com/",
 "status": "aprovada",
 "url_origem": "https://www.oakberry.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2FLogoMobile.c828f395.webp&w=256&q=75"
+},
+"osm:node/11281793604": {
+"altura": 50,
+"arquivo": "b9984ff4ec50.webp",
+"confianca": 1.0,
+"em": "2026-12-29",
+"largura": 192,
+"licenca": "marca do estabelecimento",
+"metodo": "foto_logo",
+"nome": "All Sanduba",
+"pagina": "https://bio.site/allsanduba",
+"status": "aprovada",
+"url_origem": "https://bio.site/allsanduba"
 },
 "osm:node/11329469320": {
 "altura": 66,
@@ -223,43 +236,43 @@
 "url_origem": "https://patoreisp.com.br/wp-content/uploads/2026/09/logo-fundo-preto-patoreisp.png"
 },
 "osm:node/11471993309": {
-"altura": 57,
-"arquivo": "2957dc520905.webp",
-"confianca": 0.6,
-"em": "2026-12-20",
-"largura": 57,
+"altura": 53,
+"arquivo": "eaf273affc71.webp",
+"confianca": 1.0,
+"em": "2026-12-29",
+"largura": 28,
 "licenca": "marca do estabelecimento",
-"metodo": "site_icone",
+"metodo": "site_oficial",
 "nome": "Jerônimo Burger",
 "pagina": "https://jeronimoburger.com.br/",
-"status": "pendente",
-"url_origem": "https://jeronimoburger.com.br/img/favicon/apple-icon-57x57.png"
+"status": "aprovada",
+"url_origem": "https://jeronimoburger.com.br/"
 },
 "osm:node/11565407618": {
 "altura": 100,
-"arquivo": "47f1635dea47.webp",
-"confianca": 0.5,
-"em": "2026-12-20",
+"arquivo": "2ecd600028a2.webp",
+"confianca": 1.0,
+"em": "2026-12-29",
 "largura": 100,
 "licenca": "marca do estabelecimento",
-"metodo": "site_icone",
+"metodo": "site_oficial",
 "nome": "Tendall Grill",
 "pagina": "https://www.tendallgrill.com.br/",
-"status": "pendente",
-"url_origem": "https://www.tendallgrill.com.br/img/favicon_tendall.png"
+"status": "aprovada",
+"url_origem": "https://www.tendallgrill.com.br/"
 },
 "osm:node/11785009472": {
 "altura": 180,
-"arquivo": "957937d9a56f.webp",
-"confianca": 0.6,
-"em": "2026-12-20",
+"arquivo": "6d21cd0f9b7d.webp",
+"confianca": 1.0,
+"em": "2026-12-29",
 "largura": 180,
 "licenca": "marca do estabelecimento",
-"metodo": "site_icone",
+"metodo": "site_oficial",
 "nome": "Go Pub Brooklin",
 "pagina": "https://gopubbrooklin.com.br/",
-"status": "pendente",
-"url_origem": "https://gopubbrooklin.com.br/wp-content/uploads/2023/07/cropped-logo-512x512-black-1-180x180.png"
+"status": "aprovada",
+"url_origem": "https://gopubbrooklin.com.br/"
 },
 "osm:node/11810594906": {
 "altura": 46,
@@ -326,6 +339,19 @@
 "status": "aprovada",
 "url_origem": "https://tascadaesquina.com.br/wp-content/uploads/2025/03/cropped-Logo-appletouch-Tasca-da-Esquina-2025.jpg"
 },
+"osm:node/12469595301": {
+"altura": 192,
+"arquivo": "d3939b9280ef.webp",
+"confianca": 1.0,
+"em": "2026-12-29",
+"largura": 192,
+"licenca": "marca do estabelecimento",
+"metodo": "foto_logo",
+"nome": "Fazenda Churrascada",
+"pagina": "https://www.fazendachurrascada.com.br/",
+"status": "aprovada",
+"url_origem": "https://www.fazendachurrascada.com.br/"
+},
 "osm:node/12469626101": {
 "altura": 66,
 "arquivo": "cec5da6d109f.webp",
@@ -353,17 +379,17 @@
 "url_origem": "http://www.alvoradacervejaria.com.br/img/xlogo-alvorada-transparente.png.pagespeed.ic.tiEhHtiZP1.png"
 },
 "osm:node/12552452321": {
-"altura": 169,
-"arquivo": "93981a30a389.webp",
-"confianca": 0.6,
-"em": "2026-12-20",
-"largura": 154,
+"altura": 51,
+"arquivo": "55c69b4bc362.webp",
+"confianca": 1.0,
+"em": "2026-12-29",
+"largura": 192,
 "licenca": "marca do estabelecimento",
-"metodo": "site_icone",
+"metodo": "site_oficial",
 "nome": "Let's Poke",
 "pagina": "https://www.letspoke.com.br/",
-"status": "pendente",
-"url_origem": "https://static.wixstatic.com/media/f622bb_c667e944603742edbebf0276abd97f36%7Emv2.png/v1/fill/w_180%2Ch_180%2Clg_1%2Cusm_0.66_1.00_0.01/f622bb_c667e944603742edbebf0276abd97f36%7Emv2.png"
+"status": "aprovada",
+"url_origem": "https://www.letspoke.com.br/"
 },
 "osm:node/12699068942": {
 "altura": 159,
@@ -380,16 +406,16 @@
 },
 "osm:node/12748377245": {
 "altura": 192,
-"arquivo": "f251fd1f8555.webp",
-"confianca": 0.6,
-"em": "2026-12-20",
+"arquivo": "49abce27ceb1.webp",
+"confianca": 1.0,
+"em": "2026-12-29",
 "largura": 177,
 "licenca": "marca do estabelecimento",
-"metodo": "site_icone",
+"metodo": "site_oficial",
 "nome": "Fortal Cuscuz Nordestino",
 "pagina": "https://fortalcuscuz.com.br/",
-"status": "pendente",
-"url_origem": "https://fortalcuscuz.com.br/wp-content/uploads/2023/07/LOGO-FORTAL-CUZCUS-COR.png"
+"status": "aprovada",
+"url_origem": "https://fortalcuscuz.com.br/"
 },
 "osm:node/12861662077": {
 "altura": 64,
@@ -406,16 +432,16 @@
 },
 "osm:node/13141694988": {
 "altura": 192,
-"arquivo": "44fec3a133ba.webp",
-"confianca": 0.6,
-"em": "2026-12-20",
+"arquivo": "cdfbd28f2562.webp",
+"confianca": 1.0,
+"em": "2026-12-29",
 "largura": 192,
 "licenca": "marca do estabelecimento",
-"metodo": "site_icone",
+"metodo": "site_oficial",
 "nome": "Zé do Hamburger",
 "pagina": "https://www.zedohamburger.com.br/",
-"status": "pendente",
-"url_origem": "https://www.zedohamburger.com.br/apple-touch-icon.png"
+"status": "aprovada",
+"url_origem": "https://www.zedohamburger.com.br/"
 },
 "osm:node/13186393184": {
 "altura": 64,
@@ -431,17 +457,17 @@
 "url_origem": "https://static.wixstatic.com/media/ddd297_b443c8f700e74884b2f4a4d7721693bc~mv2.png/v1/fill/w_173,h_66,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/logo-Pecorino-Trattoria%2BMediterraneo-branco.png"
 },
 "osm:node/13362751763": {
-"altura": 82,
-"arquivo": "437573bbbd5b.webp",
-"confianca": 0.6,
-"em": "2026-12-20",
-"largura": 82,
+"altura": 106,
+"arquivo": "a9d6e7b7b2f5.webp",
+"confianca": 1.0,
+"em": "2026-12-29",
+"largura": 106,
 "licenca": "marca do estabelecimento",
-"metodo": "site_icone",
+"metodo": "site_oficial",
 "nome": "Go Coffee",
 "pagina": "https://gocoffee.com.br/",
-"status": "pendente",
-"url_origem": "https://gocoffee.com.br/wp-content/uploads/2021/12/footer-logo.png"
+"status": "aprovada",
+"url_origem": "https://gocoffee.com.br/"
 },
 "osm:node/13505699801": {
 "altura": 71,
@@ -548,17 +574,17 @@
 "url_origem": "http://rosinaemporio.com.br/wp-content/uploads/2018/12/rosina-final-transparente.png"
 },
 "osm:node/1424327243": {
-"altura": 180,
-"arquivo": "038f10e7f094.webp",
-"confianca": 0.6,
-"em": "2026-12-20",
-"largura": 180,
+"altura": 80,
+"arquivo": "eacdc2aab872.webp",
+"confianca": 1.0,
+"em": "2026-12-29",
+"largura": 115,
 "licenca": "marca do estabelecimento",
-"metodo": "site_icone",
+"metodo": "site_oficial",
 "nome": "Padaria Leiriense",
 "pagina": "https://www.leiriense.com.br/",
-"status": "pendente",
-"url_origem": "https://www.leiriense.com.br/images/favicon/apple-touch-icon.png"
+"status": "aprovada",
+"url_origem": "https://www.leiriense.com.br/"
 },
 "osm:node/14345992701": {
 "altura": 150,
@@ -663,6 +689,32 @@
 "pagina": "https://thegarden.com.br/",
 "status": "aprovada",
 "url_origem": "https://thegarden.com.br/wp-content/uploads/2024/02/Logo-Vetorizado.png"
+},
+"osm:node/2312081049": {
+"altura": 192,
+"arquivo": "4e5af0f7c996.webp",
+"confianca": 1.0,
+"em": "2026-12-29",
+"largura": 171,
+"licenca": "marca do estabelecimento",
+"metodo": "foto_logo",
+"nome": "Pastéis Cantinho Nobre - Mooca",
+"pagina": "http://www.cantinhonobremooca.com.br/",
+"status": "aprovada",
+"url_origem": "http://www.cantinhonobremooca.com.br/"
+},
+"osm:node/2380731344": {
+"altura": 50,
+"arquivo": "cc4da433a0eb.webp",
+"confianca": 1.0,
+"em": "2026-12-29",
+"largura": 192,
+"licenca": "marca do estabelecimento",
+"metodo": "foto_logo",
+"nome": "Coffee Lab",
+"pagina": "https://www.coffeelab.com.br/",
+"status": "aprovada",
+"url_origem": "https://www.coffeelab.com.br/"
 },
 "osm:node/2558589778": {
 "altura": 96,
@@ -780,6 +832,19 @@
 "pagina": "https://www.jazzb.com.br/",
 "status": "pendente",
 "url_origem": "https://static.wixstatic.com/media/4ef1f7_a99dd64766694384b0fcb604f6853fde%7Emv2.png/v1/fill/w_180%2Ch_180%2Clg_1%2Cusm_0.66_1.00_0.01/4ef1f7_a99dd64766694384b0fcb604f6853fde%7Emv2.png"
+},
+"osm:node/3355042933": {
+"altura": 106,
+"arquivo": "b6c3365dac9a.webp",
+"confianca": 1.0,
+"em": "2026-12-29",
+"largura": 192,
+"licenca": "marca do estabelecimento",
+"metodo": "foto_logo",
+"nome": "King of the Fork",
+"pagina": "https://www.kingofthefork.com.br/",
+"status": "aprovada",
+"url_origem": "https://www.kingofthefork.com.br/"
 },
 "osm:node/3418059722": {
 "altura": 66,
@@ -924,6 +989,19 @@
 "status": "pendente",
 "url_origem": "https://vitorestaurante.com.br/wp-content/uploads/2024/11/cropped-web_3694415-180x180.png"
 },
+"osm:node/4210898997": {
+"altura": 192,
+"arquivo": "1fab2c140a61.webp",
+"confianca": 1.0,
+"em": "2026-12-29",
+"largura": 191,
+"licenca": "marca do estabelecimento",
+"metodo": "foto_logo",
+"nome": "Starbucks",
+"pagina": "https://www.starbucks.com.br/",
+"status": "aprovada",
+"url_origem": "https://www.starbucks.com.br/"
+},
 "osm:node/4213244538": {
 "altura": 97,
 "arquivo": "740f333cebd8.webp",
@@ -964,17 +1042,17 @@
 "url_origem": "https://www.davvero.com.br/site/assets/logo-salmon.webp"
 },
 "osm:node/4366660090": {
-"altura": 141,
-"arquivo": "39397c0e4c7b.webp",
-"confianca": 0.9,
-"em": "2026-12-20",
-"largura": 150,
+"altura": 49,
+"arquivo": "28264bf10985.webp",
+"confianca": 1.0,
+"em": "2026-12-29",
+"largura": 192,
 "licenca": "marca do estabelecimento",
-"metodo": "site_jsonld",
+"metodo": "recorte_placa",
 "nome": "Tatu Bola",
 "pagina": "https://tatubolabar.com.br/",
 "status": "aprovada",
-"url_origem": "https://tatubolabar.com.br/wp-content/uploads/2025/08/9b624383-bf89-460b-84f1-bea2f79eb062-150x150.png"
+"url_origem": "https://tatubolabar.com.br/"
 },
 "osm:node/4367772290": {
 "altura": 192,
@@ -990,30 +1068,30 @@
 "url_origem": "https://www.zdeli.com.br/images/Z_DELI_piclesRECOR.jpg"
 },
 "osm:node/4367774791": {
-"altura": 180,
-"arquivo": "b10deb3cfc9c.webp",
-"confianca": 0.6,
-"em": "2026-12-20",
+"altura": 89,
+"arquivo": "117e6bdb26af.webp",
+"confianca": 1.0,
+"em": "2026-12-29",
 "largura": 180,
 "licenca": "marca do estabelecimento",
-"metodo": "site_icone",
+"metodo": "site_oficial",
 "nome": "Maní",
 "pagina": "https://www.restaurantemani.com.br/",
-"status": "pendente",
-"url_origem": "https://www.restaurantemani.com.br/wp-content/uploads/cropped-favicon-180x180.png"
+"status": "aprovada",
+"url_origem": "https://www.restaurantemani.com.br/"
 },
 "osm:node/4367774792": {
 "altura": 63,
-"arquivo": "52fee1938a61.webp",
-"confianca": 0.6,
-"em": "2026-12-20",
+"arquivo": "f8040e8f4a68.webp",
+"confianca": 1.0,
+"em": "2026-12-29",
 "largura": 99,
 "licenca": "marca do estabelecimento",
-"metodo": "site_icone",
+"metodo": "site_oficial",
 "nome": "Due Cuochi Cucina",
 "pagina": "https://duecuochi.com.br/",
-"status": "pendente",
-"url_origem": "https://duecuochi.com.br/wp-content/uploads/2024/05/footer-logo.png"
+"status": "aprovada",
+"url_origem": "https://duecuochi.com.br/"
 },
 "osm:node/4398192524": {
 "altura": 157,
@@ -1095,16 +1173,16 @@
 },
 "osm:node/4470727724": {
 "altura": 114,
-"arquivo": "3e1155e931bb.webp",
-"confianca": 0.5,
-"em": "2026-12-20",
+"arquivo": "bee8346ef66c.webp",
+"confianca": 1.0,
+"em": "2026-12-29",
 "largura": 127,
 "licenca": "marca do estabelecimento",
-"metodo": "site_icone",
+"metodo": "site_oficial",
 "nome": "Empanadas Bar",
 "pagina": "https://empanadasbar.com.br/",
-"status": "pendente",
-"url_origem": "https://empanadasbar.com.br/user/images/g5_helium/Favicon.png"
+"status": "aprovada",
+"url_origem": "https://empanadasbar.com.br/"
 },
 "osm:node/4527197091": {
 "altura": 128,
@@ -1120,43 +1198,43 @@
 "url_origem": "https://camaroes.com.br/wp-content/uploads/2025/03/cropped-camaroes-logo-branco.webp"
 },
 "osm:node/4528875793": {
-"altura": 143,
-"arquivo": "ad50b8d06642.webp",
-"confianca": 0.5,
-"em": "2026-12-20",
-"largura": 192,
-"licenca": "CC BY 2.0",
-"metodo": "commons",
+"altura": 192,
+"arquivo": "1fab2c140a61.webp",
+"confianca": 1.0,
+"em": "2026-12-29",
+"largura": 191,
+"licenca": "marca do estabelecimento",
+"metodo": "foto_logo",
 "nome": "Starbucks",
-"pagina": "https://commons.wikimedia.org/wiki/File:STARBUCKS_logo_(monochrome).jpg",
-"status": "pendente",
-"url_origem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/STARBUCKS_logo_%28monochrome%29.jpg/500px-STARBUCKS_logo_%28monochrome%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+"pagina": "https://www.starbucks.com.br/",
+"status": "aprovada",
+"url_origem": "https://www.starbucks.com.br/"
 },
 "osm:node/4528895690": {
-"altura": 192,
-"arquivo": "bcdbb13f1f7c.webp",
-"confianca": 0.6,
-"em": "2026-12-20",
-"largura": 192,
+"altura": 152,
+"arquivo": "3012d7d4f2e7.webp",
+"confianca": 1.0,
+"em": "2026-12-29",
+"largura": 137,
 "licenca": "marca do estabelecimento",
-"metodo": "site_icone",
+"metodo": "site_oficial",
 "nome": "Jiquitaia",
 "pagina": "https://jiquitaia.com.br/",
-"status": "pendente",
-"url_origem": "https://jiquitaia.com.br/wp-content/uploads/2018/11/id-300x300.png"
+"status": "aprovada",
+"url_origem": "https://jiquitaia.com.br/"
 },
 "osm:node/4528907291": {
-"altura": 143,
-"arquivo": "ad50b8d06642.webp",
-"confianca": 0.5,
-"em": "2026-12-20",
-"largura": 192,
-"licenca": "CC BY 2.0",
-"metodo": "commons",
+"altura": 192,
+"arquivo": "1fab2c140a61.webp",
+"confianca": 1.0,
+"em": "2026-12-29",
+"largura": 191,
+"licenca": "marca do estabelecimento",
+"metodo": "foto_logo",
 "nome": "Starbucks",
-"pagina": "https://commons.wikimedia.org/wiki/File:STARBUCKS_logo_(monochrome).jpg",
-"status": "pendente",
-"url_origem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/STARBUCKS_logo_%28monochrome%29.jpg/500px-STARBUCKS_logo_%28monochrome%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+"pagina": "https://www.starbucks.com.br/",
+"status": "aprovada",
+"url_origem": "https://www.starbucks.com.br/"
 },
 "osm:node/4528920989": {
 "altura": 98,
@@ -1173,16 +1251,16 @@
 },
 "osm:node/4567326571": {
 "altura": 180,
-"arquivo": "917b54f9dd82.webp",
-"confianca": 0.6,
-"em": "2026-12-20",
+"arquivo": "2c506d9d34dc.webp",
+"confianca": 1.0,
+"em": "2026-12-29",
 "largura": 180,
 "licenca": "marca do estabelecimento",
-"metodo": "site_icone",
+"metodo": "site_oficial",
 "nome": "Sofá Café",
 "pagina": "https://www.sofacafe.com.br/",
-"status": "pendente",
-"url_origem": "https://static.wixstatic.com/media/bdcf48_7d402912d5e347298b158cfb313b7acc%7Emv2.jpg/v1/fill/w_180%2Ch_180%2Clg_1%2Cusm_0.66_1.00_0.01/bdcf48_7d402912d5e347298b158cfb313b7acc%7Emv2.jpg"
+"status": "aprovada",
+"url_origem": "https://www.sofacafe.com.br/"
 },
 "osm:node/4632920238": {
 "altura": 88,
@@ -1303,16 +1381,16 @@
 },
 "osm:node/4899871493": {
 "altura": 192,
-"arquivo": "67a7007b0dd2.webp",
-"confianca": 0.6,
-"em": "2026-12-20",
+"arquivo": "d607d531f83e.webp",
+"confianca": 1.0,
+"em": "2026-12-29",
 "largura": 192,
 "licenca": "marca do estabelecimento",
-"metodo": "site_icone",
+"metodo": "site_oficial",
 "nome": "Rascal",
 "pagina": "https://www.rascal.com.br/",
-"status": "pendente",
-"url_origem": "https://www.rascal.com.br/wp-content/uploads/2020/08/cropped-favicon-300x300.png"
+"status": "aprovada",
+"url_origem": "https://www.rascal.com.br/"
 },
 "osm:node/4915679021": {
 "altura": 180,
@@ -1367,30 +1445,30 @@
 "url_origem": "https://www.lafranttine.com.br/midias/thumb.php?zcx=3&w=144&h=144&src=icone/logo app mob.png"
 },
 "osm:node/4979826272": {
-"altura": 180,
-"arquivo": "f4e3d2b69e05.webp",
-"confianca": 0.6,
-"em": "2026-12-20",
-"largura": 180,
+"altura": 143,
+"arquivo": "cbe6cc0ab4ae.webp",
+"confianca": 1.0,
+"em": "2026-12-29",
+"largura": 141,
 "licenca": "marca do estabelecimento",
-"metodo": "site_icone",
+"metodo": "site_oficial",
 "nome": "Athenas Restaurante",
 "pagina": "https://www.athenasrestaurante.com.br/",
-"status": "pendente",
-"url_origem": "https://static.wixstatic.com/media/ea38f0_c0feead3f4454e9a875bf3dec2923ee4%7Emv2.png/v1/fill/w_180%2Ch_180%2Clg_1%2Cusm_0.66_1.00_0.01/ea38f0_c0feead3f4454e9a875bf3dec2923ee4%7Emv2.png"
+"status": "aprovada",
+"url_origem": "https://www.athenasrestaurante.com.br/"
 },
 "osm:node/4979826276": {
-"altura": 180,
-"arquivo": "f4e3d2b69e05.webp",
-"confianca": 0.6,
-"em": "2026-12-20",
-"largura": 180,
+"altura": 143,
+"arquivo": "cbe6cc0ab4ae.webp",
+"confianca": 1.0,
+"em": "2026-12-29",
+"largura": 141,
 "licenca": "marca do estabelecimento",
-"metodo": "site_icone",
+"metodo": "site_oficial",
 "nome": "Athenas Café e Restaurante",
 "pagina": "https://www.athenasrestaurante.com.br/",
-"status": "pendente",
-"url_origem": "https://static.wixstatic.com/media/ea38f0_c0feead3f4454e9a875bf3dec2923ee4%7Emv2.png/v1/fill/w_180%2Ch_180%2Clg_1%2Cusm_0.66_1.00_0.01/ea38f0_c0feead3f4454e9a875bf3dec2923ee4%7Emv2.png"
+"status": "aprovada",
+"url_origem": "https://www.athenasrestaurante.com.br/"
 },
 "osm:node/4983814621": {
 "altura": 88,
@@ -1446,16 +1524,16 @@
 },
 "osm:node/5046052946": {
 "altura": 192,
-"arquivo": "106f188ca2d4.webp",
-"confianca": 0.6,
-"em": "2026-12-20",
+"arquivo": "a22d13f6d295.webp",
+"confianca": 1.0,
+"em": "2026-12-29",
 "largura": 192,
 "licenca": "marca do estabelecimento",
-"metodo": "site_icone",
+"metodo": "site_oficial",
 "nome": "Raful",
 "pagina": "https://raful.com.br/",
-"status": "pendente",
-"url_origem": "https://raful.com.br/wp-content/uploads/2025/11/raful_simbolo_creme_transparente-300x300.png"
+"status": "aprovada",
+"url_origem": "https://raful.com.br/"
 },
 "osm:node/5049076690": {
 "altura": 180,
@@ -1471,30 +1549,30 @@
 "url_origem": "https://static.wixstatic.com/media/14d028_09c3a88bfa444071bcd507ee13a5758f%7Emv2.jpg/v1/fill/w_180%2Ch_180%2Clg_1%2Cusm_0.66_1.00_0.01/14d028_09c3a88bfa444071bcd507ee13a5758f%7Emv2.jpg"
 },
 "osm:node/5138039022": {
-"altura": 150,
-"arquivo": "a212974aee30.webp",
-"confianca": 0.6,
-"em": "2026-12-20",
-"largura": 174,
+"altura": 117,
+"arquivo": "e6388f58ac72.webp",
+"confianca": 1.0,
+"em": "2026-12-29",
+"largura": 192,
 "licenca": "marca do estabelecimento",
-"metodo": "site_icone",
+"metodo": "foto_logo",
 "nome": "Café Martinelli Midi",
 "pagina": "https://www.cafemartinellimidi.com.br/",
-"status": "pendente",
-"url_origem": "https://www.cafemartinellimidi.com.br/apple-touch-icon.png"
+"status": "aprovada",
+"url_origem": "https://www.cafemartinellimidi.com.br/"
 },
 "osm:node/5160291825": {
-"altura": 180,
-"arquivo": "75d31b8c225a.webp",
-"confianca": 0.6,
-"em": "2026-12-20",
-"largura": 180,
+"altura": 192,
+"arquivo": "a2ca47f5ad2c.webp",
+"confianca": 1.0,
+"em": "2026-12-29",
+"largura": 192,
 "licenca": "marca do estabelecimento",
-"metodo": "site_icone",
+"metodo": "site_oficial",
 "nome": "Burdog",
 "pagina": "https://burdog.com.br/",
-"status": "pendente",
-"url_origem": "https://burdog.com.br/wp-content/uploads/2023/12/cropped-icon-site-180x180.png"
+"status": "aprovada",
+"url_origem": "https://burdog.com.br/"
 },
 "osm:node/5209256522": {
 "altura": 97,
@@ -1602,29 +1680,29 @@
 },
 "osm:node/5595301022": {
 "altura": 171,
-"arquivo": "17631acc8b1f.webp",
-"confianca": 0.6,
-"em": "2026-12-20",
+"arquivo": "5c57e8533fc5.webp",
+"confianca": 1.0,
+"em": "2026-12-29",
 "largura": 136,
 "licenca": "marca do estabelecimento",
-"metodo": "site_icone",
+"metodo": "site_oficial",
 "nome": "Tchê Café",
 "pagina": "https://www.tchecafe.com.br/",
-"status": "pendente",
-"url_origem": "https://static.wixstatic.com/media/e51c37_e05c9ac1108d4e4497152902b24c7f3f%7Emv2.png/v1/fill/w_180%2Ch_180%2Clg_1%2Cusm_0.66_1.00_0.01/e51c37_e05c9ac1108d4e4497152902b24c7f3f%7Emv2.png"
+"status": "aprovada",
+"url_origem": "https://www.tchecafe.com.br/"
 },
 "osm:node/5628634061": {
 "altura": 180,
-"arquivo": "a355ab734ee6.webp",
-"confianca": 0.6,
-"em": "2026-12-20",
+"arquivo": "9b3c84b48d1a.webp",
+"confianca": 1.0,
+"em": "2026-12-29",
 "largura": 180,
 "licenca": "marca do estabelecimento",
-"metodo": "site_icone",
+"metodo": "site_oficial",
 "nome": "Pop Vegan Food",
 "pagina": "https://popveganfood.com.br/",
-"status": "pendente",
-"url_origem": "https://popveganfood.com.br/wp-content/uploads/2025/04/cropped-POP_vegan-food_luminoso-copy-scaled-1-180x180.jpg"
+"status": "aprovada",
+"url_origem": "https://popveganfood.com.br/"
 },
 "osm:node/5648011827": {
 "altura": 33,
@@ -1745,16 +1823,16 @@
 },
 "osm:node/6422063345": {
 "altura": 180,
-"arquivo": "4f26e8698159.webp",
-"confianca": 0.6,
-"em": "2026-12-20",
+"arquivo": "167d3b99cc2a.webp",
+"confianca": 1.0,
+"em": "2026-12-29",
 "largura": 180,
 "licenca": "marca do estabelecimento",
-"metodo": "site_icone",
+"metodo": "site_oficial",
 "nome": "Taste and See",
 "pagina": "https://www.tasteandsee.com.br",
-"status": "pendente",
-"url_origem": "https://static.wixstatic.com/media/cdbcb6_bfb7a6160595430a8117ab79a6cde878%7Emv2.png/v1/fill/w_180%2Ch_180%2Clg_1%2Cusm_0.66_1.00_0.01/cdbcb6_bfb7a6160595430a8117ab79a6cde878%7Emv2.png"
+"status": "aprovada",
+"url_origem": "https://www.tasteandsee.com.br"
 },
 "osm:node/6463706717": {
 "altura": 152,
@@ -1783,17 +1861,17 @@
 "url_origem": "https://nagayama.com.br/wp-content/uploads/2026/12/Restored-Nagayama-logo-on-white.png"
 },
 "osm:node/6530576385": {
-"altura": 180,
-"arquivo": "f9cb66f811c7.webp",
-"confianca": 0.6,
-"em": "2026-12-20",
+"altura": 122,
+"arquivo": "fe21e477fcc3.webp",
+"confianca": 1.0,
+"em": "2026-12-29",
 "largura": 180,
 "licenca": "marca do estabelecimento",
-"metodo": "site_icone",
+"metodo": "site_oficial",
 "nome": "Boteco Sao Bento",
 "pagina": "https://botecosaobento.com.br/",
-"status": "pendente",
-"url_origem": "https://botecosaobento.com.br/wp-content/uploads/2021/08/cropped-fav-icon-boteco-sao-bento-180x180.png"
+"status": "aprovada",
+"url_origem": "https://botecosaobento.com.br/"
 },
 "osm:node/6628695265": {
 "altura": 192,
@@ -1821,6 +1899,19 @@
 "status": "aprovada",
 "url_origem": "https://static.wixstatic.com/media/061be9_547937d296a94bd5baa1b0870dc08afa~mv2.png/v1/crop/x_0,y_0,w_494,h_303/fill/w_158,h_79,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/logo%20(3).png"
 },
+"osm:node/6695152903": {
+"altura": 41,
+"arquivo": "4d9249bf927b.webp",
+"confianca": 1.0,
+"em": "2026-12-29",
+"largura": 192,
+"licenca": "marca do estabelecimento",
+"metodo": "foto_logo",
+"nome": "Republic Pub",
+"pagina": "https://republicpub.com.br/",
+"status": "aprovada",
+"url_origem": "https://republicpub.com.br/"
+},
 "osm:node/6703484699": {
 "altura": 64,
 "arquivo": "171a88d2d594.webp",
@@ -1835,17 +1926,17 @@
 "url_origem": "https://originaletrattoria.com.br/wp-content/uploads/2024/12/logo_originale.png"
 },
 "osm:node/6736650585": {
-"altura": 171,
-"arquivo": "aa1c5cbcabce.webp",
-"confianca": 0.6,
-"em": "2026-12-20",
+"altura": 170,
+"arquivo": "935b236e8a4e.webp",
+"confianca": 1.0,
+"em": "2026-12-29",
 "largura": 112,
 "licenca": "marca do estabelecimento",
-"metodo": "site_icone",
+"metodo": "site_oficial",
 "nome": "Bar Charles Edward",
 "pagina": "https://www.barcharles.com.br/",
-"status": "pendente",
-"url_origem": "https://static.wixstatic.com/media/7fbcd7_785d73cf673247f7a7859469c6bfb64b%7Emv2.png/v1/fill/w_180%2Ch_180%2Clg_1%2Cusm_0.66_1.00_0.01/7fbcd7_785d73cf673247f7a7859469c6bfb64b%7Emv2.png"
+"status": "aprovada",
+"url_origem": "https://www.barcharles.com.br/"
 },
 "osm:node/6873216973": {
 "altura": 88,
@@ -1913,17 +2004,17 @@
 "url_origem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Subway_logo_%28with_slogan%29.svg/500px-Subway_logo_%28with_slogan%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
 },
 "osm:node/7234959580": {
-"altura": 176,
-"arquivo": "5e394cfcd34c.webp",
-"confianca": 0.6,
-"em": "2026-12-20",
-"largura": 180,
+"altura": 144,
+"arquivo": "83124b45a8b7.webp",
+"confianca": 1.0,
+"em": "2026-12-29",
+"largura": 192,
 "licenca": "marca do estabelecimento",
-"metodo": "site_icone",
+"metodo": "foto_logo",
 "nome": "Restaurante Marajá",
 "pagina": "https://www.restaurantemaraja.com/contato",
-"status": "pendente",
-"url_origem": "https://static.wixstatic.com/media/b2b717_6a45efe456cd41d683b2e9048e5e2eb5%7Emv2.png/v1/fill/w_180%2Ch_180%2Clg_1%2Cusm_0.66_1.00_0.01/b2b717_6a45efe456cd41d683b2e9048e5e2eb5%7Emv2.png"
+"status": "aprovada",
+"url_origem": "https://www.restaurantemaraja.com/contato"
 },
 "osm:node/745702341": {
 "altura": 88,
@@ -1965,17 +2056,17 @@
 "url_origem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Ave_Maria_tile_with_Domino%27s_Pizza_logo.jpg/500px-Ave_Maria_tile_with_Domino%27s_Pizza_logo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
 },
 "osm:node/8098031826": {
-"altura": 180,
-"arquivo": "0f3fe8b99557.webp",
-"confianca": 0.6,
-"em": "2026-12-20",
-"largura": 180,
+"altura": 164,
+"arquivo": "7bf04ddcd939.webp",
+"confianca": 1.0,
+"em": "2026-12-29",
+"largura": 136,
 "licenca": "marca do estabelecimento",
-"metodo": "site_icone",
+"metodo": "site_oficial",
 "nome": "Vicolo Nostro",
 "pagina": "https://www.vicolonostro.com.br#horarios",
-"status": "pendente",
-"url_origem": "https://www.vicolonostro.com.br/wp-content/uploads/2018/11/cropped-favicon-180x180.jpg"
+"status": "aprovada",
+"url_origem": "https://www.vicolonostro.com.br#horarios"
 },
 "osm:node/8313265438": {
 "altura": 128,
@@ -2018,16 +2109,16 @@
 },
 "osm:node/865280465": {
 "altura": 47,
-"arquivo": "d0c00bf155a8.webp",
-"confianca": 0.5,
-"em": "2026-12-20",
+"arquivo": "f783d26dbdf3.webp",
+"confianca": 1.0,
+"em": "2026-12-29",
 "largura": 54,
 "licenca": "marca do estabelecimento",
-"metodo": "site_icone",
+"metodo": "site_oficial",
 "nome": "McDonald's",
 "pagina": "https://www.mcdonalds.com.br/",
-"status": "pendente",
-"url_origem": "https://www.mcdonalds.com.br/favicon.png"
+"status": "aprovada",
+"url_origem": "https://www.mcdonalds.com.br/"
 },
 "osm:node/8677637936": {
 "altura": 88,
@@ -2069,17 +2160,17 @@
 "url_origem": "https://mais1cafe.com.br/wp-content/uploads/2025/10/cropped-Grupo-23451-180x180.png"
 },
 "osm:node/9674272030": {
-"altura": 180,
-"arquivo": "6232942291d3.webp",
-"confianca": 0.6,
-"em": "2026-12-20",
-"largura": 180,
+"altura": 157,
+"arquivo": "d102556b8c9d.webp",
+"confianca": 1.0,
+"em": "2026-12-29",
+"largura": 192,
 "licenca": "marca do estabelecimento",
-"metodo": "site_icone",
+"metodo": "foto_logo",
 "nome": "La Braciera Pizza Napoletana - Santana",
 "pagina": "https://labraciera.com.br/",
-"status": "pendente",
-"url_origem": "https://labraciera.com.br/apple-touch-icon.png"
+"status": "aprovada",
+"url_origem": "https://labraciera.com.br/"
 },
 "osm:node/9717887169": {
 "altura": 88,
@@ -2121,17 +2212,17 @@
 "url_origem": "https://crio.cafe/cdn/shop/files/logo-crio_e9586979-da01-4827-b5fc-e3063cde456b.png?v=1739531552&width=500"
 },
 "osm:node/9923104917": {
-"altura": 123,
-"arquivo": "cf3b5b80fc01.webp",
-"confianca": 0.6,
-"em": "2026-12-20",
-"largura": 179,
+"altura": 138,
+"arquivo": "2f8bec240943.webp",
+"confianca": 1.0,
+"em": "2026-12-29",
+"largura": 192,
 "licenca": "marca do estabelecimento",
-"metodo": "site_icone",
+"metodo": "site_oficial",
 "nome": "Olivio",
 "pagina": "https://www.oliviobar.com.br/",
-"status": "pendente",
-"url_origem": "https://www.oliviobar.com.br/apple-touch-icon.png"
+"status": "aprovada",
+"url_origem": "https://www.oliviobar.com.br/"
 },
 "osm:node/9946480566": {
 "altura": 136,
@@ -2199,17 +2290,17 @@
 "url_origem": "https://halim.com.br/wp-content/uploads/2017/03/logo-restaurante-halim-1.png"
 },
 "osm:way/1086107387": {
-"altura": 57,
-"arquivo": "2957dc520905.webp",
-"confianca": 0.6,
-"em": "2026-12-20",
-"largura": 57,
+"altura": 53,
+"arquivo": "eaf273affc71.webp",
+"confianca": 1.0,
+"em": "2026-12-29",
+"largura": 28,
 "licenca": "marca do estabelecimento",
-"metodo": "site_icone",
+"metodo": "site_oficial",
 "nome": "Jeronimo Burger",
 "pagina": "https://www.jeronimoburger.com.br/home",
-"status": "pendente",
-"url_origem": "https://www.jeronimoburger.com.br/img/favicon/apple-icon-57x57.png"
+"status": "aprovada",
+"url_origem": "https://www.jeronimoburger.com.br/home"
 },
 "osm:way/1087736689": {
 "altura": 100,
@@ -2226,16 +2317,16 @@
 },
 "osm:way/1096850477": {
 "altura": 192,
-"arquivo": "c83d544e2dc4.webp",
-"confianca": 0.5,
-"em": "2026-12-20",
+"arquivo": "5f6b9786b55c.webp",
+"confianca": 1.0,
+"em": "2026-12-29",
 "largura": 192,
 "licenca": "marca do estabelecimento",
-"metodo": "site_icone",
+"metodo": "site_oficial",
 "nome": "Spoleto",
 "pagina": "https://www.spoleto.com.br/",
-"status": "pendente",
-"url_origem": "https://www.spoleto.com.br/assets/icon/favicon.png"
+"status": "aprovada",
+"url_origem": "https://www.spoleto.com.br/"
 },
 "osm:way/1098840750": {
 "altura": 88,
@@ -2288,6 +2379,19 @@
 "pagina": "https://cervejariadogma.com.br",
 "status": "aprovada",
 "url_origem": "https://cervejariadogma.com.br/cdn/shop/files/logo-site-01_727x.png?v=1727361065"
+},
+"osm:way/1169949480": {
+"altura": 73,
+"arquivo": "c2934017179f.webp",
+"confianca": 1.0,
+"em": "2026-12-29",
+"largura": 192,
+"licenca": "marca do estabelecimento",
+"metodo": "foto_logo",
+"nome": "Santo Grão Oscar Freire",
+"pagina": "https://www.santograo.com.br/",
+"status": "aprovada",
+"url_origem": "https://www.santograo.com.br/"
 },
 "osm:way/1171316458": {
 "altura": 84,
@@ -2355,17 +2459,17 @@
 "url_origem": "https://esfihaimigrantes.com.br/assets/images/logo/logo.png"
 },
 "osm:way/1214069153": {
-"altura": 180,
-"arquivo": "6232942291d3.webp",
-"confianca": 0.6,
-"em": "2026-12-20",
-"largura": 180,
+"altura": 157,
+"arquivo": "d102556b8c9d.webp",
+"confianca": 1.0,
+"em": "2026-12-29",
+"largura": 192,
 "licenca": "marca do estabelecimento",
-"metodo": "site_icone",
+"metodo": "foto_logo",
 "nome": "La Braciera Pizza Napoletana - Higienópolis",
 "pagina": "https://labraciera.com.br/",
-"status": "pendente",
-"url_origem": "https://labraciera.com.br/apple-touch-icon.png"
+"status": "aprovada",
+"url_origem": "https://labraciera.com.br/"
 },
 "osm:way/1216824051": {
 "altura": 176,
@@ -2393,31 +2497,44 @@
 "status": "aprovada",
 "url_origem": "http://www.sujinho.com.br/img/logo-sujinho.png"
 },
-"osm:way/1217908989": {
-"altura": 180,
-"arquivo": "9c9ac3862b09.webp",
-"confianca": 0.6,
-"em": "2026-12-20",
-"largura": 180,
+"osm:way/1217661402": {
+"altura": 192,
+"arquivo": "36ef395c9c94.webp",
+"confianca": 1.0,
+"em": "2026-12-29",
+"largura": 189,
 "licenca": "marca do estabelecimento",
-"metodo": "site_icone",
+"metodo": "foto_logo",
+"nome": "Restaurante Elaine",
+"pagina": "https://whatsmenu.com.br/restauranteelaine",
+"status": "aprovada",
+"url_origem": "https://whatsmenu.com.br/restauranteelaine"
+},
+"osm:way/1217908989": {
+"altura": 192,
+"arquivo": "a239ee0148d2.webp",
+"confianca": 1.0,
+"em": "2026-12-29",
+"largura": 135,
+"licenca": "marca do estabelecimento",
+"metodo": "site_oficial",
 "nome": "Lellis Trattoria",
 "pagina": "https://www.lellis.com.br/",
-"status": "pendente",
-"url_origem": "https://www.lellis.com.br/apple-touch-icon.png"
+"status": "aprovada",
+"url_origem": "https://www.lellis.com.br/"
 },
 "osm:way/1218157405": {
-"altura": 143,
-"arquivo": "ad50b8d06642.webp",
-"confianca": 0.5,
-"em": "2026-12-20",
-"largura": 192,
-"licenca": "CC BY 2.0",
-"metodo": "commons",
+"altura": 192,
+"arquivo": "1fab2c140a61.webp",
+"confianca": 1.0,
+"em": "2026-12-29",
+"largura": 191,
+"licenca": "marca do estabelecimento",
+"metodo": "foto_logo",
 "nome": "Starbucks",
-"pagina": "https://commons.wikimedia.org/wiki/File:STARBUCKS_logo_(monochrome).jpg",
-"status": "pendente",
-"url_origem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/STARBUCKS_logo_%28monochrome%29.jpg/500px-STARBUCKS_logo_%28monochrome%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+"pagina": "https://www.starbucks.com.br",
+"status": "aprovada",
+"url_origem": "https://www.starbucks.com.br"
 },
 "osm:way/1219671767": {
 "altura": 192,
@@ -2433,17 +2550,17 @@
 "url_origem": "https://wecoffee.com.br/wp-content/uploads/2023/09/logo-vertical-we-coffee-solid.png"
 },
 "osm:way/1221374247": {
-"altura": 117,
-"arquivo": "9dff61963a94.webp",
-"confianca": 0.6,
-"em": "2026-12-20",
+"altura": 116,
+"arquivo": "706dc26a4de8.webp",
+"confianca": 1.0,
+"em": "2026-12-29",
 "largura": 166,
 "licenca": "marca do estabelecimento",
-"metodo": "site_icone",
+"metodo": "site_oficial",
 "nome": "Casella",
 "pagina": "https://www.pizzariacasella.com.br/",
-"status": "pendente",
-"url_origem": "https://static.wixstatic.com/media/a8b31d_9954175b63b6442993a5b0636b5d68f6%7Emv2.png/v1/fill/w_180%2Ch_180%2Clg_1%2Cusm_0.66_1.00_0.01/a8b31d_9954175b63b6442993a5b0636b5d68f6%7Emv2.png"
+"status": "aprovada",
+"url_origem": "https://www.pizzariacasella.com.br/"
 },
 "osm:way/1225726934": {
 "altura": 169,
@@ -2459,17 +2576,17 @@
 "url_origem": "https://static.wixstatic.com/media/490ec2_33f5df134e0a433c8093b9a29edb4b62~mv2.png/v1/fill/w_134,h_169,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/sushimar_vegano_logo.png"
 },
 "osm:way/1227203767": {
-"altura": 180,
-"arquivo": "6232942291d3.webp",
-"confianca": 0.6,
-"em": "2026-12-20",
-"largura": 180,
+"altura": 157,
+"arquivo": "d102556b8c9d.webp",
+"confianca": 1.0,
+"em": "2026-12-29",
+"largura": 192,
 "licenca": "marca do estabelecimento",
-"metodo": "site_icone",
+"metodo": "foto_logo",
 "nome": "La Braciera Pizza Napoletana - Jardins",
-"pagina": "https://labraciera.com.br/;https://labraciera.com.br/",
-"status": "pendente",
-"url_origem": "https://labraciera.com.br/apple-touch-icon.png"
+"pagina": "http://www.labraciera.com.br/;https://labraciera.com.br/",
+"status": "aprovada",
+"url_origem": "http://www.labraciera.com.br/;https://labraciera.com.br/"
 },
 "osm:way/1227212494": {
 "altura": 192,
@@ -2510,6 +2627,32 @@
 "status": "aprovada",
 "url_origem": "https://pateosaborpaulista.com.br/assets/icons/icone-512.png"
 },
+"osm:way/1228465379": {
+"altura": 192,
+"arquivo": "f928693dbefc.webp",
+"confianca": 1.0,
+"em": "2026-12-29",
+"largura": 154,
+"licenca": "marca do estabelecimento",
+"metodo": "site_oficial",
+"nome": "Osteria Generale",
+"pagina": "https://generale.com.br/",
+"status": "aprovada",
+"url_origem": "https://generale.com.br/"
+},
+"osm:way/1228647881": {
+"altura": 116,
+"arquivo": "d6a08600bfbf.webp",
+"confianca": 1.0,
+"em": "2026-12-29",
+"largura": 192,
+"licenca": "marca do estabelecimento",
+"metodo": "foto_logo",
+"nome": "Bolados Sucos",
+"pagina": "https://boladossucos.com.br/",
+"status": "aprovada",
+"url_origem": "https://boladossucos.com.br/"
+},
 "osm:way/1229455890": {
 "altura": 46,
 "arquivo": "b24e3ac6a5eb.webp",
@@ -2538,16 +2681,16 @@
 },
 "osm:way/1271254778": {
 "altura": 112,
-"arquivo": "7b773f8b57e8.webp",
-"confianca": 0.6,
-"em": "2026-12-20",
+"arquivo": "9f796e13e455.webp",
+"confianca": 1.0,
+"em": "2026-12-29",
 "largura": 170,
 "licenca": "marca do estabelecimento",
-"metodo": "site_icone",
+"metodo": "site_oficial",
 "nome": "A Casa do Porco Bar",
 "pagina": "https://acasadoporco.com.br",
-"status": "pendente",
-"url_origem": "https://acasadoporco.com.br/favicon_io/apple-touch-icon.png"
+"status": "aprovada",
+"url_origem": "https://acasadoporco.com.br"
 },
 "osm:way/1352391390": {
 "altura": 88,
@@ -2561,6 +2704,19 @@
 "pagina": "https://commons.wikimedia.org/wiki/File:Subway_logo_(with_slogan).svg",
 "status": "pendente",
 "url_origem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Subway_logo_%28with_slogan%29.svg/500px-Subway_logo_%28with_slogan%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
+"osm:way/1353488907": {
+"altura": 40,
+"arquivo": "469017f3ab6c.webp",
+"confianca": 1.0,
+"em": "2026-12-29",
+"largura": 192,
+"licenca": "marca do estabelecimento",
+"metodo": "recorte_placa",
+"nome": "Hospedaria",
+"pagina": "https://www.restaurantehospedaria.com.br/",
+"status": "aprovada",
+"url_origem": "https://www.restaurantehospedaria.com.br/"
 },
 "osm:way/1376188419": {
 "altura": 192,
@@ -2603,16 +2759,16 @@
 },
 "osm:way/1442932704": {
 "altura": 180,
-"arquivo": "ced4c2041b2c.webp",
-"confianca": 0.6,
-"em": "2026-12-20",
+"arquivo": "6525f6031bb2.webp",
+"confianca": 1.0,
+"em": "2026-12-29",
 "largura": 180,
 "licenca": "marca do estabelecimento",
-"metodo": "site_icone",
+"metodo": "site_oficial",
 "nome": "Achapa Hamburgers",
 "pagina": "https://achapa.com.br/",
-"status": "pendente",
-"url_origem": "https://achapa.com.br/wp-content/uploads/2020/03/cropped-75-1-180x180.png"
+"status": "aprovada",
+"url_origem": "https://achapa.com.br/"
 },
 "osm:way/1442932707": {
 "altura": 171,
@@ -2666,6 +2822,19 @@
 "status": "aprovada",
 "url_origem": "https://oizumisushi.com/wp-content/uploads/2025/05/Design-sem-nome-5-2.png"
 },
+"osm:way/1563600198": {
+"altura": 144,
+"arquivo": "7dcc3d7abf3d.webp",
+"confianca": 1.0,
+"em": "2026-12-29",
+"largura": 192,
+"licenca": "marca do estabelecimento",
+"metodo": "foto_logo",
+"nome": "Recanto Nordestino | Bar & Restaurante",
+"pagina": "",
+"status": "aprovada",
+"url_origem": ""
+},
 "osm:way/1576198686": {
 "altura": 104,
 "arquivo": "8761efb00491.webp",
@@ -2707,16 +2876,16 @@
 },
 "osm:way/242397151": {
 "altura": 55,
-"arquivo": "be8c8422f109.webp",
-"confianca": 0.6,
-"em": "2026-12-20",
+"arquivo": "9d944d463dad.webp",
+"confianca": 1.0,
+"em": "2026-12-29",
 "largura": 49,
 "licenca": "marca do estabelecimento",
-"metodo": "site_icone",
+"metodo": "site_oficial",
 "nome": "Spot Paulista",
 "pagina": "http://restaurantespot.com.br/",
-"status": "pendente",
-"url_origem": "http://restaurantespot.com.br/wp-content/themes/spot-restaurante/assets/images/favicon/apple-icon-57x57.png"
+"status": "aprovada",
+"url_origem": "http://restaurantespot.com.br/"
 },
 "osm:way/270895986": {
 "altura": 51,
@@ -2811,29 +2980,29 @@
 },
 "osm:way/414738188": {
 "altura": 180,
-"arquivo": "2322aafed7e5.webp",
-"confianca": 0.6,
-"em": "2026-12-20",
+"arquivo": "e92ed9af6ab5.webp",
+"confianca": 1.0,
+"em": "2026-12-29",
 "largura": 180,
 "licenca": "marca do estabelecimento",
-"metodo": "site_icone",
+"metodo": "site_oficial",
 "nome": "Maracujá",
 "pagina": "https://restaurantemaracuja.com.br/",
-"status": "pendente",
-"url_origem": "https://restaurantemaracuja.com.br/wp-content/uploads/2025/02/cropped-Captura-de-tela-2025-02-04-201406-180x180.png"
+"status": "aprovada",
+"url_origem": "https://restaurantemaracuja.com.br/"
 },
 "osm:way/416295991": {
 "altura": 192,
-"arquivo": "42b68e377763.webp",
-"confianca": 0.6,
-"em": "2026-12-20",
+"arquivo": "bef4a8c4a577.webp",
+"confianca": 1.0,
+"em": "2026-12-29",
 "largura": 192,
 "licenca": "marca do estabelecimento",
-"metodo": "site_icone",
+"metodo": "site_oficial",
 "nome": "Big Kahuna",
 "pagina": "https://www.bigkahunaburger.com.br",
-"status": "pendente",
-"url_origem": "https://www.bigkahunaburger.com.br/wp-content/uploads/2023/05/logo-bigkahunaburger.png"
+"status": "aprovada",
+"url_origem": "https://www.bigkahunaburger.com.br"
 },
 "osm:way/421150784": {
 "altura": 188,
@@ -2915,16 +3084,16 @@
 },
 "osm:way/458971453": {
 "altura": 192,
-"arquivo": "67a7007b0dd2.webp",
-"confianca": 0.6,
-"em": "2026-12-20",
+"arquivo": "d607d531f83e.webp",
+"confianca": 1.0,
+"em": "2026-12-29",
 "largura": 192,
 "licenca": "marca do estabelecimento",
-"metodo": "site_icone",
+"metodo": "site_oficial",
 "nome": "Ráscal",
 "pagina": "https://www.rascal.com.br/",
-"status": "pendente",
-"url_origem": "https://www.rascal.com.br/wp-content/uploads/2020/08/cropped-favicon-300x300.png"
+"status": "aprovada",
+"url_origem": "https://www.rascal.com.br/"
 },
 "osm:way/464247862": {
 "altura": 180,
@@ -2980,16 +3149,16 @@
 },
 "osm:way/520830534": {
 "altura": 47,
-"arquivo": "d0c00bf155a8.webp",
-"confianca": 0.5,
-"em": "2026-12-20",
+"arquivo": "f783d26dbdf3.webp",
+"confianca": 1.0,
+"em": "2026-12-29",
 "largura": 54,
 "licenca": "marca do estabelecimento",
-"metodo": "site_icone",
+"metodo": "site_oficial",
 "nome": "McDonald's",
 "pagina": "https://www.mcdonalds.com.br/",
-"status": "pendente",
-"url_origem": "https://www.mcdonalds.com.br/favicon.png"
+"status": "aprovada",
+"url_origem": "https://www.mcdonalds.com.br/"
 },
 "osm:way/521403196": {
 "altura": 137,
@@ -3045,16 +3214,16 @@
 },
 "osm:way/619055861": {
 "altura": 47,
-"arquivo": "d0c00bf155a8.webp",
-"confianca": 0.5,
-"em": "2026-12-20",
+"arquivo": "f783d26dbdf3.webp",
+"confianca": 1.0,
+"em": "2026-12-29",
 "largura": 54,
 "licenca": "marca do estabelecimento",
-"metodo": "site_icone",
+"metodo": "site_oficial",
 "nome": "McDonald's",
 "pagina": "https://www.mcdonalds.com.br/",
-"status": "pendente",
-"url_origem": "https://www.mcdonalds.com.br/favicon.png"
+"status": "aprovada",
+"url_origem": "https://www.mcdonalds.com.br/"
 },
 "osm:way/621005163": {
 "altura": 180,
@@ -3082,18 +3251,31 @@
 "status": "aprovada",
 "url_origem": "https://ruella.com.br/wp-content/uploads/2019/09/logo-mobile-retina3.png"
 },
+"osm:way/696032967": {
+"altura": 78,
+"arquivo": "706a802a9d08.webp",
+"confianca": 1.0,
+"em": "2026-12-29",
+"largura": 180,
+"licenca": "marca do estabelecimento",
+"metodo": "site_oficial",
+"nome": "Tembuí Restaurante",
+"pagina": "https://www.tembui.com.br/",
+"status": "aprovada",
+"url_origem": "https://www.tembui.com.br/"
+},
 "osm:way/714052636": {
 "altura": 124,
-"arquivo": "07b249b0cdfe.webp",
-"confianca": 0.6,
-"em": "2026-12-20",
+"arquivo": "09e519a0bcae.webp",
+"confianca": 1.0,
+"em": "2026-12-29",
 "largura": 149,
 "licenca": "marca do estabelecimento",
-"metodo": "site_icone",
+"metodo": "site_oficial",
 "nome": "Pizzaria do Dudu",
 "pagina": "https://pizzariadodudu.com.br/",
-"status": "pendente",
-"url_origem": "https://pizzariadodudu.com.br/wp-content/uploads/2024/06/cropped-FAV-Icon-Pizzaria-do-Dudu-Nova-180x180.png"
+"status": "aprovada",
+"url_origem": "https://pizzariadodudu.com.br/"
 },
 "osm:way/714078089": {
 "altura": 164,
@@ -3135,17 +3317,17 @@
 "url_origem": "https://static.wixstatic.com/media/ac8333_3654270849394b1f92fb582998eff79e%7Emv2_d_1600_1200_s_2.png/v1/fill/w_180%2Ch_180%2Clg_1%2Cusm_0.66_1.00_0.01/ac8333_3654270849394b1f92fb582998eff79e%7Emv2_d_1600_1200_s_2.png"
 },
 "osm:way/749867552": {
-"altura": 180,
-"arquivo": "4e93c627e68e.webp",
-"confianca": 0.6,
-"em": "2026-12-20",
-"largura": 180,
+"altura": 192,
+"arquivo": "b792ac39fd16.webp",
+"confianca": 1.0,
+"em": "2026-12-29",
+"largura": 192,
 "licenca": "marca do estabelecimento",
-"metodo": "site_icone",
+"metodo": "site_oficial",
 "nome": "China Lake Restaurante",
 "pagina": "https://chinalake.com.br/",
-"status": "pendente",
-"url_origem": "https://chinalake.com.br/wp-content/uploads/2022/06/cropped-Logo-RGB-rdd-180x180.png"
+"status": "aprovada",
+"url_origem": "https://chinalake.com.br/"
 },
 "osm:way/754965479": {
 "altura": 88,
