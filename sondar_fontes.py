@@ -31,33 +31,21 @@ CANDIDATOS = [
 
 def main():
     with cliente_http() as cli:
-        for url in CANDIDATOS:
-            try:
-                if not sites.permitido(url, cli):
-                    print(url, "| robots.txt não permite", flush=True)
-                    continue
-                r = sites.obter(cli, url)
-                if r.status_code != 200:
-                    print(url, "| HTTP", r.status_code, flush=True)
-                    continue
-                _, evs = sites.extrair(r.text, url, "evento")
-                base = urlparse(str(r.url)).netloc
-                links = [urljoin(str(r.url), h) for h in re.findall(r'href="([^"#]+)"', r.text)]
-                links = [u for u in dict.fromkeys(links) if urlparse(u).netloc.endswith(base.removeprefix("www.")) and len(urlparse(u).path) > 15
-                         and re.search(r"event|programacao|show|agenda|artist", u, re.I)]
-                prefixos = collections.Counter("/" + urlparse(u).path.split("/")[1] + "/" for u in links).most_common(4)
-                achados = 0
-                for u in links[:4]:
-                    if sites.permitido(u, cli):
-                        time.sleep(4)
-                        rd = sites.obter(cli, u)
-                        if rd.status_code == 200:
-                            achados += bool(sites.extrair(rd.text, u, "evento")[1])
-                exemplo = {k: str(v)[:60] for k, v in evs[0].items() if v} if evs else ""
-                print(url, "| na listagem:", len(evs), "| páginas com evento:", achados, "de", len(links[:4]), "|", prefixos, "|", exemplo, flush=True)
-            except Exception as e:  # sonda: registra e segue
-                print(url, "|", type(e).__name__, str(e)[:100], flush=True)
-            time.sleep(3)
+        for url, padrao in (("https://www.sympla.com.br/eventos/sao-paulo-sp/gastronomico", r"sympla\.com\.br/evento/"), ("https://www.clubedoingresso.com/", r"/evento/"),
+                            ("https://bluenotesp.com/", r"/shows/.+"), ("https://catracalivre.com.br/agenda/", r"/agenda/.+")):
+            r = sites.obter(cli, url)
+            links = [u for u in dict.fromkeys(urljoin(str(r.url), h) for h in re.findall(r'href="([^"#]+)"', r.text)) if re.search(padrao, u)]
+            print("#", url, len(links), links[:2])
+            for u in links[:2]:
+                if not sites.permitido(u, cli):
+                    print("  robots não permite"); continue
+                time.sleep(4)
+                t = sites.obter(cli, u).text
+                print("  bytes", len(t), "| ld:", re.findall(r'"@type"\s*:\s*"([A-Za-z]+)"', t)[:8], "| next:", "__NEXT_DATA__" in t)
+                for k in ("startDate", "start_date", "startsAt", "datetime=", "og:title", "og:image"):
+                    m = re.search(re.escape(k) + r".{0,110}", t)
+                    if m:
+                        print("   ", m.group(0)[:130])
 
 
 if __name__ == "__main__":
