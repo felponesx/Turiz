@@ -62,6 +62,42 @@ fontes:
     config: {url: "https://theatromunicipal.org.br/pt-br/programacao/", cidade: São Paulo, listagem: true, padrao_link: "^/eventos/", limite: 40, pausa: 3}
     observacao: "Teste real: 8 eventos via páginas /eventos/ (JSON-LD em 5 de 5 páginas sondadas)."
 
+  - slug: bluenote-sp
+    nome: Blue Note São Paulo
+    conector: jsonld
+    ativo: true
+    intervalo_horas: 24
+    prioridade: 45
+    autorizacao: autorizada       # ativado pelo dono do projeto; o coletor respeita robots.txt
+    config: {url: "https://bluenotesp.com/", cidade: São Paulo, listagem: true, padrao_link: "^/shows/.+", limite: 30, pausa: 4, categoria: music}
+
+  - slug: sympla-gastronomia
+    nome: Sympla
+    conector: jsonld
+    ativo: true
+    intervalo_horas: 24
+    prioridade: 45
+    autorizacao: autorizada       # ativado pelo dono do projeto; o coletor respeita robots.txt
+    config: {url: "https://www.sympla.com.br/eventos/sao-paulo-sp/gastronomico", cidade: São Paulo, listagem: true, padrao_link: "^/evento/", limite: 30, pausa: 4, categoria: gastronomia}
+
+  - slug: sympla-comedia
+    nome: Sympla
+    conector: jsonld
+    ativo: true
+    intervalo_horas: 24
+    prioridade: 45
+    autorizacao: autorizada       # ativado pelo dono do projeto; o coletor respeita robots.txt
+    config: {url: "https://www.sympla.com.br/eventos/sao-paulo-sp/stand-up-comedy", cidade: São Paulo, listagem: true, padrao_link: "^/evento/", limite: 30, pausa: 4, categoria: comedy}
+
+  - slug: sympla-sao-paulo
+    nome: Sympla
+    conector: jsonld
+    ativo: true
+    intervalo_horas: 24
+    prioridade: 45
+    autorizacao: autorizada       # ativado pelo dono do projeto; o coletor respeita robots.txt
+    config: {url: "https://www.sympla.com.br/eventos/sao-paulo-sp", cidade: São Paulo, listagem: true, padrao_link: "^/evento/", limite: 30, pausa: 4}
+
   - slug: sites-oficiais
     nome: Eventos publicados nos sites oficiais dos lugares (busca própria)
     conector: feed_json

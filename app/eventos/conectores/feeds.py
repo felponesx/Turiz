@@ -184,6 +184,8 @@ class JsonLd(Conector):
             for e in evs:
                 if sites.da_cidade(e, cidade):
                     e["_cidade"] = cidade
+                    if c.get("categoria"):  # a listagem já é de uma categoria (ex.: stand-up)
+                        e["categoria"] = c["categoria"]
                     n += 1
                     yield bruto_de_evento_site(e, ctx.slug)
             time.sleep(pausa)

@@ -147,7 +147,39 @@ def extrair(html: str, url: str, tipo_padrao: str):
                     "lon": float(geo["longitude"]) if geo.get("longitude") else None,
                     "telefone": x.get("telephone", ""), "site": x.get("url") or url,
                 })
+    if not eventos and urlparse(url).netloc.removeprefix("www.") == "sympla.com.br":
+        ev = _sympla(html, url)
+        if ev:
+            eventos.append(ev)
     return lugares, eventos
+
+
+def _sympla(html: str, url: str) -> dict | None:
+    """Evento de uma página do Sympla, que traz data e local no __NEXT_DATA__ em vez de JSON-LD.
+
+    Só entram campos factuais (nome, data, local, imagem do próprio evento e link). Descrição e organizador ficam
+    de fora: são texto livre de terceiros e podem trazer e-mail ou CNPJ."""
+    m = re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', html, re.S)
+    if not m:
+        return None
+    try:
+        x = json.loads(m.group(1))["props"]["pageProps"]["hydrationData"]["eventHydration"]["event"]
+        inicio = _data((x.get("startDateMultiFormat") or {}).get("ISO8601"))
+        nome = x["name"].strip()
+    except (ValueError, KeyError, TypeError, AttributeError):
+        return None
+    if not (nome and inicio) or x.get("cancelled") or x.get("privateEvent") or x.get("published") is False:
+        return None
+    loc = x.get("eventsAddress") or {}
+    rua = " ".join(str(loc.get(k) or "").strip() for k in ("address", "addressNum")).strip()
+    imagens = x.get("images") or {}
+    return {
+        "fonte": "site", "fonte_id": _id(url, nome), "titulo": nome, "descricao": "", "inicio": inicio,
+        "fim": _data((x.get("endDateMultiFormat") or {}).get("ISO8601")),
+        "local_nome": str(loc.get("name") or ""), "endereco": ", ".join(p for p in (rua, str(loc.get("city") or "")) if p),
+        "lat": float(loc["lat"]) if loc.get("lat") else None, "lon": float(loc["lon"]) if loc.get("lon") else None,
+        "url": url, "categoria": "evento", "imagem_url": imagens.get("logoLarge") or x.get("logoUrl") or "",
+    }
 
 
 def _norm(t: str) -> str:

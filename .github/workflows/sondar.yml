@@ -1,17 +1,19 @@
-name: Sondar fontes de eventos
+name: Ensaio das fontes novas
 on:
   push:
     branches: ["claude/gracious-darwin-i4qx1s"]
-    paths: ["sondar_fontes.py", ".github/workflows/sondar.yml"]
+    paths: [".github/workflows/sondar.yml"]
 permissions:
   contents: read
 jobs:
-  sondar:
+  ensaio:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
       - run: pip install -r requirements.txt
-      - run: python sondar_fontes.py | sed "s/^/SONDA /"
+      - run: python restaurar.py
+      - run: python coletar_eventos.py sincronizar
+      - run: python coletar_eventos.py rodar --fonte bluenote-sp sympla-gastronomia sympla-comedia sympla-sao-paulo --forcar | sed "s/^/ENSAIO /"
