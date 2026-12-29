@@ -30,22 +30,31 @@ CANDIDATOS = [
 
 
 def main():
+    import json
+    def anda(o, caminho=""):
+        if isinstance(o, dict):
+            if "startDate" in o:
+                print("  CAMINHO", caminho, "| chaves:", list(o)[:50])
+                for k, v in o.items():
+                    if k not in ("detail", "description"):
+                        print("     ", k, "=", json.dumps(v, ensure_ascii=False)[:160])
+                return True
+            return any(anda(v, caminho + "/" + k) for k, v in o.items())
+        if isinstance(o, list):
+            return any(anda(v, caminho + "/" + str(i)) for i, v in enumerate(o[:40]))
+        return False
     with cliente_http() as cli:
-        for url, padrao in (("https://www.sympla.com.br/eventos/sao-paulo-sp/gastronomico", r"sympla\.com\.br/evento/"), ("https://www.clubedoingresso.com/", r"/evento/"),
-                            ("https://bluenotesp.com/", r"/shows/.+"), ("https://catracalivre.com.br/agenda/", r"/agenda/.+")):
-            r = sites.obter(cli, url)
-            links = [u for u in dict.fromkeys(urljoin(str(r.url), h) for h in re.findall(r'href="([^"#]+)"', r.text)) if re.search(padrao, u)]
-            print("#", url, len(links), links[:2])
-            for u in links[:2]:
-                if not sites.permitido(u, cli):
-                    print("  robots não permite"); continue
-                time.sleep(4)
-                t = sites.obter(cli, u).text
-                print("  bytes", len(t), "| ld:", re.findall(r'"@type"\s*:\s*"([A-Za-z]+)"', t)[:8], "| next:", "__NEXT_DATA__" in t)
-                for k in ("startDate", "start_date", "startsAt", "datetime=", "og:title", "og:image"):
-                    m = re.search(re.escape(k) + r".{0,110}", t)
-                    if m:
-                        print("   ", m.group(0)[:130])
+        for u in ("https://www.sympla.com.br/evento/ceia-de-ano-novo-hotel-melia-paulista/3554315", "https://bluenotesp.com/shows/dominic-miller/"):
+            t = sites.obter(cli, u).text
+            print("#", u)
+            for tipo, corpo in re.findall(r"<script([^>]*)>(.*?)</script>", t, re.S):
+                if "startDate" in corpo:
+                    print("  script", tipo[:80])
+                    try:
+                        anda(json.loads(corpo))
+                    except ValueError:
+                        print("  não é JSON:", corpo[:600])
+            time.sleep(4)
 
 
 if __name__ == "__main__":
