@@ -1,0 +1,17 @@
+name: Sondar fontes de eventos
+on:
+  push:
+    branches: ["claude/gracious-darwin-i4qx1s"]
+    paths: ["sondar_fontes.py", ".github/workflows/sondar.yml"]
+permissions:
+  contents: read
+jobs:
+  sondar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -r requirements.txt
+      - run: python sondar_fontes.py
