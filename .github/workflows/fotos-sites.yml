@@ -1,0 +1,26 @@
+name: Fotos dos sites dos lugares
+on:
+  push:
+    branches: ["claude/gracious-darwin-i4qx1s"]
+    paths: ["coletar_fotos_sites.py", ".github/workflows/fotos-sites.yml"]
+permissions:
+  contents: write
+concurrency: fotos-sites
+jobs:
+  fotos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 65
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -r requirements.txt
+      - run: python coletar_fotos_sites.py
+      - name: Guardar o resultado
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/site_fotos
+          git diff --cached --quiet || git commit -m "dados: fotos dos sites"
+          git pull --rebase && git push
