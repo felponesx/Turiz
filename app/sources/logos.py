@@ -317,7 +317,7 @@ def pode_substituir(atual: dict | None, novo: dict) -> bool:
 
 def salvar_miniatura(pasta: str, webp: bytes) -> str:
     import os
-    nome = hashlib.sha1(webp).hexdigest()[:12] + ".webp"
+    nome = hashlib.sha1(webp, usedforsecurity=False).hexdigest()[:12] + ".webp"
     os.makedirs(pasta, exist_ok=True)
     with open(os.path.join(pasta, nome), "wb") as f:
         f.write(webp)
