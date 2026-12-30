@@ -49,6 +49,10 @@
 "em": "2026-12-28",
 "fotos": 0
 },
+"ibge:12c317b12f51516b": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "ibge:151f95e83fa80641": {
 "em": "2026-12-29",
 "fotos": 0
@@ -269,6 +273,10 @@
 "em": "2026-12-27",
 "fotos": 0
 },
+"ibge:5d812b25c8758b53": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "ibge:5e0e4d822c45d147": {
 "em": "2026-12-28",
 "fotos": 0
@@ -303,6 +311,10 @@
 },
 "ibge:6e031d2e1fad982d": {
 "em": "2026-12-28",
+"fotos": 0
+},
+"ibge:6ed9026a21d2d4ea": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "ibge:6f420ef08808190e": {
@@ -401,6 +413,10 @@
 "em": "2026-12-28",
 "fotos": 0
 },
+"ibge:a1be23790cc9fbca": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "ibge:a664788c917ea97f": {
 "em": "2026-12-28",
 "fotos": 0
@@ -453,12 +469,20 @@
 "em": "2026-12-29",
 "fotos": 0
 },
+"ibge:b76301bfcd2347dd": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "ibge:b84c4bf0ccff99c6": {
 "em": "2026-12-29",
 "fotos": 0
 },
 "ibge:b86d2b60dcab1813": {
 "em": "2026-12-28",
+"fotos": 0
+},
+"ibge:b9eb9195dd1fd8aa": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "ibge:bb5eb8c955ce1671": {
@@ -18257,6 +18281,14 @@
 "em": "2026-12-29",
 "fotos": 0
 },
+"receita:00494b9982c054e5": {
+"em": "2026-12-30",
+"fotos": 0
+},
+"receita:006742aec95140a6": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:00c5d8eaa7f4dcb8": {
 "em": "2026-12-27",
 "fotos": 0
@@ -18289,12 +18321,20 @@
 "em": "2026-12-28",
 "fotos": 0
 },
+"receita:01cfbe4c4c5e427c": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:023fd6b350251b80": {
 "em": "2026-12-28",
 "fotos": 0
 },
 "receita:02461408c603aee8": {
 "em": "2026-12-28",
+"fotos": 0
+},
+"receita:0252f9e34c55178e": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:02763cadde423d3f": {
@@ -18309,8 +18349,16 @@
 "em": "2026-12-28",
 "fotos": 0
 },
+"receita:02c767425be504e1": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:02c9ca4f94b69af6": {
 "em": "2026-12-27",
+"fotos": 0
+},
+"receita:02f25df90b53dec5": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:036e1c1b25fcb414": {
@@ -18377,6 +18425,10 @@
 "em": "2026-12-29",
 "fotos": 0
 },
+"receita:0676cbd4237a9bc1": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:069ad881c9c590f7": {
 "em": "2026-12-27",
 "fotos": 0
@@ -18387,6 +18439,10 @@
 },
 "receita:06d8bf1bae9fbe66": {
 "em": "2026-12-29",
+"fotos": 0
+},
+"receita:06e044e43d0d2569": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:06e5eb6a40e4f69d": {
@@ -18403,6 +18459,14 @@
 },
 "receita:075a834f69ed4f75": {
 "em": "2026-12-27",
+"fotos": 0
+},
+"receita:07bb8341085d1d01": {
+"em": "2026-12-30",
+"fotos": 0
+},
+"receita:07fb15740659e9d8": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:0807fd5b2a745dfa": {
@@ -18433,6 +18497,10 @@
 "em": "2026-12-27",
 "fotos": 0
 },
+"receita:08bcd7eca226edc7": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:08dd553df4b2ca34": {
 "em": "2026-12-27",
 "fotos": 0
@@ -18461,8 +18529,16 @@
 "em": "2026-12-29",
 "fotos": 0
 },
+"receita:0aa86b29ce392dcc": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:0abed2993a6c5cf4": {
 "em": "2026-12-29",
+"fotos": 0
+},
+"receita:0acf141ba5439659": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:0afae51f9fe656c3": {
@@ -18509,6 +18585,10 @@
 "em": "2026-12-27",
 "fotos": 0
 },
+"receita:0d9420a10065193b": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:0db16e6547bb02da": {
 "em": "2026-12-28",
 "fotos": 0
@@ -18533,12 +18613,24 @@
 "em": "2026-12-29",
 "fotos": 0
 },
+"receita:0e78bf2223d16902": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:0ec294cd3226ca44": {
 "em": "2026-12-27",
 "fotos": 0
 },
+"receita:0ecad01b7a338a8c": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:0ed7f9e0b2953b06": {
 "em": "2026-12-29",
+"fotos": 0
+},
+"receita:0ee41ddfb24446cf": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:0f24740fab2d9c07": {
@@ -18569,6 +18661,10 @@
 "em": "2026-12-27",
 "fotos": 0
 },
+"receita:10df9fe284f623b0": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:11536e8bebfc1344": {
 "em": "2026-12-29",
 "fotos": 0
@@ -18581,6 +18677,14 @@
 "em": "2026-12-27",
 "fotos": 0
 },
+"receita:11cb9167ed08f345": {
+"em": "2026-12-30",
+"fotos": 0
+},
+"receita:11de21c664eb93fe": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:1229b67947e5c796": {
 "em": "2026-12-28",
 "fotos": 0
@@ -18589,8 +18693,24 @@
 "em": "2026-12-27",
 "fotos": 0
 },
+"receita:126d90ab390bc982": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:12e6f55cdcb4a7ce": {
 "em": "2026-12-27",
+"fotos": 0
+},
+"receita:1305e87bf5e354da": {
+"em": "2026-12-30",
+"fotos": 0
+},
+"receita:13218322a08d13e4": {
+"em": "2026-12-30",
+"fotos": 0
+},
+"receita:1397c5489480048f": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:13a43b1249683bf4": {
@@ -18641,12 +18761,32 @@
 "em": "2026-12-28",
 "fotos": 0
 },
+"receita:1629e8d02e327d0b": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:16432b9dc06b0692": {
 "em": "2026-12-29",
 "fotos": 0
 },
+"receita:164fd37d5a6e3560": {
+"em": "2026-12-30",
+"fotos": 0
+},
+"receita:167a6fe93a201173": {
+"em": "2026-12-30",
+"fotos": 0
+},
+"receita:1691c7dcf8f20dcf": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:16c7893fdbaef68e": {
 "em": "2026-12-29",
+"fotos": 0
+},
+"receita:16dbc61920bfdbf4": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:170e191423595316": {
@@ -18681,6 +18821,10 @@
 "em": "2026-12-28",
 "fotos": 0
 },
+"receita:18b36ed8abbac8cf": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:18b85f523bb1e394": {
 "em": "2026-12-27",
 "fotos": 0
@@ -18705,6 +18849,10 @@
 "em": "2026-12-27",
 "fotos": 0
 },
+"receita:19c153cd729c15db": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:1a6f4f69d74b6d3b": {
 "em": "2026-12-27",
 "fotos": 0
@@ -18721,12 +18869,24 @@
 "em": "2026-12-27",
 "fotos": 0
 },
+"receita:1b0a8c7ea42897ed": {
+"em": "2026-12-30",
+"fotos": 0
+},
+"receita:1b27465f26b07fee": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:1b320f130ca67b22": {
 "em": "2026-12-29",
 "fotos": 0
 },
 "receita:1ba5fb2a4c22476b": {
 "em": "2026-12-29",
+"fotos": 0
+},
+"receita:1bd503ea0cf94c99": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:1be78d7489a22618": {
@@ -18745,6 +18905,14 @@
 "em": "2026-12-27",
 "fotos": 0
 },
+"receita:1c68a8ec82d32ef4": {
+"em": "2026-12-30",
+"fotos": 0
+},
+"receita:1c90a90ef17e1983": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:1ca54cf20973e292": {
 "em": "2026-12-28",
 "fotos": 0
@@ -18761,8 +18929,20 @@
 "em": "2026-12-28",
 "fotos": 0
 },
+"receita:1d34e7a0802b09b0": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:1d44183dd15ec904": {
 "em": "2026-12-29",
+"fotos": 0
+},
+"receita:1d7c3f54dd9361d5": {
+"em": "2026-12-30",
+"fotos": 0
+},
+"receita:1daa42be19f46cfe": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:1db695d921defcc9": {
@@ -18773,12 +18953,20 @@
 "em": "2026-12-28",
 "fotos": 0
 },
+"receita:1ddfe81a48b6f872": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:1de66b8f8f1ca5d3": {
 "em": "2026-12-27",
 "fotos": 0
 },
 "receita:1df15c683f290a69": {
 "em": "2026-12-27",
+"fotos": 0
+},
+"receita:1e4e821a01cc2c6e": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:1e7e899e3e0751cb": {
@@ -18809,6 +18997,10 @@
 "em": "2026-12-27",
 "fotos": 0
 },
+"receita:1f725deaeee3011e": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:1f9491ecbbf6d518": {
 "em": "2026-12-28",
 "fotos": 0
@@ -18817,8 +19009,16 @@
 "em": "2026-12-28",
 "fotos": 0
 },
+"receita:1fcb6e9cc723b0c5": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:1fcda50eacb5db21": {
 "em": "2026-12-27",
+"fotos": 0
+},
+"receita:20935db87323db74": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:20f6fa9daa13937d": {
@@ -18827,6 +19027,10 @@
 },
 "receita:21523447c9b18d91": {
 "em": "2026-12-29",
+"fotos": 0
+},
+"receita:218f7709c296ace0": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:21977987cc379e4c": {
@@ -18861,16 +19065,40 @@
 "em": "2026-12-27",
 "fotos": 0
 },
+"receita:23900880dc10c7ca": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:23a6ca0ad501cf79": {
 "em": "2026-12-28",
+"fotos": 0
+},
+"receita:23b028588ae9822e": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:23fa9b1b62202eed": {
 "em": "2026-12-27",
 "fotos": 0
 },
+"receita:24187b6501b2ce73": {
+"em": "2026-12-30",
+"fotos": 0
+},
+"receita:241bc7b705e3ff82": {
+"em": "2026-12-30",
+"fotos": 0
+},
+"receita:24855ca434c6770b": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:24b8fcb55f8352ca": {
 "em": "2026-12-28",
+"fotos": 0
+},
+"receita:2506da0c49526697": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:25226d908cfb6998": {
@@ -18905,6 +19133,10 @@
 "em": "2026-12-27",
 "fotos": 0
 },
+"receita:2648acbeedbe9ec8": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:266566ad19dc7bf9": {
 "em": "2026-12-27",
 "fotos": 0
@@ -18929,8 +19161,24 @@
 "em": "2026-12-27",
 "fotos": 0
 },
+"receita:2814fa52f46ab7cd": {
+"em": "2026-12-30",
+"fotos": 0
+},
+"receita:2822fc66da31e064": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:28353425c082c08d": {
 "em": "2026-12-28",
+"fotos": 0
+},
+"receita:28583079a86cc2ff": {
+"em": "2026-12-30",
+"fotos": 0
+},
+"receita:28835f47315b05bb": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:28aa01d5c28d4d65": {
@@ -18967,6 +19215,10 @@
 },
 "receita:2b144dd835375862": {
 "em": "2026-12-28",
+"fotos": 0
+},
+"receita:2b2c8bf115e90b0a": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:2b5e583e277149aa": {
@@ -19009,6 +19261,10 @@
 "em": "2026-12-29",
 "fotos": 0
 },
+"receita:2dc19eff2077f90e": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:2e0ca46d03c6ea29": {
 "em": "2026-12-29",
 "fotos": 0
@@ -19021,12 +19277,24 @@
 "em": "2026-12-27",
 "fotos": 0
 },
+"receita:2ec0601a10383f3b": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:2f02dd4bb594abdb": {
 "em": "2026-12-29",
 "fotos": 0
 },
 "receita:2f4b07d5e5d4cf93": {
 "em": "2026-12-29",
+"fotos": 0
+},
+"receita:2f895ed304dbd7e0": {
+"em": "2026-12-30",
+"fotos": 0
+},
+"receita:2f9c91c934fe3ea5": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:2fbd2bbcd28d926a": {
@@ -19045,6 +19313,14 @@
 "em": "2026-12-29",
 "fotos": 0
 },
+"receita:30055b3828458a7c": {
+"em": "2026-12-30",
+"fotos": 0
+},
+"receita:30124692ded2be85": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:303f6c3d29d128a5": {
 "em": "2026-12-27",
 "fotos": 0
@@ -19055,6 +19331,10 @@
 },
 "receita:308bc47dc21179da": {
 "em": "2026-12-28",
+"fotos": 0
+},
+"receita:309ef675b6fe60be": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:30abe8a19c6e8007": {
@@ -19077,12 +19357,24 @@
 "em": "2026-12-29",
 "fotos": 0
 },
+"receita:3232c169b6e03b2c": {
+"em": "2026-12-30",
+"fotos": 0
+},
+"receita:32474f0369ff79cb": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:327c447c2df1cdf1": {
 "em": "2026-12-27",
 "fotos": 0
 },
 "receita:32aee92879b5a011": {
 "em": "2026-12-27",
+"fotos": 0
+},
+"receita:32b7bfedd8055937": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:32f19453135f5832": {
@@ -19097,6 +19389,10 @@
 "em": "2026-12-28",
 "fotos": 0
 },
+"receita:33a52c4154401b26": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:33e8037b01e09147": {
 "em": "2026-12-29",
 "fotos": 0
@@ -19105,12 +19401,28 @@
 "em": "2026-12-27",
 "fotos": 0
 },
+"receita:344dbff351723847": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:3454bbcc69df9b9b": {
 "em": "2026-12-29",
 "fotos": 0
 },
 "receita:346e676b57489e0f": {
 "em": "2026-12-29",
+"fotos": 0
+},
+"receita:34ac0a7f536bcaba": {
+"em": "2026-12-30",
+"fotos": 0
+},
+"receita:34c9cc244d378c2a": {
+"em": "2026-12-30",
+"fotos": 0
+},
+"receita:34cce1e3afd06b8b": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:34ef1606eed86cbe": {
@@ -19123,6 +19435,10 @@
 },
 "receita:35241449d4d7e169": {
 "em": "2026-12-28",
+"fotos": 0
+},
+"receita:35724868b3573713": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:35ad10a1d293dd71": {
@@ -19139,6 +19455,10 @@
 },
 "receita:361d783fa4c40b56": {
 "em": "2026-12-27",
+"fotos": 0
+},
+"receita:364317aa2909d1e3": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:3679ba1cc8711485": {
@@ -19169,6 +19489,10 @@
 "em": "2026-12-29",
 "fotos": 0
 },
+"receita:38510d6e3c513f37": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:3861dd9276c054be": {
 "em": "2026-12-27",
 "fotos": 0
@@ -19179,6 +19503,10 @@
 },
 "receita:3896ba4cf0e335e6": {
 "em": "2026-12-28",
+"fotos": 0
+},
+"receita:389fdac119a5c50f": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:38b6302987541ccb": {
@@ -19199,6 +19527,10 @@
 },
 "receita:395edb0a613e0c5b": {
 "em": "2026-12-27",
+"fotos": 0
+},
+"receita:39bad624ce178805": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:3a0fcb5d66e0c0c6": {
@@ -19225,12 +19557,20 @@
 "em": "2026-12-27",
 "fotos": 0
 },
+"receita:3b79f76caca061a1": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:3b92839e9b942137": {
 "em": "2026-12-29",
 "fotos": 0
 },
 "receita:3ba719d612274539": {
 "em": "2026-12-28",
+"fotos": 0
+},
+"receita:3be5df104de76385": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:3be922247ba917ec": {
@@ -19253,16 +19593,32 @@
 "em": "2026-12-27",
 "fotos": 0
 },
+"receita:3d2dc9e04b50b722": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:3d30e6d2fd456c67": {
 "em": "2026-12-27",
+"fotos": 0
+},
+"receita:3d6948293df91fcc": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:3d854cea0bb2398b": {
 "em": "2026-12-28",
 "fotos": 0
 },
+"receita:3d882d1b625c6950": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:3d8d347d6947cfa4": {
 "em": "2026-12-28",
+"fotos": 0
+},
+"receita:3dc62609de2b6dd9": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:3e26cb3048adf53d": {
@@ -19279,6 +19635,22 @@
 },
 "receita:3e99172acb9d64b8": {
 "em": "2026-12-28",
+"fotos": 0
+},
+"receita:3ee0e13000098951": {
+"em": "2026-12-30",
+"fotos": 0
+},
+"receita:3ee65de076dae281": {
+"em": "2026-12-30",
+"fotos": 0
+},
+"receita:3ee9f7b217d5e681": {
+"em": "2026-12-30",
+"fotos": 0
+},
+"receita:3eed1ffe5a284bfe": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:3f152a806febfa7f": {
@@ -19329,12 +19701,24 @@
 "em": "2026-12-29",
 "fotos": 0
 },
+"receita:40af33c3d12c40da": {
+"em": "2026-12-30",
+"fotos": 0
+},
+"receita:40f0cdfbe98180f9": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:41384c2e30c1ca64": {
 "em": "2026-12-28",
 "fotos": 0
 },
 "receita:4162e7d6d81f956b": {
 "em": "2026-12-28",
+"fotos": 0
+},
+"receita:417f20088e97d5d9": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:41fd8a0b1ec225d6": {
@@ -19347,6 +19731,10 @@
 },
 "receita:42296edcb6e01bcb": {
 "em": "2026-12-27",
+"fotos": 0
+},
+"receita:4260dbf886f839b9": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:426eb62be5818f6f": {
@@ -19363,6 +19751,14 @@
 },
 "receita:438150e2ae29f6b1": {
 "em": "2026-12-27",
+"fotos": 0
+},
+"receita:4393931e0a88ca65": {
+"em": "2026-12-30",
+"fotos": 0
+},
+"receita:43a9fd84a7ed628d": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:43b7730a601eed78": {
@@ -19385,6 +19781,10 @@
 "em": "2026-12-28",
 "fotos": 0
 },
+"receita:444d98954ce05082": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:4452badddf9062a0": {
 "em": "2026-12-28",
 "fotos": 0
@@ -19405,8 +19805,16 @@
 "em": "2026-12-28",
 "fotos": 0
 },
+"receita:458ce53e658b3204": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:45acd41e254eca2e": {
 "em": "2026-12-27",
+"fotos": 0
+},
+"receita:45d92c0f650ec655": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:4619ed005d9de674": {
@@ -19417,12 +19825,20 @@
 "em": "2026-12-27",
 "fotos": 0
 },
+"receita:464d06ecc9207bbd": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:465f253311adde29": {
 "em": "2026-12-29",
 "fotos": 0
 },
 "receita:46b407a5a2fb091e": {
 "em": "2026-12-27",
+"fotos": 0
+},
+"receita:46cee010628939aa": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:46d14070276a2cb4": {
@@ -19441,6 +19857,10 @@
 "em": "2026-12-28",
 "fotos": 0
 },
+"receita:47f7314a81a4990e": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:4807d95d34c1b663": {
 "em": "2026-12-28",
 "fotos": 0
@@ -19451,6 +19871,18 @@
 },
 "receita:483d8c9186fe76e6": {
 "em": "2026-12-29",
+"fotos": 0
+},
+"receita:48594f0942dc1f87": {
+"em": "2026-12-30",
+"fotos": 0
+},
+"receita:4862a68dd908a618": {
+"em": "2026-12-30",
+"fotos": 0
+},
+"receita:494108477b9934a5": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:496a82721fcae9fb": {
@@ -19497,6 +19929,14 @@
 "em": "2026-12-28",
 "fotos": 0
 },
+"receita:4a90776397ecc42f": {
+"em": "2026-12-30",
+"fotos": 0
+},
+"receita:4abc57a0589b9c9f": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:4ac6c4c60c5cd4dd": {
 "em": "2026-12-27",
 "fotos": 0
@@ -19525,8 +19965,16 @@
 "em": "2026-12-28",
 "fotos": 0
 },
+"receita:4c6aed05e1cdf1e8": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:4c7904451f323c0c": {
 "em": "2026-12-29",
+"fotos": 0
+},
+"receita:4cc777dfc4af8430": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:4cf4d5076625ed9e": {
@@ -19535,6 +19983,14 @@
 },
 "receita:4cf907c5e7050c34": {
 "em": "2026-12-27",
+"fotos": 0
+},
+"receita:4d4629d2a6e83f06": {
+"em": "2026-12-30",
+"fotos": 0
+},
+"receita:4da14a9da3ddd24c": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:4dbc36de22baa866": {
@@ -19573,6 +20029,10 @@
 "em": "2026-12-29",
 "fotos": 0
 },
+"receita:4eb1effcf0559582": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:4ecf44b3a9f6e7d8": {
 "em": "2026-12-29",
 "fotos": 0
@@ -19585,6 +20045,10 @@
 "em": "2026-12-29",
 "fotos": 0
 },
+"receita:4f04081a28f201d3": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:4f851437ab679664": {
 "em": "2026-12-28",
 "fotos": 0
@@ -19595,6 +20059,18 @@
 },
 "receita:4f91258c33f3fd15": {
 "em": "2026-12-28",
+"fotos": 0
+},
+"receita:4fe4639bee077327": {
+"em": "2026-12-30",
+"fotos": 0
+},
+"receita:4fec5bea24e05fbc": {
+"em": "2026-12-30",
+"fotos": 0
+},
+"receita:500c2cdf36f8edb7": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:508d62fc1d13ffa9": {
@@ -19621,8 +20097,16 @@
 "em": "2026-12-29",
 "fotos": 0
 },
+"receita:5169eb238d52b186": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:518a7c7473359b67": {
 "em": "2026-12-29",
+"fotos": 0
+},
+"receita:51e048fdaa4cafa1": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:523f0b472e10681b": {
@@ -19635,6 +20119,14 @@
 },
 "receita:529fcfb3e5a26a08": {
 "em": "2026-12-29",
+"fotos": 0
+},
+"receita:52dc46b980636b94": {
+"em": "2026-12-30",
+"fotos": 0
+},
+"receita:52edb50424061d50": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:52ff23187536c82e": {
@@ -19681,12 +20173,32 @@
 "em": "2026-12-27",
 "fotos": 0
 },
+"receita:54eff6a748047f0b": {
+"em": "2026-12-30",
+"fotos": 0
+},
+"receita:54f0e7ef657db40b": {
+"em": "2026-12-30",
+"fotos": 0
+},
+"receita:555172c9fc530791": {
+"em": "2026-12-30",
+"fotos": 0
+},
+"receita:559d558ab8c32890": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:55d02579a6dfca5b": {
 "em": "2026-12-27",
 "fotos": 0
 },
 "receita:55d9409c5a2abc71": {
 "em": "2026-12-28",
+"fotos": 0
+},
+"receita:55db33125834e463": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:563df7c3d5158333": {
@@ -19704,6 +20216,10 @@
 "receita:570c22eb71b3e907": {
 "em": "2026-12-27",
 "fotos": 3
+},
+"receita:5757d117816f07b1": {
+"em": "2026-12-30",
+"fotos": 0
 },
 "receita:57a2f6e4cc7874a4": {
 "em": "2026-12-29",
@@ -19733,12 +20249,24 @@
 "em": "2026-12-29",
 "fotos": 0
 },
+"receita:5940b267d71f9a22": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:5972a504cf4f5145": {
 "em": "2026-12-27",
 "fotos": 0
 },
 "receita:59865c02e4d1d2b2": {
 "em": "2026-12-28",
+"fotos": 0
+},
+"receita:59a32ce509789b7a": {
+"em": "2026-12-30",
+"fotos": 0
+},
+"receita:59c7b6ae19e669d0": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:5a0e1d5369aaff25": {
@@ -19753,6 +20281,10 @@
 "em": "2026-12-27",
 "fotos": 0
 },
+"receita:5a611fd6a4920939": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:5a615f336c149cac": {
 "em": "2026-12-27",
 "fotos": 0
@@ -19761,12 +20293,20 @@
 "em": "2026-12-29",
 "fotos": 0
 },
+"receita:5b122312a814233a": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:5b13209bef92a162": {
 "em": "2026-12-29",
 "fotos": 0
 },
 "receita:5b19d6e8a2d1a46f": {
 "em": "2026-12-27",
+"fotos": 0
+},
+"receita:5b69e19005cce351": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:5b8be193b587a584": {
@@ -19781,12 +20321,28 @@
 "em": "2026-12-27",
 "fotos": 0
 },
+"receita:5c5a71b7d047200a": {
+"em": "2026-12-30",
+"fotos": 0
+},
+"receita:5c657b8a43bc5f66": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:5c8a0269270d592b": {
 "em": "2026-12-29",
 "fotos": 0
 },
 "receita:5ca18810f4f2f7ae": {
 "em": "2026-12-27",
+"fotos": 0
+},
+"receita:5ca8d2c58043dbe2": {
+"em": "2026-12-30",
+"fotos": 0
+},
+"receita:5ccd738ea0f41b6a": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:5ceee3e5ad3e89a9": {
@@ -19805,8 +20361,20 @@
 "em": "2026-12-28",
 "fotos": 0
 },
+"receita:5df216442f8188d6": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:5e127b4599c45abd": {
 "em": "2026-12-27",
+"fotos": 0
+},
+"receita:5e47e68ca4189d1f": {
+"em": "2026-12-30",
+"fotos": 0
+},
+"receita:5e5700b1b8ed52af": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:5e71d727a4bc8a49": {
@@ -19815,6 +20383,10 @@
 },
 "receita:5ed9c6f28b3ea3de": {
 "em": "2026-12-28",
+"fotos": 0
+},
+"receita:5f30612fd5d343d9": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:5f546ae2c76c4f55": {
@@ -19829,8 +20401,16 @@
 "em": "2026-12-29",
 "fotos": 0
 },
+"receita:60035041e2cf8a75": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:6040c7c41acc91d5": {
 "em": "2026-12-27",
+"fotos": 0
+},
+"receita:604615ee2dc47d56": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:605256ad0bb55faf": {
@@ -19849,8 +20429,20 @@
 "em": "2026-12-28",
 "fotos": 0
 },
+"receita:610fd3b854cd75a3": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:611a45537d02f763": {
 "em": "2026-12-28",
+"fotos": 0
+},
+"receita:611e72d279599c15": {
+"em": "2026-12-30",
+"fotos": 0
+},
+"receita:613efab8a3868d1f": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:616d1d3ddbf15ae4": {
@@ -19861,16 +20453,36 @@
 "em": "2026-12-28",
 "fotos": 0
 },
+"receita:6188b4292e91280a": {
+"em": "2026-12-30",
+"fotos": 0
+},
+"receita:61a6bc1571e795be": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:61a8265e083c3db7": {
 "em": "2026-12-29",
+"fotos": 0
+},
+"receita:61b7da92d26229e2": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:61f8b3dbcc56b917": {
 "em": "2026-12-27",
 "fotos": 0
 },
+"receita:62387e9518017de3": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:62491727c05543d1": {
 "em": "2026-12-27",
+"fotos": 0
+},
+"receita:6271039fda97be2c": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:627481319e12ac4a": {
@@ -19883,6 +20495,10 @@
 },
 "receita:62d5aeee56b6128b": {
 "em": "2026-12-29",
+"fotos": 0
+},
+"receita:631d6d919e8bc06a": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:6341ad49c64c151e": {
@@ -19925,6 +20541,10 @@
 "em": "2026-12-27",
 "fotos": 0
 },
+"receita:650cc8d605b439e1": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:651d369c23cd51a7": {
 "em": "2026-12-27",
 "fotos": 0
@@ -19937,6 +20557,10 @@
 "em": "2026-12-27",
 "fotos": 0
 },
+"receita:653006d4945c3376": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:6594dfdccce8f0a7": {
 "em": "2026-12-28",
 "fotos": 0
@@ -19947,6 +20571,10 @@
 },
 "receita:65b40229ee5cf951": {
 "em": "2026-12-29",
+"fotos": 0
+},
+"receita:65cb9aa15b08ea1b": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:662663307996251d": {
@@ -19965,12 +20593,24 @@
 "em": "2026-12-29",
 "fotos": 0
 },
+"receita:66eb6e6e0cb9ec3b": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:671b07e2694b5ccf": {
 "em": "2026-12-27",
 "fotos": 0
 },
+"receita:67337513b2be57ca": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:67a226ee96134349": {
 "em": "2026-12-27",
+"fotos": 0
+},
+"receita:67ab6c4df156a2d7": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:68082acd16dab373": {
@@ -19979,6 +20619,14 @@
 },
 "receita:68b1340581a42c23": {
 "em": "2026-12-27",
+"fotos": 0
+},
+"receita:68c6fc857b41a582": {
+"em": "2026-12-30",
+"fotos": 0
+},
+"receita:68c8dcc7915e68ac": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:68dc7c2f173cf296": {
@@ -19997,12 +20645,24 @@
 "em": "2026-12-29",
 "fotos": 0
 },
+"receita:69b37be53eed31e4": {
+"em": "2026-12-30",
+"fotos": 0
+},
+"receita:69ef3a721e1df2b4": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:6a0a29ea8ae5c64c": {
 "em": "2026-12-27",
 "fotos": 0
 },
 "receita:6a3cd72b74098be9": {
 "em": "2026-12-29",
+"fotos": 0
+},
+"receita:6a526b8bcfffb7c7": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:6a5636f919f528b8": {
@@ -20025,6 +20685,22 @@
 "em": "2026-12-28",
 "fotos": 0
 },
+"receita:6b9cfe0c209e4c00": {
+"em": "2026-12-30",
+"fotos": 0
+},
+"receita:6ba812c0c3de7270": {
+"em": "2026-12-30",
+"fotos": 0
+},
+"receita:6bb9ad6ead1e10cc": {
+"em": "2026-12-30",
+"fotos": 0
+},
+"receita:6be7e759a2eb759b": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:6beae81dedbae4fc": {
 "em": "2026-12-27",
 "fotos": 0
@@ -20045,6 +20721,14 @@
 "em": "2026-12-27",
 "fotos": 0
 },
+"receita:6c56b9f1f798ec6d": {
+"em": "2026-12-30",
+"fotos": 0
+},
+"receita:6c635ffb4740603c": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:6cecc630ff49fa47": {
 "em": "2026-12-27",
 "fotos": 0
@@ -20055,6 +20739,10 @@
 },
 "receita:6d8cee830ae3b5a6": {
 "em": "2026-12-29",
+"fotos": 0
+},
+"receita:6dcd1d8c62ec74c6": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:6e05afc8debf80c5": {
@@ -20081,6 +20769,10 @@
 "em": "2026-12-28",
 "fotos": 0
 },
+"receita:6ee90d0fcd21f0b6": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:6eef295b2b0f00ec": {
 "em": "2026-12-27",
 "fotos": 0
@@ -20091,6 +20783,14 @@
 },
 "receita:6f6cd847e24c0e3c": {
 "em": "2026-12-28",
+"fotos": 0
+},
+"receita:6ff71b45bef39167": {
+"em": "2026-12-30",
+"fotos": 0
+},
+"receita:6ff8708a9a425e90": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:702a360e7c6143b7": {
@@ -20105,6 +20805,10 @@
 "em": "2026-12-29",
 "fotos": 0
 },
+"receita:705a02e22f0960fa": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:7073ca6f67d5cf37": {
 "em": "2026-12-28",
 "fotos": 0
@@ -20117,8 +20821,24 @@
 "em": "2026-12-28",
 "fotos": 0
 },
+"receita:70d7e037c8161490": {
+"em": "2026-12-30",
+"fotos": 0
+},
+"receita:70e6deddbe20a69c": {
+"em": "2026-12-30",
+"fotos": 0
+},
+"receita:70f8b2876b423627": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:7130a29df135e3d1": {
 "em": "2026-12-27",
+"fotos": 0
+},
+"receita:7158f941d84bd1fe": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:71a6400505526d1c": {
@@ -20141,12 +20861,20 @@
 "em": "2026-12-29",
 "fotos": 0
 },
+"receita:7284f07d58edfae8": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:72a77245b302658a": {
 "em": "2026-12-29",
 "fotos": 0
 },
 "receita:72b5361587c223e4": {
 "em": "2026-12-27",
+"fotos": 0
+},
+"receita:72df0028d1820439": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:72e4259a0033405c": {
@@ -20165,12 +20893,24 @@
 "em": "2026-12-28",
 "fotos": 0
 },
+"receita:742c8f2cf7d4b832": {
+"em": "2026-12-30",
+"fotos": 0
+},
+"receita:743813f4b43fd56c": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:744141e81b1cf535": {
 "em": "2026-12-28",
 "fotos": 0
 },
 "receita:7441f4c21da75171": {
 "em": "2026-12-29",
+"fotos": 0
+},
+"receita:74b423b20f880474": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:74c8abf041565199": {
@@ -20189,6 +20929,14 @@
 "em": "2026-12-27",
 "fotos": 0
 },
+"receita:75ec61406573a8fd": {
+"em": "2026-12-30",
+"fotos": 0
+},
+"receita:760e379c0ce0829a": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:761c98cdce446eca": {
 "em": "2026-12-27",
 "fotos": 0
@@ -20201,16 +20949,52 @@
 "em": "2026-12-27",
 "fotos": 0
 },
+"receita:77413838a6135cb8": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:774b241d5667221e": {
 "em": "2026-12-27",
+"fotos": 0
+},
+"receita:7769ae582dd3d90f": {
+"em": "2026-12-30",
+"fotos": 0
+},
+"receita:777afdadcc091942": {
+"em": "2026-12-30",
+"fotos": 0
+},
+"receita:77908c3ccfbc3bde": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:77980118064b8c57": {
 "em": "2026-12-27",
 "fotos": 0
 },
+"receita:77fa19181e654700": {
+"em": "2026-12-30",
+"fotos": 0
+},
+"receita:780a9cea6aff637c": {
+"em": "2026-12-30",
+"fotos": 0
+},
+"receita:7847b085180a56e7": {
+"em": "2026-12-30",
+"fotos": 0
+},
+"receita:7869a7b1fecf98c4": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:78a2be4da2982203": {
 "em": "2026-12-28",
+"fotos": 0
+},
+"receita:78b0d1402d76be9d": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:78b3a91dcefa0953": {
@@ -20245,6 +21029,10 @@
 "em": "2026-12-29",
 "fotos": 0
 },
+"receita:7cfda3d7df5d1a66": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:7d05c2e233a4bb75": {
 "em": "2026-12-28",
 "fotos": 0
@@ -20257,8 +21045,16 @@
 "em": "2026-12-28",
 "fotos": 0
 },
+"receita:7daedf72f17e4861": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:7dbac3a7d742f8b4": {
 "em": "2026-12-28",
+"fotos": 0
+},
+"receita:7dbacf37fad1bd20": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:7dcd5c1d9b0cebf8": {
@@ -20267,6 +21063,10 @@
 },
 "receita:7e27becbceab69f2": {
 "em": "2026-12-27",
+"fotos": 0
+},
+"receita:7e33b8e3461fec5c": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:7e8bc282db635a47": {
@@ -20283,6 +21083,10 @@
 },
 "receita:7f48d0c8a26a3977": {
 "em": "2026-12-28",
+"fotos": 0
+},
+"receita:7f7f378d03d9b5dd": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:7fa84bbcde773a27": {
@@ -20309,6 +21113,14 @@
 "em": "2026-12-29",
 "fotos": 0
 },
+"receita:8061fa360ad28adf": {
+"em": "2026-12-30",
+"fotos": 0
+},
+"receita:807affdcbe2458aa": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:808bc7a5a504150c": {
 "em": "2026-12-27",
 "fotos": 0
@@ -20319,6 +21131,10 @@
 },
 "receita:80c2ecc122fc78be": {
 "em": "2026-12-28",
+"fotos": 0
+},
+"receita:81178607c90f8aed": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:813ff4c4775c1cdc": {
@@ -20337,12 +21153,24 @@
 "em": "2026-12-27",
 "fotos": 0
 },
+"receita:81bbb0c694b75672": {
+"em": "2026-12-30",
+"fotos": 0
+},
+"receita:81bfdd66bf5694e2": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:81d88bc55940e5e8": {
 "em": "2026-12-29",
 "fotos": 0
 },
 "receita:82530fe0d3101e78": {
 "em": "2026-12-29",
+"fotos": 0
+},
+"receita:8256f793e0158c8c": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:826c117f416ff63c": {
@@ -20353,8 +21181,16 @@
 "em": "2026-12-27",
 "fotos": 0
 },
+"receita:82d337f6c768ad21": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:82dfe08649348ead": {
 "em": "2026-12-27",
+"fotos": 0
+},
+"receita:82e48b67f6c53cad": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:8310c0732c51b452": {
@@ -20369,6 +21205,10 @@
 "em": "2026-12-29",
 "fotos": 0
 },
+"receita:83a2cd0a3a22a57e": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:83eea088b4606410": {
 "em": "2026-12-28",
 "fotos": 0
@@ -20377,12 +21217,24 @@
 "em": "2026-12-27",
 "fotos": 0
 },
+"receita:844da59d968d060f": {
+"em": "2026-12-30",
+"fotos": 0
+},
+"receita:8481a72fae3ccb14": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:8511808011d927c6": {
 "em": "2026-12-27",
 "fotos": 0
 },
 "receita:8546728ea2f5523b": {
 "em": "2026-12-28",
+"fotos": 0
+},
+"receita:854c05a6464a474e": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:855623e63ae1e0fa": {
@@ -20401,6 +21253,10 @@
 "em": "2026-12-27",
 "fotos": 0
 },
+"receita:863b0739b226b12b": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:866865f9d5a3f0af": {
 "em": "2026-12-29",
 "fotos": 0
@@ -20413,8 +21269,16 @@
 "em": "2026-12-28",
 "fotos": 0
 },
+"receita:86fee40fb7159621": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:87055da52fc22914": {
 "em": "2026-12-28",
+"fotos": 0
+},
+"receita:874282aaf28023d9": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:874a5333a76397f7": {
@@ -20429,12 +21293,28 @@
 "em": "2026-12-28",
 "fotos": 0
 },
+"receita:876a763bc3a9e003": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:87c095e33ccbc60f": {
 "em": "2026-12-27",
 "fotos": 0
 },
+"receita:880fa01a84abb471": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:882df8950b3376e8": {
 "em": "2026-12-29",
+"fotos": 0
+},
+"receita:8833c7e5f1ef61ca": {
+"em": "2026-12-30",
+"fotos": 0
+},
+"receita:8847f23633d9b618": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:885d52912543646c": {
@@ -20447,6 +21327,10 @@
 },
 "receita:887acc5ec46308ce": {
 "em": "2026-12-28",
+"fotos": 0
+},
+"receita:887db8dda660df3e": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:88860041815d358b": {
@@ -20469,6 +21353,14 @@
 "em": "2026-12-26",
 "fotos": 0
 },
+"receita:89cdd18a0361ce58": {
+"em": "2026-12-30",
+"fotos": 0
+},
+"receita:89cf232084d94c90": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:89ddf6a4b4a5b5d5": {
 "em": "2026-12-28",
 "fotos": 0
@@ -20485,16 +21377,36 @@
 "em": "2026-12-29",
 "fotos": 0
 },
+"receita:8a8cae245eb0e2b7": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:8af9dc1a073ef740": {
 "em": "2026-12-29",
+"fotos": 0
+},
+"receita:8ba79adc5268eb40": {
+"em": "2026-12-30",
+"fotos": 0
+},
+"receita:8bca6db7a83068bb": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:8c06321cfbccdbe9": {
 "em": "2026-12-28",
 "fotos": 0
 },
+"receita:8c8453c672effe2c": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:8d2861d60e3aecc0": {
 "em": "2026-12-28",
+"fotos": 0
+},
+"receita:8d53df843616c216": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:8dc3570b564cf28f": {
@@ -20525,8 +21437,16 @@
 "em": "2026-12-27",
 "fotos": 0
 },
+"receita:8eacc637a72a7a09": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:8f3f7770556ed58a": {
 "em": "2026-12-27",
+"fotos": 0
+},
+"receita:8f87085a47d6b10d": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:8fb9769e41c5e467": {
@@ -20539,6 +21459,14 @@
 },
 "receita:8fe1bea30880cc26": {
 "em": "2026-12-28",
+"fotos": 0
+},
+"receita:8ffe569dadc28ca6": {
+"em": "2026-12-30",
+"fotos": 0
+},
+"receita:90abad9f9b46c9ec": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:90b7527262f7579d": {
@@ -20555,6 +21483,14 @@
 },
 "receita:9167a14049c1eb2a": {
 "em": "2026-12-29",
+"fotos": 0
+},
+"receita:91729a2ae51751c5": {
+"em": "2026-12-30",
+"fotos": 0
+},
+"receita:91732b8c4d6ec7d1": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:91c45e74aa4f37e8": {
@@ -20581,6 +21517,10 @@
 "em": "2026-12-29",
 "fotos": 0
 },
+"receita:933e0f391fa4982a": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:93546ade756c5ca2": {
 "em": "2026-12-27",
 "fotos": 0
@@ -20591,6 +21531,10 @@
 },
 "receita:93da972788ed9ee1": {
 "em": "2026-12-27",
+"fotos": 0
+},
+"receita:94861fb49007a2fe": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:949775cb94dfdbb4": {
@@ -20625,6 +21569,10 @@
 "em": "2026-12-28",
 "fotos": 0
 },
+"receita:96f6b0149eb1f862": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:972162c790a4876f": {
 "em": "2026-12-27",
 "fotos": 0
@@ -20655,6 +21603,22 @@
 },
 "receita:97f170e18001e2a4": {
 "em": "2026-12-29",
+"fotos": 0
+},
+"receita:980d6986b1c7271c": {
+"em": "2026-12-30",
+"fotos": 0
+},
+"receita:98851f9168fe8e51": {
+"em": "2026-12-30",
+"fotos": 0
+},
+"receita:98fdc0e4a745561e": {
+"em": "2026-12-30",
+"fotos": 0
+},
+"receita:9912d2ee3f0a7d6c": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:99d6185ac1da0b95": {
@@ -20699,6 +21663,18 @@
 },
 "receita:9bc47632e93cdaa4": {
 "em": "2026-12-27",
+"fotos": 0
+},
+"receita:9bf2bb5c86e92d46": {
+"em": "2026-12-30",
+"fotos": 0
+},
+"receita:9bf9dd18ee3a4f91": {
+"em": "2026-12-30",
+"fotos": 0
+},
+"receita:9c475861919ea0f0": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:9c5a4118342f01a9": {
@@ -20753,6 +21729,14 @@
 "em": "2026-12-27",
 "fotos": 0
 },
+"receita:9da0bd34b8a6fdb1": {
+"em": "2026-12-30",
+"fotos": 0
+},
+"receita:9dbd88f80d9f6261": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:9de850ccd39d2693": {
 "em": "2026-12-28",
 "fotos": 0
@@ -20769,6 +21753,10 @@
 "em": "2026-12-29",
 "fotos": 0
 },
+"receita:9ec2d063a3c08a40": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:9ed3a174229e3d0e": {
 "em": "2026-12-29",
 "fotos": 0
@@ -20777,12 +21765,28 @@
 "em": "2026-12-29",
 "fotos": 0
 },
+"receita:9f60d64c3ecc0779": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:9fbf4b96b1bec7b8": {
 "em": "2026-12-29",
 "fotos": 0
 },
+"receita:9ff168d0d726fa06": {
+"em": "2026-12-30",
+"fotos": 0
+},
+"receita:a06a9c1dff4d3110": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:a077a43fc6224176": {
 "em": "2026-12-27",
+"fotos": 0
+},
+"receita:a0780373e8d48994": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:a0783689e143be72": {
@@ -20797,6 +21801,22 @@
 "em": "2026-12-27",
 "fotos": 0
 },
+"receita:a19f9631ed1da74f": {
+"em": "2026-12-30",
+"fotos": 0
+},
+"receita:a2754b874db3cb2c": {
+"em": "2026-12-30",
+"fotos": 0
+},
+"receita:a295d94f58981785": {
+"em": "2026-12-30",
+"fotos": 0
+},
+"receita:a2dd57bb30b03c46": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:a30438863e65b34a": {
 "em": "2026-12-27",
 "fotos": 0
@@ -20805,8 +21825,16 @@
 "em": "2026-12-28",
 "fotos": 0
 },
+"receita:a32bb313f62c86ec": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:a3326c88e577e19b": {
 "em": "2026-12-27",
+"fotos": 0
+},
+"receita:a34106e8260a01b7": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:a358e97d1346ba06": {
@@ -20829,6 +21857,10 @@
 "em": "2026-12-28",
 "fotos": 0
 },
+"receita:a457d685cc336119": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:a4ce1877010797f4": {
 "em": "2026-12-28",
 "fotos": 0
@@ -20837,8 +21869,20 @@
 "em": "2026-12-28",
 "fotos": 0
 },
+"receita:a532a8ff432d5b81": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:a543ed440ffeb6b5": {
 "em": "2026-12-29",
+"fotos": 0
+},
+"receita:a59071251e2a7750": {
+"em": "2026-12-30",
+"fotos": 0
+},
+"receita:a5acd5ae785df0fb": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:a5c8f3cfb0a6f89d": {
@@ -20849,8 +21893,16 @@
 "em": "2026-12-27",
 "fotos": 0
 },
+"receita:a67caea4704ee731": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:a6a21f4ec1593111": {
 "em": "2026-12-27",
+"fotos": 0
+},
+"receita:a700a10a8c806a57": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:a7535840a6b0f5d6": {
@@ -20863,6 +21915,10 @@
 },
 "receita:a7906a7c9bb2c81c": {
 "em": "2026-12-29",
+"fotos": 0
+},
+"receita:a7de7a5492b7acc5": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:a7f55959071324e8": {
@@ -20881,12 +21937,24 @@
 "em": "2026-12-28",
 "fotos": 0
 },
+"receita:a8734202bf22e4c5": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:a8835c944ca23a7a": {
 "em": "2026-12-27",
 "fotos": 0
 },
+"receita:a8a0308b48fd3c09": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:a8fdda206be0c103": {
 "em": "2026-12-27",
+"fotos": 0
+},
+"receita:a9092fa74f060c1f": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:a909d23d203008dc": {
@@ -20901,8 +21969,24 @@
 "em": "2026-12-29",
 "fotos": 0
 },
+"receita:a937646d31f3067d": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:a93f14de8d599bdf": {
 "em": "2026-12-27",
+"fotos": 0
+},
+"receita:a94eca3c9a884008": {
+"em": "2026-12-30",
+"fotos": 0
+},
+"receita:a955f80f7a549ef7": {
+"em": "2026-12-30",
+"fotos": 0
+},
+"receita:a9c2d2150c22418e": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:aa3e612d14899fee": {
@@ -20945,8 +22029,16 @@
 "em": "2026-12-29",
 "fotos": 0
 },
+"receita:aba2ce18434b5679": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:ac352f055e01e655": {
 "em": "2026-12-27",
+"fotos": 0
+},
+"receita:ac8834bc6d2dc496": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:ad3d12d5edef11dd": {
@@ -20973,6 +22065,10 @@
 "em": "2026-12-29",
 "fotos": 0
 },
+"receita:ae7ee2cc0329dc38": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:ae89e06a34a821d2": {
 "em": "2026-12-27",
 "fotos": 0
@@ -20981,12 +22077,24 @@
 "em": "2026-12-27",
 "fotos": 0
 },
+"receita:aebea9f7dc2fb06e": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:aed14d0062c032fc": {
 "em": "2026-12-27",
 "fotos": 0
 },
+"receita:aee60eeb91d26e69": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:af2e4533c6658108": {
 "em": "2026-12-29",
+"fotos": 0
+},
+"receita:af4310a97cece6a3": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:af8f6900f97ea7c5": {
@@ -21001,12 +22109,20 @@
 "em": "2026-12-28",
 "fotos": 0
 },
+"receita:b121cbf1b0bfd391": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:b13799c1b711fde2": {
 "em": "2026-12-27",
 "fotos": 0
 },
 "receita:b1461851b6bc8dbb": {
 "em": "2026-12-27",
+"fotos": 0
+},
+"receita:b18820294fe86be8": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:b1c09d6f0f7261b9": {
@@ -21033,12 +22149,24 @@
 "em": "2026-12-29",
 "fotos": 0
 },
+"receita:b2c98d8360f65e45": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:b3257e08f8a854c8": {
 "em": "2026-12-27",
 "fotos": 0
 },
 "receita:b36f0bd483bdc1b9": {
 "em": "2026-12-29",
+"fotos": 0
+},
+"receita:b371057b2eecff08": {
+"em": "2026-12-30",
+"fotos": 0
+},
+"receita:b4169d27ab04496d": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:b41f814737d91493": {
@@ -21069,6 +22197,10 @@
 "em": "2026-12-27",
 "fotos": 0
 },
+"receita:b63c2bb54fb1bf3b": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:b67d3a307bb354d3": {
 "em": "2026-12-28",
 "fotos": 0
@@ -21085,8 +22217,16 @@
 "em": "2026-12-27",
 "fotos": 0
 },
+"receita:b7c9b2fe778c43a7": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:b7ec774c3df8d4b9": {
 "em": "2026-12-27",
+"fotos": 0
+},
+"receita:b7fccc04f716b7fe": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:b854b3dc94e03149": {
@@ -21109,8 +22249,16 @@
 "em": "2026-12-29",
 "fotos": 0
 },
+"receita:b972f9caee8d4e73": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:b99a8cc9048fc56a": {
 "em": "2026-12-29",
+"fotos": 0
+},
+"receita:b9a3b26fe2ff4ec2": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:b9dee3770b2546fd": {
@@ -21121,6 +22269,10 @@
 "em": "2026-12-28",
 "fotos": 0
 },
+"receita:ba694b85e42f1a16": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:ba757b509d29e70c": {
 "em": "2026-12-29",
 "fotos": 0
@@ -21129,12 +22281,24 @@
 "em": "2026-12-29",
 "fotos": 0
 },
+"receita:baa8b2593e47c8d0": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:bab162fca318855e": {
 "em": "2026-12-29",
 "fotos": 0
 },
+"receita:babaf9b5b8716938": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:babcd560e4342019": {
 "em": "2026-12-27",
+"fotos": 0
+},
+"receita:bad8cb62b5f28bed": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:bb1b69d9fca05e36": {
@@ -21169,6 +22333,10 @@
 "em": "2026-12-28",
 "fotos": 0
 },
+"receita:bc91377731b5f2b0": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:bca8eade0b9c418e": {
 "em": "2026-12-27",
 "fotos": 0
@@ -21189,12 +22357,28 @@
 "em": "2026-12-29",
 "fotos": 0
 },
+"receita:bcc233525489cbda": {
+"em": "2026-12-30",
+"fotos": 0
+},
+"receita:bce5b7914da2f154": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:bcf7fb65c48b976e": {
 "em": "2026-12-29",
 "fotos": 0
 },
+"receita:bcfc09fe682013f8": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:bd55c412abb9295f": {
 "em": "2026-12-27",
+"fotos": 0
+},
+"receita:bd583605c3618d90": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:bde7e96aa07eabbb": {
@@ -21205,8 +22389,16 @@
 "em": "2026-12-29",
 "fotos": 0
 },
+"receita:be40fb6c8761cd4f": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:be48f9cb63386612": {
 "em": "2026-12-29",
+"fotos": 0
+},
+"receita:be80b369e0bf70c9": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:bee4a83f8aec3f58": {
@@ -21233,6 +22425,10 @@
 "em": "2026-12-29",
 "fotos": 0
 },
+"receita:c07b8b0a1928b7b3": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:c0f83a53e92d6af2": {
 "em": "2026-12-29",
 "fotos": 0
@@ -21243,6 +22439,10 @@
 },
 "receita:c174db75bf4949a3": {
 "em": "2026-12-28",
+"fotos": 0
+},
+"receita:c181c7af24e8ccb7": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:c18ce3c8c0ded4fd": {
@@ -21257,8 +22457,20 @@
 "em": "2026-12-27",
 "fotos": 0
 },
+"receita:c21b91febd6acd9c": {
+"em": "2026-12-30",
+"fotos": 0
+},
+"receita:c2859806fed29a94": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:c290875baaf33baf": {
 "em": "2026-12-29",
+"fotos": 0
+},
+"receita:c2942c92fe52539c": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:c29a3b79b50de362": {
@@ -21305,16 +22517,36 @@
 "em": "2026-12-27",
 "fotos": 0
 },
+"receita:c397676e84cb4920": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:c3bb953ecac8b9b2": {
 "em": "2026-12-27",
+"fotos": 0
+},
+"receita:c3ce2fa964c3fc65": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:c3ec05c9b7d1eb28": {
 "em": "2026-12-29",
 "fotos": 0
 },
+"receita:c429f9bf685b6197": {
+"em": "2026-12-30",
+"fotos": 0
+},
+"receita:c42f4cd17146ce5e": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:c455bfa89c6a27c2": {
 "em": "2026-12-27",
+"fotos": 0
+},
+"receita:c475cc5bcb757087": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:c481630d2a71b4bc": {
@@ -21369,6 +22601,10 @@
 "em": "2026-12-29",
 "fotos": 0
 },
+"receita:c7350dcb0fb344d3": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:c79510356acd71d4": {
 "em": "2026-12-27",
 "fotos": 0
@@ -21397,12 +22633,24 @@
 "em": "2026-12-27",
 "fotos": 0
 },
+"receita:c81ff1c4e5cc79a9": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:c84419fb91030d0b": {
 "em": "2026-12-27",
 "fotos": 0
 },
+"receita:c86cfd4e75561e5c": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:c8b18d579490c822": {
 "em": "2026-12-29",
+"fotos": 0
+},
+"receita:c8b8ae0d1a5f84a4": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:c8c07ed164399f24": {
@@ -21421,8 +22669,16 @@
 "em": "2026-12-28",
 "fotos": 0
 },
+"receita:c98373532ebf1e6a": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:c98630c52a39c354": {
 "em": "2026-12-28",
+"fotos": 0
+},
+"receita:c9da0da38bfb9985": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:c9efa49b26d3e1f6": {
@@ -21437,6 +22693,10 @@
 "em": "2026-12-27",
 "fotos": 0
 },
+"receita:caf7668106642b1f": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:cb8606808ea442ee": {
 "em": "2026-12-29",
 "fotos": 0
@@ -21445,8 +22705,16 @@
 "em": "2026-12-29",
 "fotos": 0
 },
+"receita:cbe00c82160299ce": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:cbfc66d3c2d31039": {
 "em": "2026-12-27",
+"fotos": 0
+},
+"receita:cc08a4a9fa694eb2": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:cc353dd6e7be2769": {
@@ -21459,6 +22727,10 @@
 },
 "receita:cc56ce3e2aabb24c": {
 "em": "2026-12-29",
+"fotos": 0
+},
+"receita:cc65f2a152e5c8e8": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:cd279093031860b3": {
@@ -21497,6 +22769,18 @@
 "em": "2026-12-27",
 "fotos": 0
 },
+"receita:cef9e1b102ae3c63": {
+"em": "2026-12-30",
+"fotos": 0
+},
+"receita:cefd752e590c8e6b": {
+"em": "2026-12-30",
+"fotos": 0
+},
+"receita:cf008896ef56cbcf": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:cf1572efe66f0abb": {
 "em": "2026-12-26",
 "fotos": 0
@@ -21513,6 +22797,10 @@
 "em": "2026-12-27",
 "fotos": 0
 },
+"receita:cf9591efc733964b": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:d00f81721a0a3885": {
 "em": "2026-12-27",
 "fotos": 0
@@ -21521,8 +22809,20 @@
 "em": "2026-12-29",
 "fotos": 0
 },
+"receita:d161f3be121efd60": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:d17fbde14555234b": {
 "em": "2026-12-29",
+"fotos": 0
+},
+"receita:d186e93682924109": {
+"em": "2026-12-30",
+"fotos": 0
+},
+"receita:d1ace27a0c21dc4f": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:d1bd3efa2b3b458e": {
@@ -21533,12 +22833,32 @@
 "em": "2026-12-28",
 "fotos": 0
 },
+"receita:d1ff72d8965bd84f": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:d2758d1beb7b8dbc": {
 "em": "2026-12-27",
 "fotos": 0
 },
+"receita:d27f5c7a7d63e0fa": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:d2926f4428e06089": {
 "em": "2026-12-29",
+"fotos": 0
+},
+"receita:d29f18ab97591c84": {
+"em": "2026-12-30",
+"fotos": 0
+},
+"receita:d2b584385e6625d8": {
+"em": "2026-12-30",
+"fotos": 0
+},
+"receita:d2bf9baf68eebe61": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:d2d43376dfe86175": {
@@ -21585,6 +22905,10 @@
 "em": "2026-12-29",
 "fotos": 0
 },
+"receita:d464920fba78d878": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:d4ab46e5cc3e629a": {
 "em": "2026-12-28",
 "fotos": 0
@@ -21593,8 +22917,20 @@
 "em": "2026-12-29",
 "fotos": 0
 },
+"receita:d4f4f39eea0e9ba1": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:d5144d32fb334e75": {
 "em": "2026-12-28",
+"fotos": 0
+},
+"receita:d557c0f232339968": {
+"em": "2026-12-30",
+"fotos": 0
+},
+"receita:d565de533c6193ee": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:d574294c5854ec4a": {
@@ -21615,6 +22951,10 @@
 },
 "receita:d6f392d042b32a45": {
 "em": "2026-12-27",
+"fotos": 0
+},
+"receita:d6f3f6a0aea5fa2a": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:d74dd6aab764c880": {
@@ -21677,6 +23017,10 @@
 "em": "2026-12-27",
 "fotos": 0
 },
+"receita:d99fc8f8add4e3e7": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:d9b051c2e65f6ca0": {
 "em": "2026-12-28",
 "fotos": 0
@@ -21703,6 +23047,10 @@
 },
 "receita:dab1e08a9c05a540": {
 "em": "2026-12-27",
+"fotos": 0
+},
+"receita:dae1aabda6b824b3": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:daee927e1c2f858e": {
@@ -21733,6 +23081,10 @@
 "em": "2026-12-28",
 "fotos": 0
 },
+"receita:dc90ba46ad4e0517": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:dca7dbf926bf324a": {
 "em": "2026-12-29",
 "fotos": 0
@@ -21753,12 +23105,24 @@
 "em": "2026-12-29",
 "fotos": 0
 },
+"receita:dd4b097423d68167": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:de238f81e26bf55e": {
 "em": "2026-12-27",
 "fotos": 0
 },
 "receita:de2bade89ae53074": {
 "em": "2026-12-27",
+"fotos": 0
+},
+"receita:de30e3efc184cee6": {
+"em": "2026-12-30",
+"fotos": 0
+},
+"receita:de85c984d953afde": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:de982710fa364678": {
@@ -21773,8 +23137,20 @@
 "em": "2026-12-27",
 "fotos": 0
 },
+"receita:def9d249bfa722bf": {
+"em": "2026-12-30",
+"fotos": 0
+},
+"receita:df5e5810fd1bb011": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:dfac1b1a9b593976": {
 "em": "2026-12-27",
+"fotos": 0
+},
+"receita:dfc360cc097e313d": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:e01ccc1b50af54ae": {
@@ -21785,8 +23161,16 @@
 "em": "2026-12-27",
 "fotos": 0
 },
+"receita:e03baf61c8a9d82d": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:e042cea6da0ea911": {
 "em": "2026-12-27",
+"fotos": 0
+},
+"receita:e0613f19320dc84d": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:e0a1227f2094af57": {
@@ -21797,12 +23181,20 @@
 "em": "2026-12-29",
 "fotos": 0
 },
+"receita:e1580a36f248c306": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:e1aaa385ae3cb27c": {
 "em": "2026-12-28",
 "fotos": 0
 },
 "receita:e1c58e1cf53050f3": {
 "em": "2026-12-29",
+"fotos": 0
+},
+"receita:e20c8286d91fe520": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:e2181bebafb96045": {
@@ -21821,6 +23213,10 @@
 "em": "2026-12-28",
 "fotos": 0
 },
+"receita:e2589b14a5a541f9": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:e27eaae7909fa366": {
 "em": "2026-12-28",
 "fotos": 0
@@ -21831,6 +23227,10 @@
 },
 "receita:e28c82bca33cfbb2": {
 "em": "2026-12-28",
+"fotos": 0
+},
+"receita:e31ae047991c69f0": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:e33bf1037e4dd069": {
@@ -21849,6 +23249,10 @@
 "em": "2026-12-29",
 "fotos": 0
 },
+"receita:e373e4afce299ab2": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:e3a6c050794f7010": {
 "em": "2026-12-29",
 "fotos": 0
@@ -21861,12 +23265,20 @@
 "em": "2026-12-29",
 "fotos": 0
 },
+"receita:e3d706277fa51d00": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:e3f93440c9dad2b2": {
 "em": "2026-12-28",
 "fotos": 0
 },
 "receita:e42c116ffeef6b39": {
 "em": "2026-12-27",
+"fotos": 0
+},
+"receita:e47f71996af98227": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:e485ae8b0fe5b3e3": {
@@ -21877,12 +23289,20 @@
 "em": "2026-12-27",
 "fotos": 0
 },
+"receita:e4bed82b939d3c3a": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:e4c3531e4883ade3": {
 "em": "2026-12-27",
 "fotos": 0
 },
 "receita:e506d6a3ff63527d": {
 "em": "2026-12-27",
+"fotos": 0
+},
+"receita:e54aebe548ea6ffe": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:e5c89108bd46b9b7": {
@@ -21917,8 +23337,20 @@
 "em": "2026-12-28",
 "fotos": 0
 },
+"receita:e71e5eebb4925702": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:e7441507cba3434a": {
 "em": "2026-12-27",
+"fotos": 0
+},
+"receita:e76abb6b388fc09c": {
+"em": "2026-12-30",
+"fotos": 0
+},
+"receita:e783b8731ee59c2c": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:e79f819a4a2d1976": {
@@ -21927,6 +23359,10 @@
 },
 "receita:e801b776aeea7a07": {
 "em": "2026-12-29",
+"fotos": 0
+},
+"receita:e829f593e7a1375e": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:e84ca39602bf0370": {
@@ -21961,6 +23397,14 @@
 "em": "2026-12-27",
 "fotos": 0
 },
+"receita:e9c7f5c9615a73df": {
+"em": "2026-12-30",
+"fotos": 0
+},
+"receita:e9c836b325da970d": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:e9d8aaf022beba0d": {
 "em": "2026-12-29",
 "fotos": 0
@@ -21977,8 +23421,28 @@
 "em": "2026-12-29",
 "fotos": 0
 },
+"receita:ea5b828ffdd5fb84": {
+"em": "2026-12-30",
+"fotos": 0
+},
+"receita:ea6adc8f1888f2b2": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:ea6b35744f79c4e2": {
 "em": "2026-12-28",
+"fotos": 0
+},
+"receita:ea70660d39dfc0a0": {
+"em": "2026-12-30",
+"fotos": 0
+},
+"receita:ea903200c44f477c": {
+"em": "2026-12-30",
+"fotos": 0
+},
+"receita:eafe51a2701013e9": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:eb42bca7b6f3a396": {
@@ -22001,12 +23465,28 @@
 "em": "2026-12-27",
 "fotos": 0
 },
+"receita:ec513053a3903ef1": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:ec67fb3cf02f7d0b": {
 "em": "2026-12-28",
 "fotos": 0
 },
+"receita:ec687e534dd0ee3f": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:ec73703a5a822e24": {
 "em": "2026-12-27",
+"fotos": 0
+},
+"receita:ec95a1a852759455": {
+"em": "2026-12-30",
+"fotos": 0
+},
+"receita:ec96ea564bbc3818": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:ecbd3b9df84cf3f7": {
@@ -22023,6 +23503,10 @@
 },
 "receita:ed1e25cc524123cd": {
 "em": "2026-12-29",
+"fotos": 0
+},
+"receita:ed8671b28646f92e": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:edfa25032792bcc1": {
@@ -22045,6 +23529,10 @@
 "em": "2026-12-29",
 "fotos": 0
 },
+"receita:eeb8f4a7aff0a8a7": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:eef55a568c6f44c8": {
 "em": "2026-12-29",
 "fotos": 0
@@ -22065,8 +23553,20 @@
 "em": "2026-12-27",
 "fotos": 0
 },
+"receita:efb0b51937f2f1ab": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:efdb48ae79441304": {
 "em": "2026-12-28",
+"fotos": 0
+},
+"receita:f039014179c268b6": {
+"em": "2026-12-30",
+"fotos": 0
+},
+"receita:f03fc26ba845af0b": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:f0784d7ca3d18070": {
@@ -22079,6 +23579,14 @@
 },
 "receita:f0d33cec1c34de7b": {
 "em": "2026-12-28",
+"fotos": 0
+},
+"receita:f0f867c3a61d9a16": {
+"em": "2026-12-30",
+"fotos": 0
+},
+"receita:f0f891df4993a345": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:f13cfdad03823f2a": {
@@ -22105,12 +23613,28 @@
 "em": "2026-12-29",
 "fotos": 0
 },
+"receita:f27cf6a1fb74a244": {
+"em": "2026-12-30",
+"fotos": 0
+},
+"receita:f29da574ca519a47": {
+"em": "2026-12-30",
+"fotos": 0
+},
+"receita:f2be86d71db3a847": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:f2dc8e02a32d9414": {
 "em": "2026-12-29",
 "fotos": 0
 },
 "receita:f3377de6c9ff72dd": {
 "em": "2026-12-29",
+"fotos": 0
+},
+"receita:f33ee123c7b6a00b": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:f346aaac7fbf5b52": {
@@ -22127,6 +23651,10 @@
 },
 "receita:f397f4e9dc29b726": {
 "em": "2026-12-27",
+"fotos": 0
+},
+"receita:f3e307a2539a161f": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:f3e43783686ea7ef": {
@@ -22149,8 +23677,16 @@
 "em": "2026-12-28",
 "fotos": 0
 },
+"receita:f454df9d09654f98": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:f45777b309115724": {
 "em": "2026-12-27",
+"fotos": 0
+},
+"receita:f467487a2ec4d349": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:f48778ef34669409": {
@@ -22159,6 +23695,10 @@
 },
 "receita:f4a6c7c4e771b588": {
 "em": "2026-12-29",
+"fotos": 0
+},
+"receita:f4d8e66589fac260": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:f4e151cf09a31d3f": {
@@ -22181,6 +23721,10 @@
 "em": "2026-12-28",
 "fotos": 0
 },
+"receita:f5fe9ec86c1889b1": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:f6059f753d7f9545": {
 "em": "2026-12-27",
 "fotos": 0
@@ -22195,6 +23739,10 @@
 },
 "receita:f6e427d01d261425": {
 "em": "2026-12-29",
+"fotos": 0
+},
+"receita:f6f9031f71342ed5": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:f73af2f95057eeb8": {
@@ -22213,6 +23761,10 @@
 "em": "2026-12-28",
 "fotos": 0
 },
+"receita:f77353b3603eea67": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:f78329caacebac90": {
 "em": "2026-12-27",
 "fotos": 0
@@ -22229,6 +23781,14 @@
 "em": "2026-12-27",
 "fotos": 0
 },
+"receita:f7ce5a19849d301e": {
+"em": "2026-12-30",
+"fotos": 0
+},
+"receita:f7f2d5d959e7e3c3": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:f83dee9ebd48015a": {
 "em": "2026-12-27",
 "fotos": 0
@@ -22239,6 +23799,10 @@
 },
 "receita:f8803705462e5111": {
 "em": "2026-12-28",
+"fotos": 0
+},
+"receita:f8b2098d3a0560f5": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:f8b2f57e93ca0ab2": {
@@ -22265,6 +23829,10 @@
 "em": "2026-12-27",
 "fotos": 0
 },
+"receita:f973ebbef7d12947": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:f991bbc20241c7f6": {
 "em": "2026-12-28",
 "fotos": 0
@@ -22289,12 +23857,36 @@
 "em": "2026-12-29",
 "fotos": 0
 },
+"receita:fa44efc9879dcd46": {
+"em": "2026-12-30",
+"fotos": 0
+},
+"receita:fa50d7fb799631d3": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:fa589e021170a2bd": {
 "em": "2026-12-27",
 "fotos": 0
 },
 "receita:fa6b2954253b841b": {
 "em": "2026-12-29",
+"fotos": 0
+},
+"receita:fa733b0edb1a21ac": {
+"em": "2026-12-30",
+"fotos": 0
+},
+"receita:fa7d4e52a56a7fd0": {
+"em": "2026-12-30",
+"fotos": 0
+},
+"receita:fad853b7137db7b0": {
+"em": "2026-12-30",
+"fotos": 0
+},
+"receita:fb0216914d7f4e2b": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:fb2b416d369ff010": {
@@ -22369,8 +23961,16 @@
 "em": "2026-12-29",
 "fotos": 0
 },
+"receita:fe1c6e61600eec26": {
+"em": "2026-12-30",
+"fotos": 0
+},
 "receita:fe2b9b3a3e696b2b": {
 "em": "2026-12-28",
+"fotos": 0
+},
+"receita:fe4e41e39e480779": {
+"em": "2026-12-30",
 "fotos": 0
 },
 "receita:fe6b92485a276686": {
