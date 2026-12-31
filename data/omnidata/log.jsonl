@@ -1,11 +1,3 @@
-{"quando": "2026-12-07T10:55:01+00:00", "nivel": "info", "modulo": "motor", "evento": "etapa insights concluída", "duracao_s": 0.01}
-{"quando": "2026-12-07T11:08:50+00:00", "nivel": "aviso", "modulo": "descoberta_sites", "evento": "observação retirada", "ref": "osm:node/5054820985", "antes": "rede", "agora": "provavel", "motivo": "site com o nome da rede, mas sem sinal de São Paulo/Brasil"}
-{"quando": "2026-12-07T11:08:50+00:00", "nivel": "aviso", "modulo": "descoberta_sites", "evento": "observação retirada", "ref": "osm:node/1443220349", "antes": "rede", "agora": "provavel", "motivo": "site com o nome da rede, mas sem sinal de São Paulo/Brasil"}
-{"quando": "2026-12-07T11:08:50+00:00", "nivel": "aviso", "modulo": "descoberta_sites", "evento": "observação retirada", "ref": "osm:node/11809589911", "antes": "rede", "agora": "provavel", "motivo": "site com o nome da rede, mas sem sinal de São Paulo/Brasil"}
-{"quando": "2026-12-07T11:08:50+00:00", "nivel": "aviso", "modulo": "descoberta_sites", "evento": "observação retirada", "ref": "osm:node/4658033831", "antes": "rede", "agora": "provavel", "motivo": "site com o nome da rede, mas sem sinal de São Paulo/Brasil"}
-{"quando": "2026-12-07T11:08:50+00:00", "nivel": "aviso", "modulo": "descoberta_sites", "evento": "observação retirada", "ref": "osm:node/12425562326", "antes": "rede", "agora": "provavel", "motivo": "site com o nome da rede, mas sem sinal de São Paulo/Brasil"}
-{"quando": "2026-12-07T11:08:50+00:00", "nivel": "aviso", "modulo": "descoberta_sites", "evento": "observação retirada", "ref": "osm:node/13471408607", "antes": "rede", "agora": "provavel", "motivo": "site com o nome da rede, mas sem sinal de São Paulo/Brasil"}
-{"quando": "2026-12-07T11:08:50+00:00", "nivel": "aviso", "modulo": "descoberta_sites", "evento": "observação retirada", "ref": "osm:way/1214077588", "antes": "rede", "agora": "provavel", "motivo": "site com o nome da rede, mas sem sinal de São Paulo/Brasil"}
 {"quando": "2026-12-07T11:08:50+00:00", "nivel": "aviso", "modulo": "descoberta_sites", "evento": "observação retirada", "ref": "osm:way/519787134", "antes": "rede", "agora": "provavel", "motivo": "site com o nome da rede, mas sem sinal de São Paulo/Brasil"}
 {"quando": "2026-12-07T11:08:50+00:00", "nivel": "aviso", "modulo": "descoberta_sites", "evento": "observação retirada", "ref": "osm:node/5376099242", "antes": "oficial", "agora": "nao_encontrado", "motivo": "o nome do lugar não aparece no site"}
 {"quando": "2026-12-07T11:08:50+00:00", "nivel": "aviso", "modulo": "descoberta_sites", "evento": "observação retirada", "ref": "osm:way/1179852620", "antes": "rede", "agora": "provavel", "motivo": "site com o nome da rede, mas sem sinal de São Paulo/Brasil"}
@@ -598,3 +590,11 @@
 {"quando": "2026-12-30T17:55:22+00:00", "nivel": "info", "modulo": "motor", "evento": "etapa mudancas concluída", "duracao_s": 1.42}
 {"quando": "2026-12-30T17:55:22+00:00", "nivel": "info", "modulo": "motor", "evento": "etapa monitoramento concluída", "duracao_s": 0.0}
 {"quando": "2026-12-30T17:55:22+00:00", "nivel": "info", "modulo": "motor", "evento": "etapa insights concluída", "duracao_s": 0.01}
+{"quando": "2026-12-31T02:47:13+00:00", "nivel": "info", "modulo": "motor", "evento": "etapa fontes concluída", "duracao_s": 3.14}
+{"quando": "2026-12-31T02:47:17+00:00", "nivel": "info", "modulo": "motor", "evento": "etapa entidades concluída", "duracao_s": 3.92}
+{"quando": "2026-12-31T02:47:21+00:00", "nivel": "info", "modulo": "motor", "evento": "etapa proveniencia concluída", "duracao_s": 4.82}
+{"quando": "2026-12-31T02:47:24+00:00", "nivel": "info", "modulo": "motor", "evento": "etapa qualidade concluída", "duracao_s": 2.16}
+{"quando": "2026-12-31T02:47:27+00:00", "nivel": "info", "modulo": "motor", "evento": "etapa base concluída", "duracao_s": 3.24}
+{"quando": "2026-12-31T02:47:28+00:00", "nivel": "info", "modulo": "motor", "evento": "etapa mudancas concluída", "duracao_s": 1.59}
+{"quando": "2026-12-31T02:47:30+00:00", "nivel": "info", "modulo": "motor", "evento": "etapa monitoramento concluída", "duracao_s": 0.0}
+{"quando": "2026-12-31T02:47:30+00:00", "nivel": "info", "modulo": "motor", "evento": "etapa insights concluída", "duracao_s": 0.02}
