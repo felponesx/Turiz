@@ -427,9 +427,9 @@
   "local_id": 8,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-12-31T20:01:11.243878",
+  "visto_em": "2027-01-02T06:44:14.937248",
   "extra": {},
-  "atualizado_em": "2026-12-31T20:01:11.244086"
+  "atualizado_em": "2027-01-02T06:44:14.937442"
  },
  {
   "id": 13,
@@ -535,9 +535,9 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-12-31T20:01:16.036236",
+  "visto_em": "2027-01-02T06:44:20.424857",
   "extra": {},
-  "atualizado_em": "2026-12-31T20:01:16.036441"
+  "atualizado_em": "2027-01-02T06:44:20.425029"
  },
  {
   "id": 16,
@@ -571,9 +571,9 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-12-31T20:00:56.000130",
+  "visto_em": "2027-01-02T06:43:56.098068",
   "extra": {},
-  "atualizado_em": "2026-12-31T20:00:56.000337"
+  "atualizado_em": "2027-01-02T06:43:56.098252"
  },
  {
   "id": 17,
@@ -751,9 +751,9 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": null,
-  "visto_em": "2026-12-31T20:01:18.207496",
+  "visto_em": "2027-01-02T06:44:22.770552",
   "extra": {},
-  "atualizado_em": "2026-12-31T20:01:18.207698"
+  "atualizado_em": "2027-01-02T06:44:22.770726"
  },
  {
   "id": 22,
@@ -2095,11 +2095,11 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": "2026-11-19T20:46:44.783824",
-  "visto_em": "2026-12-31T20:01:46.841561",
+  "visto_em": "2027-01-02T06:44:43.686741",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-31T20:01:46.841771"
+  "atualizado_em": "2027-01-02T06:44:43.686914"
  },
  {
   "id": 58,
@@ -3957,11 +3957,11 @@
   "local_id": 5,
   "organizador_id": null,
   "coletado_em": "2026-11-29T20:41:52.349660",
-  "visto_em": "2026-12-31T20:01:37.914590",
+  "visto_em": "2027-01-02T06:43:42.382760",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-31T20:01:37.914797"
+  "atualizado_em": "2027-01-02T06:43:42.383370"
  },
  {
   "id": 107,
@@ -3995,11 +3995,11 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": "2026-11-29T20:41:54.528125",
-  "visto_em": "2026-12-31T20:00:53.830594",
+  "visto_em": "2027-01-02T06:43:49.328602",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-31T20:00:53.830799"
+  "atualizado_em": "2027-01-02T06:43:49.328778"
  },
  {
   "id": 108,
@@ -4033,11 +4033,11 @@
   "local_id": 5,
   "organizador_id": null,
   "coletado_em": "2026-11-29T20:41:56.679287",
-  "visto_em": "2026-12-31T20:01:02.523916",
+  "visto_em": "2027-01-02T06:43:51.565036",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-31T20:01:02.524124"
+  "atualizado_em": "2027-01-02T06:43:51.565214"
  },
  {
   "id": 109,
@@ -4299,11 +4299,11 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": "2026-12-02T02:59:10.735344",
-  "visto_em": "2026-12-31T20:01:20.376354",
+  "visto_em": "2027-01-02T06:44:25.036791",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-31T20:01:20.376630"
+  "atualizado_em": "2027-01-02T06:44:25.036965"
  },
  {
   "id": 116,
@@ -4337,11 +4337,11 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": "2026-12-02T02:59:48.782962",
-  "visto_em": "2026-12-31T20:01:09.029055",
+  "visto_em": "2027-01-02T06:44:12.639093",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-31T20:01:09.029258"
+  "atualizado_em": "2027-01-02T06:44:12.639266"
  },
  {
   "id": 117,
@@ -4831,11 +4831,11 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": "2026-12-05T20:42:09.567290",
-  "visto_em": "2026-12-31T20:01:22.547339",
+  "visto_em": "2027-01-02T06:44:27.447490",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-31T20:01:22.547549"
+  "atualizado_em": "2027-01-02T06:44:27.447667"
  },
  {
   "id": 130,
@@ -5211,11 +5211,11 @@
   "local_id": 5,
   "organizador_id": null,
   "coletado_em": "2026-12-08T18:46:49.825443",
-  "visto_em": "2026-12-31T20:01:40.060792",
+  "visto_em": "2027-01-02T06:43:53.843017",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-31T20:01:40.061021"
+  "atualizado_em": "2027-01-02T06:43:53.843192"
  },
  {
   "id": 140,
@@ -5553,11 +5553,11 @@
   "local_id": 7,
   "organizador_id": null,
   "coletado_em": "2026-12-13T04:41:17.488504",
-  "visto_em": "2026-12-31T20:01:42.503206",
+  "visto_em": "2027-01-02T06:44:39.165749",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-31T20:01:42.503412"
+  "atualizado_em": "2027-01-02T06:44:39.165917"
  },
  {
   "id": 149,
@@ -5591,11 +5591,11 @@
   "local_id": 5,
   "organizador_id": null,
   "coletado_em": "2026-12-13T04:41:22.513670",
-  "visto_em": "2026-12-31T20:01:48.989546",
+  "visto_em": "2027-01-02T06:44:46.020471",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-31T20:01:48.989750"
+  "atualizado_em": "2027-01-02T06:44:46.020641"
  },
  {
   "id": 150,
@@ -5629,11 +5629,11 @@
   "local_id": 6,
   "organizador_id": null,
   "coletado_em": "2026-12-13T04:41:24.825799",
-  "visto_em": "2026-12-31T20:01:04.712535",
+  "visto_em": "2027-01-02T06:44:07.994920",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-31T20:01:04.712744"
+  "atualizado_em": "2027-01-02T06:44:07.995095"
  },
  {
   "id": 151,
@@ -5667,11 +5667,11 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": "2026-12-13T04:41:27.131711",
-  "visto_em": "2026-12-22T14:21:38.312218",
+  "visto_em": "2027-01-02T06:44:50.768635",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-22T14:21:38.312448"
+  "atualizado_em": "2027-01-02T06:44:50.768805"
  },
  {
   "id": 152,
@@ -5857,11 +5857,11 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": "2026-12-14T14:30:18.289832",
-  "visto_em": "2026-12-31T20:01:26.898013",
+  "visto_em": "2027-01-02T06:44:32.113716",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-31T20:01:26.898223"
+  "atualizado_em": "2027-01-02T06:44:32.113884"
  },
  {
   "id": 157,
@@ -6047,11 +6047,11 @@
   "local_id": 5,
   "organizador_id": null,
   "coletado_em": "2026-12-16T08:44:07.243869",
-  "visto_em": "2026-12-16T08:44:07.244573",
+  "visto_em": "2027-01-02T06:44:55.314686",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-16T08:49:09.296630"
+  "atualizado_em": "2027-01-02T06:44:55.314861"
  },
  {
   "id": 162,
@@ -6085,11 +6085,11 @@
   "local_id": 6,
   "organizador_id": null,
   "coletado_em": "2026-12-16T08:44:09.458802",
-  "visto_em": "2026-12-16T08:44:09.459498",
+  "visto_em": "2027-01-02T06:44:57.610121",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-16T08:44:09.462233"
+  "atualizado_em": "2027-01-02T06:44:57.610310"
  },
  {
   "id": 163,
@@ -6123,11 +6123,11 @@
   "local_id": 1,
   "organizador_id": null,
   "coletado_em": "2026-12-16T08:44:11.731552",
-  "visto_em": "2026-12-16T08:44:11.732260",
+  "visto_em": "2027-01-02T06:44:59.884998",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-16T08:44:11.735038"
+  "atualizado_em": "2027-01-02T06:44:59.885171"
  },
  {
   "id": 164,
@@ -6146,7 +6146,7 @@
   "lugar_fonte_id": "",
   "categoria": "shows",
   "imagem_url": "https://images.ticket360.com.br/images.ticket360/eventos/principal/34502-20261202120426.webp",
-  "preco_min": 48.0,
+  "preco_min": 57.6,
   "gratuito": false,
   "ingresso_url": "https://www.ticket360.com.br/evento/34502/ingressos-para-pipoca-do-igor-kannario",
   "nome_norm": "pipoca do igor kannario",
@@ -6161,11 +6161,11 @@
   "local_id": 6,
   "organizador_id": null,
   "coletado_em": "2026-12-16T08:44:13.932974",
-  "visto_em": "2026-12-16T08:44:13.933681",
+  "visto_em": "2027-01-02T06:45:02.218576",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-16T08:44:13.936383"
+  "atualizado_em": "2027-01-02T06:45:02.219348"
  },
  {
   "id": 165,
@@ -6184,7 +6184,7 @@
   "lugar_fonte_id": "node/2981644654",
   "categoria": "shows",
   "imagem_url": "https://images.ticket360.com.br/images.ticket360/eventos/principal/34215-20260923123243.webp",
-  "preco_min": 72.0,
+  "preco_min": 144.0,
   "gratuito": false,
   "ingresso_url": "https://www.ticket360.com.br/evento/34215/ingressos-para-festa-da-toco-matine-para-adultos",
   "nome_norm": "festa da toco matine para adultos",
@@ -6199,11 +6199,11 @@
   "local_id": 7,
   "organizador_id": null,
   "coletado_em": "2026-12-16T08:44:16.132574",
-  "visto_em": "2026-12-16T08:44:16.133272",
+  "visto_em": "2027-01-02T06:45:04.487561",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-16T08:49:09.296631"
+  "atualizado_em": "2027-01-02T06:45:04.488015"
  },
  {
   "id": 166,
@@ -6427,11 +6427,11 @@
   "local_id": 8,
   "organizador_id": null,
   "coletado_em": "2026-12-17T13:26:34.617113",
-  "visto_em": "2026-12-31T20:01:13.592783",
+  "visto_em": "2027-01-02T06:44:17.293448",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-31T20:01:13.593009"
+  "atualizado_em": "2027-01-02T06:44:17.293720"
  },
  {
   "id": 172,
@@ -6465,11 +6465,11 @@
   "local_id": 2,
   "organizador_id": null,
   "coletado_em": "2026-12-17T13:27:20.692034",
-  "visto_em": "2026-12-31T20:01:51.173984",
+  "visto_em": "2027-01-02T06:44:48.326535",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-31T20:01:51.174194"
+  "atualizado_em": "2027-01-02T06:44:48.326704"
  },
  {
   "id": 173,
@@ -6503,11 +6503,11 @@
   "local_id": 3,
   "organizador_id": null,
   "coletado_em": "2026-12-18T22:11:49.871324",
-  "visto_em": "2026-12-31T20:01:24.728447",
+  "visto_em": "2027-01-02T06:44:29.753078",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-31T20:01:24.728658"
+  "atualizado_em": "2027-01-02T06:44:29.753260"
  },
  {
   "id": 174,
@@ -6807,11 +6807,11 @@
   "local_id": 9,
   "organizador_id": null,
   "coletado_em": "2026-12-23T23:15:03.948191",
-  "visto_em": "2026-12-31T20:01:44.668238",
+  "visto_em": "2027-01-02T06:44:41.383162",
   "extra": {
    "prioridade": 50
   },
-  "atualizado_em": "2026-12-31T20:01:44.668444"
+  "atualizado_em": "2027-01-02T06:44:41.383351"
  },
  {
   "id": 182,
@@ -6910,7 +6910,7 @@
   "gratuito": false,
   "ingresso_url": "",
   "nome_norm": "indiana nomma jazz quarteto no jazzb tributo a billie holiday",
-  "status": "agendado",
+  "status": "encerrado",
   "fuso": "",
   "data_incerta": false,
   "preco_max": null,
@@ -6921,11 +6921,11 @@
   "local_id": 69,
   "organizador_id": null,
   "coletado_em": "2026-12-26T13:29:35.092818",
-  "visto_em": "2026-12-30T06:50:22.293099",
+  "visto_em": "2027-01-02T06:45:18.335169",
   "extra": {
    "prioridade": 40
   },
-  "atualizado_em": "2026-12-30T06:50:22.293278"
+  "atualizado_em": "2027-01-02T06:45:37.445574"
  },
  {
   "id": 185,
@@ -7458,5 +7458,195 @@
    "prioridade": 65
   },
   "atualizado_em": "2027-01-01T20:01:22.167534"
+ },
+ {
+  "id": 199,
+  "fonte": "ticket360",
+  "fonte_id": "b869148232073af09223",
+  "titulo": "Tardezinha do Brasas",
+  "descricao": "Forró, Brasas SP, São Paulo São Paulo Apresentação: 25/01/2027 (Segunda) Abertura dos portões: 15h00 Horário do show: 19h00 Local: Brasas SP Endereço: Av. Almirante Delamare, 3013 - Cidade Nova Heliópolis, São Paulo - SP, 04230-040 Classificação: 18 Anos Vendas: TICKET360 - Compre pelo site ou aplicativo! BILHETERIA…",
+  "inicio": "2027-01-25T22:00:00",
+  "fim": "2027-01-26T10:00:00",
+  "local_nome": "Brasas SP",
+  "endereco": "Av. Almirante Delamare, 3013, São Paulo",
+  "lat": -23.61050518499207,
+  "lon": -46.58272872884246,
+  "url": "https://www.ticket360.com.br/evento/34826/ingressos-para-tardezinha-do-brasas",
+  "lugar_fonte": "receita",
+  "lugar_fonte_id": "ea95e871004b995a",
+  "categoria": "shows",
+  "imagem_url": "https://images.ticket360.com.br/images.ticket360/eventos/principal/34826-20261228204917.webp",
+  "preco_min": 57.5,
+  "gratuito": false,
+  "ingresso_url": "https://www.ticket360.com.br/evento/34826/ingressos-para-tardezinha-do-brasas",
+  "nome_norm": "tardezinha do brasas",
+  "status": "agendado",
+  "fuso": "",
+  "data_incerta": false,
+  "preco_max": null,
+  "moeda": "",
+  "classificacao_indicativa": "",
+  "acessibilidade": "",
+  "url_oficial": "https://www.ticket360.com.br/evento/34826/ingressos-para-tardezinha-do-brasas",
+  "local_id": 9,
+  "organizador_id": null,
+  "coletado_em": "2027-01-02T06:44:53.089424",
+  "visto_em": "2027-01-02T06:44:53.090766",
+  "extra": {
+   "prioridade": 50
+  },
+  "atualizado_em": "2027-01-02T06:49:32.131294"
+ },
+ {
+  "id": 200,
+  "fonte": "ticket360",
+  "fonte_id": "9631e17c03ea600f5143",
+  "titulo": "Bloco Balaco Baco 2027",
+  "descricao": "Carnaval, São Paulo BALACO BACO LEVA VINHO, MÚSICA E DRINQUES AUTORAIS AO CARNAVAL DE SÃO PAULO Venha curtir um bloco de carnaval diferente, sob as bênçãos de Baco! Nessa mistura de vinho e folia você curte vinhos refrescantes, espumantes e drinks variados enquanto pula e dança ao som do melhor repertório brasileiro!…",
+  "inicio": "2027-02-06T17:00:00",
+  "fim": "2027-02-07T05:00:00",
+  "local_nome": "Concentração Bloco Balaco Baco",
+  "endereco": "Rua Professor Tamandaré Toledo, 190, São Paulo",
+  "lat": -23.583658658601767,
+  "lon": -46.67560385075812,
+  "url": "https://www.ticket360.com.br/evento/34815/ingressos-para-bloco-balaco-baco-2027",
+  "lugar_fonte": "",
+  "lugar_fonte_id": "",
+  "categoria": "degustacoes",
+  "imagem_url": "https://images.ticket360.com.br/images.ticket360/eventos/principal/34815-20261221172345.webp",
+  "preco_min": 165.0,
+  "gratuito": false,
+  "ingresso_url": "https://www.ticket360.com.br/evento/34815/ingressos-para-bloco-balaco-baco-2027",
+  "nome_norm": "bloco balaco baco 2027",
+  "status": "agendado",
+  "fuso": "",
+  "data_incerta": false,
+  "preco_max": null,
+  "moeda": "",
+  "classificacao_indicativa": "",
+  "acessibilidade": "",
+  "url_oficial": "https://www.ticket360.com.br/evento/34815/ingressos-para-bloco-balaco-baco-2027",
+  "local_id": 74,
+  "organizador_id": null,
+  "coletado_em": "2027-01-02T06:45:13.201837",
+  "visto_em": "2027-01-02T06:45:13.202348",
+  "extra": {
+   "prioridade": 50
+  },
+  "atualizado_em": "2027-01-02T06:45:13.204427"
+ },
+ {
+  "id": 201,
+  "fonte": "visitesaopaulo",
+  "fonte_id": "655d9a8429e2d0245cb0",
+  "titulo": "Dois Dobrado",
+  "descricao": "O Dois Dobrado faz um forró bem animado pra ninguém ficar parado. Formado por Marcelo Lima (voz e triângulo), Jonas Virgulino (voz e sanfona), Jorge Silva (voz e cavaquinho) e Will Nascimento (voz e zabumba), traz a essência de seu Luiz Gonzaga em uma linguagem moderna e dinâmica, a banda vem conquistando admiradores e fãs por onde passa. \n\nA mistura de influências como o rock, choro, música erudita e, é claro, o forró, são os ingredientes dessa receita contagiante. Tudo isso feito com sanfona, triângulo, zabumba e cavaquinho. O repertório conta com músicas autorais e de outros músicos que variam de Luiz Gonzaga, Jackson do Pandeiro, Dominguinhos, Marinês, Genival Lacerda e outros grandes nomes do forró e da música brasileira.",
+  "inicio": "2027-01-03T00:00:00",
+  "fim": "2027-01-03T00:00:00",
+  "local_nome": "Canto da Ema",
+  "endereco": "Avenida Brigadeiro Faria Lima , 364 Pinheiros\n\nSão Paulo, SP, São Paulo",
+  "lat": null,
+  "lon": null,
+  "url": "https://visitesaopaulo.com/evento/dois-dobrado-2027/",
+  "lugar_fonte": "receita",
+  "lugar_fonte_id": "ed343d68d3712681",
+  "categoria": "rock",
+  "imagem_url": "",
+  "preco_min": null,
+  "gratuito": false,
+  "ingresso_url": "",
+  "nome_norm": "dois dobrado",
+  "status": "agendado",
+  "fuso": "",
+  "data_incerta": false,
+  "preco_max": null,
+  "moeda": "",
+  "classificacao_indicativa": "",
+  "acessibilidade": "",
+  "url_oficial": "https://visitesaopaulo.com/evento/dois-dobrado-2027/",
+  "local_id": 75,
+  "organizador_id": null,
+  "coletado_em": "2027-01-02T06:45:22.943817",
+  "visto_em": "2027-01-02T06:45:22.944310",
+  "extra": {
+   "prioridade": 40
+  },
+  "atualizado_em": "2027-01-02T06:49:32.131300"
+ },
+ {
+  "id": 202,
+  "fonte": "visitesaopaulo",
+  "fonte_id": "0cf92ece8ca47530a194",
+  "titulo": "A Casa Mágica da Gabby",
+  "descricao": "A Casa Mágica da Gabby, é uma casa de brinquedo que tem muita arte e magia colorida, a personagem Gabby se aventura com o seu amigo Pandy gato, junto com a sua turminha, Sereiata, Gatuno, Dj Risonho, Kitty Fada e Bebê Caixa.\n\n Gabby dá vida aos seus brinquedos e os personagens vão interagindo com a platéia em uma história recheada de aventuras incríveis.\n\nA Casa Mágica da Gabby é um espetáculo colorido, com muita música, dança e interação com o público.\n\nSucesso entre as crianças de todas as idades é um espetáculo que brinca com o imaginário infantil.",
+  "inicio": "2027-01-03T00:00:00",
+  "fim": "2027-01-03T00:00:00",
+  "local_nome": "Teatro Bibi Ferreira",
+  "endereco": "Avenida Brigadeiro Luís Antônio, 931 Bela Vista\n\nSão Paulo, SP, São Paulo",
+  "lat": null,
+  "lon": null,
+  "url": "https://visitesaopaulo.com/evento/a-casa-magica-da-gabby-2027/",
+  "lugar_fonte": "",
+  "lugar_fonte_id": "",
+  "categoria": "djs",
+  "imagem_url": "",
+  "preco_min": null,
+  "gratuito": false,
+  "ingresso_url": "",
+  "nome_norm": "a casa magica da gabby",
+  "status": "agendado",
+  "fuso": "",
+  "data_incerta": false,
+  "preco_max": null,
+  "moeda": "",
+  "classificacao_indicativa": "",
+  "acessibilidade": "",
+  "url_oficial": "https://visitesaopaulo.com/evento/a-casa-magica-da-gabby-2027/",
+  "local_id": 76,
+  "organizador_id": null,
+  "coletado_em": "2027-01-02T06:45:27.554603",
+  "visto_em": "2027-01-02T06:45:27.555095",
+  "extra": {
+   "prioridade": 40
+  },
+  "atualizado_em": "2027-01-02T06:45:27.557087"
+ },
+ {
+  "id": 203,
+  "fonte": "visitesaopaulo",
+  "fonte_id": "4f41b64ddc2cc019b99d",
+  "titulo": "Watch Party – Corrida das Blogueiras 8ª Temporada",
+  "descricao": "A Corrida das Blogueiras, o maior reality show da internet, está de volta para a sua oitava edição e, desta vez, tem um lugar oficial para acompanhar cada episódio ao lado de outros fãs!\n\nPrepare o look, reúna os amigos e venha viver a Watch Party da Corrida das Blogueiras no Teatro YouTube. Uma experiência para assistir aos episódios juntos, comentar cada prova, torcer pelas favoritas e, claro, acompanhar todos os momentos icônicos da temporada.\n\nE tem mais: as Watch Parties terão participações especiais ao longo da temporada, além de venda de produtos oficiais da Corrida das Blogueiras para levar um pedacinho do reality para casa.\n\nA primeira Watch Party acontece no dia 03 de novembro, às 20h, no Teatro YouTube.\nGaranta já o seu ingresso e venha assistir à Corrida das Blogueiras Ano 8 com a gente!",
+  "inicio": "2027-01-05T00:00:00",
+  "fim": "2027-01-05T00:00:00",
+  "local_nome": "Teatro Youtube",
+  "endereco": "Av. Paulista, 2073 - Cerqueira César, São Paulo - SP, 01311-940, São Paulo",
+  "lat": null,
+  "lon": null,
+  "url": "https://visitesaopaulo.com/evento/watch-party-corrida-das-blogueiras-8a-temporada-2027/",
+  "lugar_fonte": "",
+  "lugar_fonte_id": "",
+  "categoria": "shows",
+  "imagem_url": "",
+  "preco_min": null,
+  "gratuito": false,
+  "ingresso_url": "",
+  "nome_norm": "watch party corrida das blogueiras 8a temporada",
+  "status": "agendado",
+  "fuso": "",
+  "data_incerta": false,
+  "preco_max": null,
+  "moeda": "",
+  "classificacao_indicativa": "",
+  "acessibilidade": "",
+  "url_oficial": "https://visitesaopaulo.com/evento/watch-party-corrida-das-blogueiras-8a-temporada-2027/",
+  "local_id": 22,
+  "organizador_id": null,
+  "coletado_em": "2027-01-02T06:45:32.308227",
+  "visto_em": "2027-01-02T06:45:32.308874",
+  "extra": {
+   "prioridade": 40
+  },
+  "atualizado_em": "2027-01-02T06:45:32.310946"
  }
 ]
